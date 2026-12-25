@@ -1,0 +1,912 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "22-proiectii-cluj",
+  "title": {
+    "ro": "Care hartă a Pământului e cea adevărată?",
+    "en": "Which map of the Earth is the true one?"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "foaie-topo",
+  "x-audio": {
+    "src": "music/leberch-cinematic-documentary-628281.mp3",
+    "credit": "Music: Cinematic Documentary, Nikita Kondrashev (Pixabay)",
+    "license": "Pixabay Content License, ID 628281"
+  },
+  "x-modules": [
+    "relief",
+    "cladiri-3d"
+  ],
+  "x-cover": {
+    "step": 0,
+    "at": 0.3,
+    "text": {
+      "en": "One Earth, many maps",
+      "ro": "Un Pământ, multe hărți"
+    },
+    "dek": {
+      "en": "Which map of the Earth is the true one?",
+      "ro": "Care hartă a Pământului e cea adevărată?"
+    }
+  },
+  "x-projection": "globe",
+  "x-t": "2026-11-22T12:00",
+  "x-clip": {
+    "text": "short",
+    "climax": 4,
+    "layout": "harta-turistica",
+    "sourcesTall": {
+      "en": "Natural Earth, Copernicus, USGS, NOAA, OpenStreetMap; Overture Maps, ANCPI, PROJ · Music: Nikita Kondrashev (Pixabay)",
+      "ro": "Natural Earth, Copernicus, USGS, NOAA, OpenStreetMap; Overture Maps, ANCPI, PROJ · Muzică: Nikita Kondrashev (Pixabay)"
+    },
+    "endNoSources": true,
+    "chapterLabel": "kicker",
+    "chapterOnFirst": true
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 1.93,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 23.6,
+      "title": {
+        "en": "One Earth, many maps",
+        "ro": "Un Pământ, multe hărți"
+      },
+      "text": {
+        "en": "The same land drawn four ways. Nine more pass by on the way: Van der Grinten, Eckert III and V, sinusoidal, Mollweide, Cassini, an equidistant conic, the polyconic and Robinson. Mercator, the projection of most web maps, keeps angles and inflates the lands near the poles. Natural Earth softens that, a compromise between shapes and sizes. Equal Earth gives every country its true share of the map and bends the shapes instead. Only a real globe keeps shapes and sizes at once, and we see one side at a time.",
+        "ro": "Același uscat desenat în patru feluri. Pe drum mai trec nouă: Van der Grinten, Eckert III și V, sinusoidala, Mollweide, Cassini, o conică echidistantă, policonica și Robinson. Mercator, proiecția celor mai multe hărți web, păstrează unghiurile și umflă ținuturile de lângă poli. Natural Earth îmblânzește asta, un compromis între forme și mărimi. Equal Earth dă fiecărei țări partea ei adevărată din hartă și îndoaie în schimb formele. Doar un glob adevărat păstrează și formele, și mărimile, iar noi vedem câte o față."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "On Mercator, the lands near the poles grow huge.",
+            "ro": "Pe Mercator, ținuturile de lângă poli cresc uriașe."
+          },
+          "start": 0.3,
+          "end": 4.3
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Nine more tries to flatten the same Earth.",
+            "ro": "Încă nouă încercări de a turti același Pământ."
+          },
+          "start": 4.3,
+          "end": 9.7
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Natural Earth makes peace between shapes and sizes.",
+            "ro": "Natural Earth face pace între forme și mărimi."
+          },
+          "start": 9.7,
+          "end": 13.8
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Equal Earth gives every country its true share of the map.",
+            "ro": "Equal Earth dă fiecărei țări partea ei adevărată din hartă."
+          },
+          "start": 13.8,
+          "end": 17.5
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Only the globe tells the whole truth, one side at a time.",
+            "ro": "Doar globul spune tot adevărul, câte o față pe rând."
+          },
+          "start": 17.5
+        }
+      ],
+      "x-effects": {
+        "projectionMorph": {
+          "enabled": true,
+          "stages": "mercator,naturalEarth,equalEarth,perspective",
+          "lead": 4.3,
+          "tail": 2.2,
+          "holdInto": 0.6,
+          "holdFade": 1.4,
+          "moving": 0.55,
+          "burst": "vanDerGrinten,eckert3,eckert5,sinusoidal,mollweide,cassini,conicEquidistant,polyconic,robinson",
+          "burstEach": 0.6,
+          "burstMoving": 0.6,
+          "step": 15,
+          "centre": [
+            23.5899,
+            46.7697
+          ],
+          "globe": 0.264,
+          "globeTall": 0.3,
+          "paper": "#f4efe4",
+          "ocean": "#c9d6dc",
+          "land": "#ebe1cb",
+          "ink": "#4a3f35",
+          "gridWidth": 0.7,
+          "gridAlpha": 0.78,
+          "edgeWidth": 1.2,
+          "namesFont": "\"Cormorant SC\"",
+          "relief": {
+            "src": "data/world/relief-topo-4096.webp",
+            "opacity": 1
+          },
+          "atlas": true,
+          "labelFont": "Cormorant",
+          "globeFor": {
+            "9x16": 0.34
+          }
+        },
+        "camFor": {
+          "4x5": [
+            23.5899,
+            46.7697,
+            1.65,
+            0,
+            0
+          ],
+          "9x16": [
+            23.5899,
+            46.7697,
+            1.81,
+            0,
+            0
+          ]
+        },
+        "baseLabels": {
+          "opacity": 0
+        },
+        "mapGraticule": {
+          "enabled": true,
+          "opacity": 0.78
+        },
+        "projectionExplorer": {
+          "inClip": false,
+          "pairs": [
+            [
+              "mercator",
+              "equalEarth"
+            ],
+            [
+              "equalEarth",
+              "mollweide"
+            ],
+            [
+              "mollweide",
+              "robinson"
+            ]
+          ],
+          "look": {
+            "paper": "#f4efe4",
+            "ocean": "#c9d6dc",
+            "land": "#ebe1cb",
+            "ink": "#4a3f35",
+            "gridWidth": 0.7,
+            "gridAlpha": 0.78,
+            "edgeWidth": 1.2,
+            "namesFont": "\"Cormorant SC\"",
+            "step": 15,
+            "relief": {
+              "src": "data/world/relief-topo-4096.webp",
+              "opacity": 1
+            },
+            "atlas": true,
+            "labelFont": "Cormorant"
+          }
+        },
+        "worldRelief": {
+          "enabled": true
+        }
+      },
+      "x-projection": "globe",
+      "x-chapter": {
+        "en": "1 · Which map of the Earth is the true one?",
+        "ro": "1 · Care hartă a Pământului e cea adevărată?"
+      },
+      "x-creditsOnly": [
+        "natural-earth"
+      ],
+      "x-modules": [
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          25,
+          46
+        ],
+        "zoom": 5.8,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 17.7,
+      "flight": 8.5,
+      "title": {
+        "en": "Down from the globe",
+        "ro": "Coborârea de pe glob"
+      },
+      "text": {
+        "en": "Straight down from the globe to Romania. On the way the map stays round, in one piece, with no cut, and the grid of meridians and parallels grows finer: every 15 degrees, then 5, 1, and at the end every 10 and 5 minutes. On the way down appears the plane of Stereo 70, Romania's official projection: the country projected from the opposite point of the sphere onto one plane that cuts slightly into the Earth.",
+        "ro": "Direct de pe glob, pe România. Pe drum harta rămâne rotundă, dintr-o bucată, fără tăietură, iar rețeaua de meridiane și paralele se îndesește: din 15 în 15 grade, apoi din 5 și din 1, iar la final din 10 și din 5 minute. Tot pe drum apare planul Stereo 70, proiecția oficială a României: țara proiectată din punctul opus al sferei pe un singur plan, care taie puțin în Pământ."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "We fall toward Romania, and the Earth stays whole, round, with no cut.",
+            "ro": "Coborâm spre România, iar Pământul rămâne întreg, rotund, fără tăieturi."
+          },
+          "start": 4
+        }
+      ],
+      "x-effects": {
+        "mapGraticule": {
+          "enabled": true,
+          "opacity": 0.78
+        },
+        "baseLabels": {
+          "opacity": 0
+        },
+        "stereoPlane": {
+          "enabled": true,
+          "at": 3.8,
+          "to": 17.55,
+          "headline": {
+            "en": "Stereo 70: Romania on one plane",
+            "ro": "Stereo 70: România pe un singur plan"
+          },
+          "antipodeLabel": {
+            "en": "antipode (Pacific)",
+            "ro": "antipod (Pacific)"
+          },
+          "planeLabel": {
+            "en": "plane secant, just under the surface",
+            "ro": "plan secant, puțin sub suprafață"
+          },
+          "circleLabel": {
+            "en": "where the plane cuts the Earth: no scale error",
+            "ro": "unde planul taie Pământul: fără eroare de scară"
+          },
+          "raysLabel": {
+            "en": "rays from the opposite point",
+            "ro": "raze din punctul opus"
+          },
+          "lensLabel": {
+            "en": "rays nearly parallel at this scale",
+            "ro": "razele aproape paralele la scara asta"
+          },
+          "trace": 3,
+          "hold": 2,
+          "dek": {
+            "en": "Side view of the Earth (left) and the plane over Romania, magnified (right).",
+            "ro": "Pământul văzut din lateral (stânga) și planul de deasupra României, mărit (dreapta)."
+          }
+        },
+        "worldRelief": {
+          "enabled": true
+        }
+      },
+      "x-projection": "globe",
+      "x-chapter": {
+        "en": "2 · Where on the round Earth is Cluj-Napoca?",
+        "ro": "2 · Unde e Cluj-Napoca pe Pământul rotund?"
+      },
+      "x-creditsOnly": [
+        "terrain",
+        "natural-earth",
+        "osm",
+        "ancpi"
+      ],
+      "x-ease": "linear",
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          26.55,
+          45.75
+        ],
+        "zoom": 6,
+        "bearing": 15,
+        "pitch": 40
+      },
+      "duration": 9,
+      "title": {
+        "ro": "Care hartă a Pământului e cea adevărată?",
+        "en": "Which map of the Earth is the true one?"
+      },
+      "text": {
+        "ro": "Globul devine transparent: sub Carpații de Curbură, la 60-200 km adâncime, cuibul Vrancei. 291 de cutremure de magnitudine 4 și peste din 1976 (catalogul USGS), la adâncimea lor reală sub hartă; cel mai puternic, M7,5, în 1977, la 94 km. Calde cele de sus, reci cele de jos.",
+        "en": "The globe turns see-through: under the bend of the Carpathians, 60 to 200 km down, the Vrancea nest. 291 earthquakes of magnitude 4 and over since 1976 (the USGS catalog), at their real depth under the map; the strongest, M7.5, in 1977, 94 km down. Warm the shallow ones, cool the deep."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Sub Carpați, la 60-200 km: cuibul Vrancei, 291 de cutremure M4+ din 1976.",
+            "en": "Under the Carpathians, 60-200 km down: the Vrancea nest, 291 quakes M4+ since 1976."
+          }
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "xray": {
+          "enabled": true
+        },
+        "mapGraticule": {
+          "enabled": true
+        }
+      },
+      "x-board": {
+        "shot": 3,
+        "move": "M3",
+        "lens": "wide",
+        "onscreen": {
+          "ro": "Cuibul Vrancei, 60-200 km",
+          "en": "The Vrancea nest, 60-200 km"
+        },
+        "sound": "lent",
+        "transition": "fly",
+        "honesty": "measured"
+      },
+      "x-projection": "globe",
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 45
+      },
+      "duration": 7.7,
+      "flight": 6.4,
+      "title": {
+        "en": "Close to the city",
+        "ro": "Aproape de oraș"
+      },
+      "text": {
+        "en": "Transylvania, the Someș valley, Cluj-Napoca on its hills. Close to the city, the round map gives way to a flat one.",
+        "ro": "Transilvania, valea Someșului, Cluj-Napoca pe dealurile lui. Aproape de oraș, harta rotundă lasă locul uneia plane."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Over the city, the round Earth lays itself flat.",
+            "ro": "Deasupra orașului, Pământul rotund se așază plat."
+          },
+          "start": 3
+        }
+      ],
+      "x-effects": {
+        "mapGraticule": {
+          "enabled": true
+        },
+        "contourLines": {
+          "enabled": true
+        },
+        "topoLabels": {
+          "enabled": true
+        }
+      },
+      "x-projection": "globe",
+      "x-ease": "cruise",
+      "x-flyCaps": 1.6,
+      "x-anticipate": false,
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 13.6,
+        "bearing": 358.98,
+        "pitch": 0
+      },
+      "duration": 12.5,
+      "title": {
+        "en": "The country's own plane",
+        "ro": "Planul țării"
+      },
+      "text": {
+        "ro": "Și harta țării: caroiajul Stereo 70 (EPSG:3844) al cadastrului și al topografilor, din kilometru în kilometru. Centrul orașului Cluj-Napoca e la X 586,53 km spre nord și Y 392,44 km spre est; liniile sunt rotite aici cu 1,02° față de nord, pentru că planul țării are centrul pe meridianul de 25° est.",
+        "en": "And the country's own map: the Stereo 70 grid (EPSG:3844) of the cadastre and the surveyors, kilometer by kilometer. The center of Cluj-Napoca is at X 586.53 km northwards and Y 392.44 km eastwards; here the lines turn 1.02° from north, because the country's plane is centered on the 25° east meridian."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Here every plot of land is measured on a plane of its own, Stereo 70.",
+            "ro": "Aici fiecare parcelă e măsurată pe un plan al ei, Stereo 70."
+          },
+          "start": 0.6,
+          "end": 6.5
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "The map turns one degree, to face the cadastre's north.",
+            "ro": "Harta se rotește un grad, spre nordul cadastrului."
+          },
+          "start": 6.5
+        }
+      ],
+      "x-effects": {
+        "nationalGrid": {
+          "enabled": true,
+          "opacity": 0.9,
+          "labels": false,
+          "width": 1,
+          "color": "#4a3f35"
+        },
+        "mapGraticule": {
+          "enabled": true,
+          "crosses": true
+        },
+        "northDiagram": {
+          "angle": "stereo70.convergence_deg",
+          "exaggerate": 8,
+          "trueLabel": {
+            "en": "True north",
+            "ro": "Nordul geografic"
+          },
+          "gridLabel": {
+            "en": "Stereo 70 grid north",
+            "ro": "Nordul grilei Stereo 70"
+          },
+          "note": {
+            "en": "angle not to scale",
+            "ro": "unghi exagerat"
+          },
+          "at": 4,
+          "enabled": false
+        },
+        "contourLines": {
+          "enabled": true
+        },
+        "topoLabels": {
+          "enabled": true
+        },
+        "convergenceField": {
+          "src": "data/cluj-napoca/stereo70-convergence.geojson",
+          "inset": true,
+          "at": 0.8,
+          "highlight": [
+            23.5899,
+            46.7697
+          ],
+          "title": {
+            "en": "Grid north across Romania",
+            "ro": "Nordul grilei în România"
+          },
+          "exaggerated": {
+            "en": "angle exaggerated ×{stereo70-convergence.exaggerate}",
+            "ro": "unghi exagerat ×{stereo70-convergence.exaggerate}"
+          },
+          "highlightLabel": {
+            "en": "Cluj-Napoca: {stereo70.convergence_abs_deg}° west of true north",
+            "ro": "Cluj-Napoca: {stereo70.convergence_abs_deg}° la vest de nordul geografic"
+          },
+          "meridianLabel": {
+            "en": "{stereo70-convergence.meridian_deg}° E: grid north = true north",
+            "ro": "{stereo70-convergence.meridian_deg}° E: cele două norduri coincid"
+          },
+          "dek": {
+            "en": "Each arrow is the Stereo 70 grid north at that point, its angle to true north exaggerated ×{stereo70-convergence.exaggerate}.",
+            "ro": "Fiecare săgeată e nordul grilei Stereo 70 în acel punct, cu unghiul față de nordul geografic exagerat ×{stereo70-convergence.exaggerate}."
+          },
+          "gridLabel": {
+            "en": "Stereo 70 grid north",
+            "ro": "nordul grilei Stereo 70"
+          },
+          "trueLabel": {
+            "en": "true north",
+            "ro": "nordul geografic"
+          }
+        },
+        "terrain": {
+          "exaggeration": 0
+        }
+      },
+      "x-projection": "globe",
+      "x-chapter": {
+        "en": "3 · Which map does the country measure on?",
+        "ro": "3 · Pe ce hartă își măsoară țara pământul?"
+      },
+      "x-modules": [
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          25,
+          46
+        ],
+        "zoom": 6.2,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 10,
+      "title": {
+        "en": "Where Stereo 70 is exact",
+        "ro": "Unde Stereo 70 e exact"
+      },
+      "text": {
+        "en": "Stereo 70 projects all of Romania onto one plane, centered at 46° N, 25° E and scaled down by 0.025% at the center, so the plane cuts just under the Earth's surface. On the dashed circle, about 201.7 km from the center, the plane's scale is exact: inside it lengths are drawn slightly short, outside it slightly long.",
+        "ro": "Stereo 70 proiectează toată România pe un singur plan, cu centrul la 46° N, 25° E, micșorat cu 0,025% în centru, astfel încât planul taie Pământul puțin sub suprafață. Pe cercul punctat, la circa 201,7 km de centru, scara planului e exactă: în interior lungimile sunt desenate puțin mai scurt, în afară puțin mai lung."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The circle where Stereo 70 has no scale error.",
+            "ro": "Cercul în care Stereo 70 nu are eroare de scară."
+          }
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "stereo70Precision": {
+          "circle": true
+        },
+        "mapGraticule": {
+          "enabled": true
+        }
+      },
+      "x-projection": "globe",
+      "x-modules": [
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.2,
+        "bearing": 358.98,
+        "pitch": 0
+      },
+      "duration": 10,
+      "title": {
+        "en": "How close the turned web map comes",
+        "ro": "Cât de aproape ajunge harta web rotită"
+      },
+      "text": {
+        "en": "The web map turned to the grid, against the true Stereo 70 coordinates (PROJ, the largest of 8 directions): 1.8 m at 1 km from the center, 9.7 m at 5 km, 23 m at 10 km. Each arrow goes from the true point to where the turned web map puts it, drawn 100 times longer. Most of it comes from the web map's spherical formula, not from the turn.",
+        "ro": "Harta web rotită după caroiaj, față de coordonatele Stereo 70 adevărate (PROJ, cea mai mare din 8 direcții): 1,8 m la 1 km de centru, 9,7 m la 5 km, 23 m la 10 km. Fiecare săgeată merge de la punctul adevărat la locul unde îl pune harta web rotită, desenată de 100 de ori mai lungă. Cea mai mare parte vine din formula sferică a hărții web, nu din rotire."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The turned web map against the true grid, arrows ×100.",
+            "ro": "Harta web rotită față de caroiajul adevărat, săgeți ×100."
+          }
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "stereo70Precision": {
+          "errors": true
+        },
+        "nationalGrid": {
+          "enabled": true,
+          "opacity": 0.9,
+          "labels": false,
+          "width": 1,
+          "color": "#4a3f35"
+        },
+        "mapGraticule": {
+          "enabled": true,
+          "crosses": true
+        },
+        "projectionExplorer": {
+          "inClip": false,
+          "mode": "city",
+          "local": "data/cluj-napoca/local-projections.json",
+          "localPair": [
+            "3857",
+            "3844"
+          ],
+          "labels": {
+            "scale": {
+              "en": "Scale N-S / E-W",
+              "ro": "Scară N-S / E-V"
+            },
+            "area": {
+              "en": "Area",
+              "ro": "Arie"
+            },
+            "conv": {
+              "en": "Grid north vs true north",
+              "ro": "Nordul grilei față de cel geografic"
+            },
+            "dev": {
+              "en": "Left to Stereo 70 after turn and scale",
+              "ro": "Rămas față de Stereo 70 după rotire și scară"
+            }
+          },
+          "dek": {
+            "en": "The same city in two coordinate systems: a turn and a scale apart.",
+            "ro": "Același oraș în două sisteme de coordonate: la o rotire și o scară distanță."
+          }
+        },
+        "terrain": {
+          "exaggeration": 0
+        }
+      },
+      "x-projection": "globe",
+      "x-modules": [
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 13,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 17.5,
+      "title": {
+        "en": "Day 22 of 30",
+        "ro": "Ziua 22 din 30"
+      },
+      "text": {
+        "ro": "Cluj-Napoca, pe deal, în proiecția Mercator a celor mai multe hărți web. Ziua 22 din 30. Deblocat: globul.",
+        "en": "Cluj-Napoca, on its hill, in the Mercator projection of most web maps. Day 22 of 30. Unlocked: the globe."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Then we turn back, to the web map's north.",
+            "ro": "Apoi ne întoarcem, la nordul hărții web."
+          },
+          "start": 0.6,
+          "end": 3.7
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "The web map again, right about shapes, wrong about sizes.",
+            "ro": "Din nou harta web, corectă la forme, greșită la mărimi."
+          },
+          "start": 3.7,
+          "end": 10.5
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Which projection is your map drawn in?",
+            "ro": "În ce proiecție e desenată harta ta?"
+          },
+          "start": 10.5
+        }
+      ],
+      "x-effects": {
+        "mapGraticule": {
+          "enabled": true
+        },
+        "areaSquares": {
+          "small": "urban-expansion.cluj_area_km2-d1",
+          "big": "urban-expansion.cluj_mercator_km2-d1",
+          "factor": "urban-expansion.mercator_factor_cluj",
+          "headline": {
+            "en": "The web map inflates Cluj-Napoca's area",
+            "ro": "Harta web umflă aria orașului Cluj-Napoca"
+          },
+          "dek": {
+            "en": "Cluj-Napoca's limit at true scale (left) and as Web Mercator draws it (right), area in km².",
+            "ro": "Limita orașului Cluj-Napoca la scara reală (stânga) și cum o desenează Web Mercator (dreapta), arie în km²."
+          },
+          "smallLabel": {
+            "en": "on the Earth",
+            "ro": "pe Pământ"
+          },
+          "bigLabel": {
+            "en": "on the web map",
+            "ro": "pe harta web"
+          },
+          "at": 2,
+          "outline": "data/cluj-napoca/uat-outline-ancpi.geojson"
+        },
+        "contourLines": {
+          "enabled": true
+        },
+        "topoLabels": {
+          "enabled": true
+        },
+        "terrain": {
+          "exaggeration": 0
+        },
+        "flatBuildings": {
+          "enabled": true,
+          "color": "#bdb4a7",
+          "opacity": 1
+        }
+      },
+      "x-projection": "globe",
+      "x-modules": [
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.2,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 10,
+      "title": {
+        "en": "Cluj-Napoca slid to the Equator",
+        "ro": "Cluj-Napoca mutat la Ecuator"
+      },
+      "text": {
+        "en": "On a Mercator map the same limit draws larger the farther it stands from the Equator. Slid to the Equator, Cluj-Napoca's outline shrinks to its area on the ground. On the card the outline is enlarged to be seen at the scale of the continent (illustrative); the factor beside it is the projected area over the area on the ground.",
+        "ro": "Pe o hartă Mercator, aceeași limită se desenează mai mare cu cât e mai departe de Ecuator. Mutat la Ecuator, conturul orașului Cluj-Napoca se strânge la aria lui de pe teren. Pe card, conturul e mărit ca să se vadă la scara continentului (ilustrativ); factorul de lângă el e aria proiectată față de aria de pe teren."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The limit moved to the Equator on a Mercator map.",
+            "ro": "Limita mutată la Ecuator pe o hartă Mercator."
+          }
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "clujSlide": {
+          "src": "data/cluj-napoca/uat-outline-ancpi.geojson",
+          "at": 0.4,
+          "to": 5,
+          "moveAt": 1.4,
+          "moveTo": 3.8,
+          "magnify": 30,
+          "title": {
+            "en": "Cluj-Napoca's limit, moved to the Equator",
+            "ro": "Limita orașului Cluj-Napoca, mutată la Ecuator"
+          },
+          "enlarged": {
+            "en": "Mercator map. Illustrative: outline enlarged ×{magnify}",
+            "ro": "Hartă Mercator. Ilustrativ: contur mărit ×{magnify}"
+          },
+          "startLabel": {
+            "en": "at its latitude: {urban-expansion.cluj_mercator_km2-d1} km² on the map",
+            "ro": "la latitudinea lui: {urban-expansion.cluj_mercator_km2-d1} km² pe hartă"
+          },
+          "endLabel": {
+            "en": "at the Equator: {urban-expansion.cluj_area_km2-d1} km², as on the ground",
+            "ro": "la Ecuator: {urban-expansion.cluj_area_km2-d1} km², ca pe teren"
+          },
+          "factorLabel": {
+            "en": "on the map: ×{urban-expansion.mercator_factor_cluj} the area on the ground",
+            "ro": "pe hartă: ×{urban-expansion.mercator_factor_cluj} aria de pe teren"
+          },
+          "equatorLabel": {
+            "en": "Equator",
+            "ro": "Ecuator"
+          },
+          "inClip": false,
+          "dek": {
+            "en": "The same limit on a Mercator map, at its own latitude and slid to the Equator.",
+            "ro": "Aceeași limită pe o hartă Mercator, la latitudinea ei și mutată la Ecuator."
+          }
+        }
+      },
+      "x-projection": "globe",
+      "x-modules": [
+        "relief"
+      ]
+    }
+  ]
+}

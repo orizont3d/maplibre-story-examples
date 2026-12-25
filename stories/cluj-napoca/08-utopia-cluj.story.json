@@ -1,0 +1,2491 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "08-utopia-cluj",
+  "title": {
+    "ro": "Cluj-Napoca în care parcările sunt parcuri",
+    "en": "The Cluj-Napoca where car parks are parks"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "civic-posted",
+  "x-audio": {
+    "src": "music/moodmode-virtual-utopia-179674-loop-xfade.mp3",
+    "credit": "Music: Vlad Krotov (Pixabay)",
+    "license": "Pixabay Content License, ID 179674 (\"Virtual Utopia\"; from 0 s, taken up again from 28.25 s with a 0.45 s crossfade to cover the clip)"
+  },
+  "x-modules": [
+    "relief",
+    "cladiri-3d"
+  ],
+  "x-cover": {
+    "step": 5,
+    "at": 5,
+    "text": {
+      "en": "Which car park would you turn into a park first?",
+      "ro": "Ce parcare ai transforma prima în parc?"
+    }
+  },
+  "x-t": "2026-11-08T16:55",
+  "x-flyOutLabels": false,
+  "x-clip": {
+    "text": "short",
+    "textIn": "blur",
+    "dataDelay": true,
+    "endingTheme": "oras-noaptea",
+    "timecode": false,
+    "lineScale": 0.85
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.54099,
+          46.75858
+        ],
+        "zoom": 17.2,
+        "bearing": 20,
+        "pitch": 55
+      },
+      "duration": 11,
+      "title": {
+        "en": "The largest surface car park in the city, a park",
+        "ro": "Cea mai mare parcare la sol din oraș, un parc"
+      },
+      "text": {
+        "en": "The asphalt sinks away and a park grows on the same footprint; the park is illustrative.",
+        "ro": "Asfaltul coboară și pe aceeași amprentă crește un parc; parcul este ilustrativ."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "What if this car park became a park?",
+            "ro": "Dacă parcarea aceasta ar deveni parc?"
+          },
+          "start": 0.5,
+          "end": 10.4
+        }
+      ],
+      "x-effects": {
+        "cityTrees": {
+          "enabled": true
+        },
+        "parkGrow": {
+          "enabled": true,
+          "state": "hero",
+          "dropStreets": true
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "blueHour": {
+          "enabled": false
+        },
+        "streetLamps": {
+          "enabled": true
+        },
+        "sceneTitle": {
+          "enabled": false,
+          "text": "UTOPIA",
+          "distance": 380,
+          "height": 140,
+          "halo": "#f4efe6"
+        },
+        "waterMirror": {
+          "enabled": true,
+          "skyTop": "#6f9bd1",
+          "skyHorizon": "#e9eef2",
+          "color": "#3b5f73",
+          "sun": "#fff3d6",
+          "reflect": 0.9,
+          "distortion": 0.018,
+          "clouds": 0.5
+        },
+        "grass": {
+          "enabled": true,
+          "src": "data/cluj-napoca/utopia-hero.geojson",
+          "spacing": 0.8,
+          "height": 0.9,
+          "width": 0.35,
+          "base": "#5fa84a",
+          "tip": "#c6ec8e",
+          "wind": 0.4,
+          "max": 60000
+        },
+        "twilightSky": "full",
+        "windowLights": "off",
+        "edges": {
+          "enabled": true
+        },
+        "supertrees": {
+          "enabled": false,
+          "height": [
+            38,
+            55
+          ]
+        },
+        "flyingCars": {
+          "enabled": false,
+          "line": [
+            [
+              23.542832,
+              46.7656069
+            ],
+            [
+              23.5428635,
+              46.7656232
+            ],
+            [
+              23.542895,
+              46.7656394
+            ],
+            [
+              23.5429265,
+              46.7656557
+            ],
+            [
+              23.542958,
+              46.7656719
+            ],
+            [
+              23.5429895,
+              46.7656882
+            ],
+            [
+              23.5430211,
+              46.7657045
+            ],
+            [
+              23.5430526,
+              46.7657207
+            ],
+            [
+              23.5430841,
+              46.765737
+            ],
+            [
+              23.5431156,
+              46.7657533
+            ],
+            [
+              23.5431471,
+              46.7657695
+            ],
+            [
+              23.5431786,
+              46.7657858
+            ],
+            [
+              23.5432101,
+              46.765802
+            ],
+            [
+              23.5432416,
+              46.7658183
+            ],
+            [
+              23.5432732,
+              46.7658345
+            ],
+            [
+              23.5433048,
+              46.7658507
+            ],
+            [
+              23.5433365,
+              46.7658668
+            ],
+            [
+              23.5433681,
+              46.765883
+            ],
+            [
+              23.5433997,
+              46.7658991
+            ],
+            [
+              23.5434313,
+              46.7659153
+            ],
+            [
+              23.5434631,
+              46.7659313
+            ],
+            [
+              23.543495,
+              46.7659472
+            ],
+            [
+              23.5435269,
+              46.7659631
+            ],
+            [
+              23.5435589,
+              46.7659789
+            ],
+            [
+              23.5435913,
+              46.7659942
+            ],
+            [
+              23.5436238,
+              46.7660096
+            ],
+            [
+              23.5436581,
+              46.7660228
+            ],
+            [
+              23.5436931,
+              46.7660354
+            ],
+            [
+              23.5437284,
+              46.7660473
+            ],
+            [
+              23.543764,
+              46.7660588
+            ],
+            [
+              23.5438,
+              46.7660698
+            ],
+            [
+              23.5438367,
+              46.7660796
+            ],
+            [
+              23.5438739,
+              46.7660883
+            ],
+            [
+              23.5439117,
+              46.766096
+            ],
+            [
+              23.5439498,
+              46.7661026
+            ],
+            [
+              23.5439881,
+              46.7661089
+            ],
+            [
+              23.5440267,
+              46.7661142
+            ],
+            [
+              23.5440652,
+              46.7661198
+            ],
+            [
+              23.5441034,
+              46.7661262
+            ],
+            [
+              23.5441414,
+              46.7661334
+            ],
+            [
+              23.5441791,
+              46.7661411
+            ],
+            [
+              23.5442162,
+              46.7661502
+            ],
+            [
+              23.5442528,
+              46.7661601
+            ],
+            [
+              23.544289,
+              46.7661708
+            ],
+            [
+              23.5443247,
+              46.7661822
+            ],
+            [
+              23.5443601,
+              46.766194
+            ],
+            [
+              23.5443952,
+              46.7662062
+            ],
+            [
+              23.5444299,
+              46.766219
+            ],
+            [
+              23.5444641,
+              46.7662325
+            ],
+            [
+              23.544497,
+              46.7662474
+            ],
+            [
+              23.5445283,
+              46.7662638
+            ],
+            [
+              23.5445572,
+              46.7662823
+            ],
+            [
+              23.5445819,
+              46.7663034
+            ],
+            [
+              23.5446037,
+              46.766326
+            ],
+            [
+              23.544625,
+              46.7663487
+            ],
+            [
+              23.5446458,
+              46.7663718
+            ],
+            [
+              23.5446666,
+              46.7663949
+            ],
+            [
+              23.544687,
+              46.7664181
+            ],
+            [
+              23.5447072,
+              46.7664414
+            ],
+            [
+              23.5447275,
+              46.7664646
+            ],
+            [
+              23.5447477,
+              46.7664879
+            ],
+            [
+              23.5447676,
+              46.7665113
+            ],
+            [
+              23.5447876,
+              46.7665347
+            ],
+            [
+              23.5448075,
+              46.7665581
+            ],
+            [
+              23.5448275,
+              46.7665815
+            ],
+            [
+              23.5448476,
+              46.7666049
+            ],
+            [
+              23.5448679,
+              46.7666281
+            ],
+            [
+              23.5448883,
+              46.7666513
+            ],
+            [
+              23.5449086,
+              46.7666746
+            ],
+            [
+              23.5449295,
+              46.7666976
+            ],
+            [
+              23.5449505,
+              46.7667205
+            ],
+            [
+              23.5449718,
+              46.7667433
+            ],
+            [
+              23.5449944,
+              46.7667656
+            ],
+            [
+              23.5450202,
+              46.7667859
+            ],
+            [
+              23.5450505,
+              46.7668032
+            ],
+            [
+              23.5450826,
+              46.7668189
+            ],
+            [
+              23.5451164,
+              46.7668328
+            ],
+            [
+              23.5451513,
+              46.7668453
+            ],
+            [
+              23.5451875,
+              46.7668559
+            ],
+            [
+              23.5452248,
+              46.7668646
+            ],
+            [
+              23.5452631,
+              46.7668706
+            ],
+            [
+              23.545302,
+              46.7668746
+            ],
+            [
+              23.5453412,
+              46.7668772
+            ],
+            [
+              23.5453805,
+              46.7668766
+            ]
+          ],
+          "count": 8,
+          "scale": 5,
+          "height": [
+            40,
+            70
+          ]
+        },
+        "parkPeople": {
+          "enabled": false
+        },
+        "parkBirds": {
+          "enabled": false
+        },
+        "markArea": {
+          "enabled": true,
+          "src": "data/cluj-napoca/utopia-hero.geojson",
+          "color": "#e9e2d0",
+          "width": 2,
+          "at": [
+            23.54099,
+            46.75858
+          ],
+          "label": {
+            "en": "Here was a 2.95 ha surface car park (OpenStreetMap)",
+            "ro": "Aici era o parcare la sol de 2,95 ha (OpenStreetMap)"
+          },
+          "labelSize": 15,
+          "labelAt": [
+            23.5420022,
+            46.7588933
+          ],
+          "labelAnchor": "left",
+          "labelOffset": [
+            2.6,
+            0
+          ]
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#c9bcae",
+          "shader": true
+        },
+        "contactShadow": {
+          "enabled": true
+        },
+        "lensFlare": {
+          "enabled": true
+        },
+        "sunShadows": {
+          "enabled": true,
+          "softness": 1.2,
+          "heightField": true,
+          "opacity": 0.34,
+          "color": "#2c4470",
+          "trees": true,
+          "dapple": 0.35
+        },
+        "grade": {
+          "tone": "agx",
+          "toneExposure": 1.4,
+          "toneMix": 0.6,
+          "suppressGreen": 0.12,
+          "lut": "day-photo",
+          "live": true
+        },
+        "groundTones": {
+          "enabled": true
+        },
+        "parkTrees": {
+          "enabled": true,
+          "variants": [
+            "tei",
+            "artar",
+            "carpen",
+            "stejar",
+            "mesteacan"
+          ],
+          "height": [
+            8,
+            15
+          ],
+          "spacing": 13,
+          "max": 150,
+          "detail": "full",
+          "autumn": 0,
+          "light": "scene",
+          "wind": 0.5,
+          "lighten": 0.45,
+          "src": "data/cluj-napoca/utopia-hero.geojson",
+          "layout": "plan",
+          "alleys": {
+            "step": 10,
+            "side": 3.5,
+            "cross": 3,
+            "groups": 4,
+            "perGroup": 4,
+            "padClear": 14,
+            "buildingClear": 3,
+            "rim": 4,
+            "solitary": 6
+          }
+        },
+        "streetTrees": {
+          "enabled": true,
+          "variants": [
+            "tei",
+            "artar",
+            "castan",
+            "mesteacan",
+            "plop"
+          ],
+          "height": [
+            9,
+            17
+          ],
+          "spacing": 11,
+          "classes": [],
+          "sideBy": {
+            "primary": 11,
+            "secondary": 9.5,
+            "tertiary": 8,
+            "residential": 6.5,
+            "unclassified": 6,
+            "living_street": 5,
+            "service": 4.5
+          },
+          "real": [
+            "osm",
+            "canopy"
+          ],
+          "gap": 5,
+          "avoidBuildings": true,
+          "clear": 1.2,
+          "max": 1600,
+          "fill": {
+            "spacing": 16,
+            "max": 0
+          },
+          "detail": "full",
+          "autumn": 0,
+          "light": "scene",
+          "wind": 0.5,
+          "centre": [
+            23.5405,
+            46.7578
+          ],
+          "radius": 320,
+          "lighten": 0.45
+        },
+        "treeLod": {
+          "enabled": true,
+          "fullPx": 90
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true,
+          "glassFromH": 25.6
+        },
+        "facadePlants": {
+          "enabled": true,
+          "real3d": true
+        },
+        "roofGarden": {
+          "enabled": true
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 900,
+          "density": 0.00025,
+          "falloff": 1.2,
+          "slices": 8,
+          "color": "",
+          "aerial": true,
+          "sunGlow": 0.15,
+          "sunGlowPower": 4,
+          "clearNear": 1800
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "coverage": 0.3,
+          "altitude": 1800,
+          "opacity": 0.5,
+          "rim": 0.5
+        },
+        "pitches": {
+          "enabled": true,
+          "of": "hero"
+        },
+        "transit": {
+          "enabled": true,
+          "carShare": 0.35
+        },
+        "cars": {
+          "enabled": true,
+          "realistic": true,
+          "share": 0.35
+        },
+        "carLift": {
+          "enabled": false,
+          "at": [
+            23.5420022,
+            46.7588933
+          ],
+          "angle": 0.8134,
+          "from": [
+            -103,
+            -109,
+            40
+          ],
+          "approach": "level"
+        },
+        "parkRamp": {
+          "enabled": true,
+          "near": [
+            23.54317,
+            46.76068
+          ]
+        },
+        "tractorBeam": {
+          "enabled": false
+        },
+        "roofSolar": {
+          "enabled": true
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Scenario",
+          "ro": "Scenariu"
+        },
+        "items": [
+          {
+            "color": "#e9e2d0",
+            "label": {
+              "en": "Outline of the car park mapped today",
+              "ro": "Conturul parcării cartate azi"
+            }
+          }
+        ],
+        "note": {
+          "en": "Illustrative scenario, not a plan",
+          "ro": "Scenariu ilustrativ, nu un plan"
+        }
+      },
+      "x-t": "2026-11-08T14:05",
+      "x-t2": "2026-11-08T15:00",
+      "x-label": {
+        "name": {
+          "en": "Illustrative",
+          "ro": "Ilustrativ"
+        },
+        "technique": "illustrative"
+      },
+      "x-figure": {
+        "value": "{utopia.hero_ha}",
+        "unit": {
+          "en": "ha",
+          "ro": "ha"
+        },
+        "label": {
+          "en": "a mapped surface car park today, a park here",
+          "ro": "o parcare la sol cartată azi, un parc aici"
+        },
+        "at": 1.4
+      },
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.54099,
+          46.75858
+        ],
+        "zoom": 16.7,
+        "bearing": 20,
+        "pitch": 67
+      },
+      "duration": 10,
+      "title": {
+        "en": "Evening on the new park",
+        "ro": "Seara peste parcul nou"
+      },
+      "text": {
+        "en": "",
+        "ro": ""
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-effects": {
+        "cityTrees": {
+          "enabled": true
+        },
+        "parkGrow": {
+          "enabled": true,
+          "state": "hero",
+          "dropStreets": true
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "blueHour": {
+          "enabled": false
+        },
+        "streetLamps": {
+          "enabled": true
+        },
+        "sceneTitle": {
+          "enabled": false,
+          "text": "UTOPIA",
+          "distance": 380,
+          "height": 95,
+          "halo": "#f4efe6"
+        },
+        "waterMirror": {
+          "enabled": true,
+          "skyTop": "#6f9bd1",
+          "skyHorizon": "#e9eef2",
+          "color": "#3b5f73",
+          "sun": "#fff3d6",
+          "reflect": 0.9,
+          "distortion": 0.018,
+          "clouds": 0.5
+        },
+        "grass": {
+          "enabled": true,
+          "src": "data/cluj-napoca/utopia-hero.geojson",
+          "spacing": 0.8,
+          "height": 0.9,
+          "width": 0.35,
+          "base": "#5fa84a",
+          "tip": "#c6ec8e",
+          "wind": 0.4,
+          "max": 60000
+        },
+        "twilightSky": "full",
+        "windowLights": "off",
+        "edges": {
+          "enabled": true
+        },
+        "supertrees": {
+          "enabled": false,
+          "height": [
+            38,
+            55
+          ]
+        },
+        "flyingCars": {
+          "enabled": false,
+          "line": [
+            [
+              23.542832,
+              46.7656069
+            ],
+            [
+              23.5428635,
+              46.7656232
+            ],
+            [
+              23.542895,
+              46.7656394
+            ],
+            [
+              23.5429265,
+              46.7656557
+            ],
+            [
+              23.542958,
+              46.7656719
+            ],
+            [
+              23.5429895,
+              46.7656882
+            ],
+            [
+              23.5430211,
+              46.7657045
+            ],
+            [
+              23.5430526,
+              46.7657207
+            ],
+            [
+              23.5430841,
+              46.765737
+            ],
+            [
+              23.5431156,
+              46.7657533
+            ],
+            [
+              23.5431471,
+              46.7657695
+            ],
+            [
+              23.5431786,
+              46.7657858
+            ],
+            [
+              23.5432101,
+              46.765802
+            ],
+            [
+              23.5432416,
+              46.7658183
+            ],
+            [
+              23.5432732,
+              46.7658345
+            ],
+            [
+              23.5433048,
+              46.7658507
+            ],
+            [
+              23.5433365,
+              46.7658668
+            ],
+            [
+              23.5433681,
+              46.765883
+            ],
+            [
+              23.5433997,
+              46.7658991
+            ],
+            [
+              23.5434313,
+              46.7659153
+            ],
+            [
+              23.5434631,
+              46.7659313
+            ],
+            [
+              23.543495,
+              46.7659472
+            ],
+            [
+              23.5435269,
+              46.7659631
+            ],
+            [
+              23.5435589,
+              46.7659789
+            ],
+            [
+              23.5435913,
+              46.7659942
+            ],
+            [
+              23.5436238,
+              46.7660096
+            ],
+            [
+              23.5436581,
+              46.7660228
+            ],
+            [
+              23.5436931,
+              46.7660354
+            ],
+            [
+              23.5437284,
+              46.7660473
+            ],
+            [
+              23.543764,
+              46.7660588
+            ],
+            [
+              23.5438,
+              46.7660698
+            ],
+            [
+              23.5438367,
+              46.7660796
+            ],
+            [
+              23.5438739,
+              46.7660883
+            ],
+            [
+              23.5439117,
+              46.766096
+            ],
+            [
+              23.5439498,
+              46.7661026
+            ],
+            [
+              23.5439881,
+              46.7661089
+            ],
+            [
+              23.5440267,
+              46.7661142
+            ],
+            [
+              23.5440652,
+              46.7661198
+            ],
+            [
+              23.5441034,
+              46.7661262
+            ],
+            [
+              23.5441414,
+              46.7661334
+            ],
+            [
+              23.5441791,
+              46.7661411
+            ],
+            [
+              23.5442162,
+              46.7661502
+            ],
+            [
+              23.5442528,
+              46.7661601
+            ],
+            [
+              23.544289,
+              46.7661708
+            ],
+            [
+              23.5443247,
+              46.7661822
+            ],
+            [
+              23.5443601,
+              46.766194
+            ],
+            [
+              23.5443952,
+              46.7662062
+            ],
+            [
+              23.5444299,
+              46.766219
+            ],
+            [
+              23.5444641,
+              46.7662325
+            ],
+            [
+              23.544497,
+              46.7662474
+            ],
+            [
+              23.5445283,
+              46.7662638
+            ],
+            [
+              23.5445572,
+              46.7662823
+            ],
+            [
+              23.5445819,
+              46.7663034
+            ],
+            [
+              23.5446037,
+              46.766326
+            ],
+            [
+              23.544625,
+              46.7663487
+            ],
+            [
+              23.5446458,
+              46.7663718
+            ],
+            [
+              23.5446666,
+              46.7663949
+            ],
+            [
+              23.544687,
+              46.7664181
+            ],
+            [
+              23.5447072,
+              46.7664414
+            ],
+            [
+              23.5447275,
+              46.7664646
+            ],
+            [
+              23.5447477,
+              46.7664879
+            ],
+            [
+              23.5447676,
+              46.7665113
+            ],
+            [
+              23.5447876,
+              46.7665347
+            ],
+            [
+              23.5448075,
+              46.7665581
+            ],
+            [
+              23.5448275,
+              46.7665815
+            ],
+            [
+              23.5448476,
+              46.7666049
+            ],
+            [
+              23.5448679,
+              46.7666281
+            ],
+            [
+              23.5448883,
+              46.7666513
+            ],
+            [
+              23.5449086,
+              46.7666746
+            ],
+            [
+              23.5449295,
+              46.7666976
+            ],
+            [
+              23.5449505,
+              46.7667205
+            ],
+            [
+              23.5449718,
+              46.7667433
+            ],
+            [
+              23.5449944,
+              46.7667656
+            ],
+            [
+              23.5450202,
+              46.7667859
+            ],
+            [
+              23.5450505,
+              46.7668032
+            ],
+            [
+              23.5450826,
+              46.7668189
+            ],
+            [
+              23.5451164,
+              46.7668328
+            ],
+            [
+              23.5451513,
+              46.7668453
+            ],
+            [
+              23.5451875,
+              46.7668559
+            ],
+            [
+              23.5452248,
+              46.7668646
+            ],
+            [
+              23.5452631,
+              46.7668706
+            ],
+            [
+              23.545302,
+              46.7668746
+            ],
+            [
+              23.5453412,
+              46.7668772
+            ],
+            [
+              23.5453805,
+              46.7668766
+            ]
+          ],
+          "count": 8,
+          "scale": 5,
+          "height": [
+            40,
+            70
+          ]
+        },
+        "parkPeople": {
+          "enabled": false
+        },
+        "parkBirds": {
+          "enabled": false
+        },
+        "markArea": {
+          "enabled": false,
+          "src": "data/cluj-napoca/utopia-hero.geojson",
+          "color": "#e9e2d0",
+          "width": 2,
+          "at": [
+            23.54099,
+            46.75858
+          ],
+          "label": {
+            "en": "Here was a 2.95 ha surface car park (OpenStreetMap)",
+            "ro": "Aici era o parcare la sol de 2,95 ha (OpenStreetMap)"
+          },
+          "labelSize": 15,
+          "labelAt": [
+            23.5420022,
+            46.7588933
+          ],
+          "labelAnchor": "left",
+          "labelOffset": [
+            2.6,
+            0
+          ]
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#c9bcae",
+          "shader": true
+        },
+        "contactShadow": {
+          "enabled": true
+        },
+        "lensFlare": {
+          "enabled": true
+        },
+        "sunShadows": {
+          "enabled": true,
+          "softness": 1.2,
+          "heightField": true,
+          "opacity": 0.34,
+          "color": "#2c4470",
+          "trees": true,
+          "dapple": 0.35
+        },
+        "grade": {
+          "tone": "agx",
+          "toneExposure": 1.4,
+          "toneMix": 0.6,
+          "suppressGreen": 0.12,
+          "lut": "day-photo",
+          "live": true
+        },
+        "groundTones": {
+          "enabled": true
+        },
+        "parkTrees": {
+          "enabled": true,
+          "variants": [
+            "tei",
+            "artar",
+            "carpen",
+            "stejar",
+            "mesteacan"
+          ],
+          "height": [
+            8,
+            15
+          ],
+          "spacing": 13,
+          "max": 150,
+          "detail": "full",
+          "autumn": 0,
+          "light": "scene",
+          "wind": 0.5,
+          "lighten": 0.45,
+          "src": "data/cluj-napoca/utopia-hero.geojson",
+          "layout": "plan",
+          "alleys": {
+            "step": 10,
+            "side": 3.5,
+            "cross": 3,
+            "groups": 4,
+            "perGroup": 4,
+            "padClear": 14,
+            "buildingClear": 3,
+            "rim": 4,
+            "solitary": 6
+          }
+        },
+        "streetTrees": {
+          "enabled": true,
+          "variants": [
+            "tei",
+            "artar",
+            "castan",
+            "mesteacan",
+            "plop"
+          ],
+          "height": [
+            9,
+            17
+          ],
+          "spacing": 11,
+          "classes": [],
+          "sideBy": {
+            "primary": 11,
+            "secondary": 9.5,
+            "tertiary": 8,
+            "residential": 6.5,
+            "unclassified": 6,
+            "living_street": 5,
+            "service": 4.5
+          },
+          "real": [
+            "osm",
+            "canopy"
+          ],
+          "gap": 5,
+          "avoidBuildings": true,
+          "clear": 1.2,
+          "max": 1600,
+          "fill": {
+            "spacing": 16,
+            "max": 0
+          },
+          "detail": "full",
+          "autumn": 0,
+          "light": "scene",
+          "wind": 0.5,
+          "centre": [
+            23.5405,
+            46.7578
+          ],
+          "radius": 320,
+          "lighten": 0.45
+        },
+        "treeLod": {
+          "enabled": true,
+          "fullPx": 90
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true,
+          "glassFromH": 25.6
+        },
+        "facadePlants": {
+          "enabled": true,
+          "real3d": true
+        },
+        "roofGarden": {
+          "enabled": true
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 900,
+          "density": 0.00025,
+          "falloff": 1.2,
+          "slices": 8,
+          "color": "",
+          "aerial": true,
+          "sunGlow": 0.15,
+          "sunGlowPower": 4,
+          "clearNear": 1800
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "coverage": 0.3,
+          "altitude": 1800,
+          "opacity": 0.5,
+          "rim": 0.5
+        },
+        "pitches": {
+          "enabled": false,
+          "of": "hero"
+        },
+        "transit": {
+          "enabled": true,
+          "carShare": 0.35
+        },
+        "cars": {
+          "enabled": true,
+          "realistic": true,
+          "share": 0.35
+        },
+        "carLift": {
+          "enabled": false,
+          "at": [
+            23.5420022,
+            46.7588933
+          ],
+          "angle": 0.8134,
+          "from": [
+            -103,
+            -109,
+            40
+          ],
+          "approach": "level"
+        },
+        "parkRamp": {
+          "enabled": true,
+          "near": [
+            23.54317,
+            46.76068
+          ]
+        },
+        "tractorBeam": {
+          "enabled": false
+        },
+        "roofSolar": {
+          "enabled": true
+        },
+        "nightVeil": {
+          "enabled": true,
+          "color": "#1c2c4c",
+          "max": 0.42,
+          "dayAbove": 7,
+          "nightBelow": 2
+        }
+      },
+      "x-t": "2026-11-08T15:00",
+      "x-t2": "2026-11-08T18:30",
+      "x-label": {
+        "name": {
+          "en": "Illustrative",
+          "ro": "Ilustrativ"
+        },
+        "technique": "illustrative"
+      },
+      "x-path": [
+        [
+          23.572,
+          46.764,
+          13.2,
+          0,
+          40
+        ]
+      ],
+      "x-capsScale": 1.25,
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.572,
+          46.764
+        ],
+        "zoom": 13.2,
+        "bearing": 0,
+        "pitch": 40
+      },
+      "duration": 9,
+      "title": {
+        "en": "Across Cluj-Napoca",
+        "ro": "În tot orașul Cluj-Napoca"
+      },
+      "text": {
+        "en": "The same for every surface car park mapped in OpenStreetMap.",
+        "ro": "La fel pentru fiecare parcare la sol cartată în OpenStreetMap."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "What if we did this across Cluj-Napoca?",
+            "ro": "Și dacă am face asta în tot orașul Cluj-Napoca?"
+          },
+          "start": 2.8,
+          "end": 8.5
+        }
+      ],
+      "x-effects": {
+        "cityTrees": {
+          "enabled": true
+        },
+        "parkGrow": {
+          "enabled": true,
+          "state": "hero",
+          "dropStreets": true,
+          "spread": [
+            0.8,
+            5.5
+          ]
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "blueHour": {
+          "enabled": true
+        },
+        "streetLamps": {
+          "enabled": true
+        },
+        "extrusion": {
+          "glass": {
+            "fromH": 25.6,
+            "color": "#8da2b8"
+          },
+          "shader": true
+        },
+        "waterMirror": {
+          "enabled": true,
+          "skyTop": "#141d33",
+          "skyHorizon": "#3a4a78",
+          "color": "#0e1a24",
+          "sun": "#ffd6a0",
+          "reflect": 0.9,
+          "distortion": 0.018,
+          "clouds": 0.5
+        },
+        "fogHeight": {
+          "enabled": true,
+          "thickness": 70,
+          "density": 0.006,
+          "falloff": 2,
+          "color": "#6a5fa8",
+          "glow": "#ff4fa8",
+          "glowGain": 0.35,
+          "glowFalloff": 3
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "coverage": 0.35,
+          "altitude": 1400,
+          "opacity": 0.55,
+          "underlit": true,
+          "color": "#f2c9a4"
+        },
+        "twilightSky": true,
+        "bloom": {
+          "enabled": true,
+          "strength": 0.9,
+          "threshold": 0.55
+        },
+        "windowLights": "on",
+        "windows": {
+          "farGain": 1.6
+        },
+        "edges": {
+          "enabled": true
+        },
+        "floodlit": {
+          "enabled": true
+        },
+        "greenWave": {
+          "enabled": true
+        },
+        "lightsOn": {
+          "enabled": true
+        },
+        "lightMap": {
+          "enabled": true
+        },
+        "neonStreets": {
+          "enabled": true,
+          "color": "#3fd8ff"
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true
+        },
+        "sunShadows": {
+          "enabled": true,
+          "heightField": true
+        },
+        "facadePlants": {
+          "enabled": true
+        },
+        "roofGarden": {
+          "enabled": true
+        },
+        "grade": {
+          "lut": "neon-night",
+          "live": true,
+          "exposure": 1.35
+        },
+        "wetStreets": {
+          "enabled": true,
+          "gain": 0.55,
+          "length": 22,
+          "lamps": true,
+          "sheen": "#6b3cff",
+          "sheenGain": 0.05
+        },
+        "transit": {
+          "carShare": 0.4
+        },
+        "roofColors": {
+          "enabled": true,
+          "green": "#6fdc4f",
+          "greenOnly": true,
+          "cap": 2
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Scenario",
+          "ro": "Scenariu"
+        },
+        "items": [
+          {
+            "color": "#6fdc4f",
+            "label": {
+              "en": "Surface car parks (OpenStreetMap), as green",
+              "ro": "Parcări la sol (OpenStreetMap), ca verde"
+            }
+          }
+        ],
+        "note": {
+          "en": "Illustrative scenario, not a plan",
+          "ro": "Scenariu ilustrativ, nu un plan"
+        }
+      },
+      "x-t": "2026-11-08T18:30",
+      "x-t2": "2026-11-08T18:35",
+      "x-entry": "dissolve",
+      "x-dissolveHold": 0.8,
+      "x-dissolveS": 1.2,
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.61,
+          46.755
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 30
+      },
+      "duration": 10,
+      "title": {
+        "en": "86 hectares",
+        "ro": "86 de hectare"
+      },
+      "text": {
+        "en": "86 ha in all, 20% more than the 430.2 ha of parks mapped today.",
+        "ro": "86 ha în total, cu 20% mai mult decât cele 430,2 ha de parcuri cartate azi."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "86 ha of mapped surface car parks",
+            "ro": "86 ha de parcări la sol cartate"
+          },
+          "start": 3.4,
+          "end": 6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "20% more than today's mapped parks (430.2 ha)",
+            "ro": "Cu 20% mai mult decât parcurile cartate azi (430,2 ha)"
+          },
+          "start": 6.1,
+          "end": 9.7
+        }
+      ],
+      "x-effects": {
+        "cityTrees": {
+          "enabled": true
+        },
+        "parkGrow": {
+          "enabled": true,
+          "state": "city",
+          "square": [
+            0.6,
+            2.6
+          ],
+          "squareLabel": {
+            "en": "{utopia.parking_ha} ha at true scale",
+            "ro": "{utopia.parking_ha} ha la scară reală"
+          }
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "blueHour": {
+          "enabled": true
+        },
+        "streetLamps": {
+          "enabled": true
+        },
+        "extrusion": {
+          "glass": {
+            "fromH": 25.6,
+            "color": "#8da2b8"
+          },
+          "shader": true
+        },
+        "waterMirror": {
+          "enabled": true,
+          "skyTop": "#141d33",
+          "skyHorizon": "#3a4a78",
+          "color": "#0e1a24",
+          "sun": "#ffd6a0",
+          "reflect": 0.9,
+          "distortion": 0.018,
+          "clouds": 0.5
+        },
+        "fogHeight": {
+          "enabled": true,
+          "thickness": 70,
+          "density": 0.006,
+          "falloff": 2,
+          "color": "#6a5fa8",
+          "glow": "#ff4fa8",
+          "glowGain": 0.48,
+          "glowFalloff": 3
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "coverage": 0.35,
+          "altitude": 1400,
+          "opacity": 0.55,
+          "underlit": true,
+          "color": "#f2c9a4"
+        },
+        "twilightSky": true,
+        "bloom": {
+          "enabled": true,
+          "strength": 0.9,
+          "threshold": 0.55
+        },
+        "windowLights": "on",
+        "windows": {
+          "farGain": 1.6
+        },
+        "edges": {
+          "enabled": true
+        },
+        "floodlit": {
+          "enabled": true
+        },
+        "lightMap": {
+          "enabled": true
+        },
+        "neonStreets": {
+          "enabled": true,
+          "color": "#3fd8ff"
+        },
+        "greenWaterfall": {
+          "enabled": true
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true
+        },
+        "sunShadows": {
+          "enabled": true,
+          "heightField": true
+        },
+        "facadePlants": {
+          "enabled": true
+        },
+        "roofGarden": {
+          "enabled": true
+        },
+        "grade": {
+          "lut": "neon-night",
+          "live": true,
+          "exposure": 1.35
+        },
+        "wetStreets": {
+          "enabled": true,
+          "gain": 0.7,
+          "length": 26,
+          "lamps": true,
+          "sheen": "#6b3cff",
+          "sheenGain": 0.06
+        },
+        "transit": {
+          "carShare": 0.4
+        },
+        "roofColors": {
+          "enabled": true,
+          "green": "#6fdc4f",
+          "greenOnly": true,
+          "cap": 2
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Scenario",
+          "ro": "Scenariu"
+        },
+        "items": [
+          {
+            "color": "#6fdc4f",
+            "label": {
+              "en": "Surface car parks (OpenStreetMap), as green",
+              "ro": "Parcări la sol (OpenStreetMap), ca verde"
+            }
+          }
+        ],
+        "note": {
+          "en": "Illustrative scenario, not a plan",
+          "ro": "Scenariu ilustrativ, nu un plan"
+        }
+      },
+      "x-figure": {
+        "value": "{utopia.parking_ha}",
+        "unit": {
+          "en": "ha",
+          "ro": "ha"
+        },
+        "label": {
+          "en": "of mapped surface car parks (OpenStreetMap), Cluj-Napoca",
+          "ro": "de parcări la sol cartate (OpenStreetMap), Cluj-Napoca"
+        },
+        "at": 0.6
+      },
+      "x-t": "2026-11-08T18:35",
+      "x-t2": "2026-11-08T18:41",
+      "x-annotations": [
+        {
+          "at": [
+            23.6262,
+            46.7717
+          ],
+          "value": "P",
+          "label": {
+            "en": "Iulius Mall: the cars already went underground and onto the roof (OpenStreetMap)",
+            "ro": "Iulius Mall: mașinile au intrat deja sub pământ și pe acoperiș (OpenStreetMap)"
+          }
+        }
+      ],
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.61376,
+          46.78212
+        ],
+        "zoom": 16.2,
+        "bearing": 20,
+        "pitch": 55
+      },
+      "duration": 13,
+      "title": {
+        "en": "One of the car parks that would help most",
+        "ro": "Una dintre parcările care ar ajuta cel mai mult"
+      },
+      "text": {
+        "en": "Of the city's surface car parks of 0.5 ha or more, this one in Mărăști (0.7 ha) would bring a park within 300 m (straight line) of the most residents who have none today: 3,000, modeled from GHS-POP 2025. The largest one would reach about 30.",
+        "ro": "Dintre parcările la sol de cel puțin 0,5 ha ale orașului, aceasta din Mărăști (0,7 ha) ar aduce un parc la cel mult 300 m (în linie dreaptă) celor mai mulți locuitori care azi nu au: 3 000, modelați din GHS-POP 2025. Cea mai mare ar ajunge la circa 30."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "This 0.7 ha car park in Mărăști would bring a park within 300 m of 3,000 people.",
+            "ro": "Parcarea de 0,7 ha din Mărăști ar aduce un parc la cel mult 300 m de 3 000 de oameni."
+          },
+          "start": 6.2,
+          "end": 12.4
+        }
+      ],
+      "x-effects": {
+        "cityTrees": {
+          "enabled": true
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "blueHour": {
+          "enabled": true
+        },
+        "streetLamps": {
+          "enabled": true
+        },
+        "extrusion": {
+          "glass": {
+            "fromH": 25.6,
+            "color": "#8da2b8"
+          },
+          "shader": true
+        },
+        "twilightSky": true,
+        "bloom": {
+          "enabled": true,
+          "strength": 0.9,
+          "threshold": 0.55
+        },
+        "windowLights": "on",
+        "windows": {
+          "farGain": 1.6
+        },
+        "edges": {
+          "enabled": true
+        },
+        "lightMap": {
+          "enabled": true
+        },
+        "neonStreets": {
+          "enabled": true
+        },
+        "markArea": {
+          "enabled": true,
+          "src": "data/cluj-napoca/utopia-first.geojson",
+          "at": [
+            23.61376,
+            46.78212
+          ],
+          "ringM": 300,
+          "color": "#ffb347",
+          "width": 6,
+          "fill": "#7dff5c",
+          "fillOpacity": 0.75,
+          "ringWidth": 3.5,
+          "ringSolid": true,
+          "labelSize": 22,
+          "zoneSrc": "data/cluj-napoca/utopia-first-300m.geojson",
+          "label": {
+            "en": "0.7 ha",
+            "ro": "0,7 ha"
+          },
+          "ring3d": true,
+          "ringColor": "#7dff5c"
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true
+        },
+        "sunShadows": {
+          "enabled": true,
+          "heightField": true
+        },
+        "facadePlants": {
+          "enabled": true
+        },
+        "roofGarden": {
+          "enabled": true
+        },
+        "grade": {
+          "lut": "neon-night",
+          "live": true
+        },
+        "wetStreets": {
+          "enabled": true,
+          "gain": 0.5,
+          "length": 20,
+          "lamps": true
+        },
+        "transit": {
+          "carShare": 0.4
+        },
+        "cars": {
+          "enabled": true,
+          "realistic": true,
+          "share": 0.5
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Scenario",
+          "ro": "Scenariu"
+        },
+        "items": [
+          {
+            "color": "#7dff5c",
+            "label": {
+              "en": "The car park as a park, 300 m around it",
+              "ro": "Parcarea ca parc, 300 m în jur"
+            }
+          },
+          {
+            "color": "#ffb347",
+            "label": {
+              "en": "Its outline today",
+              "ro": "Conturul ei de azi"
+            }
+          }
+        ],
+        "note": {
+          "en": "Illustrative scenario, not a plan",
+          "ro": "Scenariu ilustrativ, nu un plan"
+        }
+      },
+      "x-t": "2026-11-08T18:41",
+      "x-t2": "2026-11-08T18:44",
+      "x-entry": "dissolve",
+      "x-figure": {
+        "value": "~{utopia.first_residents}",
+        "unit": {
+          "en": "residents",
+          "ro": "locuitori"
+        },
+        "label": {
+          "en": "could gain a park within 300 m",
+          "ro": "ar putea avea un parc la cel mult 300 m"
+        },
+        "at": 6.2
+      },
+      "x-label": {
+        "name": {
+          "en": "Modeled residents · 300 m straight line",
+          "ro": "Locuitori modelați · 300 m în linie dreaptă"
+        },
+        "technique": "modelled"
+      },
+      "x-focus": [
+        23.61376,
+        46.78212
+      ],
+      "x-rings": [
+        0.3
+      ],
+      "x-annotations": [
+        {
+          "at": [
+            23.61376,
+            46.78212
+          ],
+          "label": {
+            "en": "Mărăști car park",
+            "ro": "Parcarea din Mărăști"
+          },
+          "value": "{utopia.first_ha} ha"
+        }
+      ],
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6,
+          46.77
+        ],
+        "zoom": 12.7,
+        "bearing": 0,
+        "pitch": 40
+      },
+      "duration": 8,
+      "title": {
+        "en": "Which car park first?",
+        "ro": "Ce parcare întâi?"
+      },
+      "text": {
+        "en": "Every surface car park mapped in OpenStreetMap, green: a scenario, not a plan.",
+        "ro": "Toate parcările la sol cartate în OpenStreetMap, verzi: un scenariu, nu un plan."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Which car park would you turn into a park first?",
+            "ro": "Ce parcare ai transforma prima în parc?"
+          },
+          "start": 2
+        }
+      ],
+      "x-effects": {
+        "cityTrees": {
+          "enabled": true
+        },
+        "parkGrow": {
+          "enabled": true,
+          "state": "city",
+          "squareLabel": {
+            "en": "{utopia.parking_ha} ha at true scale",
+            "ro": "{utopia.parking_ha} ha la scară reală"
+          }
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "blueHour": {
+          "enabled": true
+        },
+        "streetLamps": {
+          "enabled": true
+        },
+        "extrusion": {
+          "glass": {
+            "fromH": 25.6,
+            "color": "#8da2b8"
+          },
+          "shader": true
+        },
+        "waterMirror": {
+          "enabled": true,
+          "skyTop": "#141d33",
+          "skyHorizon": "#3a4a78",
+          "color": "#0e1a24",
+          "sun": "#ffd6a0",
+          "reflect": 0.9,
+          "distortion": 0.018,
+          "clouds": 0.5
+        },
+        "twilightSky": true,
+        "bloom": {
+          "enabled": true,
+          "strength": 0.9,
+          "threshold": 0.55
+        },
+        "windowLights": "on",
+        "windows": {
+          "farGain": 1.6
+        },
+        "edges": {
+          "enabled": true
+        },
+        "lightMap": {
+          "enabled": true
+        },
+        "neonStreets": {
+          "enabled": true
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true
+        },
+        "sunShadows": {
+          "enabled": true,
+          "heightField": true
+        },
+        "facadePlants": {
+          "enabled": true
+        },
+        "roofGarden": {
+          "enabled": true
+        },
+        "grade": {
+          "lut": "neon-night",
+          "live": true
+        },
+        "wetStreets": {
+          "enabled": true,
+          "gain": 0.5,
+          "length": 20,
+          "lamps": true
+        },
+        "transit": {
+          "carShare": 0.4
+        },
+        "roofColors": {
+          "enabled": true,
+          "green": "#6fdc4f",
+          "greenOnly": true,
+          "cap": 2
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Scenario",
+          "ro": "Scenariu"
+        },
+        "items": [
+          {
+            "color": "#6fdc4f",
+            "label": {
+              "en": "Surface car parks (OpenStreetMap), as green",
+              "ro": "Parcări la sol (OpenStreetMap), ca verde"
+            }
+          }
+        ],
+        "note": {
+          "en": "Illustrative scenario, not a plan",
+          "ro": "Scenariu ilustrativ, nu un plan"
+        }
+      },
+      "x-t": "2026-11-08T18:44",
+      "x-t2": "2026-11-08T18:50",
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.577797,
+          46.772688
+        ],
+        "zoom": 17.2,
+        "bearing": 255,
+        "pitch": 72
+      },
+      "duration": 9,
+      "title": {
+        "en": "The Someș from above",
+        "ro": "Someșul de sus"
+      },
+      "text": {
+        "en": "Over the roofs: the Someș with its renatured banks, the gardens and solar on the roofs (illustrative), the low sun.",
+        "ro": "Peste acoperișuri: Someșul cu malurile renaturate, grădinile și panourile de pe acoperișuri (ilustrative), soarele jos."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Which car park would you turn into a park first?",
+            "ro": "Ce parcare ai transforma prima în parc?"
+          },
+          "start": 2.6
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "cityTrees": {
+          "enabled": true
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "waterMirror": {
+          "enabled": true,
+          "skyTop": "#5f78a8",
+          "skyHorizon": "#e08a4c",
+          "color": "#1a2a36",
+          "sun": "#ffd9a0",
+          "reflect": 0.45,
+          "distortion": 0.02,
+          "blur": 0.4,
+          "clouds": 0.3,
+          "near": 500,
+          "facadeHigh": "#c4b2a8",
+          "facadeLow": "#2a3140",
+          "facadeShade": 0.7,
+          "facadeGradient": 0.5,
+          "roofLine": 0.6,
+          "windows": 0,
+          "windowColor": "#ffd28a",
+          "mirrorSky": true,
+          "sky": "look",
+          "ripple": 0.9,
+          "rippleSize": 1.2,
+          "shoreFade": 2,
+          "levelRadius": 1200,
+          "facadeStretch": 1,
+          "cityFromZoom": 30
+        },
+        "contactShadow": {
+          "enabled": true
+        },
+        "lensFlare": {
+          "enabled": true
+        },
+        "twilightSky": "full",
+        "edges": {
+          "enabled": false
+        },
+        "sunShadows": {
+          "enabled": true,
+          "softness": 1.8,
+          "heightField": true,
+          "opacity": 0.42,
+          "color": "#34497a",
+          "maxLength": 600,
+          "trees": true,
+          "dapple": 0.4,
+          "minAltitude": 0.5
+        },
+        "grade": {
+          "tone": "agx",
+          "toneExposure": 1.3,
+          "toneMix": 0.7,
+          "suppressGreen": 0.15,
+          "lut": "golden-photo",
+          "live": true,
+          "vignette": 0.2
+        },
+        "groundTones": {
+          "enabled": true
+        },
+        "godRays": {
+          "enabled": true,
+          "intensity": 0.9,
+          "threshold": 0.5,
+          "radius": 0.6,
+          "color": "#ffe2b8",
+          "core": 0.035,
+          "halo": 0.35
+        },
+        "blueHour": {
+          "enabled": false
+        },
+        "windowLights": "off",
+        "streetTrees": {
+          "enabled": true,
+          "variants": [
+            "tei",
+            "artar",
+            "castan",
+            "mesteacan",
+            "plop"
+          ],
+          "height": [
+            9,
+            17
+          ],
+          "spacing": 11,
+          "classes": [],
+          "sideBy": {
+            "primary": 11,
+            "secondary": 9.5,
+            "tertiary": 8,
+            "residential": 6.5,
+            "unclassified": 6,
+            "living_street": 5,
+            "service": 4.5
+          },
+          "real": [
+            "osm",
+            "canopy"
+          ],
+          "gap": 5,
+          "avoidBuildings": true,
+          "clear": 1.2,
+          "max": 1600,
+          "fill": {
+            "spacing": 16,
+            "max": 0
+          },
+          "detail": "full",
+          "autumn": 0,
+          "light": "scene",
+          "wind": 0.5,
+          "centre": [
+            23.5797,
+            46.7723
+          ],
+          "radius": 300,
+          "lighten": 0.6
+        },
+        "treeLod": {
+          "enabled": true,
+          "fullPx": 90
+        },
+        "extrusion": {
+          "shader": true
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true,
+          "glassFromH": 25.6
+        },
+        "facadePlants": {
+          "enabled": true,
+          "real3d": true
+        },
+        "roofGarden": {
+          "enabled": true
+        },
+        "fireflies": {
+          "enabled": true,
+          "over": "green",
+          "perHa": 30,
+          "max": 240,
+          "size": 1.2
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 260,
+          "density": 0.0009,
+          "falloff": 3.2,
+          "slices": 12,
+          "color": "",
+          "aerial": true,
+          "sunGlow": 0.9,
+          "sunGlowColor": "#ffd2a0",
+          "sunGlowPower": 6,
+          "clearNear": 500
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "coverage": 0.35,
+          "altitude": 1600,
+          "opacity": 0.6,
+          "rim": 1.2
+        },
+        "kerbs": {
+          "enabled": true
+        },
+        "streetSurface": {
+          "enabled": true,
+          "gloss": 1.3
+        },
+        "transit": {
+          "enabled": true,
+          "carShare": 0.35
+        },
+        "cars": {
+          "enabled": true,
+          "realistic": true,
+          "share": 0.35
+        },
+        "roofSolar": {
+          "enabled": true
+        },
+        "riverBanks": {
+          "enabled": true
+        }
+      },
+      "x-fov": "wide",
+      "x-label": {
+        "name": {
+          "en": "The river is real; the gardens are illustrative",
+          "ro": "Râul este real; grădinile sunt ilustrative"
+        },
+        "technique": "illustrative"
+      },
+      "x-t": "2026-11-09T16:40",
+      "x-t2": "2026-11-09T16:46",
+      "x-entry": "dissolve",
+      "x-dissolveHold": 2.5,
+      "x-dissolveS": 2,
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 13.4,
+        "bearing": 0,
+        "pitch": 40
+      },
+      "duration": 8,
+      "title": {
+        "ro": "Cluj-Napoca în care parcările sunt parcuri",
+        "en": "The Cluj-Napoca where car parks are parks"
+      },
+      "text": {
+        "ro": "O verificare cu lista Primăriei: din cele 9 parcări cu bariere ale orașului (2 527 de locuri), 7 sunt pe harta OpenStreetMap; lipsesc Parking Sala Polivalenta, Parking Multiplex Leul. După OSM, 5 sunt la sol, deci în hectarele de mai sus, iar 2 sunt sub pământ sau pe etaje. Nouă locuri verificate, nu toate parcările.",
+        "en": "A check against the city hall's list: of the city's 9 car parks with barriers (2,527 spaces), 7 are on OpenStreetMap; missing: Parking Sala Polivalenta, Parking Multiplex Leul. By OSM, 5 are at ground level, so in the hectares above, and 2 underground or on floors. Nine places checked, not every car park."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-video": false,
+      "x-modules": [
+        "relief"
+      ]
+    }
+  ]
+}

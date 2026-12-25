@@ -1,0 +1,1210 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "27-copaci-lipsa-cluj",
+  "title": {
+    "ro": "Unde lipsește umbra copacilor?",
+    "en": "Where is the tree shade missing?"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "zi-copaci",
+  "x-audio": {
+    "src": "music/bazuashvili-dream-of-rain-202796.mp3",
+    "credit": "Music: Daniel Bazuashvili (Pixabay)",
+    "license": "Pixabay Content License, ID 202796 (\"Dream of Rain\"; a fragment from 0 s, faded out at the end)"
+  },
+  "x-modules": [
+    "relief-real",
+    "cladiri-3d",
+    "copaci-lipsa",
+    "copaci-lipsa-umbra"
+  ],
+  "x-cover": {
+    "step": 0,
+    "at": 0.7,
+    "text": {
+      "ro": "Unde lipsește umbra copacilor?",
+      "en": "Where is the tree shade missing?"
+    }
+  },
+  "x-t": "2026-07-15T13:00",
+  "x-clip": {
+    "text": "short",
+    "climax": 2,
+    "north": false,
+    "endSources": {
+      "en": "OpenStreetMap contributors (ODbL) · Meta and WRI canopy height 2024 (CC BY 4.0) · ESA WorldCover 2021 (CC BY 4.0) · Overture Maps buildings",
+      "ro": "Contribuitorii OpenStreetMap (ODbL) · Meta și WRI, înălțimea coronamentului 2024 (CC BY 4.0) · ESA WorldCover 2021 (CC BY 4.0) · Clădiri Overture Maps"
+    },
+    "chartCard": "kit",
+    "layout": "harta-turistica",
+    "chapterLabel": "kicker",
+    "chapterOnFirst": true,
+    "safeBottomFor": {
+      "4x5": 0.06,
+      "9x16": 0.19
+    },
+    "lineScaleFor": {
+      "4x5": 0.8,
+      "9x16": 0.9
+    }
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.57192,
+          46.76542
+        ],
+        "zoom": 14.84,
+        "bearing": -14,
+        "pitch": 76
+      },
+      "duration": 10,
+      "title": {
+        "ro": "O zi fierbinte de iulie",
+        "en": "A hot July day"
+      },
+      "text": {
+        "ro": "O zi fierbinte de iulie în Cluj-Napoca. Pe unde poți merge la umbră?",
+        "en": "A hot July day in Cluj-Napoca. Where can you walk in the shade?"
+      },
+      "layers": {
+        "relief-real::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "copaci-lipsa::copaci-lipsa-casing": {
+          "visible": true
+        },
+        "copaci-lipsa::copaci-lipsa": {
+          "visible": true
+        },
+        "copaci-lipsa-umbra::copaci-lipsa-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "O zi fierbinte de iulie în Cluj-Napoca. Pe unde poți merge la umbră?",
+            "en": "A hot July day in Cluj-Napoca. Where can you walk in the shade?"
+          },
+          "start": 0.5,
+          "end": 9.6
+        }
+      ],
+      "x-effects": {
+        "sunShadows": {
+          "enabled": true,
+          "softness": 1.8,
+          "heightField": true,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 600,
+          "trees": true,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "radius": 500,
+          "metresPerPx": 1.3,
+          "hourly": {
+            "stepMin": 60,
+            "feather": 0.25
+          },
+          "unknownHeights": true,
+          "centre": [
+            23.568,
+            46.768
+          ]
+        },
+        "streetTrees": {
+          "enabled": true,
+          "variants": [
+            "tei",
+            "artar",
+            "castan",
+            "mesteacan",
+            "plop"
+          ],
+          "height": [
+            9,
+            17
+          ],
+          "spacing": 12,
+          "classes": [
+            "primary",
+            "secondary",
+            "tertiary",
+            "residential",
+            "pedestrian"
+          ],
+          "sideBy": {
+            "primary": 11,
+            "secondary": 9.5,
+            "tertiary": 8,
+            "residential": 6.5,
+            "unclassified": 6,
+            "living_street": 5,
+            "service": 4.5
+          },
+          "real": [
+            "osm",
+            "canopy"
+          ],
+          "gap": 5,
+          "avoidBuildings": true,
+          "clear": 1.2,
+          "max": 400,
+          "fill": {
+            "spacing": 16,
+            "max": 0
+          },
+          "detail": "full",
+          "autumn": 0,
+          "light": "scene",
+          "wind": 0,
+          "centre": [
+            23.568,
+            46.768
+          ],
+          "radius": 450,
+          "lighten": 0.6,
+          "estimated": 0.4,
+          "rowsFrom": {
+            "source": "missing-trees",
+            "layer": "segments",
+            "prop": "cls",
+            "values": [
+              4
+            ],
+            "classProp": "hw"
+          },
+          "rowLeaf": "#17707c",
+          "rowsHidden": true,
+          "keepLeaves": true
+        },
+        "treeLod": {
+          "enabled": false
+        }
+      },
+      "x-t": "2026-07-15T13:00",
+      "x-chapter": {
+        "ro": "Unde lipsește umbra copacilor?",
+        "en": "Where is the tree shade missing?"
+      },
+      "x-opacity": {
+        "copaci-lipsa": 0,
+        "copaci-lipsa-umbra": 0
+      },
+      "x-path": [
+        [
+          23.568,
+          46.768,
+          17.4,
+          260,
+          68
+        ]
+      ],
+      "x-modules": [
+        "relief-real",
+        "cladiri-3d",
+        "copaci-lipsa",
+        "copaci-lipsa-umbra"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.568,
+          46.768
+        ],
+        "zoom": 17.4,
+        "bearing": 260,
+        "pitch": 68
+      },
+      "duration": 17.5,
+      "flight": 0.5,
+      "title": {
+        "ro": "Umbra se mută",
+        "en": "The shade moves"
+      },
+      "text": {
+        "ro": "De dimineața până seara, umbra se mută. Pe malul Someșului, copacii țin strada la umbră. La câteva cvartale, nimic nu stă între tine și soare.",
+        "en": "From morning to evening, the shade moves. Along the Someș, trees keep the street in shade. A few blocks away, nothing stands between you and the sun."
+      },
+      "layers": {
+        "relief-real::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "copaci-lipsa::copaci-lipsa-casing": {
+          "visible": true
+        },
+        "copaci-lipsa::copaci-lipsa": {
+          "visible": true
+        },
+        "copaci-lipsa-umbra::copaci-lipsa-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "De dimineața până seara, umbra se mută.",
+            "en": "From morning to evening, the shade moves."
+          },
+          "start": 0.6,
+          "end": 17.1
+        }
+      ],
+      "x-effects": {
+        "sunShadows": {
+          "enabled": true,
+          "softness": 1.8,
+          "heightField": true,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 600,
+          "trees": true,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "radius": 500,
+          "metresPerPx": 1.3,
+          "hourly": {
+            "stepMin": 60,
+            "feather": 0.25
+          },
+          "unknownHeights": true,
+          "centre": [
+            23.568,
+            46.768
+          ]
+        },
+        "streetTrees": {
+          "enabled": true,
+          "variants": [
+            "tei",
+            "artar",
+            "castan",
+            "mesteacan",
+            "plop"
+          ],
+          "height": [
+            9,
+            17
+          ],
+          "spacing": 12,
+          "classes": [
+            "primary",
+            "secondary",
+            "tertiary",
+            "residential",
+            "pedestrian"
+          ],
+          "sideBy": {
+            "primary": 11,
+            "secondary": 9.5,
+            "tertiary": 8,
+            "residential": 6.5,
+            "unclassified": 6,
+            "living_street": 5,
+            "service": 4.5
+          },
+          "real": [
+            "osm",
+            "canopy"
+          ],
+          "gap": 5,
+          "avoidBuildings": true,
+          "clear": 1.2,
+          "max": 400,
+          "fill": {
+            "spacing": 16,
+            "max": 0
+          },
+          "detail": "full",
+          "autumn": 0,
+          "light": "scene",
+          "wind": 0,
+          "centre": [
+            23.568,
+            46.768
+          ],
+          "radius": 450,
+          "lighten": 0.6,
+          "estimated": 0.4,
+          "rowsFrom": {
+            "source": "missing-trees",
+            "layer": "segments",
+            "prop": "cls",
+            "values": [
+              4
+            ],
+            "classProp": "hw"
+          },
+          "rowLeaf": "#17707c",
+          "rowsHidden": true,
+          "keepLeaves": true
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "chartBox": {
+          "16x9": {
+            "w": 0.3,
+            "h": 0.54,
+            "text": 1.16
+          },
+          "4x5": {
+            "w": 0.68,
+            "h": 0.32,
+            "at": "tc",
+            "text": 1.07,
+            "top": 0.035
+          },
+          "9x16": {
+            "w": 0.68,
+            "h": 0.3,
+            "at": "tc",
+            "text": 1
+          }
+        },
+        "treeLod": {
+          "enabled": false
+        },
+        "camFor": {
+          "4x5": [
+            23.568,
+            46.768,
+            17.4,
+            260,
+            68
+          ],
+          "9x16": [
+            23.568,
+            46.768,
+            17.4,
+            260,
+            68
+          ]
+        }
+      },
+      "x-t": "2026-07-15T06:15",
+      "x-t2": "2026-07-15T20:45",
+      "x-tCurve": [
+        [
+          0,
+          0
+        ],
+        [
+          0.166,
+          0
+        ],
+        [
+          0.886,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "x-chapter": {
+        "ro": "Unde se mută umbra peste zi?",
+        "en": "Where does the shade go all day?"
+      },
+      "x-opacity": {
+        "copaci-lipsa": 0,
+        "copaci-lipsa-umbra": 0
+      },
+      "x-chart": "missing-trees.missing_trees_shade_by_hour",
+      "x-chartHeadline": {
+        "ro": "Dimineața, clădirile umbresc străzile. La amiază, aproape nimic.",
+        "en": "In the morning, buildings shade the streets. At noon, almost nothing does."
+      },
+      "x-chartDek": {
+        "ro": "Ponderea din lungimea străzilor în umbră, oră cu oră, 15 iulie 2026. Estimat.",
+        "en": "Share of street length in shade, hour by hour, 15 July 2026. Estimated."
+      },
+      "x-chartIn": 0.6,
+      "x-modules": [
+        "relief-real",
+        "cladiri-3d",
+        "copaci-lipsa",
+        "copaci-lipsa-umbra"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5895,
+          46.7712
+        ],
+        "zoom": 13.2,
+        "bearing": 0,
+        "pitch": 40
+      },
+      "duration": 12.5,
+      "title": {
+        "ro": "Clasele străzilor",
+        "en": "The street classes"
+      },
+      "text": {
+        "ro": "272,3 km de străzi nu au aproape nicio umbră de copac la amiază: 53,9% din străzile cu nume. Estimat.",
+        "en": "272.3 km of streets have almost no tree shade at noon: 53.9% of the named streets. Estimated."
+      },
+      "layers": {
+        "relief-real::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "copaci-lipsa::copaci-lipsa-casing": {
+          "visible": true
+        },
+        "copaci-lipsa::copaci-lipsa": {
+          "visible": true
+        },
+        "copaci-lipsa-umbra::copaci-lipsa-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "272,3 km de străzi aproape fără umbră de copac la amiază.",
+            "en": "272.3 km of streets with almost no tree shade at noon."
+          },
+          "start": 0.5,
+          "end": 12.1
+        }
+      ],
+      "x-effects": {
+        "sunShadows": {
+          "enabled": true,
+          "softness": 1.8,
+          "heightField": true,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 600,
+          "trees": true,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "radius": 500,
+          "metresPerPx": 1.3,
+          "hourly": {
+            "stepMin": 60,
+            "feather": 0.25
+          },
+          "unknownHeights": true,
+          "centre": [
+            23.568,
+            46.768
+          ]
+        },
+        "chartBox": {
+          "16x9": {
+            "w": 0.3,
+            "h": 0.54,
+            "text": 1.16
+          },
+          "4x5": {
+            "w": 0.68,
+            "h": 0.32,
+            "at": "tc",
+            "text": 1.07
+          },
+          "9x16": {
+            "w": 0.68,
+            "h": 0.3,
+            "at": "tc",
+            "text": 1
+          }
+        },
+        "camFor": {
+          "4x5": [
+            23.5895,
+            46.7772,
+            12.899999999999999,
+            0,
+            40
+          ],
+          "9x16": [
+            23.5895,
+            46.7792,
+            12.7,
+            0,
+            40
+          ]
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "streetTrees": {
+          "enabled": true,
+          "variants": [
+            "tei",
+            "artar",
+            "castan",
+            "mesteacan",
+            "plop"
+          ],
+          "height": [
+            9,
+            17
+          ],
+          "spacing": 12,
+          "classes": [
+            "primary",
+            "secondary",
+            "tertiary",
+            "residential",
+            "pedestrian"
+          ],
+          "sideBy": {
+            "primary": 11,
+            "secondary": 9.5,
+            "tertiary": 8,
+            "residential": 6.5,
+            "unclassified": 6,
+            "living_street": 5,
+            "service": 4.5
+          },
+          "real": [
+            "osm",
+            "canopy"
+          ],
+          "gap": 5,
+          "avoidBuildings": true,
+          "clear": 1.2,
+          "max": 400,
+          "fill": {
+            "spacing": 16,
+            "max": 0
+          },
+          "detail": "full",
+          "autumn": 0,
+          "light": "scene",
+          "wind": 0,
+          "centre": [
+            23.568,
+            46.768
+          ],
+          "radius": 450,
+          "lighten": 0.6,
+          "estimated": 0.4,
+          "rowsFrom": {
+            "source": "missing-trees",
+            "layer": "segments",
+            "prop": "cls",
+            "values": [
+              4
+            ],
+            "classProp": "hw"
+          },
+          "rowLeaf": "#17707c",
+          "rowsHidden": true,
+          "keepLeaves": true
+        },
+        "treeLod": {
+          "enabled": false
+        }
+      },
+      "x-chapter": {
+        "ro": "Cât din oraș stă în soare?",
+        "en": "How much of the city is in the sun?"
+      },
+      "x-chart": "missing-trees.missing_trees_shade_whole",
+      "x-chartHeadline": {
+        "ro": "Mai mult de jumătate din străzi nu au umbră de copac la amiază",
+        "en": "More than half of the streets have no tree shade at noon"
+      },
+      "x-chartDek": {
+        "ro": "Străzile cu nume din Cluj-Napoca, km. Estimat din coronament, acoperirea terenului și soarele din 15 iulie 2026.",
+        "en": "Named streets in Cluj-Napoca, km. Estimated from canopy, land cover and the sun on 15 July 2026."
+      },
+      "x-opacity": {
+        "copaci-lipsa": 0,
+        "copaci-lipsa-umbra": 1
+      },
+      "x-info": {
+        "en": "OpenStreetMap, Meta / WRI canopy, ESA WorldCover · streets without tree shade at noon, estimated",
+        "ro": "OpenStreetMap, coronament Meta / WRI, ESA WorldCover · străzi fără umbră de copac la amiază, estimat"
+      },
+      "x-modules": [
+        "relief-real",
+        "cladiri-3d",
+        "copaci-lipsa",
+        "copaci-lipsa-umbra"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.62,
+          46.765
+        ],
+        "zoom": 14.6,
+        "bearing": -20,
+        "pitch": 50
+      },
+      "duration": 6.5,
+      "title": {
+        "ro": "Față de oraș, din surse deschise",
+        "en": "Against the city, from open sources"
+      },
+      "text": {
+        "ro": "Fiecare stradă e comparată cu restul orașului: copaci cartați, coroane văzute din satelit iarna, clădiri, soarele. O estimare.",
+        "en": "Each street is compared with the rest of the city: mapped trees, winter tree crowns from space, buildings, the sun. An estimate."
+      },
+      "layers": {
+        "relief-real::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "copaci-lipsa::copaci-lipsa-casing": {
+          "visible": true
+        },
+        "copaci-lipsa::copaci-lipsa": {
+          "visible": true
+        },
+        "copaci-lipsa-umbra::copaci-lipsa-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Fiecare stradă, comparată cu restul orașului. O estimare.",
+            "en": "Each street compared with the rest of the city. An estimate."
+          },
+          "start": 0.5,
+          "end": 6.1
+        }
+      ],
+      "x-effects": {
+        "sunShadows": {
+          "enabled": true,
+          "softness": 1.8,
+          "heightField": true,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 600,
+          "trees": true,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "radius": 500,
+          "metresPerPx": 1.3,
+          "hourly": {
+            "stepMin": 60,
+            "feather": 0.25
+          },
+          "unknownHeights": true,
+          "centre": [
+            23.568,
+            46.768
+          ]
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "streetTrees": {
+          "enabled": true,
+          "variants": [
+            "tei",
+            "artar",
+            "castan",
+            "mesteacan",
+            "plop"
+          ],
+          "height": [
+            9,
+            17
+          ],
+          "spacing": 12,
+          "classes": [
+            "primary",
+            "secondary",
+            "tertiary",
+            "residential",
+            "pedestrian"
+          ],
+          "sideBy": {
+            "primary": 11,
+            "secondary": 9.5,
+            "tertiary": 8,
+            "residential": 6.5,
+            "unclassified": 6,
+            "living_street": 5,
+            "service": 4.5
+          },
+          "real": [
+            "osm",
+            "canopy"
+          ],
+          "gap": 5,
+          "avoidBuildings": true,
+          "clear": 1.2,
+          "max": 400,
+          "fill": {
+            "spacing": 16,
+            "max": 0
+          },
+          "detail": "full",
+          "autumn": 0,
+          "light": "scene",
+          "wind": 0,
+          "centre": [
+            23.568,
+            46.768
+          ],
+          "radius": 450,
+          "lighten": 0.6,
+          "estimated": 0.4,
+          "rowsFrom": {
+            "source": "missing-trees",
+            "layer": "segments",
+            "prop": "cls",
+            "values": [
+              4
+            ],
+            "classProp": "hw"
+          },
+          "rowLeaf": "#17707c",
+          "rowsHidden": true,
+          "keepLeaves": true
+        },
+        "treeLod": {
+          "enabled": false
+        }
+      },
+      "x-chapter": {
+        "ro": "De unde știm?",
+        "en": "How do we know?"
+      },
+      "x-key": {
+        "title": {
+          "ro": "Clasele străzilor, estimat",
+          "en": "Street classes, estimated"
+        },
+        "items": [
+          {
+            "color": "#d9c9a8",
+            "label": {
+              "ro": "prioritate mai mică",
+              "en": "lower priority"
+            }
+          },
+          {
+            "color": "#e8743b",
+            "label": {
+              "ro": "prioritate medie",
+              "en": "middle priority"
+            }
+          },
+          {
+            "color": "#7f0000",
+            "label": {
+              "ro": "clasa de sus",
+              "en": "the top class"
+            }
+          }
+        ],
+        "cornerFor": {
+          "4x5": "top-left"
+        }
+      },
+      "x-opacity": {
+        "copaci-lipsa": 1,
+        "copaci-lipsa-umbra": 0
+      },
+      "x-path": [
+        [
+          23.568,
+          46.768,
+          17.4,
+          260,
+          68
+        ]
+      ],
+      "x-capsScale": 2.5,
+      "x-modules": [
+        "relief-real",
+        "cladiri-3d",
+        "copaci-lipsa",
+        "copaci-lipsa-umbra"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.568,
+          46.768
+        ],
+        "zoom": 17.4,
+        "bearing": 260,
+        "pitch": 68
+      },
+      "duration": 9,
+      "flight": 0.5,
+      "title": {
+        "ro": "Copacii care lipsesc, ilustrativ",
+        "en": "The missing trees, illustrative"
+      },
+      "text": {
+        "ro": "Copaci desenați pe străzile cele mai însorite, cu umbra lor. Nu un plan: o imagine a ce lipsește.",
+        "en": "Trees drawn on the sunniest streets, with their shade. Not a plan: a picture of what is missing."
+      },
+      "layers": {
+        "relief-real::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "copaci-lipsa::copaci-lipsa-casing": {
+          "visible": true
+        },
+        "copaci-lipsa::copaci-lipsa": {
+          "visible": true
+        },
+        "copaci-lipsa-umbra::copaci-lipsa-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Copaci desenați pe străzile însorite. Nu un plan.",
+            "en": "Trees drawn on sunny streets. Not a plan."
+          },
+          "start": 0.3,
+          "end": 8.6
+        }
+      ],
+      "x-effects": {
+        "sunShadows": {
+          "enabled": true,
+          "softness": 1.8,
+          "heightField": true,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 600,
+          "trees": true,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "radius": 500,
+          "metresPerPx": 1.3,
+          "hourly": {
+            "stepMin": 60,
+            "feather": 0.25
+          },
+          "unknownHeights": true,
+          "centre": [
+            23.568,
+            46.768
+          ]
+        },
+        "streetTrees": {
+          "enabled": true,
+          "variants": [
+            "tei",
+            "artar",
+            "castan",
+            "mesteacan",
+            "plop"
+          ],
+          "height": [
+            9,
+            17
+          ],
+          "spacing": 12,
+          "classes": [
+            "primary",
+            "secondary",
+            "tertiary",
+            "residential",
+            "pedestrian"
+          ],
+          "sideBy": {
+            "primary": 11,
+            "secondary": 9.5,
+            "tertiary": 8,
+            "residential": 6.5,
+            "unclassified": 6,
+            "living_street": 5,
+            "service": 4.5
+          },
+          "real": [
+            "osm",
+            "canopy"
+          ],
+          "gap": 5,
+          "avoidBuildings": true,
+          "clear": 1.2,
+          "max": 400,
+          "fill": {
+            "spacing": 16,
+            "max": 0
+          },
+          "detail": "full",
+          "autumn": 0,
+          "light": "scene",
+          "wind": 0,
+          "centre": [
+            23.568,
+            46.768
+          ],
+          "radius": 450,
+          "lighten": 0.6,
+          "estimated": 0.4,
+          "rowsFrom": {
+            "source": "missing-trees",
+            "layer": "segments",
+            "prop": "cls",
+            "values": [
+              4
+            ],
+            "classProp": "hw"
+          },
+          "rowLeaf": "#17707c",
+          "rowsHidden": false,
+          "keepLeaves": true
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "treeLod": {
+          "enabled": false
+        }
+      },
+      "x-t": "2026-07-15T19:30",
+      "x-chapter": {
+        "ro": "Și dacă ar fi copaci acolo?",
+        "en": "What if the trees were there?"
+      },
+      "x-key": {
+        "title": {
+          "ro": "Copacii: cartați, estimați, ilustrativi",
+          "en": "Trees: mapped, estimated, illustrative"
+        },
+        "items": [
+          {
+            "color": "#3f7d2a",
+            "label": {
+              "ro": "cartați de oameni (OSM)",
+              "en": "mapped by people (OSM)"
+            }
+          },
+          {
+            "color": "#9ccf5a",
+            "label": {
+              "ro": "estimați din satelit, imagini de iarnă (model)",
+              "en": "estimated from space, winter imagery (a model)"
+            }
+          },
+          {
+            "color": "#17707c",
+            "label": {
+              "ro": "ilustrativi, unde lipsește umbra",
+              "en": "illustrative, where the shade is missing"
+            }
+          }
+        ],
+        "corner": "top-right",
+        "cornerFor": {
+          "4x5": "top-left"
+        }
+      },
+      "x-opacity": {
+        "copaci-lipsa": 0,
+        "copaci-lipsa-umbra": 0
+      },
+      "x-modules": [
+        "relief-real",
+        "cladiri-3d",
+        "copaci-lipsa",
+        "copaci-lipsa-umbra"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5895,
+          46.7712
+        ],
+        "zoom": 12.2,
+        "bearing": 0,
+        "pitch": 20
+      },
+      "duration": 6,
+      "title": {
+        "ro": "Întrebarea",
+        "en": "The question"
+      },
+      "text": {
+        "ro": "Ce stradă ai umbri prima?",
+        "en": "Which street would you shade first?"
+      },
+      "layers": {
+        "relief-real::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "copaci-lipsa::copaci-lipsa-casing": {
+          "visible": true
+        },
+        "copaci-lipsa::copaci-lipsa": {
+          "visible": true
+        },
+        "copaci-lipsa-umbra::copaci-lipsa-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Ce stradă ai umbri prima?",
+            "en": "Which street would you shade first?"
+          },
+          "start": 0.5,
+          "end": 5.6
+        }
+      ],
+      "x-effects": {
+        "sunShadows": {
+          "enabled": true,
+          "softness": 1.8,
+          "heightField": true,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 600,
+          "trees": true,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "radius": 500,
+          "metresPerPx": 1.3,
+          "hourly": {
+            "stepMin": 60,
+            "feather": 0.25
+          },
+          "unknownHeights": true,
+          "centre": [
+            23.568,
+            46.768
+          ]
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "streetTrees": {
+          "enabled": true,
+          "variants": [
+            "tei",
+            "artar",
+            "castan",
+            "mesteacan",
+            "plop"
+          ],
+          "height": [
+            9,
+            17
+          ],
+          "spacing": 12,
+          "classes": [
+            "primary",
+            "secondary",
+            "tertiary",
+            "residential",
+            "pedestrian"
+          ],
+          "sideBy": {
+            "primary": 11,
+            "secondary": 9.5,
+            "tertiary": 8,
+            "residential": 6.5,
+            "unclassified": 6,
+            "living_street": 5,
+            "service": 4.5
+          },
+          "real": [
+            "osm",
+            "canopy"
+          ],
+          "gap": 5,
+          "avoidBuildings": true,
+          "clear": 1.2,
+          "max": 400,
+          "fill": {
+            "spacing": 16,
+            "max": 0
+          },
+          "detail": "full",
+          "autumn": 0,
+          "light": "scene",
+          "wind": 0,
+          "centre": [
+            23.568,
+            46.768
+          ],
+          "radius": 450,
+          "lighten": 0.6,
+          "estimated": 0.4,
+          "rowsFrom": {
+            "source": "missing-trees",
+            "layer": "segments",
+            "prop": "cls",
+            "values": [
+              4
+            ],
+            "classProp": "hw"
+          },
+          "rowLeaf": "#17707c",
+          "rowsHidden": false,
+          "keepLeaves": true
+        },
+        "treeLod": {
+          "enabled": false
+        }
+      },
+      "x-chapter": {
+        "ro": "Rândul tău: ce stradă întâi?",
+        "en": "Your turn: which street first?"
+      },
+      "x-opacity": {
+        "copaci-lipsa": 1,
+        "copaci-lipsa-umbra": 0
+      },
+      "x-t": "2026-07-15T19:30",
+      "x-modelNote": false,
+      "x-modules": [
+        "relief-real",
+        "cladiri-3d",
+        "copaci-lipsa",
+        "copaci-lipsa-umbra"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,805 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "25-cer-cultural-cluj",
+  "title": {
+    "en": "Is this a painting, or a map?",
+    "ro": "E asta un tablou sau o hartă?"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "gotham-cer",
+  "x-audio": {
+    "src": "music/lux-aeterna-dark-stillness-623240.mp3",
+    "credit": "Music: “Dark Stillness”, Lux-aeterna (Pixabay)",
+    "license": "Pixabay Content License (Pixabay #623240, Lux-aeterna)"
+  },
+  "x-modules": [],
+  "x-cover": {
+    "step": 3,
+    "at": 4,
+    "text": {
+      "en": "Is this a painting, or a map?",
+      "ro": "E asta un tablou sau o hartă?"
+    }
+  },
+  "x-projection": "mercator",
+  "x-t": "2026-11-25T20:00",
+  "x-cartouche": {
+    "zone": {
+      "en": "Europe and Cluj-Napoca",
+      "ro": "Europa și Cluj-Napoca"
+    },
+    "subject": {
+      "en": "The wind of November 20, 2026, 4 a.m., modeled",
+      "ro": "Vântul din 20 noiembrie 2026, ora 4, modelat"
+    },
+    "source": {
+      "en": "NOAA GFS via Open-Meteo · WindNinja (USFS)",
+      "ro": "NOAA GFS prin Open-Meteo · WindNinja (USFS)"
+    }
+  },
+  "x-clip": {
+    "text": "short",
+    "climax": 5,
+    "north": false,
+    "chapterLabel": "kicker",
+    "chapterOnFirst": true,
+    "endSources": {
+      "en": "NOAA GFS via Open-Meteo (CC BY 4.0); WindNinja on Copernicus DEM; HYG v3 (CC BY-SA 2.5); Natural Earth; OpenStreetMap (ODbL); The Starry Night, Van Gogh, 1889, MoMA (public domain)",
+      "ro": "NOAA GFS prin Open-Meteo (CC BY 4.0); WindNinja pe Copernicus DEM; HYG v3 (CC BY-SA 2.5); Natural Earth; OpenStreetMap (ODbL); Noaptea înstelată, Van Gogh, 1889, MoMA (domeniu public)"
+    },
+    "endingTheme": "gotham-cer-noapte",
+    "layout": "harta-turistica",
+    "sourceBottom": {
+      "4x5": 0.035,
+      "16x9": 0.03,
+      "9x16": 0.15
+    }
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.598,
+          46.772
+        ],
+        "zoom": 11.55,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 7,
+      "title": {
+        "en": "This is a map of the sky above Cluj-Napoca.",
+        "ro": "Aceasta e o hartă a cerului de deasupra orașului Cluj-Napoca."
+      },
+      "text": {
+        "en": "This is a map of the sky above Cluj-Napoca.",
+        "ro": "Aceasta e o hartă a cerului de deasupra orașului Cluj-Napoca."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "This is a map of the sky above Cluj-Napoca.",
+            "ro": "Aceasta e o hartă a cerului de deasupra orașului Cluj-Napoca."
+          }
+        }
+      ],
+      "x-effects": {
+        "distortedPixels": {
+          "from": 0,
+          "to": 0,
+          "seed": 25,
+          "capture": 6.6
+        },
+        "skyImage": {
+          "file": "data/cluj-napoca/sky-7nov-0600-{lang}.png",
+          "center": [
+            23.598,
+            46.772
+          ],
+          "halfKm": 19
+        },
+        "cultureSky": {
+          "sparkles": true
+        },
+        "skySparkle": {
+          "file": "data/cluj-napoca/sky-7nov-0600-sparkles.geojson",
+          "size": 9,
+          "rate": 2.5
+        }
+      },
+      "x-chapter": {
+        "en": "Sky of November 7, 6 a.m. · HYG",
+        "ro": "Cerul din 7 noiembrie, ora 6 · HYG"
+      },
+      "x-projection": "mercator",
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          29.44,
+          50.03
+        ],
+        "zoom": 3.8,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 7,
+      "title": {
+        "en": "And this?",
+        "ro": "Și asta?"
+      },
+      "text": {
+        "en": "And this?",
+        "ro": "Și asta?"
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "And this?",
+            "ro": "Și asta?"
+          },
+          "end": 6.8
+        }
+      ],
+      "x-effects": {
+        "windGL": {
+          "grid": "gfs-global-20nov",
+          "hour": 4,
+          "particles": 65536,
+          "fade": 0.95,
+          "speed": 1,
+          "opacity": 1,
+          "ramp": {
+            "0.0": "#17116b",
+            "0.1": "#173679",
+            "0.2": "#4888c8",
+            "0.3": "#7fc5dc",
+            "0.4": "#d5d283",
+            "0.5": "#c3ad33",
+            "0.6": "#dfa953",
+            "1.0": "#17116b"
+          },
+          "scaleKmh": 130,
+          "dropRate": 0.003,
+          "preroll": 40,
+          "freeze": 99,
+          "brush": {
+            "length": 12,
+            "width": 3
+          },
+          "cam": [
+            29.44,
+            50.03,
+            3.8
+          ]
+        },
+        "cultureSky": {},
+        "distortedPixels": {
+          "from": 0,
+          "to": 0,
+          "seed": 25,
+          "image": {
+            "file": "@prev",
+            "aspect": 0,
+            "in": [
+              0,
+              0
+            ],
+            "out": [
+              0.1,
+              1.1
+            ],
+            "fade": true
+          }
+        }
+      },
+      "x-entry": "cut",
+      "x-projection": "mercator",
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          29.44,
+          50.03
+        ],
+        "zoom": 3.8,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 7.7,
+      "title": {
+        "en": "Van Gogh painted his night wind.",
+        "ro": "Van Gogh și-a pictat vântul nopții."
+      },
+      "text": {
+        "en": "Van Gogh painted his night wind.",
+        "ro": "Van Gogh și-a pictat vântul nopții."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Van Gogh painted his night wind.",
+            "ro": "Van Gogh și-a pictat vântul nopții."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "windGL": {
+          "grid": "gfs-global-20nov",
+          "hour": 4,
+          "particles": 65536,
+          "fade": 0.95,
+          "speed": 1,
+          "opacity": 1,
+          "ramp": {
+            "0.0": "#17116b",
+            "0.1": "#173679",
+            "0.2": "#4888c8",
+            "0.3": "#7fc5dc",
+            "0.4": "#d5d283",
+            "0.5": "#c3ad33",
+            "0.6": "#dfa953",
+            "1.0": "#17116b"
+          },
+          "scaleKmh": 130,
+          "dropRate": 0.003,
+          "preroll": 40,
+          "freeze": 99,
+          "brush": {
+            "length": 12,
+            "width": 3
+          },
+          "cam": [
+            29.44,
+            50.03,
+            3.8
+          ]
+        },
+        "cultureSky": {},
+        "distortedPixels": {
+          "from": 0,
+          "to": 0,
+          "seed": 31,
+          "image": {
+            "file": "data/cluj-napoca/starry-night-1889.jpg",
+            "aspect": 1.262742518908254,
+            "in": [
+              0,
+              1.6
+            ],
+            "out": [
+              5,
+              6.2
+            ]
+          },
+          "capture": 7.4
+        }
+      },
+      "x-chapter": {
+        "en": "Vincent van Gogh, The Starry Night, 1889 · MoMA, New York · public domain",
+        "ro": "Vincent van Gogh, Noaptea înstelată, 1889 · MoMA, New York · domeniu public"
+      },
+      "x-projection": "mercator",
+      "x-chapterShow": [
+        0.4,
+        5.6
+      ],
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          29.44,
+          50.03
+        ],
+        "zoom": 3.8,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 7,
+      "title": {
+        "en": "This one is a map: Europe, November 20, 4 a.m.",
+        "ro": "Acesta e o hartă: Europa, 20 noiembrie, ora 4."
+      },
+      "text": {
+        "en": "This one is a map: Europe, November 20, 4 a.m.",
+        "ro": "Acesta e o hartă: Europa, 20 noiembrie, ora 4."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "This one is a map: Europe, November 20, 4 a.m.",
+            "ro": "Acesta e o hartă: Europa, 20 noiembrie, ora 4."
+          }
+        }
+      ],
+      "x-effects": {
+        "windGL": {
+          "grid": "gfs-global-20nov",
+          "hour": 4,
+          "particles": 65536,
+          "fade": 0.996,
+          "speed": 1,
+          "opacity": 1,
+          "ramp": {
+            "0.0": "#17116b",
+            "0.1": "#173679",
+            "0.2": "#4888c8",
+            "0.3": "#7fc5dc",
+            "0.4": "#d5d283",
+            "0.5": "#c3ad33",
+            "0.6": "#dfa953",
+            "1.0": "#17116b"
+          },
+          "scaleKmh": 130,
+          "dropRate": 0.003,
+          "point": 1
+        },
+        "cultureSky": {},
+        "distortedPixels": {
+          "from": 0,
+          "to": 0,
+          "seed": 33,
+          "image": {
+            "file": "@prev",
+            "aspect": 0,
+            "in": [
+              0,
+              0
+            ],
+            "out": [
+              0.2,
+              1.4
+            ],
+            "fade": true
+          }
+        },
+        "day25": {
+          "world": true
+        }
+      },
+      "x-chapter": {
+        "en": "November 20, 4 a.m. · NOAA GFS · model",
+        "ro": "20 noiembrie, ora 4 · NOAA GFS · model"
+      },
+      "x-projection": "mercator",
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          22.8,
+          46.3
+        ],
+        "zoom": 6.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 9.6,
+      "title": {
+        "en": "That night a storm turned over the Baltic. Cluj-Napoca sat on its southern edge, in a strong west wind.",
+        "ro": "În noaptea aceea, o furtună se rotea deasupra Balticii. Cluj-Napoca era la marginea ei de sud, în vânt puternic de vest."
+      },
+      "text": {
+        "en": "That night a storm turned over the Baltic. Cluj-Napoca sat on its southern edge, in a strong west wind.",
+        "ro": "În noaptea aceea, o furtună se rotea deasupra Balticii. Cluj-Napoca era la marginea ei de sud, în vânt puternic de vest."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "That night a storm turned over the Baltic. Cluj-Napoca sat on its southern edge, in a strong west wind.",
+            "ro": "În noaptea aceea, o furtună se rotea deasupra Balticii. Cluj-Napoca era la marginea ei de sud, în vânt puternic de vest."
+          }
+        }
+      ],
+      "x-effects": {
+        "windGL": {
+          "grid": "gfs-global-20nov",
+          "hour": 4,
+          "particles": 65536,
+          "fade": 0.996,
+          "speed": 1,
+          "opacity": 1,
+          "ramp": {
+            "0.0": "#17116b",
+            "0.1": "#173679",
+            "0.2": "#4888c8",
+            "0.3": "#7fc5dc",
+            "0.4": "#d5d283",
+            "0.5": "#c3ad33",
+            "0.6": "#dfa953",
+            "1.0": "#17116b"
+          },
+          "scaleKmh": 130,
+          "dropRate": 0.003,
+          "point": 1
+        },
+        "cultureSky": {},
+        "day25": {
+          "city": true,
+          "world": true,
+          "traj": true,
+          "labels": [
+            {
+              "label": "Cluj-Napoca",
+              "at": [
+                23.5898,
+                46.7698
+              ]
+            },
+            {
+              "label": "{traj}",
+              "at": [
+                21.5911,
+                45.4721
+              ],
+              "tl": {
+                "en": "the air that reached Cluj-Napoca at 4 a.m., 8 hours back",
+                "ro": "aerul care a ajuns la Cluj-Napoca la ora 4, cu 8 ore înainte"
+              }
+            }
+          ]
+        }
+      },
+      "x-chapter": {
+        "en": "November 20, 4 a.m. · NOAA GFS · model",
+        "ro": "20 noiembrie, ora 4 · NOAA GFS · model"
+      },
+      "x-key": {
+        "title": {
+          "en": "Wind at 10 m, November 20, 4 a.m., modeled · km/h (0-130)",
+          "ro": "Vânt la 10 m, 20 noiembrie, ora 4, modelat · km/h (0-130)"
+        },
+        "colors": [
+          "#17116b",
+          "#173679",
+          "#4888c8",
+          "#7fc5dc",
+          "#d5d283",
+          "#c3ad33",
+          "#dfa953"
+        ],
+        "low": {
+          "en": "0",
+          "ro": "0"
+        },
+        "high": {
+          "en": "130 km/h",
+          "ro": "130 km/h"
+        },
+        "note": {
+          "en": "Denser where the wind is stronger.",
+          "ro": "Mai dens unde vântul e mai tare."
+        },
+        "scale": 0.6,
+        "at": 1,
+        "corner": "top-left"
+      },
+      "x-projection": "mercator",
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.6088,
+          46.776
+        ],
+        "zoom": 11.09,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 9.2,
+      "title": {
+        "en": "Closer in, the hills bend the same wind: faster over Feleacu and Făget, slower in the valleys.",
+        "ro": "Mai aproape, dealurile îndoaie același vânt: mai repede peste Feleacu și Făget, mai încet pe văi."
+      },
+      "text": {
+        "en": "Closer in, the hills bend the same wind: faster over Feleacu and Făget, slower in the valleys.",
+        "ro": "Mai aproape, dealurile îndoaie același vânt: mai repede peste Feleacu și Făget, mai încet pe văi."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Closer in, the hills bend the same wind: faster over Feleacu and Făget, slower in the valleys.",
+            "ro": "Mai aproape, dealurile îndoaie același vânt: mai repede peste Feleacu și Făget, mai încet pe văi."
+          },
+          "end": 8
+        }
+      ],
+      "x-effects": {
+        "windGL": {
+          "grid": "windninja-20nov-50m",
+          "hour": 4,
+          "particles": 65536,
+          "fade": 0.985,
+          "speed": 1,
+          "opacity": 1,
+          "ramp": {
+            "0.0": "#17116b",
+            "0.1": "#173679",
+            "0.2": "#4888c8",
+            "0.3": "#7fc5dc",
+            "0.4": "#d5d283",
+            "0.5": "#c3ad33",
+            "0.6": "#dfa953",
+            "1.0": "#17116b"
+          },
+          "scaleKmh": 130,
+          "dropRate": 0.0015,
+          "range": [
+            17.9,
+            71.6
+          ],
+          "domain": [
+            43.53,
+            -7.68
+          ],
+          "fadeIn": 0.8
+        },
+        "cultureSky": {},
+        "day25": {
+          "city": true,
+          "world": true,
+          "labels": [
+            {
+              "label": "Feleacu",
+              "at": [
+                23.605,
+                46.712
+              ]
+            },
+            {
+              "label": "Făget",
+              "at": [
+                23.545,
+                46.728
+              ]
+            },
+            {
+              "label": "Someșul Mic",
+              "at": [
+                23.66,
+                46.782
+              ]
+            },
+            {
+              "label": "Florești",
+              "at": [
+                23.49,
+                46.745
+              ]
+            }
+          ]
+        }
+      },
+      "x-chapter": {
+        "en": "WindNinja on Copernicus DEM, 50 m · model · 18-72 km/h",
+        "ro": "WindNinja pe Copernicus DEM, 50 m · model · 18-72 km/h"
+      },
+      "x-key": {
+        "title": {
+          "en": "Wind at 10 m, November 20, 4 a.m., modeled · km/h (0-130)",
+          "ro": "Vânt la 10 m, 20 noiembrie, ora 4, modelat · km/h (0-130)"
+        },
+        "colors": [
+          "#17116b",
+          "#173679",
+          "#4888c8",
+          "#7fc5dc",
+          "#d5d283",
+          "#c3ad33",
+          "#dfa953"
+        ],
+        "low": {
+          "en": "0",
+          "ro": "0"
+        },
+        "high": {
+          "en": "130 km/h",
+          "ro": "130 km/h"
+        },
+        "note": {
+          "en": "Denser where the wind is stronger.",
+          "ro": "Mai dens unde vântul e mai tare."
+        },
+        "scale": 0.6,
+        "at": 0,
+        "corner": "top-left"
+      },
+      "x-projection": "mercator",
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          22,
+          48.5
+        ],
+        "zoom": 3.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 8,
+      "title": {
+        "en": "Every stroke on this map follows the modeled wind of that night.",
+        "ro": "Fiecare tușă de pe hartă urmează vântul modelat al acelei nopți."
+      },
+      "text": {
+        "en": "Every stroke on this map follows the modeled wind of that night.",
+        "ro": "Fiecare tușă de pe hartă urmează vântul modelat al acelei nopți."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Every stroke on this map follows the modeled wind of that night.",
+            "ro": "Fiecare tușă de pe hartă urmează vântul modelat al acelei nopți."
+          }
+        }
+      ],
+      "x-effects": {
+        "windGL": {
+          "grid": "gfs-global-20nov",
+          "hour": 4,
+          "particles": 65536,
+          "fade": 0.996,
+          "speed": 1,
+          "opacity": 1,
+          "ramp": {
+            "0.0": "#17116b",
+            "0.1": "#173679",
+            "0.2": "#4888c8",
+            "0.3": "#7fc5dc",
+            "0.4": "#d5d283",
+            "0.5": "#c3ad33",
+            "0.6": "#dfa953",
+            "1.0": "#17116b"
+          },
+          "scaleKmh": 130,
+          "dropRate": 0.003,
+          "preroll": 40,
+          "point": 1,
+          "fadeIn": 0.8
+        },
+        "cultureSky": {},
+        "day25": {
+          "city": true,
+          "world": true
+        }
+      },
+      "x-chapter": {
+        "en": "November 20, 4 a.m. · NOAA GFS · model",
+        "ro": "20 noiembrie, ora 4 · NOAA GFS · model"
+      },
+      "x-projection": "mercator",
+      "x-flyMax": 4,
+      "x-ease": "inOut",
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          22,
+          48.5
+        ],
+        "zoom": 3.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.5,
+      "title": {
+        "en": "What would your city's wind paint?",
+        "ro": "Ce ar picta vântul orașului tău?"
+      },
+      "text": {
+        "en": "What would your city's wind paint?",
+        "ro": "Ce ar picta vântul orașului tău?"
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "What would your city's wind paint?",
+            "ro": "Ce ar picta vântul orașului tău?"
+          }
+        }
+      ],
+      "x-effects": {
+        "windGL": {
+          "grid": "gfs-global-20nov",
+          "hour": 4,
+          "particles": 65536,
+          "fade": 0.95,
+          "speed": 1,
+          "opacity": 1,
+          "ramp": {
+            "0.0": "#17116b",
+            "0.1": "#173679",
+            "0.2": "#4888c8",
+            "0.3": "#7fc5dc",
+            "0.4": "#d5d283",
+            "0.5": "#c3ad33",
+            "0.6": "#dfa953",
+            "1.0": "#17116b"
+          },
+          "scaleKmh": 130,
+          "dropRate": 0.003,
+          "preroll": 40,
+          "freeze": 99,
+          "brush": {
+            "length": 12,
+            "width": 3
+          },
+          "cam": [
+            22,
+            48.5,
+            3.6
+          ],
+          "fadeOutAt": 4.9
+        },
+        "cultureSky": {},
+        "day25": {
+          "city": true,
+          "world": true
+        }
+      },
+      "x-projection": "mercator",
+      "x-chapter": {
+        "en": "November 20, 4 a.m. · NOAA GFS · model",
+        "ro": "20 noiembrie, ora 4 · NOAA GFS · model"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          22,
+          48.5
+        ],
+        "zoom": 3.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 2.5,
+      "title": {
+        "en": "",
+        "ro": ""
+      },
+      "text": {
+        "en": "",
+        "ro": ""
+      },
+      "layers": {},
+      "x-effects": {
+        "day25": {
+          "city": true,
+          "world": true
+        }
+      },
+      "x-projection": "globe",
+      "x-entry": "dissolve",
+      "x-dissolveS": 1.2,
+      "x-dissolveHold": 0.1,
+      "x-modules": []
+    }
+  ]
+}

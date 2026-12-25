@@ -1,0 +1,263 @@
+[
+ {
+  "id": "cluj-napoca/01-copacii-cluj",
+  "title": {
+   "ro": "Copacii puși pe hartă de oameni",
+   "en": "Trees put on the map by people"
+  },
+  "steps": 6,
+  "seconds": 76
+ },
+ {
+  "id": "cluj-napoca/02-liniile-cluj",
+  "title": {
+   "ro": "Liniile care țin orașul laolaltă",
+   "en": "The lines that hold the city together"
+  },
+  "steps": 7,
+  "seconds": 63
+ },
+ {
+  "id": "cluj-napoca/03-poligoanele-cluj",
+  "title": {
+   "ro": "Orașul, hectar cu hectar",
+   "en": "The city, hectare by hectare"
+  },
+  "steps": 4,
+  "seconds": 59
+ },
+ {
+  "id": "cluj-napoca/04-clustere-cluj",
+  "title": {
+   "ro": "Unde se adună orașul",
+   "en": "Where the city gathers"
+  },
+  "steps": 11,
+  "seconds": 89
+ },
+ {
+  "id": "cluj-napoca/05-vederea-cluj",
+  "title": {
+   "ro": "Ce vezi de pe Cetățuie",
+   "en": "What you see from Cetatuia"
+  },
+  "steps": 8,
+  "seconds": 60
+ },
+ {
+  "id": "cluj-napoca/06-vintage-cluj",
+  "title": {
+   "ro": "Clujul de pe harta de atunci",
+   "en": "Cluj on the map of its time"
+  },
+  "steps": 9,
+  "seconds": 87
+ },
+ {
+  "id": "cluj-napoca/07-in-jurul-clujului",
+  "title": {
+   "en": "What's around Cluj-Napoca",
+   "ro": "Ce e în jurul Clujului"
+  },
+  "steps": 12,
+  "seconds": 95
+ },
+ {
+  "id": "cluj-napoca/08-utopia-cluj",
+  "title": {
+   "ro": "Cluj-Napoca în care parcările sunt parcuri",
+   "en": "The Cluj-Napoca where car parks are parks"
+  },
+  "steps": 8,
+  "seconds": 78
+ },
+ {
+  "id": "cluj-napoca/10-intrebari-cluj",
+  "title": {
+   "ro": "Întreabă harta",
+   "en": "Ask the map"
+  },
+  "steps": 9,
+  "seconds": 52
+ },
+ {
+  "id": "cluj-napoca/11-sunet-cluj",
+  "title": {
+   "ro": "Orașul, cu ochii închiși",
+   "en": "The city, eyes closed"
+  },
+  "steps": 7,
+  "seconds": 51
+ },
+ {
+  "id": "cluj-napoca/12-energia-cluj",
+  "title": {
+   "en": "Follow the Energy",
+   "ro": "Urmărește energia"
+  },
+  "steps": 9,
+  "seconds": 78
+ },
+ {
+  "id": "cluj-napoca/13-interactiuni-cluj",
+  "title": {
+   "en": "A walk through the old town",
+   "ro": "O plimbare prin centrul vechi"
+  },
+  "steps": 11,
+  "seconds": 55
+ },
+ {
+  "id": "cluj-napoca/14-borges-cluj",
+  "title": {
+   "en": "From the Earth to where the data stops",
+   "ro": "De la Pământ până unde se opresc datele"
+  },
+  "steps": 12,
+  "seconds": 65
+ },
+ {
+  "id": "cluj-napoca/15-sectiune-cluj",
+  "title": {
+   "ro": "Apa pe care nu o vezi",
+   "en": "The water you cannot see"
+  },
+  "steps": 11,
+  "seconds": 88
+ },
+ {
+  "id": "cluj-napoca/16-colaborativ-cluj",
+  "title": {
+   "en": "The map people make",
+   "ro": "Harta pe care o fac oamenii"
+  },
+  "steps": 16,
+  "seconds": 147
+ },
+ {
+  "id": "cluj-napoca/17-lumina-cluj",
+  "title": {
+   "en": "How much of a city's light is on the map?",
+   "ro": "Cât din lumina unui oraș e pe hartă?"
+  },
+  "steps": 10,
+  "seconds": 96
+ },
+ {
+  "id": "cluj-napoca/18-null-cluj",
+  "title": {
+   "en": "What the map does not know",
+   "ro": "Ce nu știe harta"
+  },
+  "steps": 6,
+  "seconds": 56
+ },
+ {
+  "id": "cluj-napoca/19-miros-cluj",
+  "title": {
+   "en": "What can a map know about a city's smell?",
+   "ro": "Ce poate ști o hartă despre mirosul unui oraș?"
+  },
+  "steps": 13,
+  "seconds": 87
+ },
+ {
+  "id": "cluj-napoca/20-hexagoane-cluj-stil",
+  "title": {
+   "en": "Two kinds of hexagon maps",
+   "ro": "Două feluri de hărți din hexagoane"
+  },
+  "steps": 5,
+  "seconds": 54
+ },
+ {
+  "id": "cluj-napoca/21-osm-cluj-v6",
+  "title": {
+   "en": "What to do around Cluj-Napoca",
+   "ro": "Ce poți face în jurul Clujului-Napoca"
+  },
+  "steps": 10,
+  "seconds": 73
+ },
+ {
+  "id": "cluj-napoca/22-proiectii-cluj",
+  "title": {
+   "ro": "Care hartă a Pământului e cea adevărată?",
+   "en": "Which map of the Earth is the true one?"
+  },
+  "steps": 9,
+  "seconds": 118
+ },
+ {
+  "id": "cluj-napoca/23-gust-cluj",
+  "title": {
+   "ro": "Abia ai ajuns în Cluj-Napoca. Unde mănânci?",
+   "en": "Just arrived in Cluj-Napoca. Where do you eat?"
+  },
+  "steps": 17,
+  "seconds": 129
+ },
+ {
+  "id": "cluj-napoca/24-trafic-floresti-cluj",
+  "title": {
+   "en": "Why is the road full?",
+   "ro": "De ce e plin drumul?"
+  },
+  "steps": 15,
+  "seconds": 105
+ },
+ {
+  "id": "cluj-napoca/25-cer-cultural-cluj",
+  "title": {
+   "en": "Is this a painting, or a map?",
+   "ro": "E asta un tablou sau o hartă?"
+  },
+  "steps": 9,
+  "seconds": 64
+ },
+ {
+  "id": "cluj-napoca/26-ape-cluj",
+  "title": {
+   "ro": "Unde ajunge apa, pe harta oficială?",
+   "en": "Where does the water reach, on the official map?"
+  },
+  "steps": 8,
+  "seconds": 82
+ },
+ {
+  "id": "cluj-napoca/27-copaci-lipsa-cluj",
+  "title": {
+   "ro": "Unde lipsește umbra copacilor?",
+   "en": "Where is the tree shade missing?"
+  },
+  "steps": 6,
+  "seconds": 62
+ },
+ {
+  "id": "cluj-napoca/28-glob-cluj",
+  "title": {
+   "en": "How does Cluj-Napoca feel, season by season?",
+   "ro": "Cum se simte Cluj-Napoca, anotimp cu anotimp?"
+  },
+  "steps": 8,
+  "seconds": 51
+ },
+ {
+  "id": "cluj-napoca/29-particule-cluj",
+  "title": {
+   "en": "Have you ever seen Cluj-Napoca as a point cloud?",
+   "ro": "Ai văzut vreodată Cluj-Napoca ca un nor de puncte?"
+  },
+  "steps": 8,
+  "seconds": 63
+ },
+ {
+  "id": "cluj-napoca/30-generic-cluj",
+  "title": {
+   "en": "A month of map stories, behind the scenes",
+   "ro": "O lună de povești cartografice, din culise"
+  },
+  "steps": 19,
+  "seconds": 155
+ }
+]

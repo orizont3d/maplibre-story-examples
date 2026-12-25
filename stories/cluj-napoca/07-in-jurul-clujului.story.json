@@ -1,0 +1,838 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "07-in-jurul-clujului",
+  "title": {
+    "en": "What's around Cluj-Napoca",
+    "ro": "Ce e în jurul Clujului"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "noapte",
+  "x-audio": {
+    "src": "music/asian_background_music-horizons-without-borders-510966.mp3",
+    "credit": "Music: Asian_Background_Music (Pixabay)",
+    "license": "Pixabay Content License, ID 510966 (\"Horizons Without Borders\"; from 0 s, faded out on a phrase boundary at the end)"
+  },
+  "x-modules": [
+    "cladiri-3d"
+  ],
+  "x-cover": {
+    "step": 2,
+    "at": 7.6,
+    "text": {
+      "en": "What's around your city?",
+      "ro": "Ce e în jurul orașului tău?"
+    }
+  },
+  "x-t": "2026-11-07T12:00",
+  "x-flyOutLabels": false,
+  "x-clip": {
+    "text": "short"
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.601,
+          46.776
+        ],
+        "zoom": 11.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 3.5,
+      "title": {
+        "en": "Where does Cluj end?",
+        "ro": "Unde se termină Clujul?"
+      },
+      "text": {
+        "en": "The base map of the whole planet is already built; selecting a city only switches its lights on.",
+        "ro": "Harta de bază a întregii planete e deja construită; selectarea unui oraș doar îi aprinde luminile."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Where does Cluj end?",
+            "ro": "Unde se termină Clujul?"
+          },
+          "start": 0.1,
+          "end": 1.8
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "I select Cluj.",
+            "ro": "Selectez Clujul."
+          },
+          "start": 1.9,
+          "end": 3.4
+        }
+      ],
+      "x-effects": {
+        "ring": {
+          "enabled": true,
+          "city": "54975",
+          "delay": 99
+        },
+        "clipMap": {
+          "labels": "places"
+        },
+        "traffic": "off",
+        "roadLamps": "off",
+        "windowLights": "off"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.665,
+          46.775
+        ],
+        "zoom": 10.55,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 6,
+      "title": {
+        "en": "A shared border",
+        "ro": "O graniță comună"
+      },
+      "text": {
+        "en": "Apahida shares the longest stretch of the city's border: 23.8 km of 91.95. It lights from that border, not from its center.",
+        "ro": "Apahida are cea mai lungă porțiune din granița orașului: 23,8 km din 91,95. Se aprinde dinspre acea graniță, nu din centru."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "A shared border.",
+            "ro": "O graniță comună."
+          },
+          "start": 0.4,
+          "end": 2.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Each ring: 500 m farther from the border",
+            "ro": "Fiecare inel: încă 500 m de la graniță"
+          },
+          "start": 2.5,
+          "end": 5.9
+        }
+      ],
+      "x-effects": {
+        "ring": {
+          "enabled": true,
+          "city": "54975",
+          "focus": "55687",
+          "delay": 2.4,
+          "rise": 2.6,
+          "trace": [
+            0.3,
+            2.4
+          ]
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "traffic": "off",
+        "roadLamps": "off",
+        "windowLights": "off"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.601,
+          46.764
+        ],
+        "zoom": 10.25,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 7,
+      "title": {
+        "en": "Its direct neighbors",
+        "ro": "Vecinii direcți"
+      },
+      "text": {
+        "en": "A neighbor shares more than a point with the city: a stretch of border. Each one lights from its own.",
+        "ro": "Un vecin are cu orașul mai mult decât un punct: o porțiune de graniță. Fiecare se aprinde dinspre a lui."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "7 direct neighbors",
+            "ro": "7 vecini direcți"
+          },
+          "start": 1,
+          "end": 6.8
+        }
+      ],
+      "x-effects": {
+        "ring": {
+          "enabled": true,
+          "city": "54975",
+          "lit": [
+            "55687"
+          ],
+          "groups": 3,
+          "delay": 1,
+          "stagger": 1.4,
+          "rise": 1.8,
+          "borders": true
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "traffic": "off",
+        "roadLamps": "off",
+        "windowLights": "off"
+      },
+      "x-figure": {
+        "value": "{ring.perimeter_km_round}",
+        "unit": {
+          "en": "km",
+          "ro": "km"
+        },
+        "label": {
+          "en": "of border, Cluj-Napoca",
+          "ro": "de graniță, Cluj-Napoca"
+        },
+        "at": 4.6,
+        "corner": "tr"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.601,
+          46.764
+        ],
+        "zoom": 10.25,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 9,
+      "title": {
+        "en": "Where does Cluj end?",
+        "ro": "Unde se termină Clujul?"
+      },
+      "text": {
+        "en": "Its 91.95 km of border, all shared: each neighbor's stretch, drawn as wide as it is long.",
+        "ro": "Cei 91,95 km de graniță, toți împărțiți: porțiunea fiecărui vecin, desenată cât e de lungă."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The longest stretch: Apahida, 23.8 km",
+            "ro": "Cea mai lungă porțiune: Apahida, 23,8 km"
+          },
+          "start": 0.5,
+          "end": 8.7
+        }
+      ],
+      "x-effects": {
+        "ring": {
+          "enabled": true,
+          "city": "54975",
+          "lit": [
+            "55687",
+            "57582",
+            "57706",
+            "55838",
+            "56988",
+            "57225",
+            "59764"
+          ],
+          "borders": true
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "traffic": "off",
+        "roadLamps": "off",
+        "windowLights": "off"
+      },
+      "x-chart": "ring.shared_border",
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.601,
+          46.764
+        ],
+        "zoom": 10.25,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 6.5,
+      "title": {
+        "en": "The gates",
+        "ro": "Porțile"
+      },
+      "text": {
+        "en": "The roads crossing the line, from OpenStreetMap: 6 national, 5 county, 22 streets, one per road. Field tracks and paths are not counted.",
+        "ro": "Drumurile care trec linia, din OpenStreetMap: 6 naționale, 5 județene, 22 străzi, câte unul pe drum. Drumurile de câmp și potecile nu sunt numărate."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "33 roads cross the border",
+            "ro": "33 drumuri trec granița"
+          },
+          "start": 0.6,
+          "end": 3.3
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "10 of them lead to Baciu",
+            "ro": "10 dintre ele duc în Baciu"
+          },
+          "start": 3.5,
+          "end": 6.3
+        }
+      ],
+      "x-effects": {
+        "ring": {
+          "enabled": true,
+          "city": "54975",
+          "lit": [
+            "55687",
+            "57582",
+            "57706",
+            "55838",
+            "56988",
+            "57225",
+            "59764"
+          ],
+          "borders": true,
+          "gatesAt": 0.5,
+          "dim": 0.7
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "traffic": "off",
+        "roadLamps": "off",
+        "windowLights": "off"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.601,
+          46.764
+        ],
+        "zoom": 10.25,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 6.5,
+      "title": {
+        "en": "The invisible border",
+        "ro": "Granița invizibilă"
+      },
+      "text": {
+        "en": "Where Overture buildings stand within 100 m on both sides of the line, the administrative border runs through one built-up place.",
+        "ro": "Unde clădirile Overture stau la cel mult 100 m de ambele părți ale liniei, granița administrativă trece printr-un singur loc construit."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "On 13.6 of its 92 km, houses stand on both sides",
+            "ro": "Pe 13,6 din cei 92 km, sunt case de ambele părți"
+          },
+          "start": 0.5,
+          "end": 6.2
+        }
+      ],
+      "x-effects": {
+        "ring": {
+          "enabled": true,
+          "city": "54975",
+          "lit": [
+            "55687",
+            "57582",
+            "57706",
+            "55838",
+            "56988",
+            "57225",
+            "59764"
+          ],
+          "borders": true,
+          "seamlessAt": 0.4,
+          "dim": 0.5
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "traffic": "off",
+        "roadLamps": "off",
+        "windowLights": "off"
+      },
+      "x-figure": {
+        "value": "{ring.seamless_km}",
+        "unit": {
+          "en": "km",
+          "ro": "km"
+        },
+        "label": {
+          "en": "built on both sides",
+          "ro": "construiți de ambele părți"
+        },
+        "at": 0.8,
+        "corner": "tr"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.54186,
+          46.78384
+        ],
+        "zoom": 16.2,
+        "bearing": 62,
+        "pitch": 60
+      },
+      "duration": 7,
+      "title": {
+        "en": "Here the city does not stop",
+        "ro": "Aici orașul nu se oprește"
+      },
+      "text": {
+        "en": "On the border with Baciu: buildings on both sides of a line nobody sees.",
+        "ro": "Pe granița cu Baciu: clădiri de ambele părți ale unei linii pe care n-o vede nimeni."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Here you can't tell where Cluj ends.",
+            "ro": "Aici nu se mai vede unde se termină Clujul."
+          },
+          "start": 1.2,
+          "end": 6.7
+        }
+      ],
+      "x-effects": {
+        "ring": {
+          "enabled": true,
+          "city": "54975",
+          "lit": [
+            "55687",
+            "57582",
+            "57706",
+            "55838",
+            "56988",
+            "57225",
+            "59764"
+          ],
+          "borders": true,
+          "seamlessAt": 0,
+          "dim": 0.35,
+          "buildings": true
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "traffic": "off",
+        "roadLamps": "off",
+        "windowLights": "off"
+      },
+      "x-label": {
+        "name": {
+          "en": "Modeled height (JRC GHSL)",
+          "ro": "Înălțime modelată (JRC GHSL)"
+        },
+        "technique": "GHS-BUILT-H, 100 m"
+      },
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.601,
+          46.764
+        ],
+        "zoom": 10.25,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 22.4,
+      "title": {
+        "en": "The neighbors, side by side",
+        "ro": "Vecinii, unul lângă altul"
+      },
+      "text": {
+        "en": "Each neighbor with the border it shares, its residents in 2021, the change since 2011, its density and its degree of urbanisation (a model).",
+        "ro": "Fiecare vecin cu granița comună, locuitorii în 2021, schimbarea față de 2011, densitatea și gradul de urbanizare (un model)."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The 7 communes around it: 55,000 people in 2011, 98,000 in 2021",
+            "ro": "Cele 7 comune din jur: 55 000 de oameni în 2011, 98 000 în 2021"
+          },
+          "start": 3.2,
+          "end": 22.1
+        }
+      ],
+      "x-effects": {
+        "ring": {
+          "enabled": true,
+          "city": "54975",
+          "lit": [
+            "55687",
+            "57582",
+            "57706",
+            "55838",
+            "56988",
+            "57225",
+            "59764"
+          ],
+          "borders": true,
+          "dim": 0.6,
+          "buildings": true
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "traffic": "off",
+        "roadLamps": "off",
+        "windowLights": "off"
+      },
+      "x-chart": "ring.neighbours",
+      "x-figure": {
+        "value": "{ring.ring_pop_2021_round}",
+        "unit": {
+          "en": "",
+          "ro": ""
+        },
+        "label": {
+          "en": "people around Cluj, 2021",
+          "ro": "de oameni în jurul Clujului, 2021"
+        },
+        "at": 0.8,
+        "corner": "tr"
+      },
+      "x-chartShare": 0.95,
+      "x-chartCycle": {
+        "at": 0.5,
+        "each": 1.75
+      },
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.601,
+          46.764
+        ],
+        "zoom": 10.25,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 8,
+      "title": {
+        "en": "2011 to 2021",
+        "ro": "Din 2011 în 2021"
+      },
+      "text": {
+        "en": "Residents in 2011 = 100. Cluj-Napoca is the reference line; the 2011 census counted the stable population, the 2021 one the resident population.",
+        "ro": "Locuitorii din 2011 = 100. Cluj-Napoca e linia de referință; recensământul din 2011 a numărat populația stabilă, cel din 2021 populația rezidentă."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The communes around it grew the fastest",
+            "ro": "Comunele din jur au crescut cel mai repede"
+          },
+          "start": 0.5,
+          "end": 3.8
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Cluj-Napoca's count fell: the censuses count differently",
+            "ro": "Clujul a scăzut: recensămintele numără diferit"
+          },
+          "start": 4,
+          "end": 7.7
+        }
+      ],
+      "x-effects": {
+        "ring": {
+          "enabled": true,
+          "city": "54975",
+          "lit": [
+            "55687",
+            "57582",
+            "57706",
+            "55838",
+            "56988",
+            "57225",
+            "59764"
+          ],
+          "borders": true,
+          "dim": 0.6
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "traffic": "off",
+        "roadLamps": "off",
+        "windowLights": "off"
+      },
+      "x-chart": "ring.growth_index",
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.601,
+          46.764
+        ],
+        "zoom": 10.25,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 12,
+      "title": {
+        "en": "Where Cluj ends",
+        "ro": "Unde se termină Clujul"
+      },
+      "text": {
+        "en": "On paper, Cluj ends at its administrative border. In reality, the built city carries on into Baciu and Florești, where buildings cross the border.",
+        "ro": "Pe hârtie, Clujul se termină la granița lui administrativă. În realitate, orașul construit continuă în Baciu și Florești, unde clădirile trec granița."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "On paper, Cluj ends at its administrative border.",
+            "ro": "Pe hârtie, Clujul se termină la granița lui administrativă."
+          },
+          "start": 0.4,
+          "end": 4.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "In reality, the built city carries on into Baciu and Florești, where buildings cross the border.",
+            "ro": "În realitate, orașul construit continuă în Baciu și Florești, unde clădirile trec granița."
+          },
+          "start": 4.6,
+          "end": 11.7
+        }
+      ],
+      "x-effects": {
+        "ring": {
+          "enabled": true,
+          "city": "54975",
+          "lit": [
+            "55687",
+            "57582",
+            "57706",
+            "55838",
+            "56988",
+            "57225",
+            "59764"
+          ],
+          "borders": true,
+          "seamlessAt": 0,
+          "dim": 0.6
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "traffic": "off",
+        "roadLamps": "off",
+        "windowLights": "off"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.68,
+          46.82
+        ],
+        "zoom": 8.55,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 3.5,
+      "title": {
+        "en": "The county",
+        "ro": "Județul"
+      },
+      "text": {
+        "en": "The county is the union of its 81 units; the neighbors are only the ring that touches the city.",
+        "ro": "Județul e unirea celor 81 unități ale lui; vecinii sunt doar inelul care atinge orașul."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-effects": {
+        "ring": {
+          "enabled": true,
+          "city": "54975",
+          "lit": [
+            "55687",
+            "57582",
+            "57706",
+            "55838",
+            "56988",
+            "57225",
+            "59764"
+          ],
+          "county": true,
+          "countyAt": 1,
+          "rise": 1.2,
+          "dim": 0.6
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "traffic": "off",
+        "roadLamps": "off",
+        "windowLights": "off"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.68,
+          46.82
+        ],
+        "zoom": 8.55,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 4,
+      "title": {
+        "en": "Any city",
+        "ro": "Orice oraș"
+      },
+      "text": {
+        "en": "The same rule works for any city in Romania.",
+        "ro": "Aceeași regulă merge pentru orice oraș din România."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "What's around your city?",
+            "ro": "Ce e în jurul orașului tău?"
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "ring": {
+          "enabled": true,
+          "city": "54975",
+          "lit": [
+            "55687",
+            "57582",
+            "57706",
+            "55838",
+            "56988",
+            "57225",
+            "59764"
+          ],
+          "county": true,
+          "countyAt": 0,
+          "rise": 0.01,
+          "dim": 0.6
+        },
+        "clipMap": {
+          "labels": "nothing"
+        },
+        "traffic": "off",
+        "roadLamps": "off",
+        "windowLights": "off"
+      },
+      "x-modules": []
+    }
+  ]
+}

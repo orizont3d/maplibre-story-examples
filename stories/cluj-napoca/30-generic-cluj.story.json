@@ -1,0 +1,2026 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "30-generic-cluj",
+  "title": {
+    "en": "A month of map stories, behind the scenes",
+    "ro": "O lună de povești cartografice, din culise"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "pen-paper",
+  "x-audio": {
+    "src": "music/ziua-30-piano-252954-intreg-x2-155s.mp3",
+    "credit": "Music: Instrumental Piano by Dmitrii Kolesnikov (Pixabay)",
+    "license": "Pixabay Content License, ID 252954 (\"Instrumental Piano\"; 154.9 s: 29.125 s-end, then the whole piece twice, crossfades of 0.4 s, its own ending)"
+  },
+  "x-modules": [],
+  "x-cover": {
+    "step": 0,
+    "at": 0.5,
+    "text": {
+      "en": "A month of map stories, behind the scenes",
+      "ro": "O lună de povești cartografice, din culise"
+    }
+  },
+  "x-effects": [],
+  "x-t": "2026-11-18T12:00",
+  "x-clip": {
+    "text": "short",
+    "chartCard": "kit",
+    "clock": false,
+    "yearCounter": false,
+    "lineScaleFor": {
+      "4x5": 0.8,
+      "9x16": 0.9
+    },
+    "safeBottomFor": {
+      "4x5": 0.06,
+      "9x16": 0.19
+    },
+    "kitTextTop": 1.3,
+    "creditScale": 1.15,
+    "ending": "cut",
+    "endHold": 1,
+    "endTitles": true
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 1.165,
+      "title": {
+        "en": "A month of map stories, behind the scenes",
+        "ro": "O lună de povești cartografice, din culise"
+      },
+      "text": {
+        "en": "All the drawings of the month on white paper, and the question.",
+        "ro": "Toate desenele lunii pe hârtie albă și întrebarea."
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "act": "cover",
+        "tier": "still",
+        "beats": 2,
+        "bpm": 103,
+        "phrase": {
+          "en": "A month of map stories, behind the scenes",
+          "ro": "O lună de povești cartografice, din culise"
+        },
+        "transitionIn": {
+          "type": "cut",
+          "seconds": 0
+        },
+        "alt": {
+          "en": "All the drawings of the month on white paper, and the question.",
+          "ro": "Toate desenele lunii pe hârtie albă și întrebarea."
+        },
+        "roster": [
+          {
+            "day": 1,
+            "strokes": "data/cluj-napoca/z30/strokes-01.geojson",
+            "communities": [
+              "osm"
+            ]
+          },
+          {
+            "day": 2,
+            "strokes": "data/cluj-napoca/z30/strokes-02.geojson",
+            "communities": [
+              "osm",
+              "copernicus"
+            ]
+          },
+          {
+            "day": 3,
+            "strokes": "data/cluj-napoca/z30/strokes-03.geojson",
+            "communities": [
+              "osm",
+              "copernicus",
+              "jrc"
+            ]
+          },
+          {
+            "day": 4,
+            "strokes": "data/cluj-napoca/z30/strokes-04.geojson",
+            "communities": [
+              "osm",
+              "jrc"
+            ]
+          },
+          {
+            "day": 5,
+            "strokes": "data/cluj-napoca/z30/strokes-05.geojson",
+            "communities": [
+              "osm",
+              "copernicus"
+            ]
+          },
+          {
+            "day": 6,
+            "strokes": "data/cluj-napoca/z30/strokes-06.geojson",
+            "communities": [
+              "osm",
+              "jrc",
+              "geospatial"
+            ]
+          },
+          {
+            "day": 7,
+            "strokes": "data/cluj-napoca/z30/strokes-07.geojson",
+            "communities": [
+              "osm",
+              "overture",
+              "jrc"
+            ]
+          },
+          {
+            "day": 8,
+            "strokes": "data/cluj-napoca/z30/strokes-08.geojson",
+            "communities": [
+              "osm",
+              "jrc"
+            ]
+          },
+          {
+            "day": 9,
+            "strokes": "data/cluj-napoca/z30/strokes-09.geojson",
+            "communities": [
+              "osm",
+              "jrc",
+              "nasa"
+            ]
+          },
+          {
+            "day": 10,
+            "strokes": "data/cluj-napoca/z30/strokes-10.geojson",
+            "communities": [
+              "osm"
+            ]
+          },
+          {
+            "day": 11,
+            "strokes": "data/cluj-napoca/z30/strokes-11.geojson",
+            "communities": [
+              "osm",
+              "overture",
+              "primaria"
+            ]
+          },
+          {
+            "day": 12,
+            "strokes": "data/cluj-napoca/z30/strokes-12.geojson",
+            "communities": [
+              "osm",
+              "overture",
+              "jrc",
+              "primaria"
+            ]
+          },
+          {
+            "day": 13,
+            "strokes": "data/cluj-napoca/z30/strokes-13.geojson",
+            "communities": [
+              "osm",
+              "overture"
+            ]
+          },
+          {
+            "day": 14,
+            "strokes": "data/cluj-napoca/z30/strokes-14.geojson",
+            "communities": [
+              "osm",
+              "overture"
+            ]
+          },
+          {
+            "day": 15,
+            "strokes": "data/cluj-napoca/z30/strokes-15.geojson",
+            "communities": [
+              "osm",
+              "copernicus",
+              "nasa"
+            ]
+          },
+          {
+            "day": 16,
+            "strokes": "data/cluj-napoca/z30/strokes-16.geojson",
+            "communities": [
+              "osm",
+              "gbif",
+              "geospatial"
+            ]
+          },
+          {
+            "day": 17,
+            "strokes": "data/cluj-napoca/z30/strokes-17.geojson",
+            "communities": [
+              "osm",
+              "overture",
+              "copernicus",
+              "nasa"
+            ]
+          },
+          {
+            "day": 18,
+            "strokes": "data/cluj-napoca/z30/strokes-18.geojson",
+            "communities": [
+              "osm",
+              "overture",
+              "copernicus"
+            ]
+          },
+          {
+            "day": 19,
+            "strokes": "data/cluj-napoca/z30/strokes-19.geojson",
+            "communities": [
+              "osm",
+              "copernicus",
+              "jrc",
+              "gbif"
+            ]
+          },
+          {
+            "day": 20,
+            "strokes": "data/cluj-napoca/z30/strokes-20.geojson",
+            "communities": [
+              "osm",
+              "copernicus",
+              "jrc"
+            ]
+          },
+          {
+            "day": 21,
+            "strokes": "data/cluj-napoca/z30/strokes-21.geojson",
+            "communities": [
+              "osm",
+              "copernicus"
+            ]
+          },
+          {
+            "day": 22,
+            "strokes": "data/cluj-napoca/z30/strokes-22.geojson",
+            "communities": [
+              "osm",
+              "overture",
+              "copernicus",
+              "jrc",
+              "naturalearth"
+            ]
+          },
+          {
+            "day": 23,
+            "strokes": "data/cluj-napoca/z30/strokes-23.geojson",
+            "communities": [
+              "osm"
+            ]
+          },
+          {
+            "day": 24,
+            "strokes": "data/cluj-napoca/z30/strokes-24.geojson",
+            "communities": [
+              "osm"
+            ]
+          },
+          {
+            "day": 25,
+            "strokes": "data/cluj-napoca/z30/strokes-25.geojson",
+            "communities": [
+              "osm",
+              "copernicus"
+            ]
+          },
+          {
+            "day": 26,
+            "strokes": "data/cluj-napoca/z30/strokes-26.geojson",
+            "communities": [
+              "osm",
+              "overture",
+              "copernicus"
+            ]
+          },
+          {
+            "day": 27,
+            "strokes": "data/cluj-napoca/z30/strokes-27.geojson",
+            "communities": [
+              "osm",
+              "overture",
+              "copernicus"
+            ]
+          },
+          {
+            "day": 28,
+            "strokes": "data/cluj-napoca/z30/strokes-28.geojson",
+            "communities": [
+              "osm",
+              "overture",
+              "copernicus"
+            ]
+          },
+          {
+            "day": 29,
+            "strokes": "data/cluj-napoca/z30/strokes-29.geojson",
+            "communities": [
+              "osm",
+              "overture",
+              "copernicus"
+            ]
+          },
+          {
+            "day": 30,
+            "strokes": null,
+            "communities": []
+          }
+        ]
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.2427,
+      "title": {
+        "en": "Behind the scenes",
+        "ro": "Din culise"
+      },
+      "text": {
+        "en": "A technical pen traces the streets of Cluj-Napoca.",
+        "ro": "Un stilou tehnic trasează străzile din Cluj-Napoca."
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "act": "opening",
+        "tier": "still",
+        "beats": 9,
+        "bpm": 103,
+        "phrase": {
+          "en": "A month of map stories, behind the scenes",
+          "ro": "O lună de povești cartografice, din culise"
+        },
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "alt": {
+          "en": "A technical pen traces the streets of Cluj-Napoca.",
+          "ro": "Un stilou tehnic trasează străzile din Cluj-Napoca."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.8252,
+      "title": {
+        "en": "Day 1 · Points",
+        "ro": "Ziua 1 · Points"
+      },
+      "text": {
+        "en": "Trees put on the map by people",
+        "ro": "Copacii puși pe hartă de oameni"
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 1,
+        "act": "preamble",
+        "tier": "big",
+        "beats": 10,
+        "bpm": 103,
+        "actLabel": {
+          "en": "The first sixteen days",
+          "ro": "Primele șaisprezece zile"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-01.geojson",
+          "lngLat": [
+            23.5772,
+            46.7691
+          ],
+          "strokeOrder": [
+            "ruler",
+            "outline",
+            "detail",
+            "hatch"
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Day 01 · Points",
+            "ro": "Ziua 01 · Points"
+          },
+          "title": {
+            "en": "Each point opens into living leaves.",
+            "ro": "Fiecare punct se deschide în frunze."
+          },
+          "key": null
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Day 1, Points: a pen drawing of \"Trees put on the map by people\".",
+          "ro": "Ziua 1, Points: un desen în peniță pentru „Copacii puși pe hartă de oameni”."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.8252,
+      "title": {
+        "en": "Day 11 · Senses: Sound",
+        "ro": "Ziua 11 · Senses: Sound"
+      },
+      "text": {
+        "en": "The city, eyes closed",
+        "ro": "Orașul, cu ochii închiși"
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 11,
+        "act": "preamble",
+        "tier": "big",
+        "beats": 10,
+        "bpm": 103,
+        "actLabel": {
+          "en": "The first sixteen days",
+          "ro": "Primele șaisprezece zile"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-11.geojson",
+          "lngLat": [
+            23.5899,
+            46.7697
+          ],
+          "strokeOrder": [
+            "ruler",
+            "outline",
+            "detail",
+            "hatch"
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm",
+            "overture",
+            "primaria"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Day 11 · Senses: Sound",
+            "ro": "Ziua 11 · Senses: Sound"
+          },
+          "title": {
+            "en": "Sound as a colored haze over its streets.",
+            "ro": "Sunetul, ceață colorată peste străzi."
+          },
+          "key": null
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Day 11, Senses: Sound: a pen drawing of \"The city, eyes closed\".",
+          "ro": "Ziua 11, Senses: Sound: un desen în peniță pentru „Orașul, cu ochii închiși”."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.8252,
+      "title": {
+        "en": "Day 12 · Power",
+        "ro": "Ziua 12 · Power"
+      },
+      "text": {
+        "en": "Follow the Energy",
+        "ro": "Urmărește energia"
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 12,
+        "act": "preamble",
+        "tier": "big",
+        "beats": 10,
+        "bpm": 103,
+        "actLabel": {
+          "en": "The first sixteen days",
+          "ro": "Primele șaisprezece zile"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-12.geojson",
+          "lngLat": [
+            23.6038647,
+            46.7765376
+          ],
+          "strokeOrder": [
+            "ruler",
+            "outline",
+            "detail",
+            "hatch"
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm",
+            "overture",
+            "jrc",
+            "primaria"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Day 12 · Power",
+            "ro": "Ziua 12 · Power"
+          },
+          "title": {
+            "en": "Panels under a real November sun.",
+            "ro": "Panouri sub soarele real de noiembrie."
+          },
+          "key": null
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Day 12, Power: a pen drawing of \"Follow the Energy\".",
+          "ro": "Ziua 12, Power: un desen în peniță pentru „Urmărește energia”."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 6.4078,
+      "title": {
+        "en": "Day 15 · Inside out",
+        "ro": "Ziua 15 · Inside out"
+      },
+      "text": {
+        "en": "The water you cannot see",
+        "ro": "Apa pe care nu o vezi"
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 15,
+        "act": "preamble",
+        "tier": "big",
+        "beats": 11,
+        "bpm": 103,
+        "actLabel": {
+          "en": "The first sixteen days",
+          "ro": "Primele șaisprezece zile"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-15.geojson",
+          "lngLat": [
+            23.5975,
+            46.7735
+          ],
+          "strokeOrder": [
+            "ruler",
+            "outline",
+            "detail",
+            "hatch"
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm",
+            "copernicus",
+            "nasa"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Day 15 · Inside out",
+            "ro": "Ziua 15 · Inside out"
+          },
+          "title": {
+            "en": "I cut the ground open, so the hidden canal shows in section.",
+            "ro": "Am tăiat terenul, ca să se vadă canalul ascuns, în secțiune."
+          },
+          "key": null
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Day 15, Inside out: a pen drawing of \"The water you cannot see\".",
+          "ro": "Ziua 15, Inside out: un desen în peniță pentru „Apa pe care nu o vezi”."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.8252,
+      "title": {
+        "en": "Day 24 · Network",
+        "ro": "Ziua 24 · Network"
+      },
+      "text": {
+        "en": "Why is the road full?",
+        "ro": "De ce e plin drumul?"
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 24,
+        "act": "act2",
+        "tier": "big",
+        "beats": 10,
+        "bpm": 103,
+        "actLabel": {
+          "en": "Act II · We investigate the problems",
+          "ro": "Actul II · Investigăm problemele"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-24.geojson",
+          "lngLat": [
+            23.5505,
+            46.7658
+          ],
+          "strokeOrder": [
+            "ruler",
+            "outline",
+            "detail",
+            "hatch"
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Day 24 · Network",
+            "ro": "Ziua 24 · Network"
+          },
+          "title": {
+            "en": "Where and why the road jams, every day.",
+            "ro": "Unde și de ce se blochează drumul zilnic."
+          },
+          "key": null
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Day 24, Network: a pen drawing of \"Why is the road full?\".",
+          "ro": "Ziua 24, Network: un desen în peniță pentru „De ce e plin drumul?”."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.8252,
+      "title": {
+        "en": "Day 28 · Feeling",
+        "ro": "Ziua 28 · Feeling"
+      },
+      "text": {
+        "en": "How does Cluj-Napoca feel, season by season?",
+        "ro": "Cum se simte Cluj-Napoca, anotimp cu anotimp?"
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 28,
+        "act": "act3",
+        "tier": "big",
+        "beats": 10,
+        "bpm": 103,
+        "actLabel": {
+          "en": "Act III · We reconnect places",
+          "ro": "Actul III · Reconectăm locurile"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-28.geojson",
+          "lngLat": [
+            23.58955,
+            46.76995
+          ],
+          "strokeOrder": [
+            "ruler",
+            "outline",
+            "detail",
+            "hatch"
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm",
+            "overture",
+            "copernicus"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Day 28 · Feeling",
+            "ro": "Ziua 28 · Feeling"
+          },
+          "title": {
+            "en": "A weather map that feels like the season.",
+            "ro": "O hartă meteo care se simte ca anotimpul."
+          },
+          "key": null
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Day 28, Feeling: a pen drawing of \"How does Cluj-Napoca feel, season by season?\".",
+          "ro": "Ziua 28, Feeling: un desen în peniță pentru „Cum se simte Cluj-Napoca, anotimp cu anotimp?”."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 11.6505,
+      "title": {
+        "en": "Days 2, 3, 4: The first sixteen days",
+        "ro": "Zilele 2, 3, 4: Primele șaisprezece zile"
+      },
+      "text": {
+        "en": "Their pen drawings, one after the other.",
+        "ro": "Desenele lor în peniță, unul după altul."
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 2,
+        "act": "preamble",
+        "tier": "short",
+        "beats": 20,
+        "bpm": 103,
+        "actLabel": {
+          "en": "The first sixteen days",
+          "ro": "Primele șaisprezece zile"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-02.geojson",
+          "lngLat": [
+            23.615,
+            46.778
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm",
+            "copernicus"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Days 02-04",
+            "ro": "Zilele 02-04"
+          },
+          "title": null,
+          "key": null
+        },
+        "group": {
+          "mode": "over",
+          "per": 2.3300970873786406,
+          "days": [
+            {
+              "day": 2,
+              "strokes": "data/cluj-napoca/z30/strokes-02.geojson",
+              "label": {
+                "en": "Day 02 · Lines",
+                "ro": "Ziua 02 · Lines"
+              },
+              "title": {
+                "en": "From the river out: valley, then hills.",
+                "ro": "De la râu în afară: valea, apoi dealurile."
+              },
+              "communities": [
+                "osm",
+                "copernicus"
+              ],
+              "per": 3.4951
+            },
+            {
+              "day": 3,
+              "strokes": "data/cluj-napoca/z30/strokes-03.geojson",
+              "label": {
+                "en": "Day 03 · Polygons",
+                "ro": "Ziua 03 · Polygons"
+              },
+              "title": {
+                "en": "Cluj-Napoca climbed the hills. Did the stops?",
+                "ro": "Cluj-Napoca a urcat pe dealuri. Și stațiile?"
+              },
+              "communities": [
+                "osm",
+                "copernicus",
+                "jrc"
+              ],
+              "per": 2.9126
+            },
+            {
+              "day": 4,
+              "strokes": "data/cluj-napoca/z30/strokes-04.geojson",
+              "label": {
+                "en": "Day 04 · Clusters",
+                "ro": "Ziua 04 · Clusters"
+              },
+              "title": {
+                "en": "Lifted to 3D: the knots become peaks.",
+                "ro": "În 3D, nodurile devin vârfuri."
+              },
+              "communities": [
+                "osm",
+                "jrc"
+              ],
+              "per": 2.9126
+            }
+          ],
+          "read": true
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Days 2, 3, 4: their pen drawings, one after the other.",
+          "ro": "Zilele 2, 3, 4: desenele lor în peniță, unul după altul."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 11.6505,
+      "title": {
+        "en": "Days 5, 6, 7: The first sixteen days",
+        "ro": "Zilele 5, 6, 7: Primele șaisprezece zile"
+      },
+      "text": {
+        "en": "Their pen drawings, one after the other.",
+        "ro": "Desenele lor în peniță, unul după altul."
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 5,
+        "act": "preamble",
+        "tier": "short",
+        "beats": 20,
+        "bpm": 103,
+        "actLabel": {
+          "en": "The first sixteen days",
+          "ro": "Primele șaisprezece zile"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-05.geojson",
+          "lngLat": [
+            23.580261,
+            46.774599
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm",
+            "copernicus"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Days 05-07",
+            "ro": "Zilele 05-07"
+          },
+          "title": null,
+          "key": null
+        },
+        "group": {
+          "mode": "over",
+          "per": 2.3300970873786406,
+          "days": [
+            {
+              "day": 5,
+              "strokes": "data/cluj-napoca/z30/strokes-05.geojson",
+              "label": {
+                "en": "Day 05 · Senses: Sight",
+                "ro": "Ziua 05 · Senses: Sight"
+              },
+              "title": {
+                "en": "The eye scans; the hills stop it.",
+                "ro": "Ochiul scanează, dealurile îl opresc."
+              },
+              "communities": [
+                "osm",
+                "copernicus"
+              ],
+              "per": 2.9126
+            },
+            {
+              "day": 6,
+              "strokes": "data/cluj-napoca/z30/strokes-06.geojson",
+              "label": {
+                "en": "Day 06 · Vintage",
+                "ro": "Ziua 06 · Vintage"
+              },
+              "title": {
+                "en": "Each old map, redrawn in its own ink.",
+                "ro": "Fiecare hartă veche, în propria cerneală."
+              },
+              "communities": [
+                "osm",
+                "jrc",
+                "geospatial"
+              ],
+              "per": 3.4951
+            },
+            {
+              "day": 7,
+              "strokes": "data/cluj-napoca/z30/strokes-07.geojson",
+              "label": {
+                "en": "Day 07 · 10 minute map",
+                "ro": "Ziua 07 · 10 minute map"
+              },
+              "title": {
+                "en": "The planet lights up, neighbors first.",
+                "ro": "Planeta se aprinde, întâi vecinii."
+              },
+              "communities": [
+                "osm",
+                "overture",
+                "jrc"
+              ],
+              "per": 2.9126
+            }
+          ],
+          "read": true
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Days 5, 6, 7: their pen drawings, one after the other.",
+          "ro": "Zilele 5, 6, 7: desenele lor în peniță, unul după altul."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 12.8155,
+      "title": {
+        "en": "Days 8, 9, 10: The first sixteen days",
+        "ro": "Zilele 8, 9, 10: Primele șaisprezece zile"
+      },
+      "text": {
+        "en": "Their pen drawings, one after the other.",
+        "ro": "Desenele lor în peniță, unul după altul."
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 8,
+        "act": "preamble",
+        "tier": "short",
+        "beats": 22,
+        "bpm": 103,
+        "actLabel": {
+          "en": "The first sixteen days",
+          "ro": "Primele șaisprezece zile"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-08.geojson",
+          "lngLat": [
+            23.541,
+            46.7586
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm",
+            "jrc"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Days 08-10",
+            "ro": "Zilele 08-10"
+          },
+          "title": null,
+          "key": null
+        },
+        "group": {
+          "mode": "over",
+          "per": 2.3300970873786406,
+          "days": [
+            {
+              "day": 8,
+              "strokes": "data/cluj-napoca/z30/strokes-08.geojson",
+              "label": {
+                "en": "Day 08 · Utopia",
+                "ro": "Ziua 08 · Utopia"
+              },
+              "title": {
+                "en": "Parks as real design, not just green.",
+                "ro": "Parcuri ca amenajare reală, nu doar verde."
+              },
+              "communities": [
+                "osm",
+                "jrc"
+              ],
+              "per": 3.4951
+            },
+            {
+              "day": 9,
+              "strokes": "data/cluj-napoca/z30/strokes-09.geojson",
+              "label": {
+                "en": "Day 09 · Urban-rural",
+                "ro": "Ziua 09 · Urban-rural"
+              },
+              "title": {
+                "en": "A commune on paper, a town by its people.",
+                "ro": "Comună pe hârtie, oraș după oameni."
+              },
+              "communities": [
+                "osm",
+                "jrc",
+                "nasa"
+              ],
+              "per": 3.4951
+            },
+            {
+              "day": 10,
+              "strokes": "data/cluj-napoca/z30/strokes-10.geojson",
+              "label": {
+                "en": "Day 10 · Prompting only",
+                "ro": "Ziua 10 · Prompting only"
+              },
+              "title": {
+                "en": "No AI: templates, answers you can check.",
+                "ro": "Fără AI: șabloane, răspunsuri verificabile."
+              },
+              "communities": [
+                "osm"
+              ],
+              "per": 3.4951
+            }
+          ],
+          "read": true
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Days 8, 9, 10: their pen drawings, one after the other.",
+          "ro": "Zilele 8, 9, 10: desenele lor în peniță, unul după altul."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 12.233,
+      "title": {
+        "en": "Days 13, 14, 16: The first sixteen days",
+        "ro": "Zilele 13, 14, 16: Primele șaisprezece zile"
+      },
+      "text": {
+        "en": "Their pen drawings, one after the other.",
+        "ro": "Desenele lor în peniță, unul după altul."
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 13,
+        "act": "preamble",
+        "tier": "short",
+        "beats": 21,
+        "bpm": 103,
+        "actLabel": {
+          "en": "The first sixteen days",
+          "ro": "Primele șaisprezece zile"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-13.geojson",
+          "lngLat": [
+            23.593638,
+            46.76926
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm",
+            "overture"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Days 13-16",
+            "ro": "Zilele 13-16"
+          },
+          "title": null,
+          "key": null
+        },
+        "group": {
+          "mode": "over",
+          "per": 2.3300970873786406,
+          "days": [
+            {
+              "day": 13,
+              "strokes": "data/cluj-napoca/z30/strokes-13.geojson",
+              "label": {
+                "en": "Day 13 · Interactions",
+                "ro": "Ziua 13 · Interactions"
+              },
+              "title": {
+                "en": "Real in the app, not just in the clip.",
+                "ro": "Reală în aplicație, nu doar în clip."
+              },
+              "communities": [
+                "osm",
+                "overture"
+              ],
+              "per": 3.4951
+            },
+            {
+              "day": 14,
+              "strokes": "data/cluj-napoca/z30/strokes-14.geojson",
+              "label": {
+                "en": "Day 14 · Borgesian map",
+                "ro": "Ziua 14 · Borgesian map"
+              },
+              "title": {
+                "en": "Five scales, each shows only what it can.",
+                "ro": "Cinci scări, fiecare arată doar ce poate."
+              },
+              "communities": [
+                "osm",
+                "overture"
+              ],
+              "per": 3.4951
+            },
+            {
+              "day": 16,
+              "strokes": "data/cluj-napoca/z30/strokes-16.geojson",
+              "label": {
+                "en": "Day 16 · Collaborative map",
+                "ro": "Ziua 16 · Collaborative map"
+              },
+              "title": {
+                "en": "Petitions next to what the city paid for.",
+                "ro": "Petițiile, lângă ce a plătit primăria."
+              },
+              "communities": [
+                "osm",
+                "gbif",
+                "geospatial"
+              ],
+              "per": 3.4951
+            }
+          ],
+          "read": true
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Days 13, 14, 16: their pen drawings, one after the other.",
+          "ro": "Zilele 13, 14, 16: desenele lor în peniță, unul după altul."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 11.068,
+      "title": {
+        "en": "Days 17, 18, 19: Act I · We discover the city",
+        "ro": "Zilele 17, 18, 19: Actul I · Descoperim orașul"
+      },
+      "text": {
+        "en": "Their pen drawings, one after the other.",
+        "ro": "Desenele lor în peniță, unul după altul."
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 17,
+        "act": "act1",
+        "tier": "short",
+        "beats": 19,
+        "bpm": 103,
+        "actLabel": {
+          "en": "Act I · We discover the city",
+          "ro": "Actul I · Descoperim orașul"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-17.geojson",
+          "lngLat": [
+            23.6312,
+            46.7457
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm",
+            "overture",
+            "copernicus",
+            "nasa"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Days 17-19",
+            "ro": "Zilele 17-19"
+          },
+          "title": null,
+          "key": null
+        },
+        "group": {
+          "mode": "over",
+          "per": 2.3300970873786406,
+          "days": [
+            {
+              "day": 17,
+              "strokes": "data/cluj-napoca/z30/strokes-17.geojson",
+              "label": {
+                "en": "Day 17 · Light & dark",
+                "ro": "Ziua 17 · Light & dark"
+              },
+              "title": {
+                "en": "I let only the data glow.",
+                "ro": "Am lăsat doar datele să strălucească."
+              },
+              "communities": [
+                "osm",
+                "overture",
+                "copernicus",
+                "nasa"
+              ],
+              "per": 2.9126
+            },
+            {
+              "day": 18,
+              "strokes": "data/cluj-napoca/z30/strokes-18.geojson",
+              "label": {
+                "en": "Day 18 · Null",
+                "ro": "Ziua 18 · Null"
+              },
+              "title": {
+                "en": "Buildings modeled after real photos.",
+                "ro": "Clădiri modelate după fotografii reale."
+              },
+              "communities": [
+                "osm",
+                "overture",
+                "copernicus"
+              ],
+              "per": 2.9126
+            },
+            {
+              "day": 19,
+              "strokes": "data/cluj-napoca/z30/strokes-19.geojson",
+              "label": {
+                "en": "Day 19 · Smell",
+                "ro": "Ziua 19 · Smell"
+              },
+              "title": {
+                "en": "Two smells: forest loved, landfill not.",
+                "ro": "Pădurea iubită, depozitul reclamat."
+              },
+              "communities": [
+                "osm",
+                "copernicus",
+                "jrc",
+                "gbif"
+              ],
+              "per": 2.9126
+            }
+          ],
+          "read": true
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Days 17, 18, 19: their pen drawings, one after the other.",
+          "ro": "Zilele 17, 18, 19: desenele lor în peniță, unul după altul."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 11.6505,
+      "title": {
+        "en": "Days 20, 21, 22: Act I · We discover the city",
+        "ro": "Zilele 20, 21, 22: Actul I · Descoperim orașul"
+      },
+      "text": {
+        "en": "Their pen drawings, one after the other.",
+        "ro": "Desenele lor în peniță, unul după altul."
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 20,
+        "act": "act1",
+        "tier": "short",
+        "beats": 20,
+        "bpm": 103,
+        "actLabel": {
+          "en": "Act I · We discover the city",
+          "ro": "Actul I · Descoperim orașul"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-20.geojson",
+          "lngLat": [
+            23.5899,
+            46.7697
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm",
+            "copernicus",
+            "jrc"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Days 20-22",
+            "ro": "Zilele 20-22"
+          },
+          "title": null,
+          "key": null
+        },
+        "group": {
+          "mode": "over",
+          "per": 2.3300970873786406,
+          "days": [
+            {
+              "day": 20,
+              "strokes": "data/cluj-napoca/z30/strokes-20.geojson",
+              "label": {
+                "en": "Day 20 · Hexagons",
+                "ro": "Ziua 20 · Hexagons"
+              },
+              "title": {
+                "en": "People as terrain: the valley is a peak.",
+                "ro": "Oamenii ca teren: valea devine munte."
+              },
+              "communities": [
+                "osm",
+                "copernicus",
+                "jrc"
+              ],
+              "per": 3.4951
+            },
+            {
+              "day": 21,
+              "strokes": "data/cluj-napoca/z30/strokes-21.geojson",
+              "label": {
+                "en": "Day 21 · OpenStreetMap",
+                "ro": "Ziua 21 · OpenStreetMap"
+              },
+              "title": {
+                "en": "My own ride through the gorge.",
+                "ro": "Drumul meu cu motocicleta prin chei."
+              },
+              "communities": [
+                "osm",
+                "copernicus"
+              ],
+              "per": 2.9126
+            },
+            {
+              "day": 22,
+              "strokes": "data/cluj-napoca/z30/strokes-22.geojson",
+              "label": {
+                "en": "Day 22 · Projections",
+                "ro": "Ziua 22 · Proiecții"
+              },
+              "title": {
+                "en": "Stereo 70: how our land is measured.",
+                "ro": "Stereo 70: cum se măsoară terenul."
+              },
+              "communities": [
+                "osm",
+                "overture",
+                "copernicus",
+                "jrc",
+                "naturalearth"
+              ],
+              "per": 2.9126
+            }
+          ],
+          "read": true
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Days 20, 21, 22: their pen drawings, one after the other.",
+          "ro": "Zilele 20, 21, 22: desenele lor în peniță, unul după altul."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 12.8155,
+      "title": {
+        "en": "Days 23, 25, 26: Act II · We investigate the problems",
+        "ro": "Zilele 23, 25, 26: Actul II · Investigăm problemele"
+      },
+      "text": {
+        "en": "Their pen drawings, one after the other.",
+        "ro": "Desenele lor în peniță, unul după altul."
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 23,
+        "act": "act2",
+        "tier": "short",
+        "beats": 22,
+        "bpm": 103,
+        "actLabel": {
+          "en": "Act II · We investigate the problems",
+          "ro": "Actul II · Investigăm problemele"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-23.geojson",
+          "lngLat": [
+            23.6058,
+            46.7614
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Days 23-26",
+            "ro": "Zilele 23-26"
+          },
+          "title": null,
+          "key": null
+        },
+        "group": {
+          "mode": "over",
+          "per": 2.3300970873786406,
+          "days": [
+            {
+              "day": 23,
+              "strokes": "data/cluj-napoca/z30/strokes-23.geojson",
+              "label": {
+                "en": "Day 23 · Taste",
+                "ro": "Ziua 23 · Gust"
+              },
+              "title": {
+                "en": "Density mounds become varză à la Cluj.",
+                "ro": "Movilele densității devin varza à la Cluj."
+              },
+              "communities": [
+                "osm"
+              ],
+              "per": 3.4951
+            },
+            {
+              "day": 25,
+              "strokes": "data/cluj-napoca/z30/strokes-25.geojson",
+              "label": {
+                "en": "Day 25 · Is this a map?",
+                "ro": "Ziua 25 · Is this a map?"
+              },
+              "title": {
+                "en": "Van Gogh's swirls and palette in the wind.",
+                "ro": "Vârtejurile și paleta lui Van Gogh în vânt."
+              },
+              "communities": [
+                "osm",
+                "copernicus"
+              ],
+              "per": 3.4951
+            },
+            {
+              "day": 26,
+              "strokes": "data/cluj-napoca/z30/strokes-26.geojson",
+              "label": {
+                "en": "Day 26 · Water",
+                "ro": "Ziua 26 · Water"
+              },
+              "title": {
+                "en": "Real buildings in the water, true scale.",
+                "ro": "Clădirile reale în apă, la scară reală."
+              },
+              "communities": [
+                "osm",
+                "overture",
+                "copernicus"
+              ],
+              "per": 3.4951
+            }
+          ],
+          "read": true
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Days 23, 25, 26: their pen drawings, one after the other.",
+          "ro": "Zilele 23, 25, 26: desenele lor în peniță, unul după altul."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 8.7379,
+      "title": {
+        "en": "Days 27, 29: Act II · We investigate the problems",
+        "ro": "Zilele 27, 29: Actul II · Investigăm problemele"
+      },
+      "text": {
+        "en": "Their pen drawings, one after the other.",
+        "ro": "Desenele lor în peniță, unul după altul."
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "day": 27,
+        "act": "act2",
+        "tier": "short",
+        "beats": 15,
+        "bpm": 103,
+        "actLabel": {
+          "en": "Act II · We investigate the problems",
+          "ro": "Actul II · Investigăm problemele"
+        },
+        "drawing": {
+          "strokes": "data/cluj-napoca/z30/strokes-27.geojson",
+          "lngLat": [
+            23.568,
+            46.768
+          ],
+          "onTwos": true,
+          "communities": [
+            "osm",
+            "overture",
+            "copernicus"
+          ]
+        },
+        "box": {
+          "label": {
+            "en": "Days 27-29",
+            "ro": "Zilele 27-29"
+          },
+          "title": null,
+          "key": null
+        },
+        "group": {
+          "mode": "over",
+          "per": 2.3300970873786406,
+          "days": [
+            {
+              "day": 27,
+              "strokes": "data/cluj-napoca/z30/strokes-27.geojson",
+              "label": {
+                "en": "Day 27 · New tool",
+                "ro": "Ziua 27 · New tool"
+              },
+              "title": {
+                "en": "The streets with no shade at all.",
+                "ro": "Străzile fără nicio umbră."
+              },
+              "communities": [
+                "osm",
+                "overture",
+                "copernicus"
+              ],
+              "per": 2.9126
+            },
+            {
+              "day": 29,
+              "strokes": "data/cluj-napoca/z30/strokes-29.geojson",
+              "label": {
+                "en": "Day 29 · Raster",
+                "ro": "Ziua 29 · Raster"
+              },
+              "title": {
+                "en": "No LiDAR for Cluj-Napoca, so I tested other data.",
+                "ro": "Fără LiDAR pentru Cluj-Napoca, am testat alte date."
+              },
+              "communities": [
+                "osm",
+                "overture",
+                "copernicus"
+              ],
+              "per": 3.4951
+            }
+          ],
+          "read": true
+        },
+        "handNumber": true,
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "matchCutFrom": null,
+        "alt": {
+          "en": "Days 27, 29: their pen drawings, one after the other.",
+          "ro": "Zilele 27, 29: desenele lor în peniță, unul după altul."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.2427,
+      "title": {
+        "en": "The answer",
+        "ro": "Răspunsul"
+      },
+      "text": {
+        "en": "The data was open. The choices were mine.",
+        "ro": "Datele au fost deschise. Alegerile au fost ale mele."
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "act": "climax",
+        "tier": "still",
+        "beats": 9,
+        "bpm": 103,
+        "phrase": {
+          "en": "The data was open. The choices were mine.",
+          "ro": "Datele au fost deschise. Alegerile au fost ale mele."
+        },
+        "transitionIn": {
+          "type": "cut",
+          "seconds": 0
+        },
+        "alt": {
+          "en": "All the drawings together on one white sheet, and the answer.",
+          "ro": "Toate desenele împreună pe aceeași foaie albă și răspunsul."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 9.3204,
+      "title": {
+        "en": "Thank you",
+        "ro": "Mulțumesc"
+      },
+      "text": {
+        "en": "Thank you, Topi Tjukanov, and everyone behind these maps. Congratulations to everyone who took part!",
+        "ro": "Mulțumesc, Topi Tjukanov, și tuturor celor din spatele acestor hărți. Felicitări tuturor celor care au participat!"
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "act": "ending",
+        "tier": "still",
+        "beats": 16,
+        "bpm": 103,
+        "phrase": {
+          "en": "Thank you, Topi Tjukanov, and everyone behind these maps. Congratulations to everyone who took part!",
+          "ro": "Mulțumesc, Topi Tjukanov, și tuturor celor din spatele acestor hărți. Felicitări tuturor celor care au participat!"
+        },
+        "stage": "globe",
+        "transitionIn": {
+          "type": "slide",
+          "seconds": 0.55
+        },
+        "alt": {
+          "en": "A globe drawn in pen, the ring of the thirty days, the data communities, and the thanks.",
+          "ro": "Un glob desenat în peniță, inelul celor treizeci de zile, comunitățile de date și mulțumirile."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.8252,
+      "title": {
+        "en": "The question",
+        "ro": "Întrebarea"
+      },
+      "text": {
+        "en": "Which decision would you write by hand on your city's map?",
+        "ro": "Ce decizie ai scrie de mână pe harta orașului tău?"
+      },
+      "layers": {},
+      "x-effects": {
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-endTitle": {
+        "act": "ending",
+        "tier": "still",
+        "beats": 10,
+        "bpm": 103,
+        "phrase": {
+          "en": "Which decision would you write by hand on your city's map?",
+          "ro": "Ce decizie ai scrie de mână pe harta orașului tău?"
+        },
+        "stage": "question",
+        "transitionIn": {
+          "type": "cut",
+          "seconds": 0
+        },
+        "alt": {
+          "en": "The question, by hand under the globe; nothing moves.",
+          "ro": "Întrebarea, scrisă de mână sub glob; nimic nu se mișcă."
+        }
+      },
+      "x-modules": [],
+      "x-hold": 0
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- the import map first: a browser ignores one that comes after a module preload or a module script -->
+  <script type="importmap">{ "imports": { "@orizont3d/maplibre-story": "./vendor/maplibre-story/index.js", "@orizont3d/maplibre-story/": "./vendor/maplibre-story/" } }</script>
+  <title>Map story</title>
+  <link rel="stylesheet" href="vendor/maplibre-story-scene/scene.css">
+  <link rel="stylesheet" href="vendor/maplibre-story/page.css">
+  <link rel="stylesheet" href="vendor/maplibre-story/layout/story.css">
+  <link rel="modulepreload" href="vendor/maplibre-story-scene/scene.js">
+  <script>
+    // if the story fails to open, the reader gets a plain message and a way back; the details go to the console,
+    // and to the page too with ?errors=detail
+    (() => {
+      const q = new URLSearchParams(location.search), detail = q.get("errors") === "detail";
+      const show = (err) => {
+        console.error(err);
+        if (detail) {
+          let d = document.getElementById("load-error-detail");
+          if (!d) { d = document.createElement("pre"); d.id = "load-error-detail"; d.setAttribute("role", "alert"); d.className = "error-detail"; document.body.append(d); }
+          d.textContent += `${err?.stack || err?.message || String(err)}\n`;
+          return;
+        }
+        if (!fatal || document.querySelector(".play-story") || document.getElementById("load-error")) return;
+        const b = document.createElement("p"); b.id = "load-error"; b.setAttribute("role", "alert"); b.className = "load-error";
+        b.append("The story did not open. Reload the page, or ");
+        const a = document.createElement("a"); a.href = "index.html"; a.textContent = "choose another story";
+        b.append(a, "."); document.body.append(b);
+      };
+      // only what stops the story from opening is told to the reader; the rest is for the console and ?errors=detail
+      let fatal = false;
+      window.storyFailed = (err) => { fatal = true; show(err); };
+      addEventListener("error", (e) => show(e.error ?? e.message));
+      addEventListener("unhandledrejection", (e) => show(e.reason));
+    })();
+  </script>
+</head>
+<body>
+  <div id="map" class="map-stage"></div>
+  <script type="module">
+    import { openStoryPage } from "@orizont3d/maplibre-story/layout/story-page.js";
+    import { scenePlugs } from "./vendor/story-page/scene-plugs.js";
+
+    // ?story=<place>/<id> (a file in stories/), ?lang=en|ro
+    const q = new URLSearchParams(location.search);
+    const lang = q.get("lang") === "ro" ? "ro" : "en";
+    const id = (q.get("story") || "").replace(/[^a-z0-9/-]/g, "");
+    if (!id) { location.replace("index.html"); throw new Error("no story"); }
+    document.documentElement.lang = lang;
+    // the step in the link (`s`, from 1, as the OpenCity app writes it) opens the page on that step, as its #step-N does
+    const s0 = Number(q.get("s"));
+    if (Number.isInteger(s0) && s0 > 1 && !/^#step-\d+$/.test(location.hash)) history.replaceState(history.state, "", `${location.pathname}${location.search}#step-${s0}`);
+
+    // a missing or broken file stops the story with the reader's message, not an empty map
+    const getJson = async (url) => { const r = await fetch(url); if (!r.ok) throw new Error(`${url}: ${r.status}`); return r.json(); };
+    const raw = await getJson(`stories/${id}.story.json`).catch((e) => { window.storyFailed(e); throw e; });
+    const place = await getJson(`places/${raw["x-place"]}/layers.json`).catch((e) => { window.storyFailed(e); throw e; });
+    document.title = `${(raw.title?.[lang] ?? raw.title?.en ?? raw.id)} \u00b7 Map story`;
+
+    // the map and the clip: the story's own scene (its theme, layers, effects, light, 3D and its video), drawn by
+    // the scene engine; the story library keeps the reading (the panel, the steps, the time) and leaves it the camera
+    // the feature switches the story asks for (`x-flags`: day 20's hex board `zi20-tabla`, day 26's
+    // flood water `apa-z26`) go into the page's link before the scene engine loads, as the export puts them into the
+    // clip's link; the engine reads them there (and once, as it loads: hence the engine is loaded after this)
+    const flags = (Array.isArray(raw["x-flags"]) ? raw["x-flags"] : []).filter((f) => typeof f === "string" && /^[a-z0-9-]+$/.test(f));
+    if (flags.length) {
+      const u = new URL(location.href), have = u.searchParams.getAll("f").flatMap((v) => v.split(","));
+      for (const f of flags) if (!have.includes(f)) u.searchParams.append("f", f);
+      history.replaceState(history.state, "", u);
+    }
+    const { mountScene } = await import("./vendor/maplibre-story-scene/scene.js").catch((e) => { window.storyFailed(e); throw e; });
+    const scene = await mountScene(document.getElementById("map"), { id: raw.id, lang }).catch((e) => { window.storyFailed(e); throw e; });
+    // the page (the steps, their cards, charts and panels, the legend box, Story and Video): the one copy, shared with
+    // the OpenCity app (vendor/story-page/, from its packages/story-scene; tools/vendor.sh)
+    // the page (MIT) with the scene's plugs (Apache-2.0: the video's panels in the cards, day 30's drawings)
+    const { player } = await openStoryPage({ scene, raw, place, lang, ...scenePlugs });
+    // the step in the link as the reader moves: `s`, from 1 (the page keeps its own #step-N too)
+    player.on("step", (e) => {
+      const u = new URL(location.href);
+      if (e.index > 0) u.searchParams.set("s", String(e.index + 1)); else u.searchParams.delete("s");
+      history.replaceState(history.state, "", u);
+    });
+  </script>
+</body>
+</html>

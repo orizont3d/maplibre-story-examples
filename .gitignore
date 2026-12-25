@@ -1,0 +1,20 @@
+node_modules
+/data
+/music
+# the viewer's public assets, served locally from the source checkout (license check before publishing)
+/brand
+/icons
+/art-globe
+/globe
+/space
+/clip
+/basis
+/geo
+/textures
+/fonts
+/films
+/og
+__pycache__/
+# kept out as before (the root patterns are anchored since 25 Dec, so a starter's data/ and the page's brand/ are committed)
+vendor/maplibre-story-scene/fonts/
+vendor/maplibre-story-scene/textures/

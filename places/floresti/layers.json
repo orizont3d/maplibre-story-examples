@@ -1,0 +1,1573 @@
+{
+ "place": {
+  "id": "floresti",
+  "name": {
+   "ro": "Florești",
+   "en": "Florești"
+  },
+  "center": [
+   23.48459,
+   46.74427
+  ],
+  "bbox": [
+   23.3911,
+   46.69,
+   23.5406,
+   46.7737
+  ]
+ },
+ "basemap": {
+  "background": "#f3f2ef",
+  "sources": {
+   "water": {
+    "kind": "pmtiles",
+    "url": "data/floresti/water.pmtiles",
+    "credit": "osm"
+   },
+   "streets": {
+    "kind": "pmtiles",
+    "url": "data/floresti/streets.pmtiles",
+    "credit": "osm"
+   }
+  },
+  "layers": [
+   {
+    "id": "base::water-areas",
+    "type": "fill",
+    "source": "water",
+    "source-layer": "areas",
+    "paint": {
+     "fill-color": "#cfdde6"
+    }
+   },
+   {
+    "id": "base::water-lines",
+    "type": "line",
+    "source": "water",
+    "source-layer": "lines",
+    "paint": {
+     "line-color": "#b5cbd8",
+     "line-width": 1.2
+    }
+   },
+   {
+    "id": "base::streets",
+    "type": "line",
+    "source": "streets",
+    "source-layer": "streets",
+    "paint": {
+     "line-color": "#ffffff",
+     "line-width": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      11,
+      0.4,
+      16,
+      3
+     ]
+    }
+   }
+  ]
+ },
+ "sources": {
+  "pois": {
+   "kind": "pmtiles",
+   "url": "data/floresti/pois.pmtiles",
+   "credit": "osm"
+  },
+  "census-grid": {
+   "kind": "geojson",
+   "url": "data/floresti/census-grid.geojson",
+   "credit": "eurostat-census"
+  },
+  "smod": {
+   "kind": "geojson",
+   "url": "data/floresti/smod-cells.geojson",
+   "credit": "degurba-model"
+  }
+ },
+ "layers": {
+  "servicii": [
+   {
+    "id": "servicii::servicii-noduri",
+    "type": "fill",
+    "source": "knots",
+    "paint": {
+     "fill-color": [
+      "match",
+      [
+       "coalesce",
+       [
+        "get",
+        "lead"
+       ],
+       [
+        "get",
+        "dominant"
+       ]
+      ],
+      "food",
+      "#f2994a",
+      "market",
+      "#e8c547",
+      "shop",
+      "#4a90d9",
+      "health",
+      "#e5484d",
+      "education",
+      "#9860f0",
+      "culture",
+      "#c2477a",
+      "sport",
+      "#38c078",
+      "public",
+      "#8a8f98",
+      "#8a8f98"
+     ],
+     "fill-opacity": [
+      "case",
+      [
+       "boolean",
+       [
+        "feature-state",
+        "hover"
+       ],
+       false
+      ],
+      0.3,
+      0.12
+     ]
+    },
+    "layout": {
+     "visibility": "none"
+    }
+   },
+   {
+    "id": "servicii::servicii-noduri-linie",
+    "type": "line",
+    "source": "knots",
+    "filter": [
+     "==",
+     [
+      "get",
+      "stable"
+     ],
+     true
+    ],
+    "paint": {
+     "line-color": [
+      "match",
+      [
+       "coalesce",
+       [
+        "get",
+        "lead"
+       ],
+       [
+        "get",
+        "dominant"
+       ]
+      ],
+      "food",
+      "#f2994a",
+      "market",
+      "#e8c547",
+      "shop",
+      "#4a90d9",
+      "health",
+      "#e5484d",
+      "education",
+      "#9860f0",
+      "culture",
+      "#c2477a",
+      "sport",
+      "#38c078",
+      "public",
+      "#8a8f98",
+      "#8a8f98"
+     ],
+     "line-width": [
+      "case",
+      [
+       "boolean",
+       [
+        "feature-state",
+        "hover"
+       ],
+       false
+      ],
+      3,
+      1.5
+     ]
+    },
+    "layout": {
+     "visibility": "none"
+    }
+   },
+   {
+    "id": "servicii::servicii-noduri-nestabil",
+    "type": "line",
+    "source": "knots",
+    "filter": [
+     "!=",
+     [
+      "get",
+      "stable"
+     ],
+     true
+    ],
+    "paint": {
+     "line-color": [
+      "match",
+      [
+       "coalesce",
+       [
+        "get",
+        "lead"
+       ],
+       [
+        "get",
+        "dominant"
+       ]
+      ],
+      "food",
+      "#f2994a",
+      "market",
+      "#e8c547",
+      "shop",
+      "#4a90d9",
+      "health",
+      "#e5484d",
+      "education",
+      "#9860f0",
+      "culture",
+      "#c2477a",
+      "sport",
+      "#38c078",
+      "public",
+      "#8a8f98",
+      "#8a8f98"
+     ],
+     "line-width": [
+      "case",
+      [
+       "boolean",
+       [
+        "feature-state",
+        "hover"
+       ],
+       false
+      ],
+      3,
+      1.2
+     ],
+     "line-dasharray": [
+      2,
+      2
+     ]
+    },
+    "layout": {
+     "visibility": "none"
+    }
+   },
+   {
+    "id": "servicii::servicii-cluster",
+    "type": "circle",
+    "source": "pois",
+    "source-layer": "pois",
+    "filter": [
+     "has",
+     "point_count"
+    ],
+    "paint": {
+     "circle-radius": 6,
+     "circle-opacity": 0,
+     "circle-stroke-width": 0
+    },
+    "layout": {
+     "visibility": "none"
+    }
+   },
+   {
+    "id": "servicii::servicii-inel",
+    "type": "symbol",
+    "source": "pois",
+    "source-layer": "pois",
+    "maxzoom": 14,
+    "filter": [
+     "has",
+     "point_count"
+    ],
+    "layout": {
+     "icon-image": [
+      "concat",
+      "od-donut:",
+      "fafaf8",
+      ":",
+      "f2994a",
+      "=",
+      [
+       "to-string",
+       [
+        "round",
+        [
+         "*",
+         20,
+         [
+          "/",
+          [
+           "coalesce",
+           [
+            "get",
+            "food"
+           ],
+           0
+          ],
+          [
+           "max",
+           1,
+           [
+            "+",
+            [
+             "coalesce",
+             [
+              "get",
+              "food"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "market"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "shop"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "health"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "education"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "culture"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "sport"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "public"
+             ],
+             0
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ],
+      ":",
+      "e8c547",
+      "=",
+      [
+       "to-string",
+       [
+        "round",
+        [
+         "*",
+         20,
+         [
+          "/",
+          [
+           "coalesce",
+           [
+            "get",
+            "market"
+           ],
+           0
+          ],
+          [
+           "max",
+           1,
+           [
+            "+",
+            [
+             "coalesce",
+             [
+              "get",
+              "food"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "market"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "shop"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "health"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "education"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "culture"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "sport"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "public"
+             ],
+             0
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ],
+      ":",
+      "4a90d9",
+      "=",
+      [
+       "to-string",
+       [
+        "round",
+        [
+         "*",
+         20,
+         [
+          "/",
+          [
+           "coalesce",
+           [
+            "get",
+            "shop"
+           ],
+           0
+          ],
+          [
+           "max",
+           1,
+           [
+            "+",
+            [
+             "coalesce",
+             [
+              "get",
+              "food"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "market"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "shop"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "health"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "education"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "culture"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "sport"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "public"
+             ],
+             0
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ],
+      ":",
+      "e5484d",
+      "=",
+      [
+       "to-string",
+       [
+        "round",
+        [
+         "*",
+         20,
+         [
+          "/",
+          [
+           "coalesce",
+           [
+            "get",
+            "health"
+           ],
+           0
+          ],
+          [
+           "max",
+           1,
+           [
+            "+",
+            [
+             "coalesce",
+             [
+              "get",
+              "food"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "market"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "shop"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "health"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "education"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "culture"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "sport"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "public"
+             ],
+             0
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ],
+      ":",
+      "9860f0",
+      "=",
+      [
+       "to-string",
+       [
+        "round",
+        [
+         "*",
+         20,
+         [
+          "/",
+          [
+           "coalesce",
+           [
+            "get",
+            "education"
+           ],
+           0
+          ],
+          [
+           "max",
+           1,
+           [
+            "+",
+            [
+             "coalesce",
+             [
+              "get",
+              "food"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "market"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "shop"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "health"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "education"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "culture"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "sport"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "public"
+             ],
+             0
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ],
+      ":",
+      "c2477a",
+      "=",
+      [
+       "to-string",
+       [
+        "round",
+        [
+         "*",
+         20,
+         [
+          "/",
+          [
+           "coalesce",
+           [
+            "get",
+            "culture"
+           ],
+           0
+          ],
+          [
+           "max",
+           1,
+           [
+            "+",
+            [
+             "coalesce",
+             [
+              "get",
+              "food"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "market"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "shop"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "health"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "education"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "culture"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "sport"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "public"
+             ],
+             0
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ],
+      ":",
+      "38c078",
+      "=",
+      [
+       "to-string",
+       [
+        "round",
+        [
+         "*",
+         20,
+         [
+          "/",
+          [
+           "coalesce",
+           [
+            "get",
+            "sport"
+           ],
+           0
+          ],
+          [
+           "max",
+           1,
+           [
+            "+",
+            [
+             "coalesce",
+             [
+              "get",
+              "food"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "market"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "shop"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "health"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "education"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "culture"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "sport"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "public"
+             ],
+             0
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ],
+      ":",
+      "8a8f98",
+      "=",
+      [
+       "to-string",
+       [
+        "round",
+        [
+         "*",
+         20,
+         [
+          "/",
+          [
+           "coalesce",
+           [
+            "get",
+            "public"
+           ],
+           0
+          ],
+          [
+           "max",
+           1,
+           [
+            "+",
+            [
+             "coalesce",
+             [
+              "get",
+              "food"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "market"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "shop"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "health"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "education"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "culture"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "sport"
+             ],
+             0
+            ],
+            [
+             "coalesce",
+             [
+              "get",
+              "public"
+             ],
+             0
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "icon-size": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "get",
+       "point_count"
+      ],
+      2,
+      0.7,
+      30,
+      1,
+      300,
+      1.45,
+      3000,
+      2
+     ],
+     "icon-allow-overlap": true,
+     "text-allow-overlap": true,
+     "icon-ignore-placement": true,
+     "text-field": [
+      "to-string",
+      [
+       "get",
+       "point_count"
+      ]
+     ],
+     "text-font": [
+      "Noto Sans Regular"
+     ],
+     "text-size": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "get",
+       "point_count"
+      ],
+      2,
+      10,
+      300,
+      12,
+      3000,
+      14
+     ],
+     "symbol-sort-key": [
+      "-",
+      0,
+      [
+       "get",
+       "point_count"
+      ]
+     ],
+     "visibility": "none"
+    },
+    "paint": {
+     "text-color": "#1d2329",
+     "icon-opacity": 1,
+     "text-opacity": 1
+    }
+   },
+   {
+    "id": "servicii::servicii",
+    "type": "circle",
+    "source": "pois",
+    "source-layer": "pois",
+    "filter": [
+     "!",
+     [
+      "has",
+      "point_count"
+     ]
+    ],
+    "paint": {
+     "circle-color": [
+      "match",
+      [
+       "get",
+       "group"
+      ],
+      "food",
+      "#f2994a",
+      "market",
+      "#e8c547",
+      "shop",
+      "#4a90d9",
+      "health",
+      "#e5484d",
+      "education",
+      "#9860f0",
+      "culture",
+      "#c2477a",
+      "sport",
+      "#38c078",
+      "public",
+      "#8a8f98",
+      "#8a8f98"
+     ],
+     "circle-radius": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "zoom"
+      ],
+      12,
+      2.5,
+      17,
+      6
+     ],
+     "circle-stroke-color": "#f3ead6",
+     "circle-stroke-width": 0.8
+    },
+    "layout": {
+     "visibility": "none"
+    }
+   },
+   {
+    "id": "servicii::servicii-noduri-nume",
+    "type": "symbol",
+    "source": "knots",
+    "minzoom": 11.5,
+    "layout": {
+     "text-field": [
+      "concat",
+      [
+       "get",
+       "name"
+      ],
+      " · ",
+      [
+       "to-string",
+       [
+        "get",
+        "n"
+       ]
+      ]
+     ],
+     "text-font": [
+      "Noto Sans Regular"
+     ],
+     "text-size": [
+      "interpolate",
+      [
+       "linear"
+      ],
+      [
+       "get",
+       "n"
+      ],
+      30,
+      10,
+      300,
+      12,
+      1000,
+      14
+     ],
+     "symbol-sort-key": [
+      "-",
+      0,
+      [
+       "get",
+       "n"
+      ]
+     ],
+     "text-max-width": 9,
+     "visibility": "none"
+    },
+    "paint": {
+     "text-color": "#1d2329",
+     "text-halo-color": "#f3ead6",
+     "text-halo-width": 1.4
+    }
+   }
+  ],
+  "recensamant": [
+   {
+    "id": "recensamant::recensamant",
+    "type": "fill",
+    "source": "census-grid",
+    "paint": {
+     "fill-color": [
+      "case",
+      [
+       "any",
+       [
+        "==",
+        [
+         "get",
+         "gap_pct"
+        ],
+        null
+       ],
+       [
+        "<",
+        [
+         "coalesce",
+         [
+          "get",
+          "census"
+         ],
+         0
+        ],
+        100
+       ]
+      ],
+      "#8a8f98",
+      [
+       "interpolate",
+       [
+        "linear"
+       ],
+       [
+        "get",
+        "gap_pct"
+       ],
+       -80,
+       "#3b7dd8",
+       0,
+       "#f3ead6",
+       80,
+       "#d8573b"
+      ]
+     ],
+     "fill-opacity": 0.6
+    },
+    "layout": {
+     "visibility": "none"
+    }
+   },
+   {
+    "id": "recensamant::recensamant-contur",
+    "type": "line",
+    "source": "census-grid",
+    "paint": {
+     "line-color": "#8fa6ae",
+     "line-width": 0.6,
+     "line-opacity": 0.6
+    },
+    "layout": {
+     "visibility": "none"
+    }
+   }
+  ],
+  "smod": [
+   {
+    "id": "smod::smod",
+    "type": "fill",
+    "source": "smod",
+    "filter": [
+     "!=",
+     [
+      "get",
+      "kind"
+     ],
+     "outline"
+    ],
+    "metadata": {
+     "od:under-roads": true
+    },
+    "paint": {
+     "fill-color": [
+      "match",
+      [
+       "get",
+       "group"
+      ],
+      "urban_centre",
+      "#4b2a66",
+      "urban_cluster",
+      "#a8471f",
+      "rural",
+      "#cddbe0",
+      "#b8d4e6"
+     ],
+     "fill-opacity": [
+      "match",
+      [
+       "get",
+       "group"
+      ],
+      "rural",
+      0.8,
+      "water",
+      0.8,
+      0.85
+     ],
+     "fill-outline-color": "rgba(0,0,0,0)"
+    },
+    "layout": {
+     "visibility": "none"
+    }
+   },
+   {
+    "id": "smod::smod-contur",
+    "type": "line",
+    "source": "smod",
+    "filter": [
+     "!=",
+     [
+      "get",
+      "kind"
+     ],
+     "outline"
+    ],
+    "paint": {
+     "line-color": [
+      "match",
+      [
+       "get",
+       "group"
+      ],
+      "urban_centre",
+      "#2e1840",
+      "urban_cluster",
+      "#7d3313",
+      "rural",
+      "#5b7f8c",
+      "#5b7f8c"
+     ],
+     "line-width": 0.9
+    },
+    "layout": {
+     "visibility": "none"
+    }
+   },
+   {
+    "id": "smod::smod-hotar",
+    "type": "line",
+    "source": "smod",
+    "filter": [
+     "==",
+     [
+      "get",
+      "kind"
+     ],
+     "outline"
+    ],
+    "paint": {
+     "line-color": "#1d2329",
+     "line-width": 2.2
+    },
+    "layout": {
+     "visibility": "none"
+    }
+   }
+  ]
+ },
+ "legends": {
+  "servicii": [
+   {
+    "label": {
+     "ro": "Mancare si bautura",
+     "en": "Food and drink"
+    },
+    "color": "#f2994a"
+   },
+   {
+    "label": {
+     "ro": "Piete",
+     "en": "Markets"
+    },
+    "color": "#e8c547"
+   },
+   {
+    "label": {
+     "ro": "Magazine",
+     "en": "Shops"
+    },
+    "color": "#4a90d9"
+   },
+   {
+    "label": {
+     "ro": "Sanatate",
+     "en": "Health"
+    },
+    "color": "#e5484d"
+   },
+   {
+    "label": {
+     "ro": "Educatie",
+     "en": "Education"
+    },
+    "color": "#9860f0"
+   },
+   {
+    "label": {
+     "ro": "Cultura si cult",
+     "en": "Culture and worship"
+    },
+    "color": "#c2477a"
+   },
+   {
+    "label": {
+     "ro": "Sport si recreere",
+     "en": "Sport and leisure"
+    },
+    "color": "#38c078"
+   },
+   {
+    "label": {
+     "ro": "Servicii publice",
+     "en": "Public services"
+    },
+    "color": "#8a8f98"
+   },
+   {
+    "label": {
+     "ro": "nod de servicii, numarat pe teren (punctat: nestabil)",
+     "en": "service knot, counted on the ground (dashed: not stable)"
+    },
+    "color": "#1d2329",
+    "kind": "line"
+   },
+   {
+    "label": {
+     "ro": "inel: grupare de afisare, se schimba cu zoomul",
+     "en": "ring: a display grouping, it changes with the zoom"
+    },
+    "color": "#4a525b",
+    "kind": "point"
+   }
+  ],
+  "recensamant": [
+   {
+    "label": {
+     "ro": "modelul pune prea putini oameni",
+     "en": "the model puts too few people"
+    },
+    "color": "#3b7dd8",
+    "kind": "fill"
+   },
+   {
+    "label": {
+     "ro": "modelul pune prea multi oameni",
+     "en": "the model puts too many people"
+    },
+    "color": "#d8573b",
+    "kind": "fill"
+   },
+   {
+    "label": {
+     "ro": "sub 100 de locuitori la recensământ",
+     "en": "under 100 people at the census"
+    },
+    "color": "#8a8f98",
+    "kind": "fill"
+   }
+  ],
+  "smod": [
+   {
+    "label": {
+     "ro": "centru urban (model, JRC GHS-SMOD)",
+     "en": "urban center (model, JRC GHS-SMOD)"
+    },
+    "color": "#4b2a66",
+    "kind": "fill"
+   },
+   {
+    "label": {
+     "ro": "cluster urban (model, JRC GHS-SMOD)",
+     "en": "urban cluster (model, JRC GHS-SMOD)"
+    },
+    "color": "#a8471f",
+    "kind": "fill"
+   },
+   {
+    "label": {
+     "ro": "rural (model, JRC GHS-SMOD)",
+     "en": "rural (model, JRC GHS-SMOD)"
+    },
+    "color": "#cddbe0",
+    "kind": "fill"
+   },
+   {
+    "label": {
+     "ro": "hotarul comunei",
+     "en": "the commune's boundary"
+    },
+    "color": "#1d2329",
+    "kind": "line"
+   }
+  ]
+ },
+ "titles": {
+  "servicii": {
+   "ro": "Serviciile orasului",
+   "en": "City services"
+  },
+  "recensamant": {
+   "ro": "Recensamant fata de model",
+   "en": "Census against the model"
+  },
+  "smod": {
+   "ro": "Gradul de urbanizare (model)",
+   "en": "Degree of urbanisation (model)"
+  }
+ }
+}

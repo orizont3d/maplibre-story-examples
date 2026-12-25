@@ -1,0 +1,1320 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "14-borges-cluj",
+  "title": {
+    "en": "From the Earth to where the data stops",
+    "ro": "De la Pământ până unde se opresc datele"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "realism-simplified",
+  "x-audio": {
+    "src": "music/djovan-the-infinite-pulse-435519.mp3",
+    "credit": "Music: omar sahel (Pixabay)",
+    "license": "Pixabay Content License, ID 435519"
+  },
+  "x-modules": [
+    "cladiri-3d",
+    "contururi-cartiere",
+    "ziduri"
+  ],
+  "x-cover": {
+    "step": 4,
+    "at": 6.6,
+    "text": {
+      "en": "From the Earth to where the data stops",
+      "ro": "De la Pământ până unde se opresc datele"
+    }
+  },
+  "x-card": {
+    "number": {
+      "value": "{citywalls.wall_m}",
+      "label": {
+        "en": "m of city wall left, mapped in OpenStreetMap",
+        "ro": "m de zid al cetății rămas, cartat în OpenStreetMap"
+      }
+    }
+  },
+  "x-effects": [
+    "boundary-mask"
+  ],
+  "x-t": "2026-11-14T12:30",
+  "x-clip": {
+    "opening": "globe",
+    "text": "short"
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.58981,
+          46.76954
+        ],
+        "zoom": 2.4,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 8.5,
+      "title": {
+        "en": "The Earth",
+        "ro": "Pământul"
+      },
+      "text": {
+        "en": "How close can a map get?",
+        "ro": "Cât de aproape poate ajunge o hartă?"
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "contururi-cartiere::contururi-cartiere": {
+          "visible": false
+        },
+        "ziduri::ziduri": {
+          "visible": false
+        },
+        "ziduri::ziduri-turnuri": {
+          "visible": false
+        },
+        "ziduri::ziduri-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "How close can a map get?",
+            "ro": "Cât de aproape poate ajunge o hartă?"
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "scaleCounter": {
+          "enabled": true,
+          "tiles": true,
+          "object": false,
+          "rail": true,
+          "dataEnds": "auto"
+        },
+        "detail": "schematic",
+        "roofs": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "roadLamps": "off"
+      },
+      "x-projection": "globe",
+      "x-board": {
+        "shot": 1,
+        "move": "M2",
+        "lens": "normal",
+        "onscreen": {
+          "ro": "Pământul",
+          "en": "The Earth"
+        },
+        "sound": "muzica de ales de ea",
+        "transition": "match",
+        "honesty": "measured"
+      },
+      "x-path": [
+        [
+          23.58981,
+          46.76954,
+          5.6,
+          0,
+          0
+        ],
+        [
+          23.58981,
+          46.76954,
+          8.6,
+          -20,
+          0
+        ],
+        [
+          23.58981,
+          46.76954,
+          10.98,
+          -20,
+          20
+        ]
+      ],
+      "x-capsScale": 2.5,
+      "x-use": {
+        "en": "Used for: seeing where a place sits on the planet, its climate and its neighbors.",
+        "ro": "Folosită la: unde se află un loc pe planetă, clima și vecinii lui."
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.58981,
+          46.76954
+        ],
+        "zoom": 5.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 3,
+      "title": {
+        "en": "Romania",
+        "ro": "România"
+      },
+      "text": {
+        "en": "",
+        "ro": ""
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "contururi-cartiere::contururi-cartiere": {
+          "visible": false
+        },
+        "ziduri::ziduri": {
+          "visible": false
+        },
+        "ziduri::ziduri-turnuri": {
+          "visible": false
+        },
+        "ziduri::ziduri-nume": {
+          "visible": false
+        }
+      },
+      "x-video": false,
+      "x-effects": {
+        "scaleCounter": {
+          "enabled": true,
+          "tiles": true,
+          "object": false,
+          "rail": true,
+          "dataEnds": "auto"
+        },
+        "detail": "schematic",
+        "roofs": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "roadLamps": "off"
+      },
+      "x-projection": "globe",
+      "x-board": {
+        "shot": 2,
+        "move": "M2",
+        "lens": "normal",
+        "onscreen": {
+          "ro": "România",
+          "en": "Romania"
+        },
+        "sound": "muzica de ales de ea",
+        "transition": "match",
+        "honesty": "measured"
+      },
+      "x-path": [
+        [
+          23.58981,
+          46.76954,
+          8.6,
+          -20,
+          0
+        ]
+      ],
+      "x-capsScale": 2.5,
+      "x-use": {
+        "en": "Used for: national networks and borders.",
+        "ro": "Folosită la: rețele naționale și granițe."
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.58981,
+          46.76954
+        ],
+        "zoom": 10.98,
+        "bearing": -20,
+        "pitch": 20
+      },
+      "duration": 4,
+      "title": {
+        "en": "Cluj County",
+        "ro": "Județul Cluj"
+      },
+      "text": {
+        "en": "Cluj County, as mapped: its boundary and roads.",
+        "ro": "Județul Cluj, cartat: limita și drumurile."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "contururi-cartiere::contururi-cartiere": {
+          "visible": false
+        },
+        "ziduri::ziduri": {
+          "visible": false
+        },
+        "ziduri::ziduri-turnuri": {
+          "visible": false
+        },
+        "ziduri::ziduri-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Cluj County, as mapped: its boundary and roads.",
+            "ro": "Județul Cluj, cartat: limita și drumurile."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "scaleCounter": {
+          "enabled": true,
+          "tiles": true,
+          "object": false,
+          "rail": true,
+          "dataEnds": "auto"
+        },
+        "roofs": {
+          "enabled": false
+        },
+        "frameNote": {
+          "en": "01/05 · boundaries and roads · mapped",
+          "ro": "01/05 · limite și drumuri · cartate"
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "roadLamps": "off",
+        "detail": "schematic"
+      },
+      "x-board": {
+        "shot": 3,
+        "move": "M2",
+        "lens": "normal",
+        "onscreen": {
+          "ro": "Județul Cluj",
+          "en": "Cluj County"
+        },
+        "sound": "muzica de ales de ea",
+        "transition": "match",
+        "honesty": "measured"
+      },
+      "x-projection": "globe",
+      "x-capsScale": 2.5,
+      "x-use": {
+        "en": "Used for: county planning, emergency response, commuting.",
+        "ro": "Folosită la: planificarea județului, intervenții de urgență, navetă."
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.58981,
+          46.76954
+        ],
+        "zoom": 10.98,
+        "bearing": -20,
+        "pitch": 20
+      },
+      "duration": 5,
+      "title": {
+        "en": "The city",
+        "ro": "Orașul"
+      },
+      "text": {
+        "en": "Streets and districts, no buildings yet.",
+        "ro": "Străzi și cartiere, încă fără clădiri."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "contururi-cartiere::contururi-cartiere": {
+          "visible": true
+        },
+        "ziduri::ziduri": {
+          "visible": false
+        },
+        "ziduri::ziduri-turnuri": {
+          "visible": false
+        },
+        "ziduri::ziduri-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The city: streets and districts, no buildings yet.",
+            "ro": "Orașul: străzi și cartiere, încă fără clădiri."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "scaleCounter": {
+          "enabled": true,
+          "tiles": true,
+          "object": false,
+          "rail": true,
+          "dataEnds": "auto"
+        },
+        "roofs": {
+          "enabled": false
+        },
+        "frameNote": {
+          "en": "02/05 · streets and districts · mapped",
+          "ro": "02/05 · străzi și cartiere · cartate"
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "roadLamps": "off",
+        "detail": "schematic"
+      },
+      "x-board": {
+        "shot": 4,
+        "move": "M2",
+        "lens": "normal",
+        "onscreen": {
+          "ro": "Orașul",
+          "en": "The city"
+        },
+        "sound": "muzica de ales de ea",
+        "transition": "match",
+        "honesty": "measured"
+      },
+      "x-path": [
+        [
+          23.58981,
+          46.76954,
+          14.3,
+          -15,
+          40
+        ]
+      ],
+      "x-capsScale": 2.5,
+      "x-use": {
+        "en": "Used for: how the city grows, the street network, where to put transit.",
+        "ro": "Folosită la: cum crește orașul, rețeaua de străzi, unde trece transportul public."
+      },
+      "x-projection": "globe",
+      "x-modules": [
+        "contururi-cartiere"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.58981,
+          46.76954
+        ],
+        "zoom": 14.3,
+        "bearing": -15,
+        "pitch": 40
+      },
+      "duration": 7.2,
+      "title": {
+        "en": "The old center",
+        "ro": "Centrul vechi"
+      },
+      "text": {
+        "en": "Heights and roofs, where mapped.",
+        "ro": "Înălțimi și acoperișuri, unde sunt cartate."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "contururi-cartiere::contururi-cartiere": {
+          "visible": false
+        },
+        "ziduri::ziduri": {
+          "visible": false
+        },
+        "ziduri::ziduri-turnuri": {
+          "visible": false
+        },
+        "ziduri::ziduri-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The old center: heights and roofs, where mapped.",
+            "ro": "Centrul vechi: înălțimi și acoperișuri, unde sunt cartate."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "scaleCounter": {
+          "enabled": true,
+          "tiles": true,
+          "object": false,
+          "rail": true,
+          "dataEnds": "auto"
+        },
+        "detail": "schematic",
+        "roofs": {
+          "enabled": true
+        },
+        "frameNote": {
+          "en": "03/05 · heights and roofs · where mapped",
+          "ro": "03/05 · înălțimi și acoperișuri · unde sunt cartate"
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "roadLamps": "off"
+      },
+      "x-board": {
+        "shot": 5,
+        "move": "M2",
+        "lens": "normal",
+        "onscreen": {
+          "ro": "Centrul vechi",
+          "en": "The old center"
+        },
+        "sound": "muzica de ales de ea",
+        "transition": "match",
+        "honesty": "measured"
+      },
+      "x-path": [
+        [
+          23.58981,
+          46.76954,
+          16.63,
+          -10,
+          50
+        ]
+      ],
+      "x-capsScale": 2.5,
+      "x-use": {
+        "en": "Used for: solar potential, shade, heat, what the zoning allows.",
+        "ro": "Folosită la: potențial solar, umbră, căldură, ce permite PUG-ul."
+      },
+      "x-entry": "dissolve",
+      "x-projection": "globe",
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.58981,
+          46.76954
+        ],
+        "zoom": 16.63,
+        "bearing": -10,
+        "pitch": 50
+      },
+      "duration": 5.6,
+      "title": {
+        "en": "Unirii Square",
+        "ro": "Piața Unirii"
+      },
+      "text": {
+        "en": "The facades, illustrative.",
+        "ro": "Fațadele, ilustrativ."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "contururi-cartiere::contururi-cartiere": {
+          "visible": false
+        },
+        "ziduri::ziduri": {
+          "visible": false
+        },
+        "ziduri::ziduri-turnuri": {
+          "visible": false
+        },
+        "ziduri::ziduri-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Unirii Square: the facades, illustrative.",
+            "ro": "Piața Unirii: fațadele, ilustrativ."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "scaleCounter": {
+          "enabled": true,
+          "tiles": true,
+          "object": false,
+          "rail": true,
+          "dataEnds": "auto"
+        },
+        "detail": "schematic",
+        "roofs": {
+          "enabled": true
+        },
+        "frameNote": {
+          "en": "04/05 · facades · illustrative",
+          "ro": "04/05 · fațade · ilustrativ"
+        },
+        "roadLamps": "off",
+        "paving": {
+          "enabled": true
+        }
+      },
+      "x-board": {
+        "shot": 6,
+        "move": "M2",
+        "lens": "normal",
+        "onscreen": {
+          "ro": "Piața Unirii",
+          "en": "Unirii Square"
+        },
+        "sound": "muzica de ales de ea",
+        "transition": "match",
+        "honesty": "mixed"
+      },
+      "x-path": [
+        [
+          23.58981,
+          46.76954,
+          18.63,
+          -5,
+          58
+        ]
+      ],
+      "x-capsScale": 2.5,
+      "x-use": {
+        "en": "Used for: streetscape and heritage visualization, public consultations.",
+        "ro": "Folosită la: vizualizarea străzilor și a patrimoniului, consultări publice."
+      },
+      "x-projection": "globe",
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.58981,
+          46.76954
+        ],
+        "zoom": 18.63,
+        "bearing": -5,
+        "pitch": 58
+      },
+      "duration": 7,
+      "title": {
+        "en": "Matthias Corvinus",
+        "ro": "Matei Corvin"
+      },
+      "text": {
+        "en": "By János Fadrusz, 1902.",
+        "ro": "De János Fadrusz, 1902."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "contururi-cartiere::contururi-cartiere": {
+          "visible": false
+        },
+        "ziduri::ziduri": {
+          "visible": false
+        },
+        "ziduri::ziduri-turnuri": {
+          "visible": false
+        },
+        "ziduri::ziduri-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Matthias Corvinus, by János Fadrusz (1902), here a stand-in after my photos.",
+            "ro": "Matei Corvin, de János Fadrusz (1902), aici un înlocuitor după pozele mele."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "scaleCounter": {
+          "enabled": true,
+          "tiles": true,
+          "object": true,
+          "rail": true,
+          "dataEnds": "auto"
+        },
+        "detail": "max",
+        "roofs": {
+          "enabled": true
+        },
+        "frameNote": {
+          "en": "05/05 · street details · mapped + approximate",
+          "ro": "05/05 · detalii de stradă · cartate + aproximative"
+        },
+        "roadLamps": "off",
+        "streetSurface": {
+          "enabled": false
+        },
+        "maquettes": {
+          "enabled": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#7a4a3e"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "paving": {
+          "enabled": true
+        }
+      },
+      "x-board": {
+        "shot": 7,
+        "move": "M2",
+        "lens": "normal",
+        "onscreen": {
+          "ro": "Un singur monument",
+          "en": "One monument"
+        },
+        "sound": "muzica de ales de ea",
+        "transition": "match",
+        "honesty": "mixed"
+      },
+      "x-path": [
+        [
+          23.58981,
+          46.76954,
+          20.6,
+          0,
+          60
+        ]
+      ],
+      "x-capsScale": 2.5,
+      "x-use": {
+        "en": "Used for: planning public space, bench placement in the shade, events and maintenance.",
+        "ro": "Folosită la: amenajarea spațiului public, bănci la umbră, evenimente, întreținere."
+      },
+      "x-entry": "dissolve",
+      "x-projection": "globe",
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.58981,
+          46.76954
+        ],
+        "zoom": 20.6,
+        "bearing": 0,
+        "pitch": 60
+      },
+      "duration": 3.5,
+      "title": {
+        "en": "The map stops here",
+        "ro": "Harta se oprește aici"
+      },
+      "text": {
+        "en": "The statue is a placeholder, until its scan.",
+        "ro": "Statuia e provizorie, până la scanare."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "contururi-cartiere::contururi-cartiere": {
+          "visible": false
+        },
+        "ziduri::ziduri": {
+          "visible": false
+        },
+        "ziduri::ziduri-turnuri": {
+          "visible": false
+        },
+        "ziduri::ziduri-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Here the map has no more data.",
+            "ro": "Aici harta nu mai are date."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "scaleCounter": {
+          "enabled": true,
+          "tiles": true,
+          "object": true,
+          "rail": true,
+          "dataEnds": "auto"
+        },
+        "detail": "max",
+        "roofs": {
+          "enabled": true
+        },
+        "roadLamps": "off",
+        "streetSurface": {
+          "enabled": false
+        },
+        "maquettes": {
+          "enabled": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#7a4a3e"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "frameNote": {
+          "en": "Statue: illustrative stand-in after my photos; the monument's outline: mapped (OSM way 1145050479)",
+          "ro": "Statuia: înlocuitor ilustrativ după pozele mele; conturul monumentului: cartat (OSM, way 1145050479)"
+        },
+        "paving": {
+          "enabled": true
+        }
+      },
+      "x-board": {
+        "shot": 8,
+        "move": "fix",
+        "lens": "normal",
+        "onscreen": {
+          "en": "The map stops here",
+          "ro": "Harta se oprește aici"
+        },
+        "sound": "muzica de ales de ea",
+        "transition": "match",
+        "honesty": "measured"
+      },
+      "x-projection": "globe",
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.58981,
+          46.76954
+        ],
+        "zoom": 20.6,
+        "bearing": 0,
+        "pitch": 60
+      },
+      "duration": 7,
+      "title": {
+        "en": "Below the data",
+        "ro": "Sub date"
+      },
+      "text": {
+        "en": "The paving, modeled.",
+        "ro": "Pavajul, modelat."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "contururi-cartiere::contururi-cartiere": {
+          "visible": false
+        },
+        "ziduri::ziduri": {
+          "visible": false
+        },
+        "ziduri::ziduri-turnuri": {
+          "visible": false
+        },
+        "ziduri::ziduri-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Below the data: the paving, modeled.",
+            "ro": "Sub date: pavajul, modelat."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "scaleCounter": {
+          "enabled": true,
+          "tiles": false,
+          "object": false,
+          "rail": true,
+          "dataEnds": "auto"
+        },
+        "detail": "max",
+        "roofs": {
+          "enabled": true
+        },
+        "roadLamps": "off",
+        "streetSurface": {
+          "enabled": false
+        },
+        "maquettes": {
+          "enabled": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#7a4a3e"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "frameNote": {
+          "en": "Below {dataEnds} the map has no more data",
+          "ro": "Sub {dataEnds} harta nu mai are date"
+        },
+        "paving": {
+          "enabled": true
+        },
+        "closeup": {
+          "enabled": true
+        }
+      },
+      "x-board": {
+        "shot": 9,
+        "move": "M2",
+        "lens": "normal",
+        "onscreen": {
+          "en": "Below the data",
+          "ro": "Sub date"
+        },
+        "sound": "muzica de ales de ea",
+        "transition": "match",
+        "honesty": "modelled"
+      },
+      "x-path": [
+        [
+          23.589862,
+          46.769377,
+          22,
+          8,
+          48
+        ],
+        [
+          23.589862,
+          46.769377,
+          23.86,
+          15,
+          45
+        ],
+        [
+          23.589862,
+          46.769377,
+          25.73,
+          21,
+          42
+        ],
+        [
+          23.589862,
+          46.769377,
+          27.5942,
+          25,
+          40
+        ]
+      ],
+      "x-capsScale": 2.5,
+      "x-projection": "globe",
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.589862,
+          46.769377
+        ],
+        "zoom": 24,
+        "bearing": 25,
+        "pitch": 40
+      },
+      "duration": 5.7,
+      "title": {
+        "en": "A handful of stones",
+        "ro": "O mână de pietre"
+      },
+      "text": {
+        "en": "At 1:1, the map would be as large as the Earth. Here it is a handful of stones.",
+        "ro": "La 1:1, harta ar fi cât Pământul. Aici e o mână de pietre."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "contururi-cartiere::contururi-cartiere": {
+          "visible": false
+        },
+        "ziduri::ziduri": {
+          "visible": false
+        },
+        "ziduri::ziduri-turnuri": {
+          "visible": false
+        },
+        "ziduri::ziduri-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "At 1:1, the map would be as large as the Earth. Here it is a handful of stones.",
+            "ro": "La 1:1, harta ar fi cât Pământul. Aici e o mână de pietre."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "scaleCounter": {
+          "enabled": true,
+          "tiles": false,
+          "object": false,
+          "rail": true,
+          "dataEnds": "auto"
+        },
+        "detail": "max",
+        "roofs": {
+          "enabled": true
+        },
+        "roadLamps": "off",
+        "streetSurface": {
+          "enabled": false
+        },
+        "maquettes": {
+          "enabled": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#7a4a3e"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "frameNote": {
+          "en": "1:1 · paving stones of Unirii Square, modeled after my photos (illustrative), not mapped",
+          "ro": "1:1 · pietrele de pavaj din Piața Unirii, modelate după pozele mele (ilustrativ), necartate"
+        },
+        "paving": {
+          "enabled": true
+        },
+        "closeup": {
+          "enabled": true
+        }
+      },
+      "x-board": {
+        "shot": 10,
+        "move": "fix",
+        "lens": "normal",
+        "onscreen": {
+          "en": "A handful of stones",
+          "ro": "O mână de pietre"
+        },
+        "sound": "muzica de ales de ea",
+        "transition": "match",
+        "honesty": "modelled"
+      },
+      "x-projection": "globe",
+      "x-creditsOnly": [
+        "paving-model"
+      ],
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.589862,
+          46.769377
+        ],
+        "zoom": 24,
+        "bearing": 25,
+        "pitch": 40
+      },
+      "duration": 3,
+      "title": {
+        "en": "Back to the map",
+        "ro": "Înapoi la hartă"
+      },
+      "text": {
+        "en": "",
+        "ro": ""
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "contururi-cartiere::contururi-cartiere": {
+          "visible": false
+        },
+        "ziduri::ziduri": {
+          "visible": false
+        },
+        "ziduri::ziduri-turnuri": {
+          "visible": false
+        },
+        "ziduri::ziduri-nume": {
+          "visible": false
+        }
+      },
+      "x-effects": {
+        "scaleCounter": {
+          "enabled": true,
+          "tiles": false,
+          "object": false,
+          "rail": true,
+          "dataEnds": "auto"
+        },
+        "detail": "max",
+        "roofs": {
+          "enabled": true
+        },
+        "roadLamps": "off",
+        "streetSurface": {
+          "enabled": false
+        },
+        "maquettes": {
+          "enabled": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#7a4a3e"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "paving": {
+          "enabled": true
+        }
+      },
+      "x-board": {
+        "shot": 11,
+        "move": "M2",
+        "lens": "normal",
+        "onscreen": {
+          "en": "Back to the map",
+          "ro": "Înapoi la hartă"
+        },
+        "sound": "muzica de ales de ea",
+        "transition": "match",
+        "honesty": "modelled"
+      },
+      "x-path": [
+        [
+          23.589862,
+          46.769377,
+          24.8,
+          17,
+          44
+        ],
+        [
+          23.589862,
+          46.769377,
+          22,
+          8,
+          48
+        ],
+        [
+          23.58981,
+          46.76954,
+          20.6,
+          0,
+          60
+        ]
+      ],
+      "x-capsScale": 4,
+      "x-projection": "globe",
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5925,
+          46.7678
+        ],
+        "zoom": 16.2,
+        "bearing": -15,
+        "pitch": 55
+      },
+      "duration": 5,
+      "title": {
+        "en": "The walls, in pieces",
+        "ro": "Zidurile, în bucăți"
+      },
+      "text": {
+        "en": "338 m of wall left in OpenStreetMap, in 7 pieces. Where would your city's map stop?",
+        "ro": "338 m de zid rămas în OpenStreetMap, în 7 bucăți. Unde s-ar opri harta orașului tău?"
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "contururi-cartiere::contururi-cartiere": {
+          "visible": false
+        },
+        "ziduri::ziduri": {
+          "visible": true
+        },
+        "ziduri::ziduri-turnuri": {
+          "visible": true
+        },
+        "ziduri::ziduri-nume": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Where would your city's map stop?",
+            "ro": "Unde s-ar opri harta orașului tău?"
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "detail": "street",
+        "roofs": {
+          "enabled": true
+        },
+        "roadLamps": "off"
+      },
+      "x-board": {
+        "shot": 12,
+        "move": "M2",
+        "lens": "normal",
+        "onscreen": {
+          "ro": "Zidurile, în bucăți",
+          "en": "The walls, in pieces"
+        },
+        "sound": "muzica de ales de ea",
+        "transition": "match",
+        "honesty": "measured"
+      },
+      "x-use": {
+        "en": "Used for: knowing what is left and what is lost.",
+        "ro": "Folosită la: ce s-a păstrat și ce s-a pierdut."
+      },
+      "x-projection": "globe",
+      "x-modules": [
+        "cladiri-3d",
+        "ziduri"
+      ]
+    }
+  ]
+}

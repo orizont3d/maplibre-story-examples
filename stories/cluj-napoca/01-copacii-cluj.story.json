@@ -1,0 +1,609 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "01-copacii-cluj",
+  "title": {
+    "ro": "Copacii puși pe hartă de oameni",
+    "en": "Trees put on the map by people"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "noapte",
+  "x-audio": {
+    "src": "music/echoes_of_lumen-instrumental-584907.mp3",
+    "credit": "Music: Lumen Sound (Pixabay)",
+    "license": "Pixabay Content License, ID 584907 (\"Instrumental\"; from 0 s, faded out on a phrase boundary at the end)"
+  },
+  "x-modules": [
+    "copaci",
+    "relief"
+  ],
+  "x-cover": {
+    "step": 0,
+    "at": 0.3,
+    "text": {
+      "en": "Find the trees of Cluj",
+      "ro": "Găsește copacii Clujului"
+    },
+    "dek": {
+      "en": "Is there a tree on your street still missing from OpenStreetMap?",
+      "ro": "Ai un copac pe strada ta care încă lipsește de pe OpenStreetMap?"
+    }
+  },
+  "x-card": {
+    "conclusion": {
+      "text": {
+        "en": "Only {trees.with_species_pct}% of the mapped trees have a recorded species.",
+        "ro": "Doar {trees.with_species_pct}% dintre copacii cartați au specia înregistrată."
+      },
+      "layer": "trees"
+    }
+  },
+  "x-t": "2026-11-01T21:00",
+  "x-clip": {
+    "text": "short",
+    "reducedMotion": "stills",
+    "endingFly": 11
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.57175,
+          46.77998
+        ],
+        "zoom": 12.71,
+        "bearing": 166,
+        "pitch": 51
+      },
+      "duration": 8,
+      "title": {
+        "ro": "Copacii Clujului",
+        "en": "The trees of Cluj"
+      },
+      "text": {
+        "ro": "Toți copacii cartați de oameni în Cluj, deodată. Apoi, înapoi la primul.",
+        "en": "Every tree people mapped in Cluj, at once. Then back to the first one."
+      },
+      "layers": {
+        "copaci::copaci-padure": {
+          "visible": true
+        },
+        "copaci::copaci-coroane-glow": {
+          "visible": true
+        },
+        "copaci::copaci-coroane": {
+          "visible": true
+        },
+        "copaci::copaci-glow": {
+          "visible": true
+        },
+        "copaci::copaci-halo": {
+          "visible": true
+        },
+        "copaci::copaci": {
+          "visible": true
+        },
+        "copaci::copaci-group-glow": {
+          "visible": true
+        },
+        "copaci::copaci-group-ring": {
+          "visible": true
+        },
+        "copaci::copaci-group-count": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Toți copacii cartați de oameni în Cluj.",
+            "en": "Every tree people have mapped in Cluj."
+          },
+          "start": 0.3,
+          "end": 7.8
+        }
+      ],
+      "x-effects": {
+        "legendNone": "This step shows no legend.",
+        "treeOrder": {
+          "groups": false,
+          "crownsAt": 0
+        },
+        "clipMap": {
+          "basemap": 0.5,
+          "labels": "none",
+          "relief": false
+        }
+      },
+      "x-path": [
+        [
+          23.58086,
+          46.77225,
+          15.01,
+          166,
+          51
+        ]
+      ],
+      "x-modules": [
+        "copaci",
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.57716,
+          46.76909
+        ],
+        "zoom": 20.27,
+        "bearing": 166,
+        "pitch": 51
+      },
+      "duration": 9.6,
+      "flight": 7.8,
+      "title": {
+        "ro": "Primul punct",
+        "en": "The first point"
+      },
+      "text": {
+        "ro": "Un copac poate fi chiar în fața geamului tău și totuși să lipsească de pe hartă. Ziua 1: cum ajung copacii unui oraș pe hartă?",
+        "en": "A tree can be right outside your window and still be missing from the map. Day 1: how do a city's trees get onto the map?"
+      },
+      "layers": {
+        "copaci::copaci-padure": {
+          "visible": true
+        },
+        "copaci::copaci-coroane-glow": {
+          "visible": true
+        },
+        "copaci::copaci-coroane": {
+          "visible": true
+        },
+        "copaci::copaci-glow": {
+          "visible": true
+        },
+        "copaci::copaci-halo": {
+          "visible": true
+        },
+        "copaci::copaci": {
+          "visible": true
+        },
+        "copaci::copaci-group-glow": {
+          "visible": true
+        },
+        "copaci::copaci-group-ring": {
+          "visible": true
+        },
+        "copaci::copaci-group-count": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Un copac poate fi chiar în fața geamului tău și totuși să lipsească de pe hartă.",
+            "en": "A tree can be right outside your window and still be missing from the map."
+          },
+          "start": 3
+        }
+      ],
+      "x-effects": {
+        "legendNone": "This step shows no legend.",
+        "treeOrder": {
+          "groups": false,
+          "crownsAt": 0
+        },
+        "clipMap": {
+          "basemap": 0.5,
+          "labels": "none",
+          "relief": false
+        }
+      },
+      "x-modules": [
+        "copaci",
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.57716,
+          46.76909
+        ],
+        "zoom": 20.27,
+        "bearing": 166,
+        "pitch": 51
+      },
+      "duration": 20,
+      "title": {
+        "ro": "Harta crește",
+        "en": "The map grows"
+      },
+      "text": {
+        "ro": "Copacii cartați se sting o clipă, apoi înfrunzesc din nou, câți au fost adăugați în OpenStreetMap în fiecare an, de la copacul din centru spre margini: numărul e al datelor, ordinea în spațiu e a poveștii.",
+        "en": "The mapped trees go dark for a moment, then leaf out again, as many as were added to OpenStreetMap each year, from the tree in the center outwards: the number is the data's, the order in space is the story's."
+      },
+      "layers": {
+        "copaci::copaci-padure": {
+          "visible": true
+        },
+        "copaci::copaci-coroane-glow": {
+          "visible": true
+        },
+        "copaci::copaci-coroane": {
+          "visible": true
+        },
+        "copaci::copaci-glow": {
+          "visible": true
+        },
+        "copaci::copaci-halo": {
+          "visible": true
+        },
+        "copaci::copaci": {
+          "visible": true
+        },
+        "copaci::copaci-group-glow": {
+          "visible": true
+        },
+        "copaci::copaci-group-ring": {
+          "visible": true
+        },
+        "copaci::copaci-group-count": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Copac cu copac.",
+            "en": "One tree at a time."
+          },
+          "start": 1.5,
+          "end": 6.5
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "Așa crește o hartă făcută de oameni.",
+            "en": "The map grows as people contribute."
+          },
+          "start": 6.5,
+          "end": 13.5
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "5 881 de copaci cartați de oameni.",
+            "en": "5,881 trees mapped by people."
+          },
+          "start": 13.5,
+          "end": 19.8
+        }
+      ],
+      "x-effects": {
+        "legendNone": "This step shows no legend.",
+        "treeOrder": {
+          "seconds": 18,
+          "start": 0.3,
+          "pace": "series",
+          "order": "radial",
+          "centre": [
+            23.57716,
+            46.76909
+          ],
+          "life": 5.4,
+          "crowns": 1,
+          "crownsAt": false,
+          "groups": false,
+          "ids": [
+            1883218083,
+            4154785864,
+            4191208921,
+            4191226193,
+            4365818199,
+            8549500026,
+            9707247572,
+            9707290109,
+            9707607189,
+            9707607504,
+            9710107021,
+            9710107324,
+            9710107626,
+            10716128665,
+            11040136690,
+            11379709604,
+            11379709931,
+            11495840695,
+            11508480275,
+            13654524995,
+            14252049416
+          ],
+          "firstLife": 8.1
+        },
+        "clipMap": {
+          "basemap": 0.5,
+          "labels": "none",
+          "relief": false
+        }
+      },
+      "x-big": {
+        "ro": "{trees.count} COPACI",
+        "en": "{trees.count} TREES"
+      },
+      "x-chart": "trees.mapped_by_year",
+      "x-modules": [
+        "copaci",
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.57716,
+          46.76909
+        ],
+        "zoom": 14.8,
+        "bearing": 68,
+        "pitch": 50
+      },
+      "duration": 11,
+      "title": {
+        "ro": "Două feluri de puncte",
+        "en": "Two kinds of points"
+      },
+      "text": {
+        "ro": "5 881 de copaci cartați de oameni: punctele clare. 38 429 de coroane estimate din satelit: cele slabe, un model al coronamentului, nu copaci numărați de cineva.",
+        "en": "5,881 trees mapped by people: the sharp points. 38,429 crowns estimated from satellite imagery: the faint ones, a model of the canopy, not trees anyone has counted."
+      },
+      "layers": {
+        "copaci::copaci-padure": {
+          "visible": true
+        },
+        "copaci::copaci-coroane-glow": {
+          "visible": true
+        },
+        "copaci::copaci-coroane": {
+          "visible": true
+        },
+        "copaci::copaci-glow": {
+          "visible": true
+        },
+        "copaci::copaci-halo": {
+          "visible": true
+        },
+        "copaci::copaci": {
+          "visible": true
+        },
+        "copaci::copaci-group-glow": {
+          "visible": true
+        },
+        "copaci::copaci-group-ring": {
+          "visible": true
+        },
+        "copaci::copaci-group-count": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "38 429 de coroane estimate din satelit.",
+            "en": "38,429 crowns estimated from satellite imagery."
+          },
+          "start": 0.6,
+          "end": 5.2
+        }
+      ],
+      "x-effects": {
+        "legendNone": "This step shows no legend.",
+        "treeOrder": {
+          "crownsAt": 0.3,
+          "crowns": 1.2,
+          "groups": false
+        },
+        "clipMap": {
+          "basemap": 0.5,
+          "labels": "none",
+          "relief": false
+        }
+      },
+      "x-modules": [
+        "copaci",
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.57716,
+          46.76909
+        ],
+        "zoom": 18.2,
+        "bearing": 0,
+        "pitch": 62
+      },
+      "duration": 8.1,
+      "title": {
+        "ro": "Ce nu știm",
+        "en": "What we don't know"
+      },
+      "text": {
+        "ro": "Copacul acesta e pe hartă, dar harta nu știe ce copac e: doar 0,1% dintre copacii cartați au specia înregistrată.",
+        "en": "This tree is on the map, but the map does not know what it is: only 0.1% of the mapped trees have a recorded species."
+      },
+      "layers": {
+        "copaci::copaci-padure": {
+          "visible": true
+        },
+        "copaci::copaci-coroane-glow": {
+          "visible": true
+        },
+        "copaci::copaci-coroane": {
+          "visible": true
+        },
+        "copaci::copaci-glow": {
+          "visible": true
+        },
+        "copaci::copaci-halo": {
+          "visible": true
+        },
+        "copaci::copaci": {
+          "visible": true
+        },
+        "copaci::copaci-group-glow": {
+          "visible": true
+        },
+        "copaci::copaci-group-ring": {
+          "visible": true
+        },
+        "copaci::copaci-group-count": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Doar 0,1% au specia înregistrată.",
+            "en": "Only 0.1% have a recorded species."
+          },
+          "start": 1.4
+        }
+      ],
+      "x-effects": {
+        "legendNone": "This step shows no legend.",
+        "treeOrder": {
+          "groups": false
+        },
+        "clipMap": {
+          "basemap": 0.5,
+          "labels": "none",
+          "relief": false
+        }
+      },
+      "x-big": {
+        "ro": "{trees.with_species_pct}% CU SPECIE",
+        "en": "{trees.with_species_pct}% WITH SPECIES"
+      },
+      "x-featureCard": {
+        "id": "n/4191208086",
+        "from": 0.4,
+        "to": 6.1
+      },
+      "x-modules": [
+        "copaci",
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.57716,
+          46.76909
+        ],
+        "zoom": 20.3,
+        "bearing": 0,
+        "pitch": 66
+      },
+      "duration": 19,
+      "flight": 3.6,
+      "title": {
+        "ro": "Rândul tău",
+        "en": "Your turn"
+      },
+      "text": {
+        "ro": "Ai un copac pe strada ta care încă lipsește de pe OpenStreetMap? Adaugă-l: un punct, natural=tree, și specia, dacă o știi.",
+        "en": "Is there a tree on your street still missing from OpenStreetMap? Add it: a point, natural=tree, and its species if you know it."
+      },
+      "layers": {
+        "copaci::copaci-padure": {
+          "visible": true
+        },
+        "copaci::copaci-coroane-glow": {
+          "visible": true
+        },
+        "copaci::copaci-coroane": {
+          "visible": true
+        },
+        "copaci::copaci-glow": {
+          "visible": true
+        },
+        "copaci::copaci-halo": {
+          "visible": true
+        },
+        "copaci::copaci": {
+          "visible": true
+        },
+        "copaci::copaci-group-glow": {
+          "visible": true
+        },
+        "copaci::copaci-group-ring": {
+          "visible": true
+        },
+        "copaci::copaci-group-count": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Ai un copac pe strada ta care încă lipsește de pe OpenStreetMap?",
+            "en": "Is there a tree on your street still missing from OpenStreetMap?"
+          },
+          "start": 3.8
+        }
+      ],
+      "x-effects": {
+        "legendNone": "This step shows no legend.",
+        "treeOrder": {
+          "groups": false,
+          "hero": {
+            "near": [
+              23.57716,
+              46.76909
+            ],
+            "at": 3.9,
+            "life": 2,
+            "crown": 0.32,
+            "peak": 2,
+            "keep": true
+          }
+        },
+        "clipMap": {
+          "basemap": 0.5,
+          "labels": "none",
+          "relief": false
+        }
+      },
+      "x-anticipate": false,
+      "x-modules": [
+        "copaci",
+        "relief"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "20-hexagoane-cluj-stil",
+  "title": {
+    "en": "Two kinds of hexagon maps",
+    "ro": "Două feluri de hărți din hexagoane"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "lowpoly",
+  "x-audio": {
+    "src": "music/lux-aeterna-minecraft-fall-mood-605748.mp3",
+    "credit": "Music: Minecraft fall mood, Lux-aeterna (Pixabay)",
+    "license": "Pixabay Content License, ID 605748"
+  },
+  "x-modules": [
+    "tabla-hex-stil"
+  ],
+  "x-cover": {
+    "step": 0,
+    "at": 10.6,
+    "text": {
+      "en": "Two kinds of hexagon maps",
+      "ro": "Două feluri de hărți din hexagoane"
+    },
+    "dek": {
+      "en": "What does a hexagon hold?",
+      "ro": "Ce ține un hexagon?"
+    }
+  },
+  "x-effects": [
+    "boundary-mask"
+  ],
+  "x-t": "2026-11-20T13:00",
+  "x-flags": [
+    "zi20-tabla"
+  ],
+  "x-clip": {
+    "text": "short",
+    "endHold": 4.5,
+    "endingFly": 3.5,
+    "climax": 2,
+    "ending": "cut"
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.762
+        ],
+        "zoom": 11.7,
+        "bearing": -15,
+        "pitch": 58
+      },
+      "duration": 12.5,
+      "title": {
+        "en": "Two kinds of hexagon maps",
+        "ro": "Două feluri de hărți din hexagoane"
+      },
+      "text": {
+        "en": "I cut Cluj-Napoca into hexagons of 0.11 km². Each one takes the mean height of the ground inside it, three times taller, dressed in the material of its height.",
+        "ro": "Am tăiat Cluj-Napoca în hexagoane de 0,11 km². Fiecare ia înălțimea medie a terenului din el, de trei ori mai mare, îmbrăcată în materialul înălțimii lui."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "This is the ground under Cluj-Napoca, cell by cell.",
+            "ro": "Terenul de sub Cluj-Napoca, celulă cu celulă."
+          },
+          "start": 9.3
+        }
+      ],
+      "x-effects": {
+        "hexBoard": {
+          "enabled": true,
+          "resolution": 9,
+          "heightMode": "terrain",
+          "exaggeration": 3,
+          "top": "bands",
+          "textures": true,
+          "water": true,
+          "forest": true,
+          "stones": true,
+          "pieces": false,
+          "clouds": true,
+          "snow": false,
+          "light": "lowpoly",
+          "rise": 8,
+          "riseAt": 1,
+          "cellRise": 2.5,
+          "apron": 0,
+          "tray": true,
+          "cloudCount": 3,
+          "labels": "full"
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "The ground, sampled",
+          "ro": "Terenul, eșantionat"
+        },
+        "note": {
+          "en": "0.11 km² cells · mean height x3 · materials drawn",
+          "ro": "celule de 0,11 km² · înălțimea medie x3 · materiale desenate"
+        },
+        "scale": 0.75,
+        "corner": "top-left",
+        "items": [
+          {
+            "color": "#909192",
+            "shape": "hex-stone",
+            "label": {
+              "en": "Over {hex-relief.band_4_m} m",
+              "ro": "Peste {hex-relief.band_4_m} m"
+            }
+          },
+          {
+            "color": "#6e513c",
+            "shape": "hex-dirt",
+            "label": {
+              "en": "{hex-relief.band_3_m}-{hex-relief.band_4_m} m",
+              "ro": "{hex-relief.band_3_m}-{hex-relief.band_4_m} m"
+            }
+          },
+          {
+            "color": "#76ad49",
+            "shape": "hex-grass",
+            "label": {
+              "en": "{hex-relief.band_2_m}-{hex-relief.band_3_m} m",
+              "ro": "{hex-relief.band_2_m}-{hex-relief.band_3_m} m"
+            }
+          },
+          {
+            "color": "#f4ca83",
+            "shape": "hex-sand",
+            "label": {
+              "en": "{hex-relief.band_1_m}-{hex-relief.band_2_m} m",
+              "ro": "{hex-relief.band_1_m}-{hex-relief.band_2_m} m"
+            }
+          },
+          {
+            "color": "#302319",
+            "shape": "hex-dirt2",
+            "label": {
+              "en": "Under {hex-relief.band_1_m} m",
+              "ro": "Sub {hex-relief.band_1_m} m"
+            }
+          },
+          {
+            "color": "#55aaff",
+            "shape": "hex-water",
+            "label": {
+              "en": "Water",
+              "ro": "Apă"
+            }
+          },
+          {
+            "color": "#5d7f3a",
+            "shape": "tree",
+            "label": {
+              "en": "Mapped woods",
+              "ro": "Pădure cartată"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "tabla-hex-stil"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.575,
+          46.745
+        ],
+        "zoom": 13.1,
+        "bearing": 25,
+        "pitch": 62
+      },
+      "duration": 7,
+      "title": {
+        "en": "Valley, hills, river",
+        "ro": "Valea, dealurile, râul"
+      },
+      "text": {
+        "en": "The Someș valley sits low, Hoia and Feleac rise above it. The heights are measured, the grass, sand and stone are mine.",
+        "ro": "Valea Someșului stă jos, Hoia și Feleacul se ridică deasupra. Înălțimile sunt măsurate, iarba, nisipul și piatra sunt desenate de mine."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The Someș runs low through the valley.",
+            "ro": "Someșul curge jos, prin vale."
+          },
+          "start": 0.4,
+          "end": 3.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Hoia and Feleac rise above it, in soil and stone.",
+            "ro": "Deasupra, Hoia și Feleacul, din pământ și piatră."
+          },
+          "start": 3.6
+        }
+      ],
+      "x-effects": {
+        "hexBoard": {
+          "enabled": true,
+          "resolution": 9,
+          "heightMode": "terrain",
+          "exaggeration": 3,
+          "top": "bands",
+          "textures": true,
+          "water": true,
+          "forest": true,
+          "stones": true,
+          "pieces": false,
+          "clouds": true,
+          "snow": false,
+          "light": "lowpoly",
+          "apron": 0,
+          "tray": true,
+          "cloudCount": 3,
+          "labels": "full"
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "The ground, sampled",
+          "ro": "Terenul, eșantionat"
+        },
+        "note": {
+          "en": "0.11 km² cells · mean height x3 · materials drawn",
+          "ro": "celule de 0,11 km² · înălțimea medie x3 · materiale desenate"
+        },
+        "scale": 0.75,
+        "corner": "top-left",
+        "items": [
+          {
+            "color": "#909192",
+            "shape": "hex-stone",
+            "label": {
+              "en": "Over {hex-relief.band_4_m} m",
+              "ro": "Peste {hex-relief.band_4_m} m"
+            }
+          },
+          {
+            "color": "#6e513c",
+            "shape": "hex-dirt",
+            "label": {
+              "en": "{hex-relief.band_3_m}-{hex-relief.band_4_m} m",
+              "ro": "{hex-relief.band_3_m}-{hex-relief.band_4_m} m"
+            }
+          },
+          {
+            "color": "#76ad49",
+            "shape": "hex-grass",
+            "label": {
+              "en": "{hex-relief.band_2_m}-{hex-relief.band_3_m} m",
+              "ro": "{hex-relief.band_2_m}-{hex-relief.band_3_m} m"
+            }
+          },
+          {
+            "color": "#f4ca83",
+            "shape": "hex-sand",
+            "label": {
+              "en": "{hex-relief.band_1_m}-{hex-relief.band_2_m} m",
+              "ro": "{hex-relief.band_1_m}-{hex-relief.band_2_m} m"
+            }
+          },
+          {
+            "color": "#302319",
+            "shape": "hex-dirt2",
+            "label": {
+              "en": "Under {hex-relief.band_1_m} m",
+              "ro": "Sub {hex-relief.band_1_m} m"
+            }
+          },
+          {
+            "color": "#55aaff",
+            "shape": "hex-water",
+            "label": {
+              "en": "Water",
+              "ro": "Apă"
+            }
+          },
+          {
+            "color": "#5d7f3a",
+            "shape": "tree",
+            "label": {
+              "en": "Mapped woods",
+              "ro": "Pădure cartată"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "tabla-hex-stil"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12,
+        "bearing": 30,
+        "pitch": 55
+      },
+      "duration": 13.5,
+      "title": {
+        "en": "Same cells, now people",
+        "ro": "Aceleași celule, acum oameni"
+      },
+      "text": {
+        "en": "Same cells, same city. The hills sink, and every hexagon rises with the people who live in it.",
+        "ro": "Aceleași celule, același oraș. Dealurile coboară, iar fiecare hexagon se ridică după oamenii care locuiesc în el."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "If people were the ground, Cluj-Napoca's valley would be a mountain.",
+            "ro": "Dacă oamenii ar fi relief, valea din Cluj-Napoca ar fi un munte."
+          },
+          "start": 9.3
+        }
+      ],
+      "x-effects": {
+        "hexBoard": {
+          "enabled": true,
+          "resolution": 9,
+          "heightMode": "terrain",
+          "exaggeration": 3,
+          "top": "bands",
+          "textures": true,
+          "water": true,
+          "forest": false,
+          "stones": false,
+          "pieces": false,
+          "clouds": true,
+          "snow": false,
+          "light": "lowpoly",
+          "fadeTo": "class",
+          "residentsGain": 3,
+          "fadeAt": 1,
+          "fade": 8,
+          "apron": 0,
+          "tray": true,
+          "cloudCount": 3,
+          "labels": "none",
+          "colorBy": "density",
+          "wave": 1.5,
+          "residentsMatch": true
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Residents per km²",
+          "ro": "Locuitori pe km²"
+        },
+        "note": {
+          "en": "0.11 km² cells · same materials as the ground · GHS-POP, estimated",
+          "ro": "celule de 0,11 km² · aceleași materiale ca terenul · GHS-POP, estimat"
+        },
+        "scale": 0.75,
+        "corner": "top-left",
+        "items": [
+          {
+            "color": "#909192",
+            "shape": "hex-stone",
+            "label": {
+              "en": "{hex-pop.r9_q5_break_4}+",
+              "ro": "{hex-pop.r9_q5_break_4}+"
+            }
+          },
+          {
+            "color": "#6e513c",
+            "shape": "hex-dirt",
+            "label": {
+              "en": "{hex-pop.r9_q5_break_3}-{hex-pop.r9_q5_break_4}",
+              "ro": "{hex-pop.r9_q5_break_3}-{hex-pop.r9_q5_break_4}"
+            }
+          },
+          {
+            "color": "#76ad49",
+            "shape": "hex-grass",
+            "label": {
+              "en": "{hex-pop.r9_q5_break_2}-{hex-pop.r9_q5_break_3}",
+              "ro": "{hex-pop.r9_q5_break_2}-{hex-pop.r9_q5_break_3}"
+            }
+          },
+          {
+            "color": "#f4ca83",
+            "shape": "hex-sand",
+            "label": {
+              "en": "{hex-pop.r9_q5_break_1}-{hex-pop.r9_q5_break_2}",
+              "ro": "{hex-pop.r9_q5_break_1}-{hex-pop.r9_q5_break_2}"
+            }
+          },
+          {
+            "color": "#302319",
+            "shape": "hex-dirt2",
+            "label": {
+              "en": "Under {hex-pop.r9_q5_break_1}",
+              "ro": "Sub {hex-pop.r9_q5_break_1}"
+            }
+          },
+          {
+            "color": "#2f5a6a",
+            "shape": "hex-dirt2",
+            "label": {
+              "en": "No residents or no value (under water)",
+              "ro": "Fără locuitori sau fără valoare (sub apă)"
+            }
+          },
+          {
+            "color": "#b6ac9e",
+            "shape": "prism",
+            "label": {
+              "en": "1,000 per km² = {hex-pop.r9_height_m_per_1000} m",
+              "ro": "1.000 pe km² = {hex-pop.r9_height_m_per_1000} m"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "tabla-hex-stil"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 95,
+        "pitch": 50
+      },
+      "duration": 12,
+      "title": {
+        "en": "Each hexagon sums its residents",
+        "ro": "Fiecare hexagon își adună locuitorii"
+      },
+      "text": {
+        "en": "Each hexagon adds up the residents inside it, in the same five materials as the ground. In Mănăștur, the densest cell reaches 25,778 people per km², estimated.",
+        "ro": "Fiecare hexagon adună locuitorii din el, în aceleași cinci materiale ca terenul. În Mănăștur, celula cea mai densă ajunge la 25 778 de oameni pe km², estimat."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Each hexagon adds up the people living inside it.",
+            "ro": "Fiecare hexagon adună oamenii care locuiesc în el."
+          },
+          "start": 0.4,
+          "end": 4.5
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "In Mănăștur, the densest cell reaches 25,778 people per km².",
+            "ro": "În Mănăștur, celula cea mai densă ajunge la 25 778 de oameni pe km²."
+          },
+          "start": 4.5
+        }
+      ],
+      "x-effects": {
+        "hexBoard": {
+          "enabled": true,
+          "resolution": 9,
+          "heightMode": "residents",
+          "residentsGain": 3,
+          "exaggeration": 3,
+          "pieces": false,
+          "light": "lowpoly",
+          "apron": 0,
+          "snow": false,
+          "tray": true,
+          "clouds": true,
+          "cloudCount": 3,
+          "labels": "small",
+          "colorBy": "density",
+          "textures": true,
+          "residentsMatch": true
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Residents per km²",
+          "ro": "Locuitori pe km²"
+        },
+        "note": {
+          "en": "0.11 km² cells · same materials as the ground · GHS-POP, estimated",
+          "ro": "celule de 0,11 km² · aceleași materiale ca terenul · GHS-POP, estimat"
+        },
+        "scale": 0.75,
+        "corner": "top-left",
+        "items": [
+          {
+            "color": "#909192",
+            "shape": "hex-stone",
+            "label": {
+              "en": "{hex-pop.r9_q5_break_4}+",
+              "ro": "{hex-pop.r9_q5_break_4}+"
+            }
+          },
+          {
+            "color": "#6e513c",
+            "shape": "hex-dirt",
+            "label": {
+              "en": "{hex-pop.r9_q5_break_3}-{hex-pop.r9_q5_break_4}",
+              "ro": "{hex-pop.r9_q5_break_3}-{hex-pop.r9_q5_break_4}"
+            }
+          },
+          {
+            "color": "#76ad49",
+            "shape": "hex-grass",
+            "label": {
+              "en": "{hex-pop.r9_q5_break_2}-{hex-pop.r9_q5_break_3}",
+              "ro": "{hex-pop.r9_q5_break_2}-{hex-pop.r9_q5_break_3}"
+            }
+          },
+          {
+            "color": "#f4ca83",
+            "shape": "hex-sand",
+            "label": {
+              "en": "{hex-pop.r9_q5_break_1}-{hex-pop.r9_q5_break_2}",
+              "ro": "{hex-pop.r9_q5_break_1}-{hex-pop.r9_q5_break_2}"
+            }
+          },
+          {
+            "color": "#302319",
+            "shape": "hex-dirt2",
+            "label": {
+              "en": "Under {hex-pop.r9_q5_break_1}",
+              "ro": "Sub {hex-pop.r9_q5_break_1}"
+            }
+          },
+          {
+            "color": "#2f5a6a",
+            "shape": "hex-dirt2",
+            "label": {
+              "en": "No residents or no value (under water)",
+              "ro": "Fără locuitori sau fără valoare (sub apă)"
+            }
+          },
+          {
+            "color": "#b6ac9e",
+            "shape": "prism",
+            "label": {
+              "en": "1,000 per km² = {hex-pop.r9_height_m_per_1000} m",
+              "ro": "1.000 pe km² = {hex-pop.r9_height_m_per_1000} m"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "tabla-hex-stil"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.754,
+          46.77
+        ],
+        "zoom": 11,
+        "bearing": 0,
+        "pitch": 48
+      },
+      "duration": 9,
+      "flight": 6,
+      "title": {
+        "en": "Sample or count?",
+        "ro": "Eșantionezi sau numeri?"
+      },
+      "text": {
+        "en": "One map shows the ground. The other counts people. Does your hexagon map sample or count?",
+        "ro": "O hartă arată terenul. Cealaltă numără oameni. Harta ta din hexagoane eșantionează sau numără?"
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "One map shows the ground. The other counts people.",
+            "ro": "O hartă arată terenul. Cealaltă numără oameni."
+          },
+          "start": 0.3,
+          "end": 4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Does your hexagon map sample or count?",
+            "ro": "Harta ta din hexagoane eșantionează sau numără?"
+          },
+          "start": 4
+        }
+      ],
+      "x-effects": {
+        "hexBoard": {
+          "enabled": true,
+          "resolution": 9,
+          "heightMode": "terrain",
+          "exaggeration": 3,
+          "top": "bands",
+          "textures": true,
+          "water": true,
+          "forest": true,
+          "stones": true,
+          "pieces": false,
+          "clouds": true,
+          "snow": false,
+          "light": "lowpoly",
+          "apron": 0,
+          "tray": true,
+          "cloudCount": 3,
+          "labels": "none",
+          "twin": true,
+          "residentsGain": 3,
+          "fadeTo": "class",
+          "fadeAt": 0,
+          "fade": 0,
+          "colorBy": "density",
+          "residentsMatch": true
+        },
+        "camFor": {
+          "4x5": [
+            23.95,
+            46.77,
+            10.45,
+            270,
+            48
+          ],
+          "9x16": [
+            24,
+            46.77,
+            10.5,
+            270,
+            48
+          ]
+        }
+      },
+      "x-modules": [
+        "tabla-hex-stil"
+      ]
+    }
+  ]
+}

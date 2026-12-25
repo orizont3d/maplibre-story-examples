@@ -1,0 +1,2171 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "17-lumina-cluj",
+  "title": {
+    "en": "How much of a city's light is on the map?",
+    "ro": "Cât din lumina unui oraș e pe hartă?"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "realism-max-noapte",
+  "x-audio": {
+    "src": "music/emand_edroff-from-ego-to-being-494647.mp3",
+    "credit": "Music: Giovanni Rapiti (Pixabay)",
+    "license": "Pixabay Content License, ID 494647 (\"From Ego to Being\"; from 0 s)"
+  },
+  "x-modules": [
+    "cladiri-3d",
+    "zboruri",
+    "limite-uat"
+  ],
+  "x-cover": {
+    "step": 0,
+    "at": 0.3,
+    "text": {
+      "en": "Cluj-Napoca at night",
+      "ro": "Cluj-Napoca noaptea"
+    },
+    "dek": {
+      "en": "How much of a city's light is on the map?",
+      "ro": "Cât din lumina unui oraș e pe hartă?"
+    }
+  },
+  "x-card": {
+    "conclusion": {
+      "text": {
+        "en": "On a map, light is what we know. A dark street is not unlit, it is just not mapped yet.",
+        "ro": "Pe o hartă, lumina e ce știm. O stradă întunecată nu e neluminată, doar că încă nu e cartată."
+      },
+      "layer": "lamps"
+    }
+  },
+  "x-t": "2026-11-17T18:45",
+  "x-clip": {
+    "text": "short"
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.6,
+          46.77
+        ],
+        "zoom": 11.4,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.5,
+      "title": {
+        "en": "The city from orbit",
+        "ro": "Orașul din orbită"
+      },
+      "text": {
+        "en": "Every night, Cluj-Napoca lights up the sky.",
+        "ro": "În fiecare noapte, Cluj-Napoca luminează cerul."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "zboruri::zboruri": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Every night, Cluj-Napoca lights up the sky.",
+            "ro": "În fiecare noapte, Cluj-Napoca luminează cerul."
+          },
+          "start": 0.8
+        }
+      ],
+      "x-effects": {
+        "satelliteNight": {
+          "enabled": true,
+          "opacity": 0.95,
+          "fadeFrom": 12.5,
+          "fadeTo": 14
+        },
+        "windowLights": "off",
+        "traffic": "off",
+        "roadLamps": "off",
+        "streetLamps": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "scaleBar": true,
+        "stars": {
+          "enabled": true,
+          "from": -4,
+          "full": -14,
+          "glow": 0.3,
+          "moonDisc": false,
+          "glint": true,
+          "boost": 1.2,
+          "twinkle": 0.25,
+          "figures": false,
+          "realistic": true
+        },
+        "fog": {
+          "neutral": true
+        },
+        "light": {
+          "moon": true
+        },
+        "bridges": {
+          "enabled": false,
+          "never": true
+        },
+        "stadiums": {
+          "grass": "#3a403c"
+        }
+      },
+      "x-t": "2026-11-17T18:45",
+      "x-key": {
+        "title": {
+          "en": "Seen from orbit",
+          "ro": "Văzut din orbită"
+        },
+        "items": [
+          {
+            "color": "#ffd27a",
+            "label": {
+              "en": "Night light, 2016",
+              "ro": "Lumina nopții, 2016"
+            }
+          }
+        ]
+      },
+      "x-eyebrow": {
+        "en": "Night",
+        "ro": "Noaptea"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.615,
+          46.778
+        ],
+        "zoom": 10.9,
+        "bearing": 0,
+        "pitch": 20
+      },
+      "duration": 6.5,
+      "title": {
+        "en": "Flights on record",
+        "ro": "Zboruri înregistrate"
+      },
+      "text": {
+        "en": "Above it, a night of recorded flights.",
+        "ro": "Deasupra lui, o noapte de zboruri înregistrate."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "zboruri::zboruri": {
+          "visible": true
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": true
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": true
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Above it, a night of recorded flights.",
+            "ro": "Deasupra lui, o noapte de zboruri înregistrate."
+          },
+          "start": 0.8
+        }
+      ],
+      "x-effects": {
+        "firefly": {
+          "enabled": true,
+          "veil": 0.5,
+          "veilColor": "#1a2230",
+          "radius": 10,
+          "intensity": 0.6,
+          "twinkle": 0,
+          "layers": "od:zboruri,od:limite-uat-oras",
+          "only": "low",
+          "lamps": false,
+          "bySun": false,
+          "lineColor": "#cfe3ff"
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#2a2e35",
+          "unknownColor": "#2a2e35",
+          "opacity": 1,
+          "verticalGradient": false
+        },
+        "windowLights": "off",
+        "traffic": "off",
+        "roadLamps": "off",
+        "streetLamps": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "roofs": {
+          "enabled": false
+        },
+        "stars": {
+          "enabled": true,
+          "from": -4,
+          "full": -14,
+          "glow": 0.3,
+          "moonDisc": false,
+          "glint": true,
+          "boost": 1.2,
+          "twinkle": 0.25,
+          "figures": false,
+          "realistic": true
+        },
+        "fog": {
+          "neutral": true
+        },
+        "light": {
+          "neutral": true
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 160,
+          "density": 0.0012,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#1a2438",
+          "aerial": true,
+          "clearNear": 250,
+          "glow": "#b9ae98",
+          "glowGain": 0.14,
+          "glowFalloff": 2.2
+        },
+        "bridges": {
+          "enabled": false,
+          "never": true
+        },
+        "stadiums": {
+          "grass": "#3a403c"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "bloom": {
+          "enabled": true,
+          "strength": 0.9,
+          "radius": 1,
+          "threshold": 0.15,
+          "resolution": 0.5
+        },
+        "cyberCityLine": {
+          "enabled": false
+        },
+        "satelliteNight": {
+          "enabled": true,
+          "opacity": 0.5,
+          "fadeFrom": 12.5,
+          "fadeTo": 14
+        },
+        "flightFireflies": {
+          "enabled": true,
+          "layer": "od:zboruri",
+          "spacing": 7000,
+          "speed": 1500,
+          "size": 11,
+          "color": "#dfeaff",
+          "max": 40000,
+          "cross": 6.5
+        }
+      },
+      "x-t": "2026-11-17T18:47",
+      "x-eyebrow": {
+        "en": "Above",
+        "ro": "Deasupra"
+      },
+      "x-path": [
+        [
+          23.625,
+          46.78,
+          11.2,
+          -4,
+          32
+        ]
+      ],
+      "x-key": {
+        "title": {
+          "en": "Above the city",
+          "ro": "Deasupra orașului"
+        },
+        "items": [
+          {
+            "color": "#cfe3ff",
+            "label": {
+              "en": "Recorded flight track",
+              "ro": "Traseu de zbor înregistrat"
+            },
+            "of": "firefly.lineColor"
+          }
+        ]
+      },
+      "x-modules": [
+        "cladiri-3d",
+        "zboruri",
+        "limite-uat"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7701
+        ],
+        "zoom": 14.6,
+        "bearing": -20,
+        "pitch": 58
+      },
+      "duration": 12,
+      "title": {
+        "en": "Known heights glow",
+        "ro": "Înălțimile cunoscute strălucesc"
+      },
+      "text": {
+        "en": "Down on the map, the city's light is 869 lamps, each one mapped by someone. The map has a height for 88.5% of the built area, most of it modeled.",
+        "ro": "Jos, pe hartă, lumina orașului înseamnă 869 de felinare, fiecare cartat de cineva. Harta are o înălțime pentru 88,5 % din suprafața construită, cea mai mare parte modelată."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "zboruri::zboruri": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Down on the map, the city's light is 869 lamps, each one mapped by someone.",
+            "ro": "Jos, pe hartă, lumina orașului înseamnă 869 de felinare, fiecare cartat de cineva."
+          },
+          "start": 0.8,
+          "end": 6.2
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "The map has a height for 88.5% of the built area, most of it modeled.",
+            "ro": "Harta are o înălțime pentru 88,5 % din suprafața construită, cea mai mare parte modelată."
+          },
+          "start": 6.2
+        }
+      ],
+      "x-effects": {
+        "firefly": {
+          "enabled": true,
+          "veil": 0,
+          "veilColor": "#1a2230",
+          "radius": 12,
+          "intensity": 1,
+          "twinkle": 0,
+          "layers": "",
+          "only": "low",
+          "lamps": true,
+          "bySun": false,
+          "color": "#e0b25a"
+        },
+        "stars": {
+          "enabled": true,
+          "from": -4,
+          "full": -14,
+          "glow": 0.3,
+          "moonDisc": false,
+          "glint": true,
+          "boost": 1.2,
+          "twinkle": 0.25,
+          "figures": false,
+          "realistic": true
+        },
+        "fog": {
+          "neutral": true
+        },
+        "light": {
+          "neutral": true,
+          "nightIntensity": 0.8
+        },
+        "extrusion": {
+          "unknownColor": "#5f646d",
+          "hue": {
+            "turn": 0.003,
+            "offset": 0.62,
+            "saturation": 0.72,
+            "value": 0.92,
+            "step": 15,
+            "maxH": 330,
+            "glow": 0,
+            "glowWidth": 10,
+            "emissive": 0.06,
+            "bloom": 0.8
+          },
+          "opacity": 0.82,
+          "verticalGradient": true
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 160,
+          "density": 0.0008,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#1a2438",
+          "aerial": true,
+          "clearNear": 250,
+          "glow": "#b9ae98",
+          "glowGain": 0.1,
+          "glowFalloff": 2.2
+        },
+        "bloom": {
+          "enabled": true,
+          "strength": 0.35,
+          "threshold": 0.2,
+          "radius": 0.6,
+          "resolution": 0.5
+        },
+        "bridges": {
+          "enabled": false,
+          "never": true
+        },
+        "stadiums": {
+          "grass": "#3a403c"
+        },
+        "timecode": {
+          "enabled": false
+        }
+      },
+      "x-t": "2026-11-17T18:55",
+      "x-preset": "night-stadium",
+      "x-eyebrow": {
+        "en": "Buildings",
+        "ro": "Clădirile"
+      },
+      "x-path": [
+        [
+          23.5915,
+          46.7712,
+          14.8,
+          -8,
+          60
+        ]
+      ],
+      "x-key": {
+        "title": {
+          "en": "Known heights",
+          "ro": "Înălțimi cunoscute"
+        },
+        "items": [
+          {
+            "color": "#e0b25a",
+            "label": {
+              "en": "Mapped street lamp",
+              "ro": "Felinar cartat"
+            },
+            "of": "firefly.color"
+          },
+          {
+            "color": "#4262eb",
+            "label": {
+              "en": "5 m",
+              "ro": "5 m"
+            },
+            "of": "heightHue:5"
+          },
+          {
+            "color": "#9b42eb",
+            "label": {
+              "en": "45 m",
+              "ro": "45 m"
+            },
+            "of": "heightHue:45"
+          },
+          {
+            "color": "#eb42b1",
+            "label": {
+              "en": "90 m",
+              "ro": "90 m"
+            },
+            "of": "heightHue:90"
+          },
+          {
+            "color": "#5f646d",
+            "label": {
+              "en": "No height yet",
+              "ro": "Fără înălțime încă"
+            },
+            "of": "extrusion.unknownColor"
+          }
+        ]
+      },
+      "x-flyCaps": 1.5,
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5874,
+          46.7735
+        ],
+        "zoom": 14.2,
+        "bearing": -24,
+        "pitch": 56
+      },
+      "duration": 10,
+      "title": {
+        "en": "Streets light up by class",
+        "ro": "Străzile se aprind după clasă"
+      },
+      "text": {
+        "en": "The streets carry the city's pulse. The bigger the street, the brighter its line.",
+        "ro": "Străzile poartă pulsul orașului. Cu cât strada e mai mare, cu atât linia ei e mai luminoasă."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "zboruri::zboruri": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The streets carry the city's pulse.",
+            "ro": "Străzile poartă pulsul orașului."
+          },
+          "start": 0.8
+        }
+      ],
+      "x-effects": {
+        "windowLights": "off",
+        "traffic": "off",
+        "roadLamps": "off",
+        "streetLamps": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "firefly": {
+          "enabled": false
+        },
+        "bloom": {
+          "enabled": true,
+          "strength": 0.35,
+          "radius": 0.5,
+          "threshold": 0.8,
+          "resolution": 0.5
+        },
+        "cyberCity": {
+          "enabled": true,
+          "mode": "night",
+          "colors": {
+            "main": "#ff4d6a",
+            "connecting": "#ffc23d",
+            "local": "#3ad6cf"
+          },
+          "timeScale": 10,
+          "lengthScale": 0.6,
+          "tail": 60,
+          "density": 0.35,
+          "gain": 0.6,
+          "halo": 0.5,
+          "scan": {
+            "mode": "boot",
+            "at": 0.6,
+            "seconds": 4.6,
+            "radius": 9500,
+            "width": 420,
+            "centre": [
+              23.5898,
+              46.7697
+            ]
+          },
+          "max": 12000,
+          "mist": 0.06,
+          "mistColor": "#8a8f9c",
+          "core": 0.6,
+          "metres": 0,
+          "width": 1.3
+        },
+        "stars": {
+          "enabled": true,
+          "from": -4,
+          "full": -14,
+          "glow": 0.85,
+          "moonDisc": false,
+          "glint": true,
+          "boost": 1.2,
+          "twinkle": 0.25,
+          "figures": false,
+          "realistic": true
+        },
+        "fog": {
+          "neutral": true
+        },
+        "light": {
+          "neutral": true,
+          "nightIntensity": 0.8
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#2a2e35",
+          "unknownColor": "#2a2e35",
+          "opacity": 1,
+          "verticalGradient": false
+        },
+        "stadiums": {
+          "enabled": false,
+          "grass": "#3a403c"
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 160,
+          "density": 0.0012,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#1a2438",
+          "aerial": true,
+          "clearNear": 250,
+          "glow": "#b9ae98",
+          "glowGain": 0.14,
+          "glowFalloff": 2.2
+        },
+        "bridges": {
+          "enabled": false,
+          "never": true
+        }
+      },
+      "x-path": [
+        [
+          23.5905,
+          46.7712,
+          14.6,
+          -6,
+          60
+        ]
+      ],
+      "x-t": "2026-11-17T19:00",
+      "x-eyebrow": {
+        "en": "Streets",
+        "ro": "Străzile"
+      },
+      "x-key": {
+        "title": {
+          "en": "Streets as light",
+          "ro": "Străzile ca lumină"
+        },
+        "items": [
+          {
+            "color": "#ff4d6a",
+            "label": {
+              "en": "Main roads",
+              "ro": "Drumuri principale"
+            },
+            "of": "cyberCity.colors.main"
+          },
+          {
+            "color": "#ffc23d",
+            "label": {
+              "en": "Connecting streets",
+              "ro": "Străzi de legătură"
+            },
+            "of": "cyberCity.colors.connecting"
+          },
+          {
+            "color": "#3ad6cf",
+            "label": {
+              "en": "Local streets",
+              "ro": "Străzi locale"
+            },
+            "of": "cyberCity.colors.local"
+          }
+        ],
+        "note": {
+          "en": "traffic modeled",
+          "ro": "trafic modelat"
+        }
+      },
+      "x-preset": "night-stadium",
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5724,
+          46.7685
+        ],
+        "zoom": 15.2,
+        "bearing": -25,
+        "pitch": 60
+      },
+      "duration": 8,
+      "title": {
+        "en": "Two stadiums in the glow",
+        "ro": "Două stadioane în mijlocul luminii"
+      },
+      "text": {
+        "en": "Even the landmarks shine only as far as they are mapped: two stadiums, 1.29 km apart.",
+        "ro": "Chiar și reperele strălucesc doar cât sunt cartate: două stadioane, la 1,29 km."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "zboruri::zboruri": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Even the landmarks shine only as far as they are mapped.",
+            "ro": "Chiar și reperele strălucesc doar cât sunt cartate."
+          },
+          "start": 0.8
+        }
+      ],
+      "x-effects": {
+        "firefly": {
+          "enabled": true,
+          "veil": 0.2,
+          "radius": 18,
+          "intensity": 1,
+          "twinkle": 0.2,
+          "layers": "",
+          "lamps": true,
+          "bySun": true,
+          "veilColor": "#1a2230",
+          "color": "#e0b25a"
+        },
+        "bloom": {
+          "enabled": true,
+          "strength": 0.35,
+          "radius": 0.5,
+          "threshold": 0.8,
+          "resolution": 0.5
+        },
+        "cyberCity": {
+          "enabled": true,
+          "mode": "night",
+          "colors": {
+            "main": "#ff4d6a",
+            "connecting": "#ffc23d",
+            "local": "#3ad6cf"
+          },
+          "timeScale": 10,
+          "lengthScale": 0.6,
+          "tail": 60,
+          "density": 0.35,
+          "gain": 0.6,
+          "halo": 0.5,
+          "max": 12000,
+          "mist": 0.06,
+          "mistColor": "#8a8f9c",
+          "core": 0.6,
+          "metres": 0,
+          "width": 1.3
+        },
+        "stars": {
+          "enabled": true,
+          "from": -4,
+          "full": -14,
+          "glow": 0.85,
+          "moonDisc": false,
+          "glint": true,
+          "boost": 1.2,
+          "twinkle": 0.25,
+          "figures": false,
+          "realistic": true
+        },
+        "stadiums": {
+          "color": "#eef3ff",
+          "grass": "#3a403c"
+        },
+        "fog": {
+          "neutral": true
+        },
+        "light": {
+          "neutral": true,
+          "nightIntensity": 0.8
+        },
+        "extrusion": {
+          "unknownColor": "#5f646d",
+          "hue": {
+            "turn": 0.003,
+            "offset": 0.62,
+            "saturation": 0.72,
+            "value": 0.92,
+            "step": 15,
+            "maxH": 330,
+            "glow": 0,
+            "glowWidth": 10,
+            "emissive": 0.06,
+            "bloom": 0.8
+          },
+          "opacity": 0.82,
+          "verticalGradient": true
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 160,
+          "density": 0.0008,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#1a2438",
+          "aerial": true,
+          "clearNear": 250,
+          "glow": "#b9ae98",
+          "glowGain": 0.1,
+          "glowFalloff": 2.2
+        },
+        "bridges": {
+          "enabled": false,
+          "never": true
+        },
+        "windowLights": "off",
+        "timecode": {
+          "enabled": false
+        }
+      },
+      "x-t": "2026-11-17T19:05",
+      "x-preset": "night-stadium",
+      "x-eyebrow": {
+        "en": "Landmarks",
+        "ro": "Reperele"
+      },
+      "x-path": [
+        [
+          23.5738,
+          46.7705,
+          15.3,
+          -10,
+          59
+        ],
+        [
+          23.5756,
+          46.7735,
+          15.2,
+          5,
+          57
+        ]
+      ],
+      "x-key": {
+        "title": {
+          "en": "Landmarks and streets",
+          "ro": "Reperele și străzile"
+        },
+        "items": [
+          {
+            "color": "#e0b25a",
+            "label": {
+              "en": "Mapped street lamp",
+              "ro": "Felinar cartat"
+            },
+            "of": "firefly.color"
+          },
+          {
+            "color": "#ff4d6a",
+            "label": {
+              "en": "Main roads",
+              "ro": "Drumuri principale"
+            },
+            "of": "cyberCity.colors.main"
+          },
+          {
+            "color": "#ffc23d",
+            "label": {
+              "en": "Connecting streets",
+              "ro": "Străzi de legătură"
+            },
+            "of": "cyberCity.colors.connecting"
+          },
+          {
+            "color": "#3ad6cf",
+            "label": {
+              "en": "Local streets",
+              "ro": "Străzi locale"
+            },
+            "of": "cyberCity.colors.local"
+          },
+          {
+            "color": "#9b42eb",
+            "label": {
+              "en": "Building, color by known height",
+              "ro": "Clădire, culoare după înălțimea cunoscută"
+            },
+            "of": "heightHue:45"
+          }
+        ],
+        "note": {
+          "en": "traffic modeled",
+          "ro": "trafic modelat"
+        }
+      },
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.59667,
+          46.78824
+        ],
+        "zoom": 18.5,
+        "bearing": 0,
+        "pitch": 80
+      },
+      "duration": 12.5,
+      "title": {
+        "en": "Where the map is full",
+        "ro": "Unde harta e plină"
+      },
+      "text": {
+        "en": "Here, near the station, people mapped the lamps. The map shines like the street.",
+        "ro": "Aici, lângă gară, oamenii au cartat felinarele. Harta strălucește ca strada."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "zboruri::zboruri": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Here, people mapped the lamps. The map shines like the street.",
+            "ro": "Aici, oamenii au cartat felinarele. Harta strălucește ca strada."
+          },
+          "start": 7.2
+        }
+      ],
+      "x-effects": {
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "traffic": "off",
+        "timecode": {
+          "enabled": false
+        },
+        "edges": {
+          "enabled": false
+        },
+        "windowLights": "on",
+        "cyberCity": {
+          "enabled": true,
+          "mode": "night",
+          "gain": 0.9,
+          "core": 0.35,
+          "halo": 0.6,
+          "width": 1,
+          "timeScale": 2.2,
+          "lengthScale": 0.32,
+          "tail": 55,
+          "density": 0,
+          "minPx": 1.5,
+          "spill": 0.22,
+          "spillReach": 7,
+          "spillFall": 3,
+          "mist": 0.06,
+          "mistColor": "#8a8f9c",
+          "mistDrift": 0.35,
+          "mistScale": 40,
+          "floor": 0.035,
+          "floorColor": "#1a2232",
+          "facadeSpill": 0,
+          "facadeFall": 7,
+          "rim": 0,
+          "rimWidth": 0.6,
+          "lightColor": "",
+          "colors": {
+            "main": "#ff4d6a",
+            "connecting": "#ffc23d",
+            "local": "#3ad6cf"
+          },
+          "metres": 3,
+          "headK": 5,
+          "laneTint": 0,
+          "lanes": 1,
+          "laneOffset": {
+            "main": 0,
+            "connecting": 0,
+            "local": 0
+          }
+        },
+        "firefly": {
+          "enabled": true,
+          "veil": 0,
+          "radius": 19.6,
+          "intensity": 1,
+          "twinkle": 0,
+          "layers": "",
+          "only": "low",
+          "lamps": true,
+          "bySun": false,
+          "veilColor": "#1a2230",
+          "color": "#e0b25a"
+        },
+        "bloom": {
+          "enabled": true,
+          "strength": 0.9,
+          "radius": 0.7,
+          "threshold": 0.4,
+          "resolution": 0.5
+        },
+        "stars": {
+          "enabled": true,
+          "from": -4,
+          "full": -14,
+          "glow": 0.85,
+          "moonDisc": false,
+          "glint": true,
+          "boost": 1.2,
+          "twinkle": 0.25,
+          "figures": false,
+          "realistic": true
+        },
+        "light": {
+          "moon": true
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 160,
+          "density": 0.0012,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#1a2438",
+          "aerial": true,
+          "clearNear": 250,
+          "glow": "#9aa3b2",
+          "glowGain": 0.04,
+          "glowFalloff": 3
+        },
+        "bridges": {
+          "enabled": false,
+          "never": true
+        },
+        "cityTrees": {
+          "enabled": false
+        },
+        "treeFireflies": {
+          "enabled": true,
+          "color": "#5f9a52",
+          "size": 7,
+          "lift": 1,
+          "minPx": 10,
+          "core": 0.5,
+          "pulse": 0.25,
+          "period": 6,
+          "minPxModel": 6,
+          "halo": 0.68,
+          "pulseCore": 0.1
+        },
+        "stadiums": {
+          "grass": "#3a403c"
+        },
+        "waterMirror": {
+          "enabled": false
+        },
+        "windows": {
+          "knownOnly": true,
+          "glow": 0.75,
+          "glowFalloff": 6,
+          "candle": true
+        },
+        "streetSurface": {
+          "enabled": true,
+          "fromZoom": 18.2,
+          "gloss": 0.5,
+          "asphalt": "#22252a",
+          "footway": "#2b2e33",
+          "kerb": "#3a3d42",
+          "paint": "#7d8086"
+        },
+        "cyberCityLine": {
+          "enabled": true,
+          "mode": "night",
+          "metres": 0,
+          "lanes": 1,
+          "width": 1.3,
+          "colors": {
+            "main": "#ff4d6a",
+            "connecting": "#ffc23d",
+            "local": "#3ad6cf"
+          },
+          "gain": 0.8,
+          "core": 0.7,
+          "halo": 0.4,
+          "density": 0.35,
+          "lengthScale": 0.6,
+          "tail": 60,
+          "timeScale": 4.5,
+          "spill": 0,
+          "facadeSpill": 0,
+          "rim": 0,
+          "mist": 0,
+          "laneTint": 0,
+          "max": 12000
+        },
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "glow": 1,
+          "scale": 1
+        }
+      },
+      "x-path": [
+        [
+          23.5967,
+          46.7885,
+          18.75,
+          6,
+          82
+        ]
+      ],
+      "x-t": "2026-11-17T19:10",
+      "x-eyebrow": {
+        "en": "The full map",
+        "ro": "Harta plină"
+      },
+      "x-key": {
+        "title": {
+          "en": "Where the map is full",
+          "ro": "Unde harta e plină"
+        },
+        "items": [
+          {
+            "color": "#e0b25a",
+            "label": {
+              "en": "Mapped street lamp",
+              "ro": "Felinar cartat"
+            },
+            "of": "firefly.color"
+          },
+          {
+            "color": "#5f9a52",
+            "label": {
+              "en": "Tree, mapped (bright) or modeled (faint)",
+              "ro": "Copac, cartat (luminos) sau modelat (slab)"
+            },
+            "of": "treeFireflies.color"
+          }
+        ],
+        "note": {
+          "en": "traffic modeled · windows and mist drawn",
+          "ro": "trafic modelat · ferestre și ceață desenate"
+        }
+      },
+      "x-flyCaps": 1.6,
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5967,
+          46.7885
+        ],
+        "zoom": 18.75,
+        "bearing": 6,
+        "pitch": 82
+      },
+      "duration": 8,
+      "title": {
+        "en": "Away from the center",
+        "ro": "Departe de centru"
+      },
+      "text": {
+        "en": "Walk away from the station, and the map goes quiet: fewer mapped lamps, fewer lights.",
+        "ro": "Îndepărtează-te de gară și harta tace: tot mai puține felinare cartate, tot mai puține lumini."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "zboruri::zboruri": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Walk away from the station, and the map goes quiet.",
+            "ro": "Îndepărtează-te de gară și harta tace."
+          },
+          "start": 0.8
+        }
+      ],
+      "x-effects": {
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "traffic": "off",
+        "timecode": {
+          "enabled": false
+        },
+        "edges": {
+          "enabled": false
+        },
+        "windowLights": "on",
+        "cyberCity": {
+          "enabled": true,
+          "mode": "night",
+          "colors": {
+            "main": "#ff4d6a",
+            "connecting": "#ffc23d",
+            "local": "#3ad6cf"
+          },
+          "timeScale": 2.2,
+          "lengthScale": 0.32,
+          "tail": 55,
+          "density": 0,
+          "gain": 0.9,
+          "halo": 0.6,
+          "max": 12000,
+          "mist": 0.06,
+          "mistColor": "#8a8f9c",
+          "core": 0.35,
+          "metres": 3,
+          "width": 1,
+          "lanes": 1,
+          "spill": 0.22,
+          "facadeSpill": 0,
+          "rim": 0,
+          "laneTint": 0,
+          "spillReach": 7,
+          "spillFall": 3,
+          "minPx": 1.5,
+          "headK": 5,
+          "laneOffset": {
+            "main": 0,
+            "connecting": 0,
+            "local": 0
+          }
+        },
+        "firefly": {
+          "enabled": true,
+          "veil": 0,
+          "radius": 19.6,
+          "intensity": 1,
+          "twinkle": 0,
+          "layers": "",
+          "only": "low",
+          "lamps": true,
+          "bySun": false,
+          "veilColor": "#1a2230",
+          "color": "#e0b25a"
+        },
+        "bloom": {
+          "enabled": true,
+          "strength": 0.9,
+          "radius": 0.7,
+          "threshold": 0.8,
+          "resolution": 0.5
+        },
+        "stars": {
+          "enabled": true,
+          "from": -4,
+          "full": -14,
+          "glow": 0.6,
+          "moonDisc": false,
+          "glint": true,
+          "boost": 1.2,
+          "twinkle": 0.25,
+          "figures": false,
+          "realistic": true
+        },
+        "light": {
+          "moon": true
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 160,
+          "density": 0.0012,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#1a2438",
+          "aerial": true,
+          "clearNear": 250,
+          "glow": "#9aa3b2",
+          "glowGain": 0.04,
+          "glowFalloff": 3
+        },
+        "bridges": {
+          "enabled": false,
+          "never": true
+        },
+        "cityTrees": {
+          "enabled": false
+        },
+        "treeFireflies": {
+          "enabled": true,
+          "color": "#5f9a52",
+          "size": 7,
+          "lift": 1,
+          "minPx": 10,
+          "core": 0.5,
+          "pulse": 0.25,
+          "period": 6,
+          "minPxModel": 6,
+          "halo": 0.68,
+          "pulseCore": 0.1
+        },
+        "stadiums": {
+          "grass": "#3a403c"
+        },
+        "waterMirror": {
+          "enabled": false
+        },
+        "windows": {
+          "knownOnly": true,
+          "glow": 0.75,
+          "glowFalloff": 6,
+          "candle": true
+        },
+        "streetSurface": {
+          "enabled": true,
+          "fromZoom": 18.2,
+          "gloss": 0.5,
+          "asphalt": "#22252a",
+          "footway": "#2b2e33",
+          "kerb": "#3a3d42",
+          "paint": "#7d8086"
+        },
+        "cyberCityLine": {
+          "enabled": true,
+          "mode": "night",
+          "metres": 0,
+          "lanes": 1,
+          "width": 1.3,
+          "colors": {
+            "main": "#ff4d6a",
+            "connecting": "#ffc23d",
+            "local": "#3ad6cf"
+          },
+          "gain": 0.8,
+          "core": 0.7,
+          "halo": 0.4,
+          "density": 0.35,
+          "lengthScale": 0.6,
+          "tail": 60,
+          "timeScale": 4.5,
+          "spill": 0,
+          "facadeSpill": 0,
+          "rim": 0,
+          "mist": 0,
+          "laneTint": 0,
+          "max": 12000
+        },
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "glow": 1,
+          "scale": 1
+        }
+      },
+      "x-path": [
+        [
+          23.5985,
+          46.7868,
+          17.9,
+          15,
+          78
+        ],
+        [
+          23.601,
+          46.7845,
+          17.4,
+          25,
+          74
+        ]
+      ],
+      "x-t": "2026-11-17T19:15",
+      "x-eyebrow": {
+        "en": "Far from the center",
+        "ro": "Departe de centru"
+      },
+      "x-key": {
+        "title": {
+          "en": "The map goes quiet",
+          "ro": "Harta tace"
+        },
+        "items": [
+          {
+            "color": "#e0b25a",
+            "label": {
+              "en": "Mapped street lamp",
+              "ro": "Felinar cartat"
+            },
+            "of": "firefly.color"
+          }
+        ],
+        "note": {
+          "en": "traffic modeled · windows and mist drawn",
+          "ro": "trafic modelat · ferestre și ceață desenate"
+        }
+      },
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6312,
+          46.7457
+        ],
+        "zoom": 17.4,
+        "bearing": 35,
+        "pitch": 74
+      },
+      "duration": 8,
+      "title": {
+        "en": "The map goes quiet",
+        "ro": "Harta tace"
+      },
+      "text": {
+        "en": "Far from the center, the satellite still sees light. The map sees almost none.",
+        "ro": "Departe de centru, satelitul încă vede lumină. Harta, aproape deloc."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "zboruri::zboruri": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "From orbit, this neighborhood is brighter than half the city.",
+            "ro": "Din orbită, cartierul ăsta e mai luminos decât jumătate din oraș."
+          },
+          "start": 2
+        }
+      ],
+      "x-effects": {
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "traffic": "off",
+        "timecode": {
+          "enabled": false
+        },
+        "edges": {
+          "enabled": false
+        },
+        "windowLights": "on",
+        "cyberCity": {
+          "enabled": true,
+          "mode": "night",
+          "colors": {
+            "main": "#ff4d6a",
+            "connecting": "#ffc23d",
+            "local": "#5ccfc0"
+          },
+          "timeScale": 2.2,
+          "lengthScale": 0.32,
+          "tail": 55,
+          "density": 0,
+          "gain": 0.3,
+          "halo": 0.25,
+          "max": 12000,
+          "mist": 0.06,
+          "mistColor": "#8a8f9c",
+          "core": 0.15,
+          "metres": 3,
+          "width": 1,
+          "lanes": 1,
+          "spill": 0.1,
+          "facadeSpill": 0,
+          "rim": 0,
+          "laneTint": 0,
+          "spillReach": 7,
+          "spillFall": 3,
+          "minPx": 1.5,
+          "headK": 5,
+          "laneOffset": {
+            "main": 0,
+            "connecting": 0,
+            "local": 0
+          }
+        },
+        "stars": {
+          "enabled": true,
+          "from": -4,
+          "full": -14,
+          "glow": 0.05,
+          "moonDisc": false,
+          "glint": true,
+          "boost": 1.2,
+          "twinkle": 0.25,
+          "figures": false,
+          "realistic": true
+        },
+        "light": {
+          "moon": true
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 130,
+          "density": 0.0026,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#1a2438",
+          "aerial": true,
+          "clearNear": 60,
+          "glow": "#9aa3b2",
+          "glowGain": 0.04,
+          "glowFalloff": 3
+        },
+        "bridges": {
+          "enabled": false,
+          "never": true
+        },
+        "cityTrees": {
+          "enabled": false
+        },
+        "treeFireflies": {
+          "enabled": true,
+          "color": "#5f9a52",
+          "size": 7,
+          "lift": 1,
+          "minPx": 10,
+          "core": 0.5,
+          "pulse": 0.25,
+          "period": 6,
+          "minPxModel": 6,
+          "halo": 0.68,
+          "pulseCore": 0.1
+        },
+        "firefly": {
+          "enabled": true,
+          "lamps": true,
+          "color": "#e0b25a",
+          "radius": 28,
+          "intensity": 0.4,
+          "veil": 0,
+          "twinkle": 0,
+          "layers": "",
+          "only": "low",
+          "bySun": false
+        },
+        "skyLabels": {
+          "enabled": false
+        },
+        "stadiums": {
+          "grass": "#3a403c"
+        },
+        "waterMirror": {
+          "enabled": false
+        },
+        "windows": {
+          "knownOnly": true,
+          "glow": 0.75,
+          "glowFalloff": 6,
+          "candle": true
+        },
+        "streetSurface": {
+          "enabled": true,
+          "fromZoom": 18.2,
+          "gloss": 0.5,
+          "asphalt": "#22252a",
+          "footway": "#2b2e33",
+          "kerb": "#3a3d42",
+          "paint": "#7d8086"
+        },
+        "bloom": {
+          "enabled": true,
+          "strength": 0.35,
+          "radius": 0.5,
+          "threshold": 0.9,
+          "resolution": 0.5
+        },
+        "cyberCityLine": {
+          "enabled": true,
+          "mode": "night",
+          "metres": 0,
+          "lanes": 1,
+          "width": 1.3,
+          "colors": {
+            "main": "#ff4d6a",
+            "connecting": "#ffc23d",
+            "local": "#5ccfc0"
+          },
+          "gain": 0.3,
+          "core": 0.25,
+          "halo": 0.2,
+          "density": 0,
+          "lengthScale": 0.6,
+          "tail": 60,
+          "timeScale": 4.5,
+          "spill": 0,
+          "facadeSpill": 0,
+          "rim": 0,
+          "mist": 0,
+          "laneTint": 0,
+          "max": 12000,
+          "solo": {
+            "centre": [
+              23.63338,
+              46.7474
+            ],
+            "radius": 140,
+            "every": 3
+          }
+        },
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "glow": 1,
+          "scale": 1
+        }
+      },
+      "x-path": [
+        [
+          23.6331,
+          46.747,
+          17.6,
+          38,
+          76
+        ]
+      ],
+      "x-t": "2026-11-17T22:50",
+      "x-eyebrow": {
+        "en": "Far from the center",
+        "ro": "Departe de centru"
+      },
+      "x-key": {
+        "title": {
+          "en": "The map goes quiet",
+          "ro": "Harta tace"
+        },
+        "items": [
+          {
+            "color": "#e0b25a",
+            "label": {
+              "en": "Mapped street lamp",
+              "ro": "Felinar cartat"
+            },
+            "of": "firefly.color"
+          }
+        ],
+        "note": {
+          "en": "traffic modeled · windows and mist drawn",
+          "ro": "trafic modelat · ferestre și ceață desenate"
+        }
+      },
+      "x-entry": "dissolve",
+      "x-dissolveS": 1.6,
+      "x-dissolveHold": 0.3,
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6331,
+          46.747
+        ],
+        "zoom": 17.6,
+        "bearing": 38,
+        "pitch": 76
+      },
+      "duration": 16,
+      "title": {
+        "en": "Not on the map yet",
+        "ro": "Încă nu e pe hartă"
+      },
+      "text": {
+        "en": "On Strada Păunului, in Borhanci: this street is on the map. Its lights are not, yet.",
+        "ro": "Pe Strada Păunului, în Borhanci: strada asta e pe hartă. Luminile ei, încă nu."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "zboruri::zboruri": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "This street is on the map. Its lights are not, yet.",
+            "ro": "Strada asta e pe hartă. Luminile ei, încă nu."
+          },
+          "start": 1.5
+        }
+      ],
+      "x-effects": {
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "traffic": "off",
+        "timecode": {
+          "enabled": false
+        },
+        "edges": {
+          "enabled": false
+        },
+        "windowLights": "on",
+        "cyberCity": {
+          "enabled": true,
+          "mode": "night",
+          "gain": 0.3,
+          "core": 0.15,
+          "halo": 0.25,
+          "width": 1,
+          "timeScale": 2.2,
+          "lengthScale": 0.32,
+          "tail": 55,
+          "density": 0,
+          "minPx": 1.5,
+          "spill": 0.1,
+          "spillReach": 7,
+          "spillFall": 3,
+          "mist": 0.2,
+          "mistColor": "#8c8e96",
+          "mistDrift": 0.12,
+          "mistScale": 30,
+          "floor": 0.045,
+          "floorColor": "#1c2330",
+          "facadeSpill": 0,
+          "facadeFall": 4,
+          "rim": 0,
+          "rimWidth": 0.45,
+          "lightColor": "",
+          "colors": {
+            "main": "#ff4d6a",
+            "connecting": "#ffc23d",
+            "local": "#5ccfc0"
+          },
+          "metres": 3,
+          "headK": 5,
+          "lanes": 1,
+          "laneTint": 0,
+          "laneOffset": {
+            "main": 0,
+            "connecting": 0,
+            "local": 0
+          }
+        },
+        "stars": {
+          "enabled": true,
+          "from": -4,
+          "full": -14,
+          "glow": 0.05,
+          "moonDisc": false,
+          "glint": true,
+          "boost": 1.2,
+          "twinkle": 0.25,
+          "figures": false,
+          "realistic": true
+        },
+        "light": {
+          "moon": true
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 130,
+          "density": 0.0026,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#1a2438",
+          "aerial": true,
+          "clearNear": 60,
+          "glow": "#9aa3b2",
+          "glowGain": 0.04,
+          "glowFalloff": 3
+        },
+        "bridges": {
+          "enabled": false,
+          "never": true
+        },
+        "cityTrees": {
+          "enabled": false
+        },
+        "treeFireflies": {
+          "enabled": true,
+          "color": "#5f9a52",
+          "size": 7,
+          "lift": 1,
+          "minPx": 10,
+          "core": 0.5,
+          "pulse": 0.25,
+          "period": 6,
+          "minPxModel": 6,
+          "halo": 0.68,
+          "pulseCore": 0.1
+        },
+        "firefly": {
+          "enabled": true,
+          "lamps": true,
+          "color": "#e0b25a",
+          "radius": 28,
+          "intensity": 0.4,
+          "veil": 0,
+          "twinkle": 0,
+          "layers": "",
+          "only": "low",
+          "bySun": false
+        },
+        "skyLabels": {
+          "enabled": false
+        },
+        "stadiums": {
+          "grass": "#3a403c"
+        },
+        "waterMirror": {
+          "enabled": false
+        },
+        "windows": {
+          "knownOnly": true,
+          "glow": 0.75,
+          "glowFalloff": 6,
+          "candle": true
+        },
+        "streetSurface": {
+          "enabled": true,
+          "fromZoom": 18.2,
+          "gloss": 0.5,
+          "asphalt": "#22252a",
+          "footway": "#2b2e33",
+          "kerb": "#3a3d42",
+          "paint": "#7d8086"
+        },
+        "cyberCityLine": {
+          "enabled": true,
+          "mode": "night",
+          "metres": 0,
+          "lanes": 1,
+          "width": 1.3,
+          "colors": {
+            "main": "#ff4d6a",
+            "connecting": "#ffc23d",
+            "local": "#5ccfc0"
+          },
+          "gain": 0.3,
+          "core": 0.25,
+          "halo": 0.2,
+          "density": 0,
+          "lengthScale": 0.6,
+          "tail": 60,
+          "timeScale": 4.5,
+          "spill": 0,
+          "facadeSpill": 0,
+          "rim": 0,
+          "mist": 0,
+          "laneTint": 0,
+          "max": 12000,
+          "solo": {
+            "centre": [
+              23.63338,
+              46.7474
+            ],
+            "radius": 140,
+            "every": 3
+          }
+        },
+        "bloom": {
+          "enabled": true,
+          "threshold": 0.9,
+          "resolution": 0.5
+        },
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "glow": 1,
+          "scale": 1
+        }
+      },
+      "x-path": [
+        [
+          23.63362,
+          46.74761,
+          18.5,
+          38,
+          80
+        ],
+        [
+          23.63368,
+          46.74766,
+          18.58,
+          40,
+          81
+        ],
+        [
+          23.6337,
+          46.74768,
+          18.6,
+          40,
+          85
+        ]
+      ],
+      "x-t": "2026-11-17T23:00",
+      "x-eyebrow": {
+        "en": "Street level",
+        "ro": "La nivelul străzii"
+      },
+      "x-key": {
+        "title": {
+          "en": "The map goes quiet",
+          "ro": "Harta tace"
+        },
+        "items": [
+          {
+            "color": "#e0b25a",
+            "label": {
+              "en": "Mapped street lamp",
+              "ro": "Felinar cartat"
+            },
+            "of": "firefly.color"
+          }
+        ],
+        "note": {
+          "en": "traffic modeled · windows and mist drawn",
+          "ro": "trafic modelat · ferestre și ceață desenate"
+        }
+      },
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.59,
+          46.77
+        ],
+        "zoom": 8.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 9,
+      "title": {
+        "en": "Light is data",
+        "ro": "Lumina e date"
+      },
+      "text": {
+        "en": "Which street in your city is dark on the map?",
+        "ro": "Care stradă din orașul tău e întunecată pe hartă?"
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "zboruri::zboruri": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Which street in your city is dark on the map?",
+            "ro": "Care stradă din orașul tău e întunecată pe hartă?"
+          },
+          "start": 0.9
+        }
+      ],
+      "x-effects": {
+        "satelliteNight": {
+          "enabled": true,
+          "opacity": 0.95,
+          "fadeFrom": 12.5,
+          "fadeTo": 14
+        },
+        "firefly": {
+          "enabled": false
+        },
+        "windowLights": "off",
+        "traffic": "off",
+        "roadLamps": "off",
+        "streetLamps": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "scaleBar": true,
+        "stars": {
+          "enabled": true,
+          "from": -4,
+          "full": -14,
+          "glow": 0.3,
+          "moonDisc": false,
+          "glint": true,
+          "boost": 1.2,
+          "twinkle": 0.25,
+          "figures": false,
+          "realistic": true
+        },
+        "light": {
+          "moon": true
+        },
+        "bridges": {
+          "enabled": false,
+          "never": true
+        },
+        "stadiums": {
+          "grass": "#3a403c"
+        }
+      },
+      "x-t": "2026-11-17T23:10",
+      "x-flyCaps": 3,
+      "x-modules": []
+    }
+  ]
+}

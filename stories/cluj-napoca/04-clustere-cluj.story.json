@@ -1,0 +1,1948 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "04-clustere-cluj",
+  "title": {
+    "ro": "Unde se adună orașul",
+    "en": "Where the city gathers"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "noapte",
+  "x-audio": {
+    "src": "music/sub_clair-ambient-instrumental-579510.mp3",
+    "credit": "Music: Sub_Clair (Pixabay)",
+    "license": "Pixabay Content License, ID 579510 (\"Ambient Instrumental\"; from 0 s, the track comes down by itself at the end)"
+  },
+  "x-modules": [
+    "servicii",
+    "sanatate",
+    "goluri"
+  ],
+  "x-cover": {
+    "step": 3,
+    "at": 10,
+    "text": {
+      "ro": "UNDE SE ADUNĂ ORAȘUL",
+      "en": "WHERE THE CITY GATHERS"
+    }
+  },
+  "x-t": "2026-11-04T21:00",
+  "x-clip": {
+    "text": "short",
+    "timeScale": true,
+    "endingFly": 11,
+    "lineOut": 2.2
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.5898,
+          46.7713
+        ],
+        "zoom": 14.6,
+        "bearing": 0,
+        "pitch": 50
+      },
+      "duration": 6,
+      "title": {
+        "ro": "Unde se adună orașul",
+        "en": "Where the city gathers"
+      },
+      "text": {
+        "ro": "Centrul: 911 de locuri pe 77,2 ha, 8 din 8 tipuri de servicii, cât ~100 de terenuri de fotbal.",
+        "en": "The center: 911 places in 77.2 ha, 8 of 8 kinds of service, the area of ~100 football pitches."
+      },
+      "layers": {
+        "servicii::servicii-noduri": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-linie": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nestabil": {
+          "visible": true
+        },
+        "servicii::servicii-cluster": {
+          "visible": true
+        },
+        "servicii::servicii-inel": {
+          "visible": true
+        },
+        "servicii::servicii": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nume": {
+          "visible": true
+        },
+        "sanatate::sanatate-zone": {
+          "visible": false
+        },
+        "sanatate::sanatate": {
+          "visible": false
+        },
+        "sanatate::sanatate-nume": {
+          "visible": false
+        },
+        "goluri::goluri": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "911 de magazine, cafenele, medici în centru.",
+            "en": "911 shops, cafés, doctors in the center."
+          },
+          "start": 0.3,
+          "end": 3
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "Toate pe ~100 de terenuri de fotbal.",
+            "en": "Packed into ~100 football pitches."
+          },
+          "start": 3.1
+        }
+      ],
+      "x-big": {
+        "ro": "{knots.centru_n} LOCURI",
+        "en": "{knots.centru_n} PLACES"
+      },
+      "x-bigAt": 1,
+      "x-key": {
+        "title": {
+          "ro": "Culoarea: tipul de serviciu",
+          "en": "Color: the kind of service"
+        },
+        "note": {
+          "ro": "Un nod ia culoarea serviciului mai des acolo decât în rest.",
+          "en": "A knot takes the service more frequent there than elsewhere."
+        },
+        "items": [
+          {
+            "color": "#f2994a",
+            "label": {
+              "ro": "Mâncare și băutură",
+              "en": "Food & drink"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "ro": "Magazine",
+              "en": "Shops"
+            }
+          },
+          {
+            "color": "#e8c547",
+            "label": {
+              "ro": "Piețe",
+              "en": "Markets"
+            }
+          },
+          {
+            "color": "#e5484d",
+            "label": {
+              "ro": "Sănătate și farmacii",
+              "en": "Health & pharmacies"
+            }
+          },
+          {
+            "color": "#9860f0",
+            "label": {
+              "ro": "Educație",
+              "en": "Schools & learning"
+            }
+          },
+          {
+            "color": "#c2477a",
+            "label": {
+              "ro": "Cultură și culte",
+              "en": "Culture & worship"
+            }
+          },
+          {
+            "color": "#38c078",
+            "label": {
+              "ro": "Sport și parcuri",
+              "en": "Sport & parks"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "ro": "Servicii publice și bănci",
+              "en": "Public services & banks"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "servicii"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12,
+        "bearing": 0,
+        "pitch": 30
+      },
+      "duration": 6,
+      "title": {
+        "ro": "Unde se adună orașul",
+        "en": "Where the city gathers"
+      },
+      "text": {
+        "ro": "Misiunea zilei 4: găsește nodurile. 4 734 de locuri cartate în OpenStreetMap. Numărate pe teren, nu după zoom, ele formează 27 de noduri.",
+        "en": "Day 4 mission: find the knots. 4,734 places mapped in OpenStreetMap. Counted on the ground, not by zoom, they form 27 knots."
+      },
+      "layers": {
+        "servicii::servicii-noduri": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-linie": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nestabil": {
+          "visible": true
+        },
+        "servicii::servicii-cluster": {
+          "visible": true
+        },
+        "servicii::servicii-inel": {
+          "visible": true
+        },
+        "servicii::servicii": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nume": {
+          "visible": true
+        },
+        "sanatate::sanatate-zone": {
+          "visible": false
+        },
+        "sanatate::sanatate": {
+          "visible": false
+        },
+        "sanatate::sanatate-nume": {
+          "visible": false
+        },
+        "goluri::goluri": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Ziua 4: găsește nodurile. 4 734 de locuri în OSM, numărate pe teren: 27 de noduri.",
+            "en": "Day 4: find the knots. 4,734 places in OSM, counted on the ground: 27 knots."
+          }
+        }
+      ],
+      "x-video": false,
+      "x-key": {
+        "title": {
+          "ro": "Culoarea: tipul de serviciu",
+          "en": "Color: the kind of service"
+        },
+        "note": {
+          "ro": "Un nod ia culoarea serviciului mai des acolo decât în rest.",
+          "en": "A knot takes the service more frequent there than elsewhere."
+        },
+        "items": [
+          {
+            "color": "#f2994a",
+            "label": {
+              "ro": "Mâncare și băutură",
+              "en": "Food & drink"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "ro": "Magazine",
+              "en": "Shops"
+            }
+          },
+          {
+            "color": "#e8c547",
+            "label": {
+              "ro": "Piețe",
+              "en": "Markets"
+            }
+          },
+          {
+            "color": "#e5484d",
+            "label": {
+              "ro": "Sănătate și farmacii",
+              "en": "Health & pharmacies"
+            }
+          },
+          {
+            "color": "#9860f0",
+            "label": {
+              "ro": "Educație",
+              "en": "Schools & learning"
+            }
+          },
+          {
+            "color": "#c2477a",
+            "label": {
+              "ro": "Cultură și culte",
+              "en": "Culture & worship"
+            }
+          },
+          {
+            "color": "#38c078",
+            "label": {
+              "ro": "Sport și parcuri",
+              "en": "Sport & parks"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "ro": "Servicii publice și bănci",
+              "en": "Public services & banks"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "servicii"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5915,
+          46.769
+        ],
+        "zoom": 13.2,
+        "bearing": 0,
+        "pitch": 35
+      },
+      "duration": 7,
+      "flight": 2,
+      "title": {
+        "ro": "Unde se adună orașul",
+        "en": "Where the city gathers"
+      },
+      "text": {
+        "ro": "Grupurile de locuri, ca inele: fiecare arc e un tip de serviciu, în mijloc câte locuri are grupul. Gruparea se schimbă cu zoomul; nodurile sunt cele numărate pe teren.",
+        "en": "The groups of places as rings: each arc is one kind of service, in the middle how many places the group holds. The grouping changes with the zoom; the knots are the ones counted on the ground."
+      },
+      "layers": {
+        "servicii::servicii-noduri": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-linie": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nestabil": {
+          "visible": true
+        },
+        "servicii::servicii-cluster": {
+          "visible": true
+        },
+        "servicii::servicii-inel": {
+          "visible": true
+        },
+        "servicii::servicii": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nume": {
+          "visible": true
+        },
+        "sanatate::sanatate-zone": {
+          "visible": false
+        },
+        "sanatate::sanatate": {
+          "visible": false
+        },
+        "sanatate::sanatate-nume": {
+          "visible": false
+        },
+        "goluri::goluri": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Fiecare inel: ce servicii sunt în grup.",
+            "en": "Each ring: the services in one group."
+          },
+          "start": 0.3,
+          "end": 3.8
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "În mijloc: câte locuri are grupul.",
+            "en": "In the middle: how many places."
+          },
+          "start": 4
+        }
+      ],
+      "x-effects": {
+        "serviceRings": {
+          "scale": 1.6
+        }
+      },
+      "x-key": {
+        "title": {
+          "ro": "Inelul: tipurile de servicii",
+          "en": "The ring: the kinds of service"
+        },
+        "note": {
+          "ro": "Fiecare arc e un tip; numărul din mijloc, locurile.",
+          "en": "Each arc is one kind; the number, the places."
+        },
+        "items": [
+          {
+            "color": "#f2994a",
+            "label": {
+              "ro": "Mâncare și băutură",
+              "en": "Food & drink"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "ro": "Magazine",
+              "en": "Shops"
+            }
+          },
+          {
+            "color": "#e8c547",
+            "label": {
+              "ro": "Piețe",
+              "en": "Markets"
+            }
+          },
+          {
+            "color": "#e5484d",
+            "label": {
+              "ro": "Sănătate și farmacii",
+              "en": "Health & pharmacies"
+            }
+          },
+          {
+            "color": "#9860f0",
+            "label": {
+              "ro": "Educație",
+              "en": "Schools & learning"
+            }
+          },
+          {
+            "color": "#c2477a",
+            "label": {
+              "ro": "Cultură și culte",
+              "en": "Culture & worship"
+            }
+          },
+          {
+            "color": "#38c078",
+            "label": {
+              "ro": "Sport și parcuri",
+              "en": "Sport & parks"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "ro": "Servicii publice și bănci",
+              "en": "Public services & banks"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "servicii"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5894,
+          46.7615
+        ],
+        "zoom": 12.55,
+        "bearing": 0,
+        "pitch": 55
+      },
+      "duration": 13,
+      "flight": 2,
+      "title": {
+        "ro": "Unde se adună orașul",
+        "en": "Where the city gathers"
+      },
+      "text": {
+        "ro": "Locurile ca un relief: cu cât mai dese, cu atât mai sus. În linia interioară stă un sfert din locuri, în cea exterioară trei sferturi (estimat, pe 200 m).",
+        "en": "The places as a relief: the denser, the higher. Inside the inner line stands a quarter of all places, inside the outer one three quarters (estimated, over 200 m)."
+      },
+      "layers": {
+        "servicii::servicii-noduri": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-linie": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nestabil": {
+          "visible": true
+        },
+        "servicii::servicii-cluster": {
+          "visible": true
+        },
+        "servicii::servicii-inel": {
+          "visible": true
+        },
+        "servicii::servicii": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nume": {
+          "visible": true
+        },
+        "sanatate::sanatate-zone": {
+          "visible": false
+        },
+        "sanatate::sanatate": {
+          "visible": false
+        },
+        "sanatate::sanatate-nume": {
+          "visible": false
+        },
+        "goluri::goluri": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Din locuri, noduri: cu cât mai dese, cu atât mai sus.",
+            "en": "From places to knots: the denser, the higher."
+          },
+          "start": 0.3,
+          "end": 3.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "Aproape 6 din 10 locuri stau într-un nod.",
+            "en": "Almost 6 in 10 places stand in a knot."
+          },
+          "start": 3.8,
+          "end": 6.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "În linia interioară: un sfert din locuri.",
+            "en": "Inside the inner line: a quarter of all places."
+          },
+          "start": 7.2,
+          "end": 10.2
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "În cea exterioară: trei sferturi.",
+            "en": "Inside the outer one: three quarters."
+          },
+          "start": 10.4
+        }
+      ],
+      "x-effects": {
+        "densityRelief": {
+          "enabled": true,
+          "delay": 1,
+          "seconds": 6,
+          "height": 900,
+          "linesAt": 7
+        },
+        "serviceRings": {
+          "hidden": true
+        }
+      },
+      "x-key": {
+        "title": {
+          "ro": "Locuri (densitate estimată)",
+          "en": "Places (estimated density)"
+        },
+        "colors": [
+          "#1d3a6e",
+          "#ffd166",
+          "#d2fa23"
+        ],
+        "low": {
+          "ro": "mai rare",
+          "en": "fewer"
+        },
+        "high": {
+          "ro": "mai dese",
+          "en": "denser"
+        }
+      },
+      "x-modules": [
+        "servicii"
+      ],
+      "x-hold": 4
+    },
+    {
+      "camera": {
+        "center": [
+          23.5967,
+          46.7556
+        ],
+        "zoom": 14.4,
+        "bearing": 0,
+        "pitch": 50
+      },
+      "duration": 5,
+      "flight": 3,
+      "title": {
+        "ro": "Unde se adună orașul",
+        "en": "Where the city gathers"
+      },
+      "text": {
+        "ro": "Bună Ziua: 147 de locuri, un nod condus de sănătate. Fiecare nod are culoarea serviciului care e mai des acolo decât în rest.",
+        "en": "Bună Ziua: 147 places, a knot led by health. Each knot takes the color of the service more frequent there than in the rest of the city."
+      },
+      "layers": {
+        "servicii::servicii-noduri": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-linie": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nestabil": {
+          "visible": true
+        },
+        "servicii::servicii-cluster": {
+          "visible": true
+        },
+        "servicii::servicii-inel": {
+          "visible": true
+        },
+        "servicii::servicii": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nume": {
+          "visible": true
+        },
+        "sanatate::sanatate-zone": {
+          "visible": false
+        },
+        "sanatate::sanatate": {
+          "visible": false
+        },
+        "sanatate::sanatate-nume": {
+          "visible": false
+        },
+        "goluri::goluri": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Fiecare nod are propriul caracter.",
+            "en": "Each knot has its own character."
+          },
+          "start": 0.3,
+          "end": 2.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "Bună Ziua: un nod condus de sănătate.",
+            "en": "Bună Ziua: a knot led by health."
+          },
+          "start": 2.5
+        }
+      ],
+      "x-effects": {
+        "serviceRings": {
+          "hidden": true
+        }
+      },
+      "x-key": {
+        "title": {
+          "ro": "Culoarea: tipul de serviciu",
+          "en": "Color: the kind of service"
+        },
+        "note": {
+          "ro": "Un nod ia culoarea serviciului mai des acolo decât în rest.",
+          "en": "A knot takes the service more frequent there than elsewhere."
+        },
+        "items": [
+          {
+            "color": "#f2994a",
+            "label": {
+              "ro": "Mâncare și băutură",
+              "en": "Food & drink"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "ro": "Magazine",
+              "en": "Shops"
+            }
+          },
+          {
+            "color": "#e8c547",
+            "label": {
+              "ro": "Piețe",
+              "en": "Markets"
+            }
+          },
+          {
+            "color": "#e5484d",
+            "label": {
+              "ro": "Sănătate și farmacii",
+              "en": "Health & pharmacies"
+            }
+          },
+          {
+            "color": "#9860f0",
+            "label": {
+              "ro": "Educație",
+              "en": "Schools & learning"
+            }
+          },
+          {
+            "color": "#c2477a",
+            "label": {
+              "ro": "Cultură și culte",
+              "en": "Culture & worship"
+            }
+          },
+          {
+            "color": "#38c078",
+            "label": {
+              "ro": "Sport și parcuri",
+              "en": "Sport & parks"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "ro": "Servicii publice și bănci",
+              "en": "Public services & banks"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "servicii"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5873,
+          46.783
+        ],
+        "zoom": 15.4,
+        "bearing": 0,
+        "pitch": 50
+      },
+      "duration": 7,
+      "title": {
+        "ro": "Unde se adună orașul",
+        "en": "Where the city gathers"
+      },
+      "text": {
+        "ro": "Strada Horea, spre Gară: un nod lung care urmează strada, 89 de locuri, mai ales magazine și mâncare.",
+        "en": "Horea street, towards the station: a long knot that follows the street, 89 places, mostly shops and food."
+      },
+      "layers": {
+        "servicii::servicii-noduri": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-linie": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nestabil": {
+          "visible": true
+        },
+        "servicii::servicii-cluster": {
+          "visible": true
+        },
+        "servicii::servicii-inel": {
+          "visible": true
+        },
+        "servicii::servicii": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nume": {
+          "visible": true
+        },
+        "sanatate::sanatate-zone": {
+          "visible": false
+        },
+        "sanatate::sanatate": {
+          "visible": false
+        },
+        "sanatate::sanatate-nume": {
+          "visible": false
+        },
+        "goluri::goluri": {
+          "visible": false
+        }
+      },
+      "x-video": false,
+      "x-effects": {
+        "serviceRings": {
+          "hidden": true
+        }
+      },
+      "x-key": {
+        "title": {
+          "ro": "Culoarea: tipul de serviciu",
+          "en": "Color: the kind of service"
+        },
+        "note": {
+          "ro": "Un nod ia culoarea serviciului mai des acolo decât în rest.",
+          "en": "A knot takes the service more frequent there than elsewhere."
+        },
+        "items": [
+          {
+            "color": "#f2994a",
+            "label": {
+              "ro": "Mâncare și băutură",
+              "en": "Food & drink"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "ro": "Magazine",
+              "en": "Shops"
+            }
+          },
+          {
+            "color": "#e8c547",
+            "label": {
+              "ro": "Piețe",
+              "en": "Markets"
+            }
+          },
+          {
+            "color": "#e5484d",
+            "label": {
+              "ro": "Sănătate și farmacii",
+              "en": "Health & pharmacies"
+            }
+          },
+          {
+            "color": "#9860f0",
+            "label": {
+              "ro": "Educație",
+              "en": "Schools & learning"
+            }
+          },
+          {
+            "color": "#c2477a",
+            "label": {
+              "ro": "Cultură și culte",
+              "en": "Culture & worship"
+            }
+          },
+          {
+            "color": "#38c078",
+            "label": {
+              "ro": "Sport și parcuri",
+              "en": "Sport & parks"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "ro": "Servicii publice și bănci",
+              "en": "Public services & banks"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "servicii"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5501,
+          46.7578
+        ],
+        "zoom": 14.6,
+        "bearing": 0,
+        "pitch": 50
+      },
+      "duration": 7,
+      "title": {
+        "ro": "Unde se adună orașul",
+        "en": "Where the city gathers"
+      },
+      "text": {
+        "ro": "Mănăștur: cel mai mare cartier are nodul lui pe Calea Florești, 105 de locuri, cu mai puține tipuri (7 din 8).",
+        "en": "Manastur: the largest neighborhood has its own knot on Calea Floresti, 105 places, with fewer kinds (7 of 8)."
+      },
+      "layers": {
+        "servicii::servicii-noduri": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-linie": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nestabil": {
+          "visible": true
+        },
+        "servicii::servicii-cluster": {
+          "visible": true
+        },
+        "servicii::servicii-inel": {
+          "visible": true
+        },
+        "servicii::servicii": {
+          "visible": true
+        },
+        "servicii::servicii-noduri-nume": {
+          "visible": true
+        },
+        "sanatate::sanatate-zone": {
+          "visible": false
+        },
+        "sanatate::sanatate": {
+          "visible": false
+        },
+        "sanatate::sanatate-nume": {
+          "visible": false
+        },
+        "goluri::goluri": {
+          "visible": false
+        }
+      },
+      "x-video": false,
+      "x-effects": {
+        "serviceRings": {
+          "hidden": true
+        }
+      },
+      "x-key": {
+        "title": {
+          "ro": "Culoarea: tipul de serviciu",
+          "en": "Color: the kind of service"
+        },
+        "note": {
+          "ro": "Un nod ia culoarea serviciului mai des acolo decât în rest.",
+          "en": "A knot takes the service more frequent there than elsewhere."
+        },
+        "items": [
+          {
+            "color": "#f2994a",
+            "label": {
+              "ro": "Mâncare și băutură",
+              "en": "Food & drink"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "ro": "Magazine",
+              "en": "Shops"
+            }
+          },
+          {
+            "color": "#e8c547",
+            "label": {
+              "ro": "Piețe",
+              "en": "Markets"
+            }
+          },
+          {
+            "color": "#e5484d",
+            "label": {
+              "ro": "Sănătate și farmacii",
+              "en": "Health & pharmacies"
+            }
+          },
+          {
+            "color": "#9860f0",
+            "label": {
+              "ro": "Educație",
+              "en": "Schools & learning"
+            }
+          },
+          {
+            "color": "#c2477a",
+            "label": {
+              "ro": "Cultură și culte",
+              "en": "Culture & worship"
+            }
+          },
+          {
+            "color": "#38c078",
+            "label": {
+              "ro": "Sport și parcuri",
+              "en": "Sport & parks"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "ro": "Servicii publice și bănci",
+              "en": "Public services & banks"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "servicii"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.2,
+        "bearing": 0,
+        "pitch": 35
+      },
+      "duration": 7,
+      "flight": 3,
+      "title": {
+        "ro": "Unde se adună orașul",
+        "en": "Where the city gathers"
+      },
+      "text": {
+        "ro": "Trei hărți dedicate: 187 locuri de sănătate, 110 școli și grădinițe, 76 locuri de cultură. Pe cartiere: câte sunt, locuitori la una și minutele pe jos până la cel mai apropiat.",
+        "en": "Three dedicated maps: 187 health places, 110 schools and kindergartens, 76 places of culture. By neighborhood: how many, residents per one and the minutes on foot to the nearest one."
+      },
+      "layers": {
+        "servicii::servicii-noduri": {
+          "visible": false
+        },
+        "servicii::servicii-noduri-linie": {
+          "visible": false
+        },
+        "servicii::servicii-noduri-nestabil": {
+          "visible": false
+        },
+        "servicii::servicii-cluster": {
+          "visible": false
+        },
+        "servicii::servicii-inel": {
+          "visible": false
+        },
+        "servicii::servicii": {
+          "visible": false
+        },
+        "servicii::servicii-noduri-nume": {
+          "visible": false
+        },
+        "sanatate::sanatate-zone": {
+          "visible": true
+        },
+        "sanatate::sanatate": {
+          "visible": true
+        },
+        "sanatate::sanatate-nume": {
+          "visible": true
+        },
+        "goluri::goluri": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Dar cât de aproape sunt de oamenii care au nevoie de ele?",
+            "en": "But how close are they to the people who need them?"
+          },
+          "start": 0.5
+        }
+      ],
+      "x-effects": {
+        "serviceZones": {
+          "enabled": false
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Health places",
+          "ro": "Locuri de sănătate"
+        },
+        "items": [
+          {
+            "color": "#d55e00",
+            "label": {
+              "en": "Hospital",
+              "ro": "Spital"
+            }
+          },
+          {
+            "color": "#e69f00",
+            "label": {
+              "en": "Clinic",
+              "ro": "Clinică"
+            }
+          },
+          {
+            "color": "#cc79a7",
+            "label": {
+              "en": "Doctor's practice",
+              "ro": "Cabinet medical"
+            }
+          }
+        ],
+        "note": {
+          "en": "Each zone: the nearest place in a straight line. A model, not a measurement.",
+          "ro": "Fiecare zonă: locul cel mai apropiat în linie dreaptă. Model, nu măsurătoare."
+        }
+      },
+      "x-modules": [
+        "sanatate"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5901,
+          46.7688
+        ],
+        "zoom": 14.4,
+        "bearing": 0,
+        "pitch": 50
+      },
+      "duration": 7,
+      "title": {
+        "ro": "Unde se adună orașul",
+        "en": "Where the city gathers"
+      },
+      "text": {
+        "ro": "Centru, cel mai bine deservit cartier: un medic la 3 minute pe jos, o școală la 4, un loc de cultură la 3 (mediana pe locuitori, estimat).",
+        "en": "Centru, the best served neighborhood: a doctor 3 minutes away on foot, a school 4, a place of culture 3 (the median over residents, estimated)."
+      },
+      "layers": {
+        "servicii::servicii-noduri": {
+          "visible": false
+        },
+        "servicii::servicii-noduri-linie": {
+          "visible": false
+        },
+        "servicii::servicii-noduri-nestabil": {
+          "visible": false
+        },
+        "servicii::servicii-cluster": {
+          "visible": false
+        },
+        "servicii::servicii-inel": {
+          "visible": false
+        },
+        "servicii::servicii": {
+          "visible": false
+        },
+        "servicii::servicii-noduri-nume": {
+          "visible": false
+        },
+        "sanatate::sanatate-zone": {
+          "visible": true
+        },
+        "sanatate::sanatate": {
+          "visible": true
+        },
+        "sanatate::sanatate-nume": {
+          "visible": true
+        },
+        "goluri::goluri": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Centru, cel mai bine deservit: medic la 3 min pe jos, școală la 4, cultură la 3 (estimat).",
+            "en": "Centru, the best served: a doctor 3 min on foot, a school 4, culture 3 (estimated)."
+          }
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "serviceZones": {
+          "enabled": false
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Health places",
+          "ro": "Locuri de sănătate"
+        },
+        "items": [
+          {
+            "color": "#d55e00",
+            "label": {
+              "en": "Hospital",
+              "ro": "Spital"
+            }
+          },
+          {
+            "color": "#e69f00",
+            "label": {
+              "en": "Clinic",
+              "ro": "Clinică"
+            }
+          },
+          {
+            "color": "#cc79a7",
+            "label": {
+              "en": "Doctor's practice",
+              "ro": "Cabinet medical"
+            }
+          }
+        ],
+        "note": {
+          "en": "Each zone: the nearest place in a straight line. A model, not a measurement.",
+          "ro": "Fiecare zonă: locul cel mai apropiat în linie dreaptă. Model, nu măsurătoare."
+        }
+      },
+      "x-modules": [
+        "sanatate"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.6,
+        "bearing": 0,
+        "pitch": 40
+      },
+      "duration": 10.5,
+      "flight": 3.5,
+      "title": {
+        "ro": "Unde se adună orașul",
+        "en": "Where the city gathers"
+      },
+      "text": {
+        "ro": "Acum oamenii: 72% din locuitori ajung la cel puțin 6 din 8 tipuri de servicii în 10 minute pe jos (estimat). Celulele stinse sunt golurile; unde nu locuiește nimeni, harta rămâne liberă. Și transportul: 33,5% merg peste 5 minute până la cea mai apropiată stație, 5,9% peste 10 (estimat, orice stație, oricât de rar ar trece). Ziua 4 din 30. Deblocat: clusterele.",
+        "en": "Now the people: 72% of residents reach at least 6 of 8 kinds of service within a 10-minute walk (estimated). The dim cells are the gaps; where nobody lives, the map stays clear. And the transit: 33.5% walk more than 5 minutes to the nearest stop, 5.9% more than 10 (estimated, any stop, however rarely served). Day 4 of 30. Unlocked: clusters."
+      },
+      "layers": {
+        "servicii::servicii-noduri": {
+          "visible": false
+        },
+        "servicii::servicii-noduri-linie": {
+          "visible": false
+        },
+        "servicii::servicii-noduri-nestabil": {
+          "visible": false
+        },
+        "servicii::servicii-cluster": {
+          "visible": false
+        },
+        "servicii::servicii-inel": {
+          "visible": false
+        },
+        "servicii::servicii": {
+          "visible": false
+        },
+        "servicii::servicii-noduri-nume": {
+          "visible": false
+        },
+        "sanatate::sanatate-zone": {
+          "visible": false
+        },
+        "sanatate::sanatate": {
+          "visible": false
+        },
+        "sanatate::sanatate-nume": {
+          "visible": false
+        },
+        "goluri::goluri": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Și unde lipsesc?",
+            "en": "And where are they missing?"
+          },
+          "start": 0.1,
+          "end": 1.9
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "7 din 10 oameni de aici au 6 din 8 servicii de zi cu zi",
+            "en": "7 in 10 people here have 6 of 8 everyday services"
+          },
+          "start": 2.4,
+          "end": 6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "la 10 minute de mers pe jos (estimat)",
+            "en": "within a 10-minute walk (estimated)"
+          },
+          "start": 6.2
+        }
+      ],
+      "x-chart": "reach.pct6_grid",
+      "x-veil": {
+        "at": 0,
+        "to": 2
+      },
+      "x-people": {
+        "lit": 7,
+        "of": 10,
+        "at": 2.4,
+        "to": 9.8,
+        "label": {
+          "ro": "~7 din 10",
+          "en": "~7 in 10"
+        }
+      },
+      "x-key": {
+        "title": {
+          "ro": "Oameni: tipuri de servicii la 10 min, estimat",
+          "en": "People: kinds of service within 10 min, estimated"
+        },
+        "colors": [
+          "#1d2b45",
+          "#7fd6ff"
+        ],
+        "low": {
+          "ro": "0",
+          "en": "0"
+        },
+        "high": {
+          "ro": "8 / 8",
+          "en": "8 / 8"
+        }
+      },
+      "x-modules": [
+        "goluri"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.552068,
+          46.785966
+        ],
+        "zoom": 14.6,
+        "bearing": 0,
+        "pitch": 50
+      },
+      "duration": 13,
+      "flight": 4,
+      "title": {
+        "ro": "Unde se adună orașul",
+        "en": "Where the city gathers"
+      },
+      "text": {
+        "ro": "Cordoș: ~35 de minute pe jos de la locuitorul median până la cel mai apropiat medic cartat (traseu estimat pe străzile OSM, 4,5 km/h). Orașul se adună în vârfuri, dar nu toți locuiesc lângă ele.",
+        "en": "Cordoș: ~35 minutes on foot from the median resident to the nearest mapped doctor (an estimated route on OSM streets, 4.5 km/h). The city gathers in peaks, but not everyone lives near them."
+      },
+      "layers": {
+        "servicii::servicii-noduri": {
+          "visible": false
+        },
+        "servicii::servicii-noduri-linie": {
+          "visible": false
+        },
+        "servicii::servicii-noduri-nestabil": {
+          "visible": false
+        },
+        "servicii::servicii-cluster": {
+          "visible": false
+        },
+        "servicii::servicii-inel": {
+          "visible": false
+        },
+        "servicii::servicii": {
+          "visible": false
+        },
+        "servicii::servicii-noduri-nume": {
+          "visible": false
+        },
+        "sanatate::sanatate-zone": {
+          "visible": true
+        },
+        "sanatate::sanatate": {
+          "visible": true
+        },
+        "sanatate::sanatate-nume": {
+          "visible": true
+        },
+        "goluri::goluri": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "~35 min pe jos până la cel mai apropiat medic cartat (traseu estimat)",
+            "en": "~35 min on foot to the nearest mapped doctor (estimated route)"
+          },
+          "start": 3.9,
+          "end": 8.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "Orașul se adună în vârfuri. Dar nu toți locuiesc lângă ele.",
+            "en": "The city gathers in peaks. But not everyone lives near them."
+          },
+          "start": 8.8,
+          "end": 12.5
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "Unde sunt golurile în orașul tău?",
+            "en": "Where are the gaps in your city?"
+          },
+          "start": 12.5
+        }
+      ],
+      "x-effects": {
+        "routeRibbon": {
+          "enabled": true,
+          "walk": true,
+          "draw": true,
+          "from": "#7fd6ff",
+          "to": "#ffd166",
+          "head": 0,
+          "dim": 1
+        },
+        "serviceZones": {
+          "enabled": false
+        }
+      },
+      "x-arc": true,
+      "x-key": {
+        "title": {
+          "ro": "Oameni: tipuri de servicii la 10 min, estimat",
+          "en": "People: kinds of service within 10 min, estimated"
+        },
+        "colors": [
+          "#1d2b45",
+          "#7fd6ff"
+        ],
+        "low": {
+          "ro": "0",
+          "en": "0"
+        },
+        "high": {
+          "ro": "8 / 8",
+          "en": "8 / 8"
+        }
+      },
+      "x-along": {
+        "line": [
+          [
+            23.552068,
+            46.785966
+          ],
+          [
+            23.551883,
+            46.78557
+          ],
+          [
+            23.552299,
+            46.785481
+          ],
+          [
+            23.552643,
+            46.785404
+          ],
+          [
+            23.55298,
+            46.785313
+          ],
+          [
+            23.553169,
+            46.785266
+          ],
+          [
+            23.553533,
+            46.78516
+          ],
+          [
+            23.553797,
+            46.785087
+          ],
+          [
+            23.554237,
+            46.784952
+          ],
+          [
+            23.554299,
+            46.784934
+          ],
+          [
+            23.554656,
+            46.784812
+          ],
+          [
+            23.554996,
+            46.784691
+          ],
+          [
+            23.555327,
+            46.784566
+          ],
+          [
+            23.555443,
+            46.78452
+          ],
+          [
+            23.555997,
+            46.784299
+          ],
+          [
+            23.556252,
+            46.784184
+          ],
+          [
+            23.556759,
+            46.78396
+          ],
+          [
+            23.5569,
+            46.783898
+          ],
+          [
+            23.556942,
+            46.783881
+          ],
+          [
+            23.556997,
+            46.783843
+          ],
+          [
+            23.557036,
+            46.783819
+          ],
+          [
+            23.557074,
+            46.783797
+          ],
+          [
+            23.55711,
+            46.783778
+          ],
+          [
+            23.557199,
+            46.783725
+          ],
+          [
+            23.557291,
+            46.783679
+          ],
+          [
+            23.557482,
+            46.783588
+          ],
+          [
+            23.557596,
+            46.783541
+          ],
+          [
+            23.55784,
+            46.783442
+          ],
+          [
+            23.557896,
+            46.783417
+          ],
+          [
+            23.558042,
+            46.783367
+          ],
+          [
+            23.558127,
+            46.783344
+          ],
+          [
+            23.55827,
+            46.783278
+          ],
+          [
+            23.558463,
+            46.783191
+          ],
+          [
+            23.558486,
+            46.783181
+          ],
+          [
+            23.559103,
+            46.782921
+          ],
+          [
+            23.559803,
+            46.782638
+          ],
+          [
+            23.560038,
+            46.782553
+          ],
+          [
+            23.560278,
+            46.782467
+          ],
+          [
+            23.561218,
+            46.782137
+          ],
+          [
+            23.561462,
+            46.782059
+          ],
+          [
+            23.562253,
+            46.781805
+          ],
+          [
+            23.562273,
+            46.781757
+          ],
+          [
+            23.562266,
+            46.78171
+          ],
+          [
+            23.562213,
+            46.78166
+          ],
+          [
+            23.561952,
+            46.781462
+          ],
+          [
+            23.561872,
+            46.781395
+          ],
+          [
+            23.561841,
+            46.781355
+          ],
+          [
+            23.561825,
+            46.781314
+          ],
+          [
+            23.561821,
+            46.781275
+          ],
+          [
+            23.56182,
+            46.78081
+          ],
+          [
+            23.561819,
+            46.78077
+          ],
+          [
+            23.561817,
+            46.780717
+          ],
+          [
+            23.561795,
+            46.78064
+          ],
+          [
+            23.561766,
+            46.780594
+          ],
+          [
+            23.561931,
+            46.780607
+          ],
+          [
+            23.561969,
+            46.780609
+          ],
+          [
+            23.562039,
+            46.780604
+          ],
+          [
+            23.562201,
+            46.780582
+          ],
+          [
+            23.56229,
+            46.780558
+          ],
+          [
+            23.562429,
+            46.780513
+          ],
+          [
+            23.56256,
+            46.780469
+          ],
+          [
+            23.56268,
+            46.780436
+          ],
+          [
+            23.562769,
+            46.780414
+          ],
+          [
+            23.562924,
+            46.780385
+          ],
+          [
+            23.563081,
+            46.780361
+          ],
+          [
+            23.563234,
+            46.780346
+          ],
+          [
+            23.564019,
+            46.78029
+          ],
+          [
+            23.566009,
+            46.78014
+          ],
+          [
+            23.566098,
+            46.780131
+          ],
+          [
+            23.566157,
+            46.780127
+          ],
+          [
+            23.566346,
+            46.780112
+          ],
+          [
+            23.566546,
+            46.780096
+          ],
+          [
+            23.566708,
+            46.780087
+          ],
+          [
+            23.567161,
+            46.780091
+          ],
+          [
+            23.567342,
+            46.780093
+          ],
+          [
+            23.568415,
+            46.780118
+          ],
+          [
+            23.569018,
+            46.780119
+          ],
+          [
+            23.569483,
+            46.780134
+          ],
+          [
+            23.571242,
+            46.780234
+          ],
+          [
+            23.571388,
+            46.780249
+          ],
+          [
+            23.572619,
+            46.780265
+          ],
+          [
+            23.572868,
+            46.78027
+          ],
+          [
+            23.574803,
+            46.780312
+          ],
+          [
+            23.57586,
+            46.780346
+          ],
+          [
+            23.576224,
+            46.78035
+          ],
+          [
+            23.576396,
+            46.78035
+          ],
+          [
+            23.576567,
+            46.78035
+          ],
+          [
+            23.576845,
+            46.780339
+          ],
+          [
+            23.577767,
+            46.780316
+          ],
+          [
+            23.578769,
+            46.780268
+          ],
+          [
+            23.579687,
+            46.780222
+          ],
+          [
+            23.579866,
+            46.780208
+          ],
+          [
+            23.580108,
+            46.780192
+          ],
+          [
+            23.580332,
+            46.780167
+          ],
+          [
+            23.581565,
+            46.779979
+          ],
+          [
+            23.581751,
+            46.779945
+          ],
+          [
+            23.581859,
+            46.779926
+          ],
+          [
+            23.581893,
+            46.779919
+          ],
+          [
+            23.581937,
+            46.779908
+          ],
+          [
+            23.581994,
+            46.779878
+          ],
+          [
+            23.582048,
+            46.77985
+          ],
+          [
+            23.582093,
+            46.779818
+          ],
+          [
+            23.58211,
+            46.7798
+          ],
+          [
+            23.582122,
+            46.779774
+          ],
+          [
+            23.582115,
+            46.779754
+          ],
+          [
+            23.582116,
+            46.779735
+          ],
+          [
+            23.582125,
+            46.779717
+          ],
+          [
+            23.58214,
+            46.779701
+          ],
+          [
+            23.582161,
+            46.779688
+          ],
+          [
+            23.582185,
+            46.779679
+          ],
+          [
+            23.582213,
+            46.779675
+          ],
+          [
+            23.58224,
+            46.779677
+          ],
+          [
+            23.582269,
+            46.779683
+          ],
+          [
+            23.582306,
+            46.779605
+          ],
+          [
+            23.582428,
+            46.779482
+          ],
+          [
+            23.582869,
+            46.779072
+          ],
+          [
+            23.583213,
+            46.779031
+          ]
+        ]
+      },
+      "x-walkClock": {
+        "minutes": "route.minutes_round5"
+      },
+      "x-modules": [
+        "goluri",
+        "sanatate"
+      ]
+    }
+  ]
+}

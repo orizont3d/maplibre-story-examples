@@ -1,0 +1,61 @@
+{
+ "_source": "places/cluj-napoca/photos-23.json (captions), copied for the page's cards",
+ "photos": [
+  {
+   "id": "unirii",
+   "caption": {
+    "en": "Piața Unirii, St. Michael's Church, on a November evening",
+    "ro": "Piața Unirii, biserica Sfântul Mihail, într-o seară de noiembrie"
+   }
+  },
+  {
+   "id": "sweets",
+   "caption": {
+    "en": "A pastry shop window near Piața Unirii: the price is on the tag, not on the map",
+    "ro": "Vitrina unei cofetării lângă Piața Unirii: prețul e pe etichetă, nu pe hartă"
+   }
+  },
+  {
+   "id": "terrace",
+   "caption": {
+    "en": "A pedestrian street in the old town, the tables out under the lights",
+    "ro": "O stradă pietonală din centrul vechi, cu mesele scoase sub luminițe"
+   }
+  },
+  {
+   "id": "terrace-tables",
+   "caption": {
+    "en": "A table and a chair out on the cobbles, in the old town",
+    "ro": "O masă și un scaun scoase pe piatra cubică, în centrul vechi"
+   }
+  },
+  {
+   "id": "winter-door",
+   "caption": {
+    "en": "A doorway dressed for winter, in the old town",
+    "ro": "O intrare împodobită de iarnă, în centrul vechi"
+   }
+  },
+  {
+   "id": "christmas-market",
+   "caption": {
+    "en": "The Christmas market going up in Piața Unirii, beside the wheel",
+    "ro": "Târgul de Crăciun se ridică în Piața Unirii, lângă roată"
+   }
+  },
+  {
+   "id": "peppers",
+   "caption": {
+    "en": "Peppers on a market stall in Cluj-Napoca, in 2005",
+    "ro": "Ardei pe o tarabă de piață din Cluj-Napoca, în 2005"
+   }
+  },
+  {
+   "id": "varza",
+   "caption": {
+    "en": "Varză à la Cluj with a basket of bread, in a Cluj-Napoca restaurant, in 2023",
+    "ro": "Varză à la Cluj cu un coș de pâine, într-un restaurant din Cluj-Napoca, în 2023"
+   }
+  }
+ ]
+}

@@ -1,0 +1,4313 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "19-miros-cluj",
+  "title": {
+    "en": "What can a map know about a city's smell?",
+    "ro": "Ce poate ști o hartă despre mirosul unui oraș?"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "manga-posted",
+  "x-audio": {
+    "src": "music/gregorquendel-vivaldi-four-seasons-ziua-19-v3.mp3",
+    "credit": "Music: Vivaldi, The Four Seasons, arr. for strings by GregorQuendel (Pixabay)",
+    "license": "Pixabay Content License, IDs 190520, 190521, 190522, 185593 (Spring I 0.20-31.60 s, Summer Presto 384.45-390.65 s, Autumn I 0.90-6.10 s, Winter I 37.75-79.65 s)"
+  },
+  "x-modules": [
+    "miros-flori",
+    "relief",
+    "miros-verde",
+    "miros-goluri",
+    "miros-depozit-primavara",
+    "miros-depozit-vara",
+    "miros-depozit-toamna",
+    "miros-depozit-iarna",
+    "miros-depozit-expusi"
+  ],
+  "x-cover": {
+    "step": 0,
+    "at": 5,
+    "text": {
+      "en": "What can a map know about a city's smell?",
+      "ro": "Ce poate ști o hartă despre mirosul unui oraș?"
+    },
+    "dek": {
+      "en": "What does the wind bring to your window?",
+      "ro": "Ce aduce vântul la fereastra ta?"
+    }
+  },
+  "x-card": {
+    "conclusion": {
+      "text": {
+        "ro": "Vântul e măsurat, mirosul e presupus. Iarna, {smell-green.waste_winter_favoured_n} cartiere sunt în bătaia vântului dinspre depozit mai des decât la întâmplare.",
+        "en": "The wind is measured, the smell is assumed. In winter, {smell-green.waste_winter_favoured_n} neighborhoods are downwind of the landfill more often than chance."
+      },
+      "layer": "smell-green"
+    }
+  },
+  "x-t": "2026-04-15T17:00",
+  "x-clip": {
+    "text": "short",
+    "endHold": 2,
+    "endingFly": 3.5,
+    "maxSeconds": {
+      "tiktok": 90,
+      "mastodon": 90
+    }
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.572828,
+          46.759209
+        ],
+        "zoom": 18,
+        "bearing": 60,
+        "pitch": 58
+      },
+      "duration": 10,
+      "title": {
+        "ro": "Florile",
+        "en": "The flowers"
+      },
+      "text": {
+        "ro": "Primăvara, orașul miroase a floare. Fiecare pom roz a fost notat de un om. Vântul duce petalele.",
+        "en": "In spring, the city smells of blossom. People noted each pink tree. The wind carries the petals."
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "In spring, the city smells of blossom.",
+            "ro": "Primăvara, orașul miroase a floare."
+          },
+          "start": 0.3,
+          "end": 4.2
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "Fiecare pom roz a fost notat de un om. Vântul duce petalele.",
+            "en": "People noted each pink tree. The wind carries the petals."
+          },
+          "start": 4.2
+        }
+      ],
+      "x-effects": {
+        "terrain": {
+          "exaggeration": 1.15
+        },
+        "hillshade": {
+          "module": 0.15
+        },
+        "sceneTrees": {
+          "enabled": true,
+          "size": 1.6,
+          "minPx": 14,
+          "outlinePx": 1.6,
+          "grow": 0.8,
+          "after": 0.2,
+          "startAt": 0,
+          "groups": [
+            {
+              "id": "others",
+              "tiles": "trees",
+              "sourceLayer": "trees",
+              "crown": "#FBF8F1",
+              "max": 500
+            },
+            {
+              "id": "flowers",
+              "source": "smells",
+              "where": {
+                "family": "flowers",
+                "how": "observed"
+              },
+              "month": 4,
+              "crown": "#CC79A7",
+              "size": 1.25
+            }
+          ]
+        },
+        "petals": {
+          "enabled": true,
+          "mode": "drift",
+          "color": "#CC79A7",
+          "minPx": 15,
+          "perTree": 9,
+          "max": 2500,
+          "height": 11,
+          "life": 3.2,
+          "rest": 2.4,
+          "drift": 3,
+          "spread": 4,
+          "windWindow": "flowers",
+          "after": 1.2,
+          "startAt": 0
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "season",
+          "window": "flowers",
+          "secondsPerDay": 0.09,
+          "startAt": 0,
+          "emitters": [
+            {
+              "family": "flowers",
+              "source": "smells",
+              "where": {
+                "family": "flowers",
+                "how": "observed"
+              },
+              "month": 4,
+              "carry": 400
+            }
+          ],
+          "speed": 7,
+          "opacity": 0.55,
+          "color": "#8A8378",
+          "spacing": 52,
+          "width": 2.4
+        },
+        "clouds": {
+          "mode": "off"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "waterLabels": {
+          "enabled": false
+        },
+        "labels": {
+          "names": false
+        },
+        "clipMap": {
+          "labels": "none"
+        }
+      },
+      "x-path": [
+        [
+          23.572828,
+          46.759209,
+          17.6,
+          50,
+          58
+        ],
+        [
+          23.5733,
+          46.7589,
+          17,
+          40,
+          56
+        ],
+        [
+          23.574,
+          46.7585,
+          16.4,
+          30,
+          52
+        ]
+      ],
+      "x-t": "2026-04-08T17:00",
+      "x-eyebrow": {
+        "ro": "Primăvara",
+        "en": "Spring"
+      },
+      "x-key": {
+        "title": {
+          "ro": "Florile",
+          "en": "The flowers"
+        },
+        "note": {
+          "ro": "mirosul nu e măsurat",
+          "en": "smell not measured"
+        },
+        "items": [
+          {
+            "color": "#CC79A7",
+            "shape": "dot",
+            "label": {
+              "ro": "Pom care înflorește, notat (GBIF)",
+              "en": "Flowering tree, recorded (GBIF)"
+            }
+          },
+          {
+            "color": "#A84A7F",
+            "shape": "rings",
+            "label": {
+              "ro": "Inele și petale, desenate",
+              "en": "Rings and petals, drawn"
+            }
+          },
+          {
+            "color": "#8A8378",
+            "shape": "ring",
+            "label": {
+              "ro": "Pom cartat, fără floare notată",
+              "en": "Tree, mapped, no bloom noted"
+            }
+          },
+          {
+            "color": "#8A8378",
+            "shape": "line",
+            "label": {
+              "ro": "Linii de vânt: măsurat, redat",
+              "en": "Wind lines: measured, replayed"
+            }
+          }
+        ]
+      },
+      "x-capsScale": 3,
+      "x-modules": [
+        "miros-flori",
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.546493,
+          46.77282
+        ],
+        "zoom": 16.4,
+        "bearing": 124,
+        "pitch": 60
+      },
+      "duration": 11.7,
+      "title": {
+        "ro": "Cine e în bătaia vântului dinspre păduri",
+        "en": "Who is downwind of the woods"
+      },
+      "text": {
+        "ro": "Sus, pe deal, pădurea respiră. Vântul ei ajunge în Grigorescu, la 753 m, în 50 % din orele de zi.",
+        "en": "Up on the hill, the woods breathe out. Their wind reaches Grigorescu, 753 m away, in 50% of daytime hours."
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": false
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": true
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Sus, pe deal, pădurea respiră.",
+            "en": "Up on the hill, the woods breathe out."
+          },
+          "start": 0.4,
+          "end": 5.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "Vântul ei ajunge în Grigorescu, la 753 m, în 50 % din orele de zi.",
+            "en": "Their wind reaches Grigorescu, 753 m away, in 50% of daytime hours."
+          },
+          "start": 5.4
+        }
+      ],
+      "x-effects": {
+        "terrain": {
+          "exaggeration": 1.15
+        },
+        "hillshade": {
+          "module": 0.15
+        },
+        "sceneTrees": {
+          "enabled": true,
+          "size": 1.8,
+          "minPx": 13,
+          "outlinePx": 1.4,
+          "tonePx": 5,
+          "grow": 0.9,
+          "after": 0.3,
+          "startAt": 10,
+          "max": 800,
+          "groups": [
+            {
+              "id": "hoia",
+              "source": "smell-green",
+              "where": {
+                "kind": "wood",
+                "named": "hoia"
+              },
+              "scatter": {
+                "near": [
+                  23.546493,
+                  46.77282
+                ],
+                "radius": 520,
+                "spacing": 26
+              },
+              "crown": "#009E73",
+              "max": 800
+            }
+          ]
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "season",
+          "window": "flowers",
+          "secondsPerDay": 0.09,
+          "startAt": 10,
+          "emitters": [
+            {
+              "family": "wood",
+              "source": "smell-green",
+              "where": {
+                "kind": "wood",
+                "named": "hoia"
+              },
+              "carry": 3000
+            }
+          ],
+          "speed": 9,
+          "opacity": 0.8,
+          "color": "#6F685E",
+          "spacing": 52,
+          "width": 2.8
+        },
+        "clouds": {
+          "mode": "off"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "labels": {
+          "names": false
+        },
+        "waterLabels": {
+          "enabled": false
+        }
+      },
+      "x-entry": "dissolve",
+      "x-t": "2026-05-20T12:00",
+      "x-eyebrow": {
+        "ro": "Pădurile",
+        "en": "The woods"
+      },
+      "x-key": {
+        "title": {
+          "ro": "Pădurea și vântul",
+          "en": "The woods and the wind"
+        },
+        "note": {
+          "ro": "vânt uniform = {smell-green.uniform_pct} %",
+          "en": "even wind = {smell-green.uniform_pct}%"
+        },
+        "items": [
+          {
+            "color": "#009E73",
+            "shape": "tone",
+            "label": {
+              "ro": "Pădure cartată; pomi și linii desenate",
+              "en": "Wood, mapped; trees and lines drawn"
+            }
+          },
+          {
+            "color": "#0072B2",
+            "shape": "wedge",
+            "label": {
+              "ro": "Roza: vântul pe direcții; inelul = {smell-green.uniform_pct} %",
+              "en": "Rose: wind by direction; ring = {smell-green.uniform_pct}%"
+            }
+          },
+          {
+            "color": "#8A8378",
+            "shape": "line",
+            "label": {
+              "ro": "Linii de vânt: măsurat, redat",
+              "en": "Wind lines: measured, replayed"
+            }
+          },
+          {
+            "color": "#2A7FB8",
+            "shape": "circle",
+            "label": {
+              "ro": "Cerc: ore sub vânt, %; îngroșat: peste vânt uniform",
+              "en": "Circle: hours downwind, %; bold: above even wind"
+            }
+          }
+        ]
+      },
+      "x-capsScale": 3,
+      "x-flyCaps": 3,
+      "x-modules": [
+        "miros-verde",
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 11.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.3,
+      "title": {
+        "ro": "Nimic înregistrat",
+        "en": "Nothing recorded"
+      },
+      "text": {
+        "ro": "Pentru 48 % din oraș harta nu spune nimic. Un gol, nu aer curat.",
+        "en": "For 48% of the city the map says nothing. A gap, not clean air."
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": false
+        },
+        "relief::relief-umbra": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": true
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": true
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": true
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Pentru 48 % din oraș harta nu spune nimic. Un gol, nu aer curat.",
+            "en": "For 48% of the city the map says nothing. A gap, not clean air."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "windFlow": {
+          "enabled": false
+        },
+        "clouds": {
+          "mode": "off"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "sceneTrees": {
+          "enabled": false
+        },
+        "petals": {
+          "enabled": false
+        },
+        "terrain": {
+          "exaggeration": 1
+        },
+        "waterLabels": {
+          "enabled": true
+        }
+      },
+      "x-t": "2026-05-20T12:00",
+      "x-eyebrow": {
+        "ro": "Golurile",
+        "en": "The gaps"
+      },
+      "x-key": {
+        "title": {
+          "ro": "Nimic înregistrat",
+          "en": "Nothing recorded"
+        },
+        "items": [
+          {
+            "color": "#009E73",
+            "shape": "tone",
+            "label": {
+              "ro": "Pădure, cartată",
+              "en": "Wood, mapped"
+            }
+          },
+          {
+            "color": "#6B6B6B",
+            "shape": "hatch",
+            "label": {
+              "ro": "Nimic înregistrat la {smell-green.gap_radius_m} m",
+              "en": "Nothing recorded within {smell-green.gap_radius_m} m"
+            }
+          }
+        ]
+      },
+      "x-flyCaps": 3,
+      "x-modules": [
+        "miros-goluri"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.66,
+          46.768
+        ],
+        "zoom": 12.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 4.4,
+      "title": {
+        "ro": "Depozitul, primăvara",
+        "en": "The landfill, spring"
+      },
+      "text": {
+        "ro": "La est de oraș, depozitul. Primăvara, 6 cartiere stau în bătaia vântului.",
+        "en": "East of the city, the landfill. In spring, 6 neighborhoods lie downwind."
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": false
+        },
+        "relief::relief-umbra": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": true
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": true
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": true
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": true
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": true
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": true
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": true
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": true
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "La est de oraș, depozitul. Primăvara, 6 cartiere stau în bătaia vântului.",
+            "en": "East of the city, the landfill. In spring, 6 neighborhoods lie downwind."
+          },
+          "start": 0.2
+        }
+      ],
+      "x-effects": {
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "season",
+          "window": "spring",
+          "secondsPerDay": 0.044,
+          "startAt": 27,
+          "emitters": [
+            {
+              "family": "waste",
+              "source": "smell-green",
+              "where": {
+                "kind": "waste"
+              }
+            }
+          ],
+          "preload": "summer,autumn,winter",
+          "speed": 24,
+          "opacity": 0.8,
+          "color": "#6F685E",
+          "spacing": 52,
+          "width": 2.8,
+          "trail": 0.7
+        },
+        "clouds": {
+          "mode": "off"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "sceneTrees": {
+          "enabled": false
+        },
+        "petals": {
+          "enabled": false
+        },
+        "terrain": {
+          "exaggeration": 1
+        },
+        "labels": {
+          "names": false
+        },
+        "waterLabels": {
+          "enabled": true
+        }
+      },
+      "x-t": "2026-11-19T12:00",
+      "x-eyebrow": {
+        "ro": "Primăvara",
+        "en": "Spring"
+      },
+      "x-key": {
+        "title": {
+          "ro": "Depozitul și vântul",
+          "en": "The landfill and the wind"
+        },
+        "note": {
+          "ro": "vântul dec 2024-nov 2025 · mirosul presupus",
+          "en": "wind Dec 2024 to Nov 2025 · smell assumed"
+        },
+        "items": [
+          {
+            "color": "#B84E00",
+            "shape": "ring",
+            "label": {
+              "ro": "Depozit cartat; linii: mirosul, desenat",
+              "en": "Landfill, mapped; lines: its smell, drawn"
+            }
+          },
+          {
+            "color": "#0072B2",
+            "shape": "wedge",
+            "label": {
+              "ro": "Roza: vântul pe direcții; inelul = {smell-green.uniform_pct} %",
+              "en": "Rose: wind by direction; ring = {smell-green.uniform_pct}%"
+            }
+          },
+          {
+            "color": "#8A8378",
+            "shape": "line",
+            "label": {
+              "ro": "Linii de vânt: măsurat, redat",
+              "en": "Wind lines: measured, replayed"
+            }
+          },
+          {
+            "color": "#2A7FB8",
+            "shape": "circle",
+            "label": {
+              "ro": "Cerc: ore sub vânt, %; îngroșat: peste vânt uniform",
+              "en": "Circle: hours downwind, %; bold: above even wind"
+            }
+          }
+        ]
+      },
+      "x-flyCaps": 3,
+      "x-modules": [
+        "miros-depozit-primavara"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.66,
+          46.768
+        ],
+        "zoom": 12.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 6.2,
+      "title": {
+        "ro": "Depozitul, vara",
+        "en": "The landfill, summer"
+      },
+      "text": {
+        "ro": "Vara lui 2025 rupe tiparul. 0 cartiere peste un vânt uniform.",
+        "en": "Summer 2025 breaks the pattern. 0 neighborhoods above an even wind."
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": false
+        },
+        "relief::relief-umbra": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": true
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": true
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": true
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": true
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": true
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": true
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": true
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": true
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Vara lui 2025 rupe tiparul. 0 cartiere peste un vânt uniform.",
+            "en": "Summer 2025 breaks the pattern. 0 neighborhoods above an even wind."
+          },
+          "start": 0.2
+        }
+      ],
+      "x-effects": {
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "season",
+          "window": "summer",
+          "secondsPerDay": 0.044,
+          "startAt": 31.4,
+          "emitters": [
+            {
+              "family": "waste",
+              "source": "smell-green",
+              "where": {
+                "kind": "waste"
+              }
+            }
+          ],
+          "speed": 24,
+          "opacity": 0.8,
+          "color": "#6F685E",
+          "spacing": 52,
+          "width": 2.8,
+          "trail": 0.7
+        },
+        "clouds": {
+          "mode": "off"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "sceneTrees": {
+          "enabled": false
+        },
+        "petals": {
+          "enabled": false
+        },
+        "terrain": {
+          "exaggeration": 1
+        },
+        "labels": {
+          "names": false
+        },
+        "waterLabels": {
+          "enabled": true
+        }
+      },
+      "x-t": "2026-11-19T12:00",
+      "x-eyebrow": {
+        "ro": "Vara",
+        "en": "Summer"
+      },
+      "x-key": {
+        "title": {
+          "ro": "Depozitul și vântul",
+          "en": "The landfill and the wind"
+        },
+        "note": {
+          "ro": "vântul dec 2024-nov 2025 · mirosul presupus",
+          "en": "wind Dec 2024 to Nov 2025 · smell assumed"
+        },
+        "items": [
+          {
+            "color": "#B84E00",
+            "shape": "ring",
+            "label": {
+              "ro": "Depozit cartat; linii: mirosul, desenat",
+              "en": "Landfill, mapped; lines: its smell, drawn"
+            }
+          },
+          {
+            "color": "#0072B2",
+            "shape": "wedge",
+            "label": {
+              "ro": "Roza: vântul pe direcții; inelul = {smell-green.uniform_pct} %",
+              "en": "Rose: wind by direction; ring = {smell-green.uniform_pct}%"
+            }
+          },
+          {
+            "color": "#8A8378",
+            "shape": "line",
+            "label": {
+              "ro": "Linii de vânt: măsurat, redat",
+              "en": "Wind lines: measured, replayed"
+            }
+          },
+          {
+            "color": "#2A7FB8",
+            "shape": "circle",
+            "label": {
+              "ro": "Cerc: ore sub vânt, %; îngroșat: peste vânt uniform",
+              "en": "Circle: hours downwind, %; bold: above even wind"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "miros-depozit-vara"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.66,
+          46.768
+        ],
+        "zoom": 12.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.2,
+      "title": {
+        "ro": "Depozitul, toamna",
+        "en": "The landfill, autumn"
+      },
+      "text": {
+        "ro": "Toamna se întoarce, și 6 cartiere sunt din nou în bătaia lui.",
+        "en": "In autumn it swings back, and 6 neighborhoods are downwind again."
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": false
+        },
+        "relief::relief-umbra": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": true
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": true
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": true
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": true
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": true
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": true
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": true
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": true
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Toamna se întoarce, și 6 cartiere sunt din nou în bătaia lui.",
+            "en": "In autumn it swings back, and 6 neighborhoods are downwind again."
+          },
+          "start": 0.2
+        }
+      ],
+      "x-effects": {
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "season",
+          "window": "autumn",
+          "secondsPerDay": 0.044,
+          "startAt": 37.6,
+          "emitters": [
+            {
+              "family": "waste",
+              "source": "smell-green",
+              "where": {
+                "kind": "waste"
+              }
+            }
+          ],
+          "speed": 24,
+          "opacity": 0.8,
+          "color": "#6F685E",
+          "spacing": 52,
+          "width": 2.8,
+          "trail": 0.7
+        },
+        "clouds": {
+          "mode": "off"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "sceneTrees": {
+          "enabled": false
+        },
+        "petals": {
+          "enabled": false
+        },
+        "terrain": {
+          "exaggeration": 1
+        },
+        "labels": {
+          "names": false
+        },
+        "waterLabels": {
+          "enabled": true
+        }
+      },
+      "x-t": "2026-11-19T12:00",
+      "x-eyebrow": {
+        "ro": "Toamna",
+        "en": "Autumn"
+      },
+      "x-key": {
+        "title": {
+          "ro": "Depozitul și vântul",
+          "en": "The landfill and the wind"
+        },
+        "note": {
+          "ro": "vântul dec 2024-nov 2025 · mirosul presupus",
+          "en": "wind Dec 2024 to Nov 2025 · smell assumed"
+        },
+        "items": [
+          {
+            "color": "#B84E00",
+            "shape": "ring",
+            "label": {
+              "ro": "Depozit cartat; linii: mirosul, desenat",
+              "en": "Landfill, mapped; lines: its smell, drawn"
+            }
+          },
+          {
+            "color": "#0072B2",
+            "shape": "wedge",
+            "label": {
+              "ro": "Roza: vântul pe direcții; inelul = {smell-green.uniform_pct} %",
+              "en": "Rose: wind by direction; ring = {smell-green.uniform_pct}%"
+            }
+          },
+          {
+            "color": "#8A8378",
+            "shape": "line",
+            "label": {
+              "ro": "Linii de vânt: măsurat, redat",
+              "en": "Wind lines: measured, replayed"
+            }
+          },
+          {
+            "color": "#2A7FB8",
+            "shape": "circle",
+            "label": {
+              "ro": "Cerc: ore sub vânt, %; îngroșat: peste vânt uniform",
+              "en": "Circle: hours downwind, %; bold: above even wind"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "miros-depozit-toamna"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.66,
+          46.768
+        ],
+        "zoom": 12.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 4.3,
+      "title": {
+        "ro": "Depozitul, iarna",
+        "en": "The landfill, winter"
+      },
+      "text": {
+        "ro": "Iarna, aceleași 6, până la 37 % din orele de zi.",
+        "en": "In winter, the same 6, up to 37% of daytime hours."
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": false
+        },
+        "relief::relief-umbra": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": true
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": true
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": true
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": true
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": true
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": true
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": true
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": true
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Iarna, aceleași 6, până la 37 % din orele de zi.",
+            "en": "In winter, the same 6, up to 37% of daytime hours."
+          },
+          "start": 0.2
+        }
+      ],
+      "x-effects": {
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "season",
+          "window": "winter",
+          "secondsPerDay": 0.044,
+          "startAt": 42.8,
+          "emitters": [
+            {
+              "family": "waste",
+              "source": "smell-green",
+              "where": {
+                "kind": "waste"
+              }
+            }
+          ],
+          "speed": 24,
+          "opacity": 0.8,
+          "color": "#6F685E",
+          "spacing": 52,
+          "width": 2.8,
+          "trail": 0.7
+        },
+        "clouds": {
+          "mode": "off"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "sceneTrees": {
+          "enabled": false
+        },
+        "petals": {
+          "enabled": false
+        },
+        "terrain": {
+          "exaggeration": 1
+        },
+        "labels": {
+          "names": false
+        },
+        "waterLabels": {
+          "enabled": true
+        }
+      },
+      "x-t": "2026-11-19T12:00",
+      "x-eyebrow": {
+        "ro": "Iarna",
+        "en": "Winter"
+      },
+      "x-key": {
+        "title": {
+          "ro": "Depozitul și vântul",
+          "en": "The landfill and the wind"
+        },
+        "note": {
+          "ro": "vântul dec 2024-nov 2025 · mirosul presupus",
+          "en": "wind Dec 2024 to Nov 2025 · smell assumed"
+        },
+        "items": [
+          {
+            "color": "#B84E00",
+            "shape": "ring",
+            "label": {
+              "ro": "Depozit cartat; linii: mirosul, desenat",
+              "en": "Landfill, mapped; lines: its smell, drawn"
+            }
+          },
+          {
+            "color": "#0072B2",
+            "shape": "wedge",
+            "label": {
+              "ro": "Roza: vântul pe direcții; inelul = {smell-green.uniform_pct} %",
+              "en": "Rose: wind by direction; ring = {smell-green.uniform_pct}%"
+            }
+          },
+          {
+            "color": "#8A8378",
+            "shape": "line",
+            "label": {
+              "ro": "Linii de vânt: măsurat, redat",
+              "en": "Wind lines: measured, replayed"
+            }
+          },
+          {
+            "color": "#2A7FB8",
+            "shape": "circle",
+            "label": {
+              "ro": "Cerc: ore sub vânt, %; îngroșat: peste vânt uniform",
+              "en": "Circle: hours downwind, %; bold: above even wind"
+            }
+          }
+        ]
+      },
+      "x-modules": [
+        "miros-depozit-iarna"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5772,
+          46.7654
+        ],
+        "zoom": 18,
+        "bearing": 60,
+        "pitch": 58
+      },
+      "duration": 4.5,
+      "flight": 0.1,
+      "title": {
+        "ro": "Când vântul se oprește",
+        "en": "When the wind stops"
+      },
+      "text": {
+        "en": "And some winter days, the wind simply stops.",
+        "ro": "Iar în unele zile de iarnă, vântul pur și simplu se oprește."
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": false
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "And some winter days, the wind simply stops.",
+            "ro": "Iar în unele zile de iarnă, vântul pur și simplu se oprește."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "clouds": {
+          "mode": "off"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "petals": {
+          "enabled": false
+        },
+        "terrain": {
+          "exaggeration": 1
+        },
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "scale": 2.2,
+          "glow": 1.4,
+          "lit": 1,
+          "halo": "disc",
+          "points": [
+            [
+              23.572907,
+              46.763319
+            ],
+            [
+              23.573355,
+              46.763458
+            ],
+            [
+              23.573456,
+              46.763797
+            ],
+            [
+              23.573914,
+              46.763927
+            ],
+            [
+              23.574064,
+              46.764256
+            ],
+            [
+              23.575246,
+              46.764683
+            ],
+            [
+              23.575572,
+              46.764942
+            ],
+            [
+              23.576069,
+              46.764927
+            ],
+            [
+              23.576877,
+              46.76519
+            ],
+            [
+              23.577182,
+              46.765462
+            ],
+            [
+              23.57768,
+              46.765457
+            ],
+            [
+              23.577986,
+              46.765729
+            ],
+            [
+              23.578485,
+              46.765722
+            ],
+            [
+              23.57879,
+              46.765995
+            ],
+            [
+              23.579289,
+              46.765992
+            ],
+            [
+              23.579583,
+              46.766269
+            ],
+            [
+              23.580082,
+              46.766277
+            ],
+            [
+              23.580354,
+              46.766568
+            ],
+            [
+              23.580851,
+              46.766601
+            ],
+            [
+              23.581597,
+              46.766944
+            ],
+            [
+              23.581829,
+              46.767248
+            ],
+            [
+              23.582321,
+              46.767303
+            ],
+            [
+              23.582553,
+              46.767608
+            ],
+            [
+              23.583045,
+              46.767663
+            ],
+            [
+              23.583274,
+              46.767966
+            ],
+            [
+              23.583764,
+              46.768028
+            ],
+            [
+              23.584477,
+              46.768398
+            ],
+            [
+              23.584698,
+              46.768705
+            ]
+          ],
+          "color": "#F2B441"
+        },
+        "valleyFog": {
+          "enabled": true,
+          "drape": true,
+          "profile": "flat",
+          "floor": 310,
+          "depth": 80,
+          "soft": 20,
+          "opacity": 0.4,
+          "density": 1,
+          "color": "#F6F4EE",
+          "groundColor": "#CFC9BE",
+          "edge": "#8A8378",
+          "edgeWidth": 1.2,
+          "groundOpacity": 0.12
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": 403,
+          "thickness": 104,
+          "density": 0.003,
+          "falloff": 0.6,
+          "slices": 12,
+          "color": "#F6F4EE",
+          "groundColor": "#CFC9BE",
+          "groundFalloff": 2.5,
+          "aerial": true,
+          "clearNear": 0
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "still",
+          "accumulate": 2,
+          "startAt": 47.1,
+          "reducedMotion": "still",
+          "emitters": [
+            {
+              "family": "smog",
+              "color": "#161616",
+              "ambient": true,
+              "strength": 0.35
+            },
+            {
+              "family": "smog",
+              "color": "#161616",
+              "line": [
+                [
+                  23.584992,
+                  46.768756
+                ],
+                [
+                  23.572823,
+                  46.763163
+                ]
+              ],
+              "strength": 0.35,
+              "reach": 120
+            }
+          ],
+          "spacing": 60,
+          "width": 4.2,
+          "opacity": 1
+        },
+        "sceneTrees": {
+          "enabled": false
+        },
+        "fog": {
+          "groundBlend": 0.9,
+          "horizonBlend": 0.95,
+          "skyHorizonBlend": 0.9,
+          "neutral": true
+        },
+        "waterLabels": {
+          "enabled": false
+        },
+        "labels": {
+          "names": false
+        },
+        "clipMap": {
+          "labels": "none"
+        }
+      },
+      "x-t": "2025-11-15T09:00",
+      "x-eyebrow": {
+        "ro": "Iarna",
+        "en": "Winter"
+      },
+      "x-key": {
+        "title": {
+          "ro": "Când vântul se oprește",
+          "en": "When the wind stops"
+        },
+        "note": {
+          "ro": "nov 2025-feb 2026 · ceață observată, aer modelat",
+          "en": "Nov 2025 to Feb 2026 · fog observed, air modeled"
+        },
+        "items": [
+          {
+            "color": "#F6F4EE",
+            "shape": "ring",
+            "label": {
+              "ro": "Ceață, desenată; capac la înălțimea modelată, {fog-air.blh_m} m peste fundul văii",
+              "en": "Fog, drawn; lid at the modeled height, {fog-air.blh_m} m over the valley floor"
+            }
+          },
+          {
+            "color": "#CFC9BE",
+            "shape": "ring",
+            "label": {
+              "ro": "Aerul de jos, desenat: nemăsurat aici",
+              "en": "Low air, drawn: not measured here"
+            }
+          },
+          {
+            "color": "#161616",
+            "shape": "dot",
+            "label": {
+              "ro": "Puncte, desenate: aerul stă",
+              "en": "Dots, drawn: the air stands"
+            }
+          },
+          {
+            "color": "#F2B441",
+            "shape": "dot",
+            "label": {
+              "ro": "Felinare, desenate: necartate aici",
+              "en": "Street lamps, drawn: not mapped here"
+            }
+          }
+        ]
+      },
+      "x-entry": "dissolve",
+      "x-path": [
+        [
+          23.5772,
+          46.7654,
+          17.6,
+          50,
+          58
+        ],
+        [
+          23.5776,
+          46.76555,
+          17.3,
+          45,
+          57
+        ]
+      ],
+      "x-capsScale": 4,
+      "x-dissolveS": 0.45,
+      "x-flyCaps": 6,
+      "x-modules": [
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5778,
+          46.7656
+        ],
+        "zoom": 17,
+        "bearing": 40,
+        "pitch": 56
+      },
+      "duration": 8,
+      "flight": 0.5,
+      "title": {
+        "ro": "Aerul de sub ceață",
+        "en": "The air under the fog"
+      },
+      "text": {
+        "en": "Fog settles on the valley like a lid. Under it, the modeled air held about a third more fine particles.",
+        "ro": "Ceața se așază pe vale ca un capac. Sub ea, aerul modelat a ținut cu circa o treime mai multe particule fine."
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": false
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Fog settles on the valley like a lid. Under it, the modeled air held about a third more fine particles.",
+            "ro": "Ceața se așază pe vale ca un capac. Sub ea, aerul modelat a ținut cu circa o treime mai multe particule fine."
+          },
+          "start": 1.2
+        }
+      ],
+      "x-effects": {
+        "clouds": {
+          "mode": "off"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "petals": {
+          "enabled": false
+        },
+        "terrain": {
+          "exaggeration": 1
+        },
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "scale": 2.2,
+          "glow": 1.4,
+          "lit": 1,
+          "halo": "disc",
+          "points": [
+            [
+              23.572907,
+              46.763319
+            ],
+            [
+              23.573355,
+              46.763458
+            ],
+            [
+              23.573456,
+              46.763797
+            ],
+            [
+              23.573914,
+              46.763927
+            ],
+            [
+              23.574064,
+              46.764256
+            ],
+            [
+              23.575246,
+              46.764683
+            ],
+            [
+              23.575572,
+              46.764942
+            ],
+            [
+              23.576069,
+              46.764927
+            ],
+            [
+              23.576877,
+              46.76519
+            ],
+            [
+              23.577182,
+              46.765462
+            ],
+            [
+              23.57768,
+              46.765457
+            ],
+            [
+              23.577986,
+              46.765729
+            ],
+            [
+              23.578485,
+              46.765722
+            ],
+            [
+              23.57879,
+              46.765995
+            ],
+            [
+              23.579289,
+              46.765992
+            ],
+            [
+              23.579583,
+              46.766269
+            ],
+            [
+              23.580082,
+              46.766277
+            ],
+            [
+              23.580354,
+              46.766568
+            ],
+            [
+              23.580851,
+              46.766601
+            ],
+            [
+              23.581597,
+              46.766944
+            ],
+            [
+              23.581829,
+              46.767248
+            ],
+            [
+              23.582321,
+              46.767303
+            ],
+            [
+              23.582553,
+              46.767608
+            ],
+            [
+              23.583045,
+              46.767663
+            ],
+            [
+              23.583274,
+              46.767966
+            ],
+            [
+              23.583764,
+              46.768028
+            ],
+            [
+              23.584477,
+              46.768398
+            ],
+            [
+              23.584698,
+              46.768705
+            ]
+          ],
+          "color": "#F2B441"
+        },
+        "valleyFog": {
+          "enabled": true,
+          "drape": true,
+          "profile": "flat",
+          "floor": 310,
+          "depth": 80,
+          "soft": 20,
+          "opacity": 0.4,
+          "density": 1,
+          "color": "#F6F4EE",
+          "groundColor": "#CFC9BE",
+          "edge": "#8A8378",
+          "edgeWidth": 1.2,
+          "groundOpacity": 0.12
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": 403,
+          "thickness": 104,
+          "density": 0.003,
+          "falloff": 0.6,
+          "slices": 12,
+          "color": "#F6F4EE",
+          "groundColor": "#CFC9BE",
+          "groundFalloff": 2.5,
+          "aerial": true,
+          "clearNear": 0
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "still",
+          "accumulate": 2,
+          "startAt": 47.1,
+          "reducedMotion": "still",
+          "emitters": [
+            {
+              "family": "smog",
+              "color": "#161616",
+              "ambient": true,
+              "strength": 0.35
+            },
+            {
+              "family": "smog",
+              "color": "#161616",
+              "line": [
+                [
+                  23.584992,
+                  46.768756
+                ],
+                [
+                  23.572823,
+                  46.763163
+                ]
+              ],
+              "strength": 0.35,
+              "reach": 120
+            }
+          ],
+          "spacing": 60,
+          "width": 4.2,
+          "opacity": 1
+        },
+        "sceneTrees": {
+          "enabled": false
+        },
+        "fog": {
+          "groundBlend": 0.9,
+          "horizonBlend": 0.95,
+          "skyHorizonBlend": 0.9,
+          "neutral": true
+        },
+        "waterLabels": {
+          "enabled": false
+        },
+        "labels": {
+          "names": false
+        },
+        "clipMap": {
+          "labels": "none"
+        }
+      },
+      "x-ease": "inOut",
+      "x-anticipate": false,
+      "x-t": "2025-11-15T09:00",
+      "x-eyebrow": {
+        "ro": "Iarna",
+        "en": "Winter"
+      },
+      "x-key": {
+        "title": {
+          "ro": "Când vântul se oprește",
+          "en": "When the wind stops"
+        },
+        "note": {
+          "ro": "nov 2025-feb 2026 · ceață observată, aer modelat",
+          "en": "Nov 2025 to Feb 2026 · fog observed, air modeled"
+        },
+        "items": [
+          {
+            "color": "#F6F4EE",
+            "shape": "ring",
+            "label": {
+              "ro": "Ceață, desenată; capac la înălțimea modelată, {fog-air.blh_m} m peste fundul văii",
+              "en": "Fog, drawn; lid at the modeled height, {fog-air.blh_m} m over the valley floor"
+            }
+          },
+          {
+            "color": "#CFC9BE",
+            "shape": "ring",
+            "label": {
+              "ro": "Aerul de jos, desenat: nemăsurat aici",
+              "en": "Low air, drawn: not measured here"
+            }
+          },
+          {
+            "color": "#161616",
+            "shape": "dot",
+            "label": {
+              "ro": "Puncte, desenate: aerul stă",
+              "en": "Dots, drawn: the air stands"
+            }
+          },
+          {
+            "color": "#F2B441",
+            "shape": "dot",
+            "label": {
+              "ro": "Felinare, desenate: necartate aici",
+              "en": "Street lamps, drawn: not mapped here"
+            }
+          }
+        ]
+      },
+      "x-flyCaps": 4,
+      "x-capsScale": 4,
+      "x-path": [
+        [
+          23.5778,
+          46.7656,
+          17,
+          40,
+          56
+        ],
+        [
+          23.5784,
+          46.7658,
+          16.4,
+          30,
+          52
+        ]
+      ],
+      "x-modules": [
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.65,
+          46.767
+        ],
+        "zoom": 12.5,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 3.5,
+      "flight": 2.3,
+      "title": {
+        "ro": "Deasupra orașului",
+        "en": "Over the city"
+      },
+      "text": {
+        "ro": "",
+        "en": ""
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": false
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "",
+            "en": ""
+          }
+        }
+      ],
+      "x-effects": {
+        "clouds": {
+          "mode": "off"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "petals": {
+          "enabled": false
+        },
+        "terrain": {
+          "exaggeration": 1
+        },
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "scale": 2.2,
+          "glow": 1.4,
+          "lit": 1,
+          "halo": "disc",
+          "points": [
+            [
+              23.572907,
+              46.763319
+            ],
+            [
+              23.573355,
+              46.763458
+            ],
+            [
+              23.573456,
+              46.763797
+            ],
+            [
+              23.573914,
+              46.763927
+            ],
+            [
+              23.574064,
+              46.764256
+            ],
+            [
+              23.575246,
+              46.764683
+            ],
+            [
+              23.575572,
+              46.764942
+            ],
+            [
+              23.576069,
+              46.764927
+            ],
+            [
+              23.576877,
+              46.76519
+            ],
+            [
+              23.577182,
+              46.765462
+            ],
+            [
+              23.57768,
+              46.765457
+            ],
+            [
+              23.577986,
+              46.765729
+            ],
+            [
+              23.578485,
+              46.765722
+            ],
+            [
+              23.57879,
+              46.765995
+            ],
+            [
+              23.579289,
+              46.765992
+            ],
+            [
+              23.579583,
+              46.766269
+            ],
+            [
+              23.580082,
+              46.766277
+            ],
+            [
+              23.580354,
+              46.766568
+            ],
+            [
+              23.580851,
+              46.766601
+            ],
+            [
+              23.581597,
+              46.766944
+            ],
+            [
+              23.581829,
+              46.767248
+            ],
+            [
+              23.582321,
+              46.767303
+            ],
+            [
+              23.582553,
+              46.767608
+            ],
+            [
+              23.583045,
+              46.767663
+            ],
+            [
+              23.583274,
+              46.767966
+            ],
+            [
+              23.583764,
+              46.768028
+            ],
+            [
+              23.584477,
+              46.768398
+            ],
+            [
+              23.584698,
+              46.768705
+            ]
+          ],
+          "color": "#F2B441"
+        },
+        "valleyFog": {
+          "enabled": true,
+          "drape": true,
+          "profile": "flat",
+          "floor": 310,
+          "depth": 80,
+          "soft": 20,
+          "opacity": 0.4,
+          "density": 1,
+          "color": "#F6F4EE",
+          "groundColor": "#CFC9BE",
+          "edge": "#8A8378",
+          "edgeWidth": 1.2,
+          "groundOpacity": 0.12
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": 403,
+          "thickness": 104,
+          "density": 0.003,
+          "falloff": 0.6,
+          "slices": 12,
+          "color": "#F6F4EE",
+          "groundColor": "#CFC9BE",
+          "groundFalloff": 2.5,
+          "aerial": true,
+          "clearNear": 0
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "still",
+          "accumulate": 2,
+          "startAt": 47.8,
+          "reducedMotion": "still",
+          "emitters": [
+            {
+              "family": "smog",
+              "color": "#161616",
+              "ambient": true,
+              "strength": 0.35
+            },
+            {
+              "family": "smog",
+              "color": "#161616",
+              "line": [
+                [
+                  23.584992,
+                  46.768756
+                ],
+                [
+                  23.572823,
+                  46.763163
+                ]
+              ],
+              "strength": 0.35,
+              "reach": 120
+            }
+          ],
+          "spacing": 60,
+          "width": 4.2,
+          "opacity": 1
+        },
+        "sceneTrees": {
+          "enabled": false
+        },
+        "fog": {
+          "groundBlend": 0.9,
+          "horizonBlend": 0.95,
+          "skyHorizonBlend": 0.9,
+          "neutral": true
+        },
+        "waterLabels": {
+          "enabled": false
+        },
+        "labels": {
+          "names": false
+        },
+        "clipMap": {
+          "labels": "none"
+        }
+      },
+      "x-ease": "inOut",
+      "x-anticipate": false,
+      "x-t": "2025-11-15T09:00",
+      "x-eyebrow": {
+        "ro": "Iarna",
+        "en": "Winter"
+      },
+      "x-key": {
+        "title": {
+          "ro": "Când vântul se oprește",
+          "en": "When the wind stops"
+        },
+        "note": {
+          "ro": "nov 2025-feb 2026 · ceață observată, aer modelat",
+          "en": "Nov 2025 to Feb 2026 · fog observed, air modeled"
+        },
+        "items": [
+          {
+            "color": "#F6F4EE",
+            "shape": "ring",
+            "label": {
+              "ro": "Ceață, desenată; capac la înălțimea modelată, {fog-air.blh_m} m peste fundul văii",
+              "en": "Fog, drawn; lid at the modeled height, {fog-air.blh_m} m over the valley floor"
+            }
+          },
+          {
+            "color": "#CFC9BE",
+            "shape": "ring",
+            "label": {
+              "ro": "Aerul de jos, desenat: nemăsurat aici",
+              "en": "Low air, drawn: not measured here"
+            }
+          },
+          {
+            "color": "#161616",
+            "shape": "dot",
+            "label": {
+              "ro": "Puncte, desenate: aerul stă",
+              "en": "Dots, drawn: the air stands"
+            }
+          },
+          {
+            "color": "#F2B441",
+            "shape": "dot",
+            "label": {
+              "ro": "Felinare, desenate: necartate aici",
+              "en": "Street lamps, drawn: not mapped here"
+            }
+          }
+        ]
+      },
+      "x-flyCaps": 6,
+      "x-modules": [
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.65,
+          46.767
+        ],
+        "zoom": 12.5,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 11.4,
+      "title": {
+        "ro": "În bătaia vântului, iarna",
+        "en": "Downwind in winter"
+      },
+      "text": {
+        "ro": "Cel puțin 80 960 de oameni (estimat) locuiesc unde vântul depozitului vine mai des decât un vânt uniform. Harta nu poate spune ce a ajuns la ei. Vântul e măsurat, mirosul presupus.",
+        "en": "At least 80,960 people (estimated) live where the landfill's wind comes more often than an even wind. The map cannot say what reached them. The wind is measured, the smell assumed."
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": false
+        },
+        "relief::relief-umbra": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": true
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": true
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": true
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": true
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": true
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "At least 80,960 people (estimated) live where the landfill's wind comes more often than an even wind.",
+            "ro": "Cel puțin 80 960 de oameni (estimat) locuiesc unde vântul depozitului vine mai des decât un vânt uniform."
+          },
+          "start": 0.4,
+          "end": 6.7
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "The map cannot say what reached them. The wind is measured, the smell assumed.",
+            "ro": "Harta nu poate spune ce a ajuns la ei. Vântul e măsurat, mirosul presupus."
+          },
+          "start": 6.7
+        }
+      ],
+      "x-effects": {
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "arrows",
+          "window": "winter",
+          "emitters": [
+            {
+              "family": "waste",
+              "source": "smell-green",
+              "where": {
+                "kind": "waste"
+              }
+            }
+          ],
+          "speed": 7,
+          "opacity": 0.55,
+          "color": "#8A8378",
+          "spacing": 52,
+          "width": 2.4
+        },
+        "clouds": {
+          "mode": "off"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "valleyFog": {
+          "enabled": false
+        },
+        "fogHeight": {
+          "enabled": false
+        },
+        "sceneTrees": {
+          "enabled": false
+        },
+        "petals": {
+          "enabled": false
+        },
+        "terrain": {
+          "exaggeration": 1
+        },
+        "labels": {
+          "names": false
+        },
+        "fog": {
+          "groundBlend": 0.6,
+          "horizonBlend": 0.75,
+          "skyHorizonBlend": 0.6,
+          "neutral": false
+        },
+        "waterLabels": {
+          "enabled": true
+        }
+      },
+      "x-t": "2026-11-19T12:00",
+      "x-eyebrow": {
+        "ro": "Iarna",
+        "en": "Winter"
+      },
+      "x-key": {
+        "title": {
+          "ro": "În bătaia vântului, iarna",
+          "en": "Downwind in winter"
+        },
+        "note": {
+          "ro": "locuitori estimați (GHS-POP)",
+          "en": "residents estimated (GHS-POP)"
+        },
+        "items": [
+          {
+            "color": "#B84E00",
+            "shape": "ring",
+            "label": {
+              "ro": "Depozit cartat; linii: mirosul, desenat",
+              "en": "Landfill, mapped; lines: its smell, drawn"
+            }
+          },
+          {
+            "color": "#2A7FB8",
+            "shape": "circle",
+            "label": {
+              "ro": "Cerc: ore sub vânt, %; îngroșat: peste vânt uniform",
+              "en": "Circle: hours downwind, %; bold: above even wind"
+            }
+          },
+          {
+            "color": "#8A8378",
+            "shape": "line",
+            "label": {
+              "ro": "Săgeți: vântul iernii, măsurat",
+              "en": "Arrows: winter wind, measured"
+            }
+          }
+        ]
+      },
+      "x-ease": "inOut",
+      "x-flyCaps": 6,
+      "x-entry": "dissolve",
+      "x-dissolveS": 0.7,
+      "x-modules": [
+        "miros-depozit-expusi"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.665,
+          46.772
+        ],
+        "zoom": 13.4,
+        "bearing": 250,
+        "pitch": 50
+      },
+      "duration": 8,
+      "title": {
+        "en": "What can a map know about a city's smell?",
+        "ro": "Ce poate ști o hartă despre mirosul unui oraș?"
+      },
+      "text": {
+        "en": "Pata Rât, as a scenario: a real night with a light wind from the east-northeast (25 September, before dawn). In September, residents of Mărăști complained that the smell gets into their flats mostly at night; the Environmental Guard gave another explanation too, the fertilizing of the fields around. The plume is modeled after the wind, not measured.",
+        "ro": "Pata Rât, ca scenariu: o noapte reală cu vânt slab dinspre est-nord-est (25 septembrie, înainte de zori). În septembrie, locuitori din Mărăști s-au plâns că mirosul intră în apartamente mai ales noaptea; Garda de Mediu a dat și o altă explicație, fertilizarea terenurilor din jur. Dâra de miros e modelată după vânt, nu măsurată."
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Pata Rât, a scenario: a real night, a light east-northeast wind. The plume is modeled after the wind, not measured.",
+            "ro": "Pata Rât, un scenariu: o noapte reală, vânt slab dinspre est-nord-est. Dâra de miros e modelată după vânt, nu măsurată."
+          }
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "windFlow": {
+          "enabled": false
+        },
+        "valleyFog": {
+          "enabled": false
+        },
+        "fogHeight": {
+          "enabled": false
+        },
+        "sceneTrees": {
+          "enabled": false
+        },
+        "petals": {
+          "enabled": false
+        },
+        "terrain": {
+          "exaggeration": 1
+        },
+        "fog": {
+          "groundBlend": 0.6,
+          "horizonBlend": 0.75,
+          "skyHorizonBlend": 0.6,
+          "neutral": false
+        }
+      },
+      "x-t": "2026-09-25T05:00",
+      "x-modules": [
+        "miros-flori"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6,
+          46.77
+        ],
+        "zoom": 10.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 4.2,
+      "title": {
+        "en": "And at your window?",
+        "ro": "Și la fereastra ta?"
+      },
+      "text": {
+        "en": "What does the wind bring to your window?",
+        "ro": "Ce aduce vântul la fereastra ta?"
+      },
+      "layers": {
+        "miros-flori::miros-flori": {
+          "visible": false
+        },
+        "relief::relief-umbra": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-padure": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-contur": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo-arie": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-izo": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza-egal": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-roza": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-cartier-nume": {
+          "visible": false
+        },
+        "miros-verde::miros-verde-nume": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-gol": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-padure": {
+          "visible": false
+        },
+        "miros-goluri::miros-goluri-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-izo": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-roza": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara": {
+          "visible": false
+        },
+        "miros-depozit-primavara::miros-depozit-primavara-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-izo": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-roza": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara": {
+          "visible": false
+        },
+        "miros-depozit-vara::miros-depozit-vara-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-izo": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-roza": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna": {
+          "visible": false
+        },
+        "miros-depozit-toamna::miros-depozit-toamna-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-izo": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza-egal": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-roza": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna": {
+          "visible": false
+        },
+        "miros-depozit-iarna::miros-depozit-iarna-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo-arie": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-izo": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-cartier-nume": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi": {
+          "visible": false
+        },
+        "miros-depozit-expusi::miros-depozit-expusi-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "What does the wind bring to your window?",
+            "ro": "Ce aduce vântul la fereastra ta?"
+          },
+          "start": 0.6
+        }
+      ],
+      "x-effects": {
+        "windFlow": {
+          "enabled": false
+        },
+        "clouds": {
+          "mode": "off"
+        },
+        "timecode": {
+          "enabled": false
+        },
+        "valleyFog": {
+          "enabled": false
+        },
+        "fogHeight": {
+          "enabled": false
+        },
+        "sceneTrees": {
+          "enabled": false
+        },
+        "petals": {
+          "enabled": false
+        },
+        "terrain": {
+          "exaggeration": 1
+        },
+        "fog": {
+          "groundBlend": 0.6,
+          "horizonBlend": 0.75,
+          "skyHorizonBlend": 0.6,
+          "neutral": false
+        },
+        "waterLabels": {
+          "enabled": true
+        }
+      },
+      "x-t": "2026-11-19T12:00",
+      "x-eyebrow": {
+        "ro": "Întrebarea",
+        "en": "The question"
+      },
+      "x-flyCaps": 4,
+      "x-modules": []
+    }
+  ]
+}

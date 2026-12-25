@@ -1,0 +1,36 @@
+{
+  "cluj-napoca": [
+    "01-copacii-cluj",
+    "02-liniile-cluj",
+    "03-poligoanele-cluj",
+    "04-clustere-cluj",
+    "05-vederea-cluj",
+    "06-vintage-cluj",
+    "07-in-jurul-clujului",
+    "08-utopia-cluj",
+    "10-intrebari-cluj",
+    "11-sunet-cluj",
+    "12-energia-cluj",
+    "13-interactiuni-cluj",
+    "14-borges-cluj",
+    "15-sectiune-cluj",
+    "16-colaborativ-cluj",
+    "17-lumina-cluj",
+    "18-null-cluj",
+    "19-miros-cluj",
+    "20-hexagoane-cluj-stil",
+    "21-osm-cluj-v6",
+    "22-proiectii-cluj",
+    "23-gust-cluj",
+    "24-trafic-floresti-cluj",
+    "25-cer-cultural-cluj",
+    "26-ape-cluj",
+    "27-copaci-lipsa-cluj",
+    "28-glob-cluj",
+    "29-particule-cluj",
+    "30-generic-cluj"
+  ],
+  "floresti": [
+    "09-urban-rural-floresti"
+  ]
+}

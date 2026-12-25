@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en" data-list-only="(max-width: 700px), (max-aspect-ratio: 1/1)">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#30DayMapChallenge 2026: 30 map stories by MapTheClouds</title>
+<meta name="description" content="Thirty 3D map stories made for the #30DayMapChallenge 2026, one a day in November. Each day opens its story.">
+<meta property="og:title" content="#30DayMapChallenge 2026: 30 map stories by MapTheClouds">
+<meta property="og:description" content="Thirty 3D map stories made for the #30DayMapChallenge 2026, one a day in November. Each day opens its story.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maptheclouds.com/30-day-map-challenge-2026/">
+<meta property="og:image" content="https://maptheclouds.com/30-day-map-challenge-2026/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A night globe of the Earth, the backdrop of the 30 map stories">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="#30DayMapChallenge 2026: 30 map stories by MapTheClouds">
+<meta name="twitter:description" content="Thirty 3D map stories made for the #30DayMapChallenge 2026, one a day in November. Each day opens its story.">
+<meta name="twitter:image" content="https://maptheclouds.com/30-day-map-challenge-2026/og.jpg">
+<meta name="theme-color" content="#03060c">
+<script>
+// the globe is coming (a wide window, not ?view=list): no flash of the list; campaign.js takes it off without WebGL
+if (!/[?&]view=list/.test(location.search) && !matchMedia(document.documentElement.dataset.listOnly).matches) document.documentElement.classList.add('has-globe');
+</script>
+<style>
+:root{--accent-graphic:#43d9cd;--accent-warm:#ff6a00;--focus-ring:#fff;--gutter:16px;--text-floor:12px;--font-ui:system-ui,sans-serif;--font-mono:ui-monospace,SFMono-Regular,monospace;--text-primary:#d2ffff;--text-muted:#6f9ea3;--border-control:#1f5a66}
+html,body{margin:0;background:#03060c;color:#fff;font:14px/1.4 var(--font-ui)}
+.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+main{position:relative;max-width:1400px;margin:0 auto;padding:min(36vw,360px) 16px 24px;background:url(campaign/assets/globe.webp) center top/min(160vw,1280px) auto no-repeat;box-sizing:border-box}
+.intro{position:absolute;top:12px;left:16px;right:16px;text-align:center}
+h1{margin:0;font:500 clamp(14px,1.3vw,24px) var(--font-mono);letter-spacing:.22em}
+.intro p{margin:6px 0 0;color:#c9d1dc;font-size:14px}
+.to-globe{display:none}
+html.is-list .to-globe{display:inline}
+.intro a{color:#9fe8e1}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+li a,li div{position:relative;display:block;overflow:hidden;min-height:44px;background:#0b1220;border:1px solid rgba(255,255,255,.5);border-radius:3px;color:#fff;text-decoration:none}
+li img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+li b{position:absolute;left:2px;top:1px;padding:0 4px;font:600 12px var(--font-mono);background:rgba(3,6,12,.7)}
+li span{display:block;padding:0 8px;font-size:13px}
+li .theme{padding-top:6px;color:#cfd6e4}
+li .title{padding-bottom:8px;font-weight:600}
+li a:hover,li a:focus-visible{border-color:#43d9cd;box-shadow:0 0 10px rgba(67,217,205,.4);outline:2px solid #fff;outline-offset:2px}
+li a:hover{outline:none}
+footer{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:12px 16px;max-width:1400px;margin:0 auto}
+footer img{display:block;flex:none}
+footer small{font-size:12px;color:#c9d1dc;text-align:right;max-width:70ch}
+@media (max-width:700px){footer{flex-direction:column;align-items:flex-start;gap:12px}footer small{text-align:left}}
+/* the globe (campaign/campaign.js, on a wide screen with WebGL): the whole window, the list kept in the page for the
+   case the globe goes (no WebGL, an error, a lost context); the ring of cards is the list meanwhile */
+#stage{display:none}
+html.has-globe,html.has-globe body{height:100%;overflow:hidden}
+html.has-globe #stage{display:block;position:fixed;inset:0;z-index:1;background:#03060c url(campaign/start/globe-poster.webp) center/auto 65.3vh no-repeat}
+html.has-globe #days,html.has-globe footer{display:none}
+html.has-globe .intro{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* the ring's day list chip and the globe's corners as on the app's start (start-ring.css, start-globe.css) */
+.chip{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:6px 10px;background:rgba(3,6,12,.72);border:1px solid #43d9cd;border-radius:4px;color:var(--text-primary);font:600 12px var(--font-mono);letter-spacing:.04em;text-transform:uppercase;cursor:pointer}
+.chip:hover{border-color:#fff}
+.chip:focus-visible{outline:2px solid #fff;outline-offset:2px}
+/* text at least 12 px (WCAG text floor for this page): the ring draws a far card's number at 10 px (start-ring.css) */
+.start-ring b{font-size:max(12px,calc(13px * var(--s,1)))}
+.start-ring .is-later b{font-size:max(12px,calc(18px * var(--s,1)))}
+.start-ring-theme{font-size:max(12px,calc(11px * var(--s,1)))}
+/* the public build's note on a click away from a place lists the app's places; this globe has none */
+.sg-globe-note{display:none!important}
+</style>
+<script type="module" src="campaign/campaign.js"></script>
+</head>
+<body>
+<main>
+<header class="intro">
+<h1>#30DayMapChallenge 2026</h1>
+<p data-ro="Treizeci de povești pe hartă, câte una pe zi în noiembrie 2026. Fiecare zi își deschide povestea.">Thirty map stories, one a day in November 2026. Each day opens its story.</p>
+<p class="to-globe"><a href="./" data-ro="Zilele pe glob">The days on the globe</a></p>
+</header>
+<div id="stage" class="app-shell is-home" data-city="cluj-napoca" data-city-en="Cluj-Napoca" data-city-ro="Cluj-Napoca" data-lng="23.5899" data-lat="46.7697" data-city-days="29"></div>
+<nav aria-label="The 30 days" data-ro-label="Cele 30 de zile"><ol id="days">
+<li data-day="1" data-theme="Points" data-story="cluj-napoca/01-copacii-cluj"><a href="story.html?story=cluj-napoca/01-copacii-cluj&amp;lang=en"><img src="campaign/assets/t/1.webp" alt="" width="216" height="135" loading="lazy"><b>1</b> <span class="theme" data-ro="Ziua 1 · Points">Day 1 · Points</span> <span class="title" data-ro="Copacii puși pe hartă de oameni">Trees put on the map by people</span></a></li>
+<li data-day="2" data-theme="Lines" data-story="cluj-napoca/02-liniile-cluj"><a href="story.html?story=cluj-napoca/02-liniile-cluj&amp;lang=en"><img src="campaign/assets/t/2.webp" alt="" width="216" height="135" loading="lazy"><b>2</b> <span class="theme" data-ro="Ziua 2 · Lines">Day 2 · Lines</span> <span class="title" data-ro="Liniile care țin orașul laolaltă">The lines that hold the city together</span></a></li>
+<li data-day="3" data-theme="Polygons" data-story="cluj-napoca/03-poligoanele-cluj"><a href="story.html?story=cluj-napoca/03-poligoanele-cluj&amp;lang=en"><img src="campaign/assets/t/3.webp" alt="" width="216" height="135" loading="lazy"><b>3</b> <span class="theme" data-ro="Ziua 3 · Polygons">Day 3 · Polygons</span> <span class="title" data-ro="Orașul, hectar cu hectar">The city, hectare by hectare</span></a></li>
+<li data-day="4" data-theme="Clusters" data-story="cluj-napoca/04-clustere-cluj"><a href="story.html?story=cluj-napoca/04-clustere-cluj&amp;lang=en"><img src="campaign/assets/t/4.webp" alt="" width="216" height="135" loading="lazy"><b>4</b> <span class="theme" data-ro="Ziua 4 · Clusters">Day 4 · Clusters</span> <span class="title" data-ro="Unde se adună orașul">Where the city gathers</span></a></li>
+<li data-day="5" data-theme="Senses: Sight" data-story="cluj-napoca/05-vederea-cluj"><a href="story.html?story=cluj-napoca/05-vederea-cluj&amp;lang=en"><img src="campaign/assets/t/5.webp" alt="" width="216" height="135" loading="lazy"><b>5</b> <span class="theme" data-ro="Ziua 5 · Senses: Sight">Day 5 · Senses: Sight</span> <span class="title" data-ro="Ce vezi de pe Cetățuie">What you see from Cetatuia</span></a></li>
+<li data-day="6" data-theme="Vintage" data-story="cluj-napoca/06-vintage-cluj"><a href="story.html?story=cluj-napoca/06-vintage-cluj&amp;lang=en"><img src="campaign/assets/t/6.webp" alt="" width="216" height="135" loading="lazy"><b>6</b> <span class="theme" data-ro="Ziua 6 · Vintage">Day 6 · Vintage</span> <span class="title" data-ro="Clujul de pe harta de atunci">Cluj on the map of its time</span></a></li>
+<li data-day="7" data-theme="10 minute map" data-story="cluj-napoca/07-in-jurul-clujului"><a href="story.html?story=cluj-napoca/07-in-jurul-clujului&amp;lang=en"><img src="campaign/assets/t/7.webp" alt="" width="216" height="135" loading="lazy"><b>7</b> <span class="theme" data-ro="Ziua 7 · 10 minute map">Day 7 · 10 minute map</span> <span class="title" data-ro="Ce e în jurul Clujului">What's around Cluj-Napoca</span></a></li>
+<li data-day="8" data-theme="Utopia" data-story="cluj-napoca/08-utopia-cluj"><a href="story.html?story=cluj-napoca/08-utopia-cluj&amp;lang=en"><img src="campaign/assets/t/8.webp" alt="" width="216" height="135" loading="lazy"><b>8</b> <span class="theme" data-ro="Ziua 8 · Utopia">Day 8 · Utopia</span> <span class="title" data-ro="Cluj-Napoca în care parcările sunt parcuri">The Cluj-Napoca where car parks are parks</span></a></li>
+<li data-day="9" data-theme="Urban-rural" data-story="floresti/09-urban-rural-floresti"><a href="story.html?story=floresti/09-urban-rural-floresti&amp;lang=en"><img src="campaign/assets/t/9.webp" alt="" width="216" height="135" loading="lazy"><b>9</b> <span class="theme" data-ro="Ziua 9 · Urban-rural">Day 9 · Urban-rural</span> <span class="title" data-ro="Satul care a devenit oras fara sa stie">The village that became a city without noticing</span></a></li>
+<li data-day="10" data-theme="Prompting only" data-story="cluj-napoca/10-intrebari-cluj"><a href="story.html?story=cluj-napoca/10-intrebari-cluj&amp;lang=en"><img src="campaign/assets/t/10.webp" alt="" width="216" height="135" loading="lazy"><b>10</b> <span class="theme" data-ro="Ziua 10 · Prompting only">Day 10 · Prompting only</span> <span class="title" data-ro="Întreabă harta">Ask the map</span></a></li>
+<li data-day="11" data-theme="Senses: Sound" data-story="cluj-napoca/11-sunet-cluj"><a href="story.html?story=cluj-napoca/11-sunet-cluj&amp;lang=en"><img src="campaign/assets/t/11.webp" alt="" width="216" height="135" loading="lazy"><b>11</b> <span class="theme" data-ro="Ziua 11 · Senses: Sound">Day 11 · Senses: Sound</span> <span class="title" data-ro="Orașul, cu ochii închiși">The city, eyes closed</span></a></li>
+<li data-day="12" data-theme="Power" data-story="cluj-napoca/12-energia-cluj"><a href="story.html?story=cluj-napoca/12-energia-cluj&amp;lang=en"><img src="campaign/assets/t/12.webp" alt="" width="216" height="135" loading="lazy"><b>12</b> <span class="theme" data-ro="Ziua 12 · Power">Day 12 · Power</span> <span class="title" data-ro="Urmărește energia">Follow the Energy</span></a></li>
+<li data-day="13" data-theme="Interactions" data-story="cluj-napoca/13-interactiuni-cluj"><a href="story.html?story=cluj-napoca/13-interactiuni-cluj&amp;lang=en"><img src="campaign/assets/t/13.webp" alt="" width="216" height="135" loading="lazy"><b>13</b> <span class="theme" data-ro="Ziua 13 · Interactions">Day 13 · Interactions</span> <span class="title" data-ro="O plimbare prin centrul vechi">A walk through the old town</span></a></li>
+<li data-day="14" data-theme="Borgesian map" data-story="cluj-napoca/14-borges-cluj"><a href="story.html?story=cluj-napoca/14-borges-cluj&amp;lang=en"><img src="campaign/assets/t/14.webp" alt="" width="216" height="135" loading="lazy"><b>14</b> <span class="theme" data-ro="Ziua 14 · Borgesian map">Day 14 · Borgesian map</span> <span class="title" data-ro="De la Pământ până unde se opresc datele">From the Earth to where the data stops</span></a></li>
+<li data-day="15" data-theme="Inside out" data-story="cluj-napoca/15-sectiune-cluj"><a href="story.html?story=cluj-napoca/15-sectiune-cluj&amp;lang=en"><img src="campaign/assets/t/15.webp" alt="" width="216" height="135" loading="lazy"><b>15</b> <span class="theme" data-ro="Ziua 15 · Inside out">Day 15 · Inside out</span> <span class="title" data-ro="Apa pe care nu o vezi">The water you cannot see</span></a></li>
+<li data-day="16" data-theme="Collaborative map" data-story="cluj-napoca/16-colaborativ-cluj"><a href="story.html?story=cluj-napoca/16-colaborativ-cluj&amp;lang=en"><img src="campaign/assets/t/16.webp" alt="" width="216" height="135" loading="lazy"><b>16</b> <span class="theme" data-ro="Ziua 16 · Collaborative map">Day 16 · Collaborative map</span> <span class="title" data-ro="Harta pe care o fac oamenii">The map people make</span></a></li>
+<li data-day="17" data-theme="Light &amp; dark" data-story="cluj-napoca/17-lumina-cluj"><a href="story.html?story=cluj-napoca/17-lumina-cluj&amp;lang=en"><img src="campaign/assets/t/17.webp" alt="" width="216" height="135" loading="lazy"><b>17</b> <span class="theme" data-ro="Ziua 17 · Light &amp; dark">Day 17 · Light &amp; dark</span> <span class="title" data-ro="Cât din lumina unui oraș e pe hartă?">How much of a city's light is on the map?</span></a></li>
+<li data-day="18" data-theme="Null" data-story="cluj-napoca/18-null-cluj"><a href="story.html?story=cluj-napoca/18-null-cluj&amp;lang=en"><img src="campaign/assets/t/18.webp" alt="" width="216" height="135" loading="lazy"><b>18</b> <span class="theme" data-ro="Ziua 18 · Null">Day 18 · Null</span> <span class="title" data-ro="Ce nu știe harta">What the map does not know</span></a></li>
+<li data-day="19" data-theme="Senses: Smell" data-story="cluj-napoca/19-miros-cluj"><a href="story.html?story=cluj-napoca/19-miros-cluj&amp;lang=en"><img src="campaign/assets/t/19.webp" alt="" width="216" height="135" loading="lazy"><b>19</b> <span class="theme" data-ro="Ziua 19 · Senses: Smell">Day 19 · Senses: Smell</span> <span class="title" data-ro="Ce poate ști o hartă despre mirosul unui oraș?">What can a map know about a city's smell?</span></a></li>
+<li data-day="20" data-theme="Hexagons" data-story="cluj-napoca/20-hexagoane-cluj-stil"><a href="story.html?story=cluj-napoca/20-hexagoane-cluj-stil&amp;lang=en"><img src="campaign/assets/t/20.webp" alt="" width="216" height="135" loading="lazy"><b>20</b> <span class="theme" data-ro="Ziua 20 · Hexagons">Day 20 · Hexagons</span> <span class="title" data-ro="Două feluri de hărți din hexagoane">Two kinds of hexagon maps</span></a></li>
+<li data-day="21" data-theme="OpenStreetMap" data-story="cluj-napoca/21-osm-cluj-v6"><a href="story.html?story=cluj-napoca/21-osm-cluj-v6&amp;lang=en"><img src="campaign/assets/t/21.webp" alt="" width="216" height="135" loading="lazy"><b>21</b> <span class="theme" data-ro="Ziua 21 · OpenStreetMap">Day 21 · OpenStreetMap</span> <span class="title" data-ro="Ce poți face în jurul Clujului-Napoca">What to do around Cluj-Napoca</span></a></li>
+<li data-day="22" data-theme="Projections" data-story="cluj-napoca/22-proiectii-cluj"><a href="story.html?story=cluj-napoca/22-proiectii-cluj&amp;lang=en"><img src="campaign/assets/t/22.webp" alt="" width="216" height="135" loading="lazy"><b>22</b> <span class="theme" data-ro="Ziua 22 · Projections">Day 22 · Projections</span> <span class="title" data-ro="Care hartă a Pământului e cea adevărată?">Which map of the Earth is the true one?</span></a></li>
+<li data-day="23" data-theme="Senses: Taste" data-story="cluj-napoca/23-gust-cluj"><a href="story.html?story=cluj-napoca/23-gust-cluj&amp;lang=en"><img src="campaign/assets/t/23.webp" alt="" width="216" height="135" loading="lazy"><b>23</b> <span class="theme" data-ro="Ziua 23 · Senses: Taste">Day 23 · Senses: Taste</span> <span class="title" data-ro="Abia ai ajuns în Cluj-Napoca. Unde mănânci?">Just arrived in Cluj-Napoca. Where do you eat?</span></a></li>
+<li data-day="24" data-theme="Network" data-story="cluj-napoca/24-trafic-floresti-cluj"><a href="story.html?story=cluj-napoca/24-trafic-floresti-cluj&amp;lang=en"><img src="campaign/assets/t/24.webp" alt="" width="216" height="135" loading="lazy"><b>24</b> <span class="theme" data-ro="Ziua 24 · Network">Day 24 · Network</span> <span class="title" data-ro="De ce e plin drumul?">Why is the road full?</span></a></li>
+<li data-day="25" data-theme="Is this a map?" data-story="cluj-napoca/25-cer-cultural-cluj"><a href="story.html?story=cluj-napoca/25-cer-cultural-cluj&amp;lang=en"><img src="campaign/assets/t/25.webp" alt="" width="216" height="135" loading="lazy"><b>25</b> <span class="theme" data-ro="Ziua 25 · Is this a map?">Day 25 · Is this a map?</span> <span class="title" data-ro="E asta un tablou sau o hartă?">Is this a painting, or a map?</span></a></li>
+<li data-day="26" data-theme="Water" data-story="cluj-napoca/26-ape-cluj"><a href="story.html?story=cluj-napoca/26-ape-cluj&amp;lang=en"><img src="campaign/assets/t/26.webp" alt="" width="216" height="135" loading="lazy"><b>26</b> <span class="theme" data-ro="Ziua 26 · Water">Day 26 · Water</span> <span class="title" data-ro="Unde ajunge apa, pe harta oficială?">Where does the water reach, on the official map?</span></a></li>
+<li data-day="27" data-theme="New tool" data-story="cluj-napoca/27-copaci-lipsa-cluj"><a href="story.html?story=cluj-napoca/27-copaci-lipsa-cluj&amp;lang=en"><img src="campaign/assets/t/27.webp" alt="" width="216" height="135" loading="lazy"><b>27</b> <span class="theme" data-ro="Ziua 27 · New tool">Day 27 · New tool</span> <span class="title" data-ro="Unde lipsește umbra copacilor?">Where is the tree shade missing?</span></a></li>
+<li data-day="28" data-theme="Senses: Feeling" data-story="cluj-napoca/28-glob-cluj"><a href="story.html?story=cluj-napoca/28-glob-cluj&amp;lang=en"><img src="campaign/assets/t/28.webp" alt="" width="216" height="135" loading="lazy"><b>28</b> <span class="theme" data-ro="Ziua 28 · Senses: Feeling">Day 28 · Senses: Feeling</span> <span class="title" data-ro="Cum se simte Cluj-Napoca, anotimp cu anotimp?">How does Cluj-Napoca feel, season by season?</span></a></li>
+<li data-day="29" data-theme="Raster" data-story="cluj-napoca/29-particule-cluj"><a href="story.html?story=cluj-napoca/29-particule-cluj&amp;lang=en"><img src="campaign/assets/t/29.webp" alt="" width="216" height="135" loading="lazy"><b>29</b> <span class="theme" data-ro="Ziua 29 · Raster">Day 29 · Raster</span> <span class="title" data-ro="Ai văzut vreodată Cluj-Napoca ca un nor de puncte?">Have you ever seen Cluj-Napoca as a point cloud?</span></a></li>
+<li data-day="30" data-theme="Pen &amp; paper" data-story="cluj-napoca/30-generic-cluj"><a href="story.html?story=cluj-napoca/30-generic-cluj&amp;lang=en"><img src="campaign/assets/t/30.webp" alt="" width="216" height="135" loading="lazy"><b>30</b> <span class="theme" data-ro="Ziua 30 · Pen &amp; paper">Day 30 · Pen &amp; paper</span> <span class="title" data-ro="O lună de povești cartografice, din culise">A month of map stories, behind the scenes</span></a></li>
+</ol></nav>
+</main>
+<footer><img src="campaign/brand/maptheclouds-mark-light.svg" alt="MapTheClouds" width="146" height="34"><small data-ro="Pământul, ziua și noaptea: Solar System Scope (solarsystemscope.com), CC BY 4.0, pe baza imaginilor NASA Blue Marble. Cerul: NASA/Goddard Space Flight Center Scientific Visualization Studio, Deep Star Maps (2014). Norii: NASA Blue Marble.">Earth day and night: Solar System Scope (solarsystemscope.com), CC BY 4.0, based on NASA Blue Marble imagery. The sky: NASA/Goddard Space Flight Center Scientific Visualization Studio, Deep Star Maps (2014). The clouds: NASA Blue Marble.</small></footer>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (q.get('view') === 'list') document.documentElement.classList.add('is-list');
+  if (q.get('lang') !== 'ro') return;
+  document.documentElement.lang = 'ro';
+  document.querySelectorAll('[data-ro]').forEach(function (e) { e.textContent = e.getAttribute('data-ro'); });
+  document.querySelectorAll('[data-ro-label]').forEach(function (e) { e.setAttribute('aria-label', e.getAttribute('data-ro-label')); });
+  document.querySelectorAll('#days a').forEach(function (a) { a.setAttribute('href', a.getAttribute('href').replace('&lang=en', '&lang=ro')); });
+  document.querySelector('.to-globe a').setAttribute('href', './?lang=ro');
+})();
+</script>
+</body>
+</html>

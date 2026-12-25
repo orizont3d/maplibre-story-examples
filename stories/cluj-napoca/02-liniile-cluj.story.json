@@ -1,0 +1,921 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "02-liniile-cluj",
+  "title": {
+    "ro": "Liniile care țin orașul laolaltă",
+    "en": "The lines that hold the city together"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "noapte",
+  "x-audio": {
+    "src": "music/sergepavkinmusic-space-route-411053.mp3",
+    "credit": "Music: Sergii Pavkin (Pixabay)",
+    "license": "Pixabay Content License, ID 411053 (\"Space Route\"; from 0 s, faded out on a phrase boundary at the end)"
+  },
+  "x-modules": [
+    "transport",
+    "relief"
+  ],
+  "x-cover": {
+    "step": 0,
+    "at": 16.5,
+    "line": "hook"
+  },
+  "x-t": "2026-11-02T21:00",
+  "x-clip": {
+    "text": "short",
+    "reducedMotion": "stills",
+    "endingFly": 11
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.589674,
+          46.784567
+        ],
+        "zoom": 14.6,
+        "bearing": 90,
+        "pitch": 55
+      },
+      "duration": 17,
+      "title": {
+        "ro": "Tramvaiul 100, parcurs",
+        "en": "Tram 100, traveled"
+      },
+      "text": {
+        "ro": "O linie e un drum parcurs, nu doar o formă: tramvaiul 100, din Piața Gării până la Bulevardul Muncii.",
+        "en": "A line is a journey, not just a shape: tram 100, from the railway station square to Bulevardul Muncii."
+      },
+      "layers": {
+        "transport::transport-halo": {
+          "visible": true
+        },
+        "transport::transport-casing": {
+          "visible": true
+        },
+        "transport::transport": {
+          "visible": true
+        },
+        "transport::transport-statii": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "O linie e un drum parcurs, nu doar o formă.",
+            "en": "A line is a journey, not just a shape."
+          },
+          "start": 0.3,
+          "end": 7
+        },
+        {
+          "kind": "line",
+          "text": {
+            "ro": "Urmărește tramvaiul 100 prin Cluj-Napoca.",
+            "en": "Follow tram 100 across Cluj-Napoca."
+          },
+          "start": 7
+        }
+      ],
+      "x-effects": {
+        "routeRibbon": {
+          "enabled": true,
+          "ref": "100",
+          "draw": true,
+          "dim": 0.35,
+          "head": 0
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Lines by vehicle",
+          "ro": "Linii după vehicul"
+        },
+        "items": [
+          {
+            "color": "#f28c28",
+            "label": {
+              "en": "Tram",
+              "ro": "Tramvai"
+            }
+          },
+          {
+            "color": "#3fb950",
+            "label": {
+              "en": "Trolleybus",
+              "ro": "Troleibuz"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "en": "Bus",
+              "ro": "Autobuz"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "en": "Train",
+              "ro": "Tren"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap routes",
+          "ro": "trasee OpenStreetMap"
+        }
+      },
+      "x-along": {
+        "line": [
+          [
+            23.586493,
+            46.784021
+          ],
+          [
+            23.594416,
+            46.78538
+          ],
+          [
+            23.594947,
+            46.78542
+          ],
+          [
+            23.595645,
+            46.785354
+          ],
+          [
+            23.595913,
+            46.785391
+          ],
+          [
+            23.596208,
+            46.785523
+          ],
+          [
+            23.596433,
+            46.785795
+          ],
+          [
+            23.596546,
+            46.786397
+          ],
+          [
+            23.596648,
+            46.7883
+          ],
+          [
+            23.596798,
+            46.788807
+          ],
+          [
+            23.597061,
+            46.7892
+          ],
+          [
+            23.598928,
+            46.791106
+          ],
+          [
+            23.600671,
+            46.794544
+          ],
+          [
+            23.600972,
+            46.794753
+          ],
+          [
+            23.602506,
+            46.795454
+          ],
+          [
+            23.603139,
+            46.796013
+          ],
+          [
+            23.607237,
+            46.798903
+          ],
+          [
+            23.607468,
+            46.798995
+          ],
+          [
+            23.608203,
+            46.799053
+          ],
+          [
+            23.611845,
+            46.797871
+          ],
+          [
+            23.621201,
+            46.795961
+          ],
+          [
+            23.622596,
+            46.795744
+          ],
+          [
+            23.627703,
+            46.795502
+          ],
+          [
+            23.628185,
+            46.79555
+          ],
+          [
+            23.629634,
+            46.795866
+          ],
+          [
+            23.630546,
+            46.79595
+          ],
+          [
+            23.637133,
+            46.796079
+          ],
+          [
+            23.639842,
+            46.796229
+          ],
+          [
+            23.646489,
+            46.796405
+          ]
+        ],
+        "lead": 250,
+        "ref": "100"
+      },
+      "x-chart": "transit.route_100_profile",
+      "x-modules": [
+        "transport"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.646489,
+          46.796405
+        ],
+        "zoom": 14.6,
+        "bearing": 90,
+        "pitch": 55
+      },
+      "duration": 7,
+      "title": {
+        "ro": "Un drum, multe linii",
+        "en": "One journey, many lines"
+      },
+      "text": {
+        "ro": "Tramvaiul 100 e un drum printre 72 de linii de tramvai, troleibuz și autobuz.",
+        "en": "Tram 100 is one journey among 72 tram, trolleybus and bus lines."
+      },
+      "layers": {
+        "transport::transport-halo": {
+          "visible": true
+        },
+        "transport::transport-casing": {
+          "visible": true
+        },
+        "transport::transport": {
+          "visible": true
+        },
+        "transport::transport-statii": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Un drum printre 72 de linii de transport.",
+            "en": "One journey among 72 transit lines."
+          },
+          "start": 1
+        }
+      ],
+      "x-effects": {
+        "routeRibbon": {
+          "enabled": true,
+          "ref": "100"
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Lines by vehicle",
+          "ro": "Linii după vehicul"
+        },
+        "items": [
+          {
+            "color": "#f28c28",
+            "label": {
+              "en": "Tram",
+              "ro": "Tramvai"
+            }
+          },
+          {
+            "color": "#3fb950",
+            "label": {
+              "en": "Trolleybus",
+              "ro": "Troleibuz"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "en": "Bus",
+              "ro": "Autobuz"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "en": "Train",
+              "ro": "Tren"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap routes",
+          "ro": "trasee OpenStreetMap"
+        }
+      },
+      "x-big": {
+        "ro": "{transit.line_numbers} LINII",
+        "en": "{transit.line_numbers} LINES"
+      },
+      "x-along": {
+        "line": [
+          [
+            23.651,
+            46.788
+          ],
+          [
+            23.615,
+            46.778
+          ]
+        ]
+      },
+      "x-modules": [
+        "transport"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.615,
+          46.778
+        ],
+        "zoom": 12.2,
+        "bearing": 90,
+        "pitch": 45
+      },
+      "duration": 5.5,
+      "title": {
+        "ro": "Fiecare stație, cineva care așteaptă",
+        "en": "Every stop, someone waiting"
+      },
+      "text": {
+        "ro": "438 de stații: la fiecare punct alb, cineva așteaptă.",
+        "en": "438 stops. Every white dot is a place where someone waits."
+      },
+      "layers": {
+        "transport::transport-halo": {
+          "visible": true
+        },
+        "transport::transport-casing": {
+          "visible": true
+        },
+        "transport::transport": {
+          "visible": true
+        },
+        "transport::transport-statii": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "438 de stații. La fiecare punct, cineva așteaptă.",
+            "en": "438 stops. At every dot, someone is waiting."
+          },
+          "start": 0.5
+        }
+      ],
+      "x-effects": {
+        "contourLines": {
+          "enabled": true,
+          "interval": 10,
+          "labels": true,
+          "opacity": 0.7,
+          "color": "#8fb3c9",
+          "rise": 1.5,
+          "from": 304,
+          "to": 769,
+          "radial": 0,
+          "delay": 1.6,
+          "solo": 0.8,
+          "grow": 3.9,
+          "after": 0.4,
+          "outAt": 0.8,
+          "growFrom": 1.6,
+          "back": 1.4,
+          "hold": 3.4,
+          "appear": true
+        },
+        "routeRibbon": {
+          "enabled": true,
+          "ref": "100"
+        },
+        "terrain": {
+          "exaggeration": 1.5
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Lines by vehicle",
+          "ro": "Linii după vehicul"
+        },
+        "items": [
+          {
+            "color": "#f28c28",
+            "label": {
+              "en": "Tram",
+              "ro": "Tramvai"
+            }
+          },
+          {
+            "color": "#3fb950",
+            "label": {
+              "en": "Trolleybus",
+              "ro": "Troleibuz"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "en": "Bus",
+              "ro": "Autobuz"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "en": "Train",
+              "ro": "Tren"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap routes",
+          "ro": "trasee OpenStreetMap"
+        }
+      },
+      "x-big": {
+        "ro": "{transit.stops_count} STAȚII",
+        "en": "{transit.stops_count} STOPS"
+      },
+      "x-spotlight": {
+        "stops": {
+          "at": 0.5,
+          "in": 0.5,
+          "out": 1.6
+        }
+      },
+      "x-modules": [
+        "relief",
+        "transport"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.615,
+          46.778
+        ],
+        "zoom": 12.2,
+        "bearing": 84,
+        "pitch": 45
+      },
+      "duration": 8.6,
+      "title": {
+        "ro": "Valea de sub linii",
+        "en": "The valley under the lines"
+      },
+      "text": {
+        "ro": "Sub linii, Someșul la 304 m, dealurile până la 769 m.",
+        "en": "Under the lines, the Someș at 304 m and hills to 769 m."
+      },
+      "layers": {
+        "transport::transport-halo": {
+          "visible": true
+        },
+        "transport::transport-casing": {
+          "visible": true
+        },
+        "transport::transport": {
+          "visible": true
+        },
+        "transport::transport-statii": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Peste vale și pe dealuri: de la 304 până la 769 m.",
+            "en": "Across the valley and up the hills: 304 to 769 m."
+          },
+          "start": 1.6
+        }
+      ],
+      "x-effects": {
+        "contourLines": {
+          "enabled": true,
+          "interval": 10,
+          "labels": true,
+          "opacity": 0.7,
+          "color": "#8fb3c9",
+          "rise": 1.5,
+          "from": 304,
+          "to": 769,
+          "radial": 0,
+          "delay": 1.6,
+          "solo": 0.8,
+          "grow": 3.9,
+          "after": 0.4,
+          "outAt": 0.8,
+          "growFrom": 1.6,
+          "back": 1.4,
+          "hold": 3.4,
+          "appear": true
+        },
+        "routeRibbon": {
+          "enabled": true,
+          "ref": "100"
+        },
+        "terrain": {
+          "exaggeration": 1.5
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Lines by vehicle",
+          "ro": "Linii după vehicul"
+        },
+        "items": [
+          {
+            "color": "#f28c28",
+            "label": {
+              "en": "Tram",
+              "ro": "Tramvai"
+            }
+          },
+          {
+            "color": "#3fb950",
+            "label": {
+              "en": "Trolleybus",
+              "ro": "Troleibuz"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "en": "Bus",
+              "ro": "Autobuz"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "en": "Train",
+              "ro": "Tren"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap routes",
+          "ro": "trasee OpenStreetMap"
+        }
+      },
+      "x-modules": [
+        "relief",
+        "transport"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5778,
+          46.76412
+        ],
+        "zoom": 13.88,
+        "bearing": 158,
+        "pitch": 75
+      },
+      "duration": 10.6,
+      "title": {
+        "ro": "Mănăștur, unde liniile urcă",
+        "en": "Mănăștur, where the lines climb"
+      },
+      "text": {
+        "ro": "Mănăștur. Liniile verzi de troleibuz urcă dealul.",
+        "en": "Mănăștur. The green trolleybus lines climb the hill."
+      },
+      "layers": {
+        "transport::transport-halo": {
+          "visible": true
+        },
+        "transport::transport-casing": {
+          "visible": true
+        },
+        "transport::transport": {
+          "visible": true
+        },
+        "transport::transport-statii": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Mănăștur: troleibuzele verzi urcă dealul.",
+            "en": "Mănăștur: the green trolleybuses climb the hill."
+          },
+          "start": 6.3,
+          "end": 10
+        }
+      ],
+      "x-effects": {
+        "contourLines": {
+          "enabled": true,
+          "interval": 10,
+          "labels": true,
+          "opacity": 0.4,
+          "color": "#8fb3c9"
+        },
+        "terrain": {
+          "exaggeration": 1.5
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Lines by vehicle",
+          "ro": "Linii după vehicul"
+        },
+        "items": [
+          {
+            "color": "#f28c28",
+            "label": {
+              "en": "Tram",
+              "ro": "Tramvai"
+            }
+          },
+          {
+            "color": "#3fb950",
+            "label": {
+              "en": "Trolleybus",
+              "ro": "Troleibuz"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "en": "Bus",
+              "ro": "Autobuz"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "en": "Train",
+              "ro": "Tren"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap routes",
+          "ro": "trasee OpenStreetMap"
+        }
+      },
+      "x-spotlight": {
+        "mode": {
+          "name": "trolleybus",
+          "at": 6.3,
+          "in": 0.7,
+          "out": 5
+        }
+      },
+      "x-modules": [
+        "relief",
+        "transport"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6,
+          46.775
+        ],
+        "zoom": 12.2,
+        "bearing": 90,
+        "pitch": 45
+      },
+      "duration": 7.4,
+      "title": {
+        "ro": "Cine le-a desenat",
+        "en": "Who drew them"
+      },
+      "text": {
+        "ro": "72 de linii desenate de oameni în OpenStreetMap: poți adăuga și tu.",
+        "en": "72 lines drawn by people in OpenStreetMap: you can add to them."
+      },
+      "layers": {
+        "transport::transport-halo": {
+          "visible": true
+        },
+        "transport::transport-casing": {
+          "visible": true
+        },
+        "transport::transport": {
+          "visible": true
+        },
+        "transport::transport-statii": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "ro": "Desenate de oameni. Făcute publice prin OpenStreetMap.",
+            "en": "Drawn by people. Shared through OpenStreetMap."
+          },
+          "start": 5.2
+        }
+      ],
+      "x-effects": {
+        "groundGlow": {
+          "enabled": true
+        },
+        "routeRibbon": {
+          "enabled": true,
+          "ref": "100"
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Lines by vehicle",
+          "ro": "Linii după vehicul"
+        },
+        "items": [
+          {
+            "color": "#f28c28",
+            "label": {
+              "en": "Tram",
+              "ro": "Tramvai"
+            }
+          },
+          {
+            "color": "#3fb950",
+            "label": {
+              "en": "Trolleybus",
+              "ro": "Troleibuz"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "en": "Bus",
+              "ro": "Autobuz"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "en": "Train",
+              "ro": "Tren"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap routes",
+          "ro": "trasee OpenStreetMap"
+        }
+      },
+      "x-modules": [
+        "transport"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 13,
+        "bearing": 0,
+        "pitch": 40
+      },
+      "duration": 7,
+      "title": {
+        "ro": "Străzile de sub linii",
+        "en": "The streets under the lines"
+      },
+      "text": {
+        "ro": "Lângă linii, străzile pe care merg: roza arată încotro se îndreaptă străzile cu nume ale Clujului.",
+        "en": "Beside the lines, the streets they run on: the rose shows which way the named streets of Cluj point."
+      },
+      "layers": {
+        "transport::transport-halo": {
+          "visible": true
+        },
+        "transport::transport-casing": {
+          "visible": true
+        },
+        "transport::transport": {
+          "visible": true
+        },
+        "transport::transport-statii": {
+          "visible": true
+        },
+        "relief::relief-umbra": {
+          "visible": false
+        }
+      },
+      "x-video": false,
+      "x-key": {
+        "title": {
+          "en": "Lines by vehicle",
+          "ro": "Linii după vehicul"
+        },
+        "items": [
+          {
+            "color": "#f28c28",
+            "label": {
+              "en": "Tram",
+              "ro": "Tramvai"
+            }
+          },
+          {
+            "color": "#3fb950",
+            "label": {
+              "en": "Trolleybus",
+              "ro": "Troleibuz"
+            }
+          },
+          {
+            "color": "#4a90d9",
+            "label": {
+              "en": "Bus",
+              "ro": "Autobuz"
+            }
+          },
+          {
+            "color": "#8a8f98",
+            "label": {
+              "en": "Train",
+              "ro": "Tren"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap routes",
+          "ro": "trasee OpenStreetMap"
+        }
+      },
+      "x-chart": "street-axes.street_rose",
+      "x-modules": [
+        "transport"
+      ]
+    }
+  ]
+}

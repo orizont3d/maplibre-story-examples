@@ -1,0 +1,3327 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "16-colaborativ-cluj",
+  "title": {
+    "en": "The map people make",
+    "ro": "Harta pe care o fac oamenii"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "civic-verde-posted",
+  "x-audio": {
+    "src": "music/viramiller-nature-investigation-255161-loop3-xfade.mp3",
+    "credit": "Music: ViraMiller (Pixabay)",
+    "license": "Pixabay Content License, ID 255161 (\"Nature Investigation\"; three plays joined with 1.5 s crossfades, normalized to -16 LUFS)"
+  },
+  "x-modules": [
+    "osm-verde-ani",
+    "osm-verde",
+    "cartiere-verzi",
+    "viata-deschis",
+    "arii-protejate",
+    "spatii-verzi-uat",
+    "bani-vecini",
+    "cetateni",
+    "arii-in-oras",
+    "limite-uat-tema",
+    "bani-orase",
+    "limite-uat"
+  ],
+  "x-cover": {
+    "step": 1,
+    "at": 7.9,
+    "text": {
+      "en": "The map people make",
+      "ro": "Harta pe care o fac oamenii"
+    },
+    "dek": {
+      "en": "Green spaces are on the map. Where was the money spent?",
+      "ro": "Verdele e pe hartă. Unde s-au cheltuit banii?"
+    }
+  },
+  "x-t": "2026-11-16T15:00",
+  "x-clip": {
+    "text": "short",
+    "chartCard": "kit",
+    "textIn": "blur",
+    "everyStep": [
+      "limite-uat"
+    ],
+    "clock": false,
+    "yearCounter": false,
+    "endHold": 2,
+    "endingFly": 8.5
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 9.6,
+        "bearing": 0,
+        "pitch": 25
+      },
+      "duration": 6.2,
+      "title": {
+        "en": "The map people make",
+        "ro": "Harta pe care o fac oamenii"
+      },
+      "text": {
+        "en": "This is the map people make, mapped edit by edit in OpenStreetMap, and what it says about the city's parks and green spaces.",
+        "ro": "Asta e harta pe care o fac oamenii, cartată editare cu editare în OpenStreetMap, și ce spune ea despre parcurile și spațiile verzi ale orașului."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": false
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": false
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Anyone can map a green space. The money behind it is harder to find.",
+            "ro": "Oricine poate cartografia un spațiu verde. Banii din spatele lui sunt mai greu de găsit."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "baseLabels": {
+          "opacity": 0.15,
+          "hide": [
+            "Cluj-Napoca",
+            "Florești"
+          ]
+        },
+        "outlineIn": {
+          "at": 4.7,
+          "in": 0.3
+        }
+      },
+      "x-projection": "globe",
+      "x-path": [
+        [
+          23.5899,
+          46.7697,
+          9.6,
+          0,
+          25
+        ],
+        [
+          23.5899,
+          46.7697,
+          10.3,
+          -5,
+          31
+        ]
+      ],
+      "x-kitCard": {
+        "kind": "open",
+        "headline": {
+          "en": "The [[green]] side of the map people make",
+          "ro": "Partea [[verde]] a hărții pe care o fac oamenii"
+        },
+        "dek": {
+          "en": "Green spaces are on the map. Where was the money spent?",
+          "ro": "Verdele e pe hartă. Unde s-au cheltuit banii?"
+        },
+        "at": 0.3,
+        "to": 3.6
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.4,
+        "bearing": 0,
+        "pitch": 45
+      },
+      "duration": 8.2,
+      "flight": 1.5,
+      "title": {
+        "en": "Green areas on the map",
+        "ro": "Spațiile verzi pe hartă"
+      },
+      "text": {
+        "en": "The green areas mapped in OpenStreetMap in Cluj-Napoca appear year by year, each in the year it first carried a green tag. This shows mapping, not new parks.",
+        "ro": "Spațiile verzi cartate în OpenStreetMap în Cluj-Napoca apar an cu an, fiecare în anul în care a primit prima dată eticheta verde. Arată cartarea, nu parcuri noi."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": true
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": true
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "In 2021 alone, 208 were tagged, 160 of them playgrounds.",
+            "ro": "Numai în 2021, 208 au primit eticheta, 160 locuri de joacă."
+          },
+          "start": 0.4,
+          "end": 4.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "744 by October 9, 2026; by 2008, only 2.",
+            "ro": "744 la 9 octombrie 2026; în 2008, doar 2."
+          },
+          "start": 4.6
+        }
+      ],
+      "x-effects": {
+        "reveal": {
+          "yearsPerSecond": 5
+        },
+        "baseLabels": {
+          "opacity": 0.1,
+          "hide": [
+            "Cluj-Napoca",
+            "Florești"
+          ]
+        }
+      },
+      "x-projection": "globe",
+      "x-chart": "green.green-by-year",
+      "x-chartHeadline": {
+        "en": "{green.year_a_n_now} green areas mapped, most of them since 2014",
+        "ro": "{green.year_a_n_now} de spații verzi cartate, cele mai multe din 2014 încoace"
+      },
+      "x-chartDek": {
+        "en": "Number of areas of any size, not hectares. By the year first tagged (to {green.extract_date}). Mapping, not new parks.",
+        "ro": "Număr de suprafețe de orice mărime, nu hectare. După anul primei etichete (până la {green.extract_date_ro}). Cartare, nu parcuri noi."
+      },
+      "x-epochRun": true,
+      "x-unitDots": {
+        "dots": "green.year_dots",
+        "note": {
+          "year": "green.year_jump_year",
+          "text": {
+            "en": "{green.year_jump_n} tagged, {green.year_jump_playground_n} of them playgrounds",
+            "ro": "{green.year_jump_n} etichetate, {green.year_jump_playground_n} dintre ele locuri de joacă"
+          }
+        }
+      },
+      "x-chapter": {
+        "en": "1 · What is on the map?",
+        "ro": "1 · Ce avem pe hartă?"
+      },
+      "x-info": {
+        "en": "OpenStreetMap · what people mapped",
+        "ro": "OpenStreetMap · ce au cartat oamenii"
+      },
+      "x-role": {
+        "kind": "place",
+        "en": "with a place",
+        "ro": "cu loc pe hartă"
+      },
+      "x-register": "osm",
+      "x-modules": [
+        "osm-verde-ani",
+        "osm-verde"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.4,
+        "bearing": 0,
+        "pitch": 45
+      },
+      "duration": 12.3,
+      "title": {
+        "en": "Green areas by neighborhood",
+        "ro": "Spațiile verzi pe cartiere"
+      },
+      "text": {
+        "en": "Each circle is a neighborhood, its area the hectares of green areas mapped in it. This shows what is mapped, not what is spent.",
+        "ro": "Fiecare cerc e un cartier, aria lui fiind hectarele de spații verzi cartate în el. Arată ce e cartat, nu ce s-a cheltuit."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": true
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": true
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": true
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Each circle is a neighborhood, sized by its mapped green hectares.",
+            "ro": "Fiecare cerc e un cartier, cu aria după hectarele verzi cartate."
+          },
+          "start": 0.3,
+          "end": 6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Plopilor has the most, 42.97 ha; 3 have none mapped.",
+            "ro": "Plopilor are cele mai multe, 42,97 ha; 3 fără nimic cartat."
+          },
+          "start": 6
+        }
+      ],
+      "x-video": false,
+      "x-projection": "globe",
+      "x-districtPack": {
+        "note": {
+          "en": "{green_districts.outside_ha} ha of mapped green areas lie outside any mapped neighborhood",
+          "ro": "{green_districts.outside_ha} ha de spații verzi cartate se află în afara oricărui cartier cartat"
+        }
+      },
+      "x-modules": [
+        "osm-verde",
+        "cartiere-verzi"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.4,
+        "bearing": 10,
+        "pitch": 45
+      },
+      "duration": 5.4,
+      "title": {
+        "en": "Who drew it",
+        "ro": "Cine a desenat-o"
+      },
+      "text": {
+        "en": "1,293 OpenStreetMap accounts have edited a building or a street here since 2007, 141 of them in 2025. An account is not a person, and only counts are shown, never a name.",
+        "ro": "1 293 de conturi OpenStreetMap au editat o clădire sau o stradă aici din 2007, 141 dintre ele în 2025. Un cont nu e o persoană, iar aici apar doar numere, niciun nume."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": false
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": false
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "An account is not a person, so these are counts only.",
+            "ro": "Un cont nu e o persoană, așa că sunt doar numere."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-video": false,
+      "x-projection": "globe",
+      "x-chart": "osm_history.osm-mappers-by-year",
+      "x-chartHeadline": {
+        "en": "{osm_history.mappers_total} accounts have edited it since 2007",
+        "ro": "{osm_history.mappers_total} de conturi au editat din 2007"
+      },
+      "x-chartDek": {
+        "en": "OpenStreetMap accounts that edited a building or a street each year; an account is not a person",
+        "ro": "Conturi OpenStreetMap care au editat o clădire sau o stradă în fiecare an; un cont nu e o persoană"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.491,
+          46.776
+        ],
+        "zoom": 11.45,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5,
+      "title": {
+        "en": "The city's money",
+        "ro": "Banii orașului"
+      },
+      "text": {
+        "en": "What each town hall spent on parks, gardens and green zones (budget code 67.05.03), per resident, from 2022 to 2025: Cluj-Napoca 644 lei and Florești 56 lei in 2025; over the four years, 497 lei against 156. The code includes works, so one year can swing. Data: transparenta.eu (source: Ministry of Finance, ANAF).",
+        "ro": "Cât a cheltuit fiecare primărie pe parcuri, grădini și zone verzi (codul bugetar 67.05.03), pe locuitor, din 2022 până în 2025: Cluj-Napoca 644 lei și Florești 56 lei în 2025; pe cei patru ani, 497 lei față de 156. Codul include lucrări, deci un an poate sări. Date: transparenta.eu (sursa: Ministerul Finanțelor, ANAF)."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": false
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": false
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": true
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": true
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": true
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": true
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "2025: Cluj-Napoca 644 lei per resident on parks; Florești 56.",
+            "ro": "2025: Cluj-Napoca 644 lei pe locuitor pe parcuri; Florești 56."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "baseLabels": {
+          "opacity": 0.1
+        },
+        "stepLegend": {
+          "modules": [
+            "spatii-verzi-uat"
+          ],
+          "max": 3,
+          "title": {
+            "en": "Mapped, not spent",
+            "ro": "Cartat, nu cheltuit"
+          },
+          "extra": [
+            {
+              "label": {
+                "en": "Parks, gardens, green and sports areas in OpenStreetMap, where they are mapped, not where the money went",
+                "ro": "Parcuri, grădini, zone verzi și sportive din OpenStreetMap, unde sunt cartate, nu unde s-au dus banii"
+              },
+              "kind": "text"
+            }
+          ]
+        }
+      },
+      "x-projection": "globe",
+      "x-chart": "budget.green-per-resident",
+      "x-chartHeadline": {
+        "en": "Cluj-Napoca spent more than Florești in every year",
+        "ro": "Cluj-Napoca a cheltuit mai mult decât Florești în fiecare an"
+      },
+      "x-chartDek": {
+        "en": "Parks and green areas, lei per resident, 2022 to 2025",
+        "ro": "Parcuri și zone verzi, lei pe locuitor, din 2022 până în 2025"
+      },
+      "x-chartGrow": {
+        "seconds": 2.4,
+        "delay": 0.2
+      },
+      "x-uatFocus": [
+        {
+          "at": 2.6,
+          "uat": "cluj-napoca"
+        },
+        {
+          "at": 3.6,
+          "uat": "floresti"
+        },
+        {
+          "at": 4.8,
+          "uat": null
+        }
+      ],
+      "x-chapter": {
+        "en": "2 · What do we know about the money?",
+        "ro": "2 · Ce știm despre bani?"
+      },
+      "x-info": {
+        "en": "Budget execution · what was spent, not where",
+        "ro": "Execuția bugetară · cât s-a cheltuit, nu unde"
+      },
+      "x-role": {
+        "kind": "noplace",
+        "en": "without a place",
+        "ro": "fără loc pe hartă"
+      },
+      "x-register": "budget",
+      "x-flyCaps": 4,
+      "x-modules": [
+        "spatii-verzi-uat",
+        "limite-uat-tema"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.491,
+          46.776
+        ],
+        "zoom": 11.05,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 12.1,
+      "flight": 1.5,
+      "title": {
+        "en": "On average",
+        "ro": "În medie"
+      },
+      "text": {
+        "en": "Averaged over 2022 to 2025, Cluj-Napoca spent 497 lei per resident a year on this code and Florești 156: 3.2 times as much. In 2024, capital works were 96% of Florești's spending and 67% of Cluj-Napoca's. Found through transparenta.eu, an independent platform.",
+        "ro": "În medie, între 2022 și 2025, Cluj-Napoca a cheltuit 497 lei pe locuitor pe an pe acest cod, iar Florești 156: de 3,2 ori mai mult. În 2024, investițiile au fost 96 % din cheltuiala Floreștiului și 67 % din a orașului Cluj-Napoca. Găsiți prin transparenta.eu, o platformă independentă."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": false
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": false
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": true
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": true
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": true
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": true
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "On average, Cluj-Napoca spent 3.2× as much per resident.",
+            "ro": "În medie, Cluj-Napoca a cheltuit de 3,2 ori mai mult pe locuitor."
+          },
+          "start": 2.7,
+          "end": 6.7
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "About 6 lei of every 100 the city hall spent went to parks, green and sports areas.",
+            "ro": "Cam 6 lei din 100 cheltuiți de primărie au mers la parcuri, zone verzi și sportive."
+          },
+          "start": 6.7
+        }
+      ],
+      "x-effects": {
+        "chart2": {
+          "id": "budget_chapters.city-hall-chapters",
+          "at": 7,
+          "in": 0.6,
+          "headline": {
+            "en": "About {budget_chapters.green_share_round} lei of every 100 go to parks",
+            "ro": "Cam {budget_chapters.green_share_round} lei din fiecare 100 merg la parcuri"
+          },
+          "dek": {
+            "en": "Cluj-Napoca city hall, budget execution 2022 to 2025",
+            "ro": "Primăria Cluj-Napoca, execuția bugetară din 2022 până în 2025"
+          }
+        },
+        "baseLabels": {
+          "opacity": 0.1
+        },
+        "stepLegend": {
+          "modules": [
+            "spatii-verzi-uat"
+          ],
+          "max": 3,
+          "title": {
+            "en": "Mapped, not spent",
+            "ro": "Cartat, nu cheltuit"
+          },
+          "extra": [
+            {
+              "label": {
+                "en": "Parks, gardens, green and sports areas in OpenStreetMap, where they are mapped, not where the money went",
+                "ro": "Parcuri, grădini, zone verzi și sportive din OpenStreetMap, unde sunt cartate, nu unde s-au dus banii"
+              },
+              "kind": "text"
+            }
+          ]
+        }
+      },
+      "x-projection": "globe",
+      "x-chart": "budget.green-mean",
+      "x-chartHeadline": {
+        "en": "Cluj-Napoca spent {budget.mean_ratio}× as much as Florești",
+        "ro": "Cluj-Napoca a cheltuit de {budget.mean_ratio} ori cât Florești"
+      },
+      "x-chartDek": {
+        "en": "Lei per resident a year, 2022 to 2025 average",
+        "ro": "Lei pe locuitor pe an, media din 2022 până în 2025"
+      },
+      "x-chartGrow": {
+        "seconds": 1.2,
+        "delay": 0.1
+      },
+      "x-chapter": {
+        "en": "2 · What do we know about the money?",
+        "ro": "2 · Ce știm despre bani?"
+      },
+      "x-info": {
+        "en": "Budget execution · what was spent, not where",
+        "ro": "Execuția bugetară · cât s-a cheltuit, nu unde"
+      },
+      "x-role": {
+        "kind": "noplace",
+        "en": "without a place",
+        "ro": "fără loc pe hartă"
+      },
+      "x-register": "budget",
+      "x-flyCaps": 4,
+      "x-chartIn": 2.6,
+      "x-modules": [
+        "spatii-verzi-uat",
+        "limite-uat-tema"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.491,
+          46.776
+        ],
+        "zoom": 11.45,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 6,
+      "title": {
+        "en": "Where it went",
+        "ro": "Unde au ajuns banii"
+      },
+      "text": {
+        "en": "We know what was reported spent. These data don't show where it went: a budget line has no place on the map.",
+        "ro": "Știm cât au raportat că au cheltuit. Din aceste date nu știm unde au ajuns banii: o linie bugetară nu are un loc pe hartă."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": false
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": false
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": true
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": true
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": true
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": true
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "We know what was reported spent. These data don't show where it went.",
+            "ro": "Știm cât au raportat că au cheltuit. Din aceste date nu știm unde au ajuns banii."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "stepLegend": {
+          "modules": [
+            "spatii-verzi-uat"
+          ],
+          "max": 3,
+          "title": {
+            "en": "Mapped, not spent",
+            "ro": "Cartat, nu cheltuit"
+          },
+          "extra": [
+            {
+              "label": {
+                "en": "Parks, gardens, green and sports areas in OpenStreetMap, where they are mapped, not where the money went",
+                "ro": "Parcuri, grădini, zone verzi și sportive din OpenStreetMap, unde sunt cartate, nu unde s-au dus banii"
+              },
+              "kind": "text"
+            }
+          ]
+        }
+      },
+      "x-projection": "globe",
+      "x-chapter": {
+        "en": "2 · What do we know about the money?",
+        "ro": "2 · Ce știm despre bani?"
+      },
+      "x-register": "budget",
+      "x-modules": [
+        "spatii-verzi-uat",
+        "limite-uat-tema"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.625,
+          46.727
+        ],
+        "zoom": 9.5,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 13.4,
+      "title": {
+        "en": "Around the city",
+        "ro": "În jurul orașului"
+      },
+      "text": {
+        "en": "Around Cluj-Napoca, 5 of the 7 neighboring communes reported spending on parks and green areas (budget code 67.05.03), 2022 to 2025: on average from 4 lei per resident a year in Feleacu to 156 in Florești, which includes capital works; Cluj-Napoca, 497. 2 reported no spending on this code. Averages over the years with spending; population of the 2021 census. Data: transparenta.eu (source: Ministry of Finance, ANAF).",
+        "ro": "În jurul orașului Cluj-Napoca, 5 din cele 7 comune vecine au raportat cheltuieli pe parcuri și zone verzi (codul bugetar 67.05.03), din 2022 până în 2025: în medie de la 4 lei pe locuitor pe an în Feleacu până la 156 în Florești, cu lucrări de capital; Cluj-Napoca, 497. 2 n-au raportat nicio cheltuială pe acest cod. Medii pe anii cu cheltuieli; populația de la recensământul din 2021. Date: transparenta.eu (sursa: Ministerul Finanțelor, ANAF)."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": false
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": false
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": true
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": true
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": true
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": true
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": true
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "5 of 7 neighboring communes reported spending on parks and green areas.",
+            "ro": "5 din 7 comune vecine au raportat cheltuieli pe parcuri și zone verzi."
+          },
+          "start": 0.4,
+          "end": 4.7
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "No neighboring commune reported more than a third of Cluj-Napoca's 497 lei per resident a year.",
+            "ro": "Nicio comună vecină n-a raportat peste o treime din cei 497 de lei pe locuitor pe an ai Clujului-Napoca."
+          },
+          "start": 4.7,
+          "end": 10.9
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Florești: includes capital works.",
+            "ro": "Florești: include lucrări de capital."
+          },
+          "start": 10.9
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "stepLegend": {
+          "modules": [
+            "bani-vecini"
+          ],
+          "max": 6,
+          "title": {
+            "en": "Lei per resident a year",
+            "ro": "Lei pe locuitor pe an"
+          },
+          "extra": [
+            {
+              "label": {
+                "en": "(n/{budget_neighbors.n_years}): years with spending reported; the average is over those years",
+                "ro": "(n/{budget_neighbors.n_years}): ani cu cheltuieli raportate; media e pe acei ani"
+              },
+              "kind": "text"
+            },
+            {
+              "label": {
+                "en": "Circle size",
+                "ro": "Mărimea cercului"
+              },
+              "kind": "area",
+              "area": {
+                "scale": "budget",
+                "values": [
+                  100,
+                  50,
+                  10,
+                  1
+                ],
+                "unit": {
+                  "en": "million lei a year",
+                  "ro": "milioane de lei pe an"
+                },
+                "maxFrom": "budget_neighbors.max_mean_lei_m"
+              }
+            }
+          ]
+        },
+        "baseLabels": {
+          "opacity": 0.15
+        }
+      },
+      "x-projection": "globe",
+      "x-entry": "dissolve",
+      "x-uatFocus": [
+        {
+          "at": 12.4,
+          "uat": "floresti"
+        },
+        {
+          "at": 14.6,
+          "uat": null
+        }
+      ],
+      "x-chapter": {
+        "en": "2 · What do we know about the money?",
+        "ro": "2 · Ce știm despre bani?"
+      },
+      "x-modules": [
+        "bani-vecini"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          24.5,
+          45.5
+        ],
+        "zoom": 6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 10.5,
+      "flight": 1.7,
+      "title": {
+        "en": "Among the largest cities",
+        "ro": "Printre marile orașe"
+      },
+      "text": {
+        "en": "Among 21 of Romania's largest cities, Cluj-Napoca reported the third-highest spending on parks and green areas per resident, 497 lei a year, after Bucharest (all sectors) and Sibiu; the median is 191. Florești reported 156. Code 67.05.03 only.",
+        "ro": "Printre 21 dintre cele mai mari orașe ale României, Cluj-Napoca a raportat a treia cea mai mare cheltuială pe parcuri și zone verzi pe locuitor, 497 lei pe an, după București (toate sectoarele) și Sibiu; mediana: 191. Florești: 156. Doar codul 67.05.03."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": false
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": false
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": true
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": true
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": true
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": true
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Cluj-Napoca: third per resident, after Bucharest (all sectors) and Sibiu.",
+            "ro": "Cluj-Napoca: al treilea pe locuitor, după București (toate sectoarele) și Sibiu."
+          },
+          "start": 0.4,
+          "end": 5.2
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "But a budget line has no address: it does not say which park got the money.",
+            "ro": "Dar o linie de buget nu are adresă: nu spune ce parc a primit banii."
+          },
+          "start": 5.2
+        }
+      ],
+      "x-effects": {
+        "stepLegend": {
+          "modules": [
+            "bani-orase"
+          ],
+          "max": 6,
+          "title": {
+            "en": "Lei per resident a year",
+            "ro": "Lei pe locuitor pe an"
+          },
+          "block": {
+            "row": [
+              {
+                "en": "{budget_cities.b3-d0}+",
+                "ro": "{budget_cities.b3-d0}+"
+              },
+              {
+                "en": "{budget_cities.b2-d0} to {budget_cities.b3-d0}",
+                "ro": "{budget_cities.b2-d0} la {budget_cities.b3-d0}"
+              },
+              {
+                "en": "{budget_cities.b1-d0} to {budget_cities.b2-d0}",
+                "ro": "{budget_cities.b1-d0} la {budget_cities.b2-d0}"
+              },
+              {
+                "en": "under {budget_cities.b1-d0}",
+                "ro": "sub {budget_cities.b1-d0}"
+              }
+            ]
+          },
+          "extra": [
+            {
+              "kind": "text",
+              "label": {
+                "en": "Median {budget_cities.median_lei} lei",
+                "ro": "Mediana {budget_cities.median_lei} lei"
+              }
+            },
+            {
+              "kind": "area",
+              "label": {
+                "en": "Circle size",
+                "ro": "Mărimea cercului"
+              },
+              "area": {
+                "scale": "per-resident",
+                "values": [
+                  500,
+                  250,
+                  100
+                ],
+                "unit": {
+                  "en": "lei per resident a year",
+                  "ro": "lei pe locuitor pe an"
+                }
+              }
+            },
+            {
+              "kind": "text",
+              "label": {
+                "en": "Code 67.05.03 only; some cities report parks elsewhere.",
+                "ro": "Doar codul 67.05.03; unele orașe raportează parcurile în altă parte."
+              }
+            },
+            {
+              "kind": "text",
+              "label": {
+                "en": "Bucharest (all sectors) + the 20 largest municipalities, 2021 census",
+                "ro": "București (toate sectoarele) + cele mai mari 20 de municipii, recensământul din 2021"
+              }
+            }
+          ]
+        },
+        "baseLabels": {
+          "opacity": 0
+        },
+        "revealCities": {
+          "at": 2.9,
+          "over": 0.7
+        },
+        "camFor": {
+          "4x5": [
+            24.6,
+            46.02,
+            5.1,
+            0,
+            0
+          ],
+          "9x16": [
+            25.1,
+            45.2,
+            5.6,
+            0,
+            0
+          ]
+        },
+        "circleScaleFor": {
+          "4x5": 0.5,
+          "9x16": 0.6
+        },
+        "cityLabels": {
+          "from": "budget_cities"
+        },
+        "emptyCircles": {
+          "at": 4.9,
+          "over": 1
+        },
+        "stepLegendAfter": {
+          "modules": [
+            "bani-orase"
+          ],
+          "max": 6,
+          "title": {
+            "en": "Lei per resident a year",
+            "ro": "Lei pe locuitor pe an"
+          },
+          "block": {
+            "row": [
+              {
+                "en": "{budget_cities.b3-d0}+",
+                "ro": "{budget_cities.b3-d0}+"
+              },
+              {
+                "en": "{budget_cities.b2-d0} to {budget_cities.b3-d0}",
+                "ro": "{budget_cities.b2-d0} la {budget_cities.b3-d0}"
+              },
+              {
+                "en": "{budget_cities.b1-d0} to {budget_cities.b2-d0}",
+                "ro": "{budget_cities.b1-d0} la {budget_cities.b2-d0}"
+              },
+              {
+                "en": "under {budget_cities.b1-d0}",
+                "ro": "sub {budget_cities.b1-d0}"
+              }
+            ]
+          },
+          "extra": [
+            {
+              "kind": "text",
+              "label": {
+                "en": "Median {budget_cities.median_lei} lei",
+                "ro": "Mediana {budget_cities.median_lei} lei"
+              }
+            },
+            {
+              "kind": "area",
+              "label": {
+                "en": "Circle size",
+                "ro": "Mărimea cercului"
+              },
+              "area": {
+                "scale": "per-resident",
+                "values": [
+                  500,
+                  250,
+                  100
+                ],
+                "unit": {
+                  "en": "lei per resident a year",
+                  "ro": "lei pe locuitor pe an"
+                }
+              }
+            },
+            {
+              "kind": "text",
+              "label": {
+                "en": "Code 67.05.03 only; some cities report parks elsewhere.",
+                "ro": "Doar codul 67.05.03; unele orașe raportează parcurile în altă parte."
+              }
+            },
+            {
+              "kind": "text",
+              "label": {
+                "en": "Bucharest (all sectors) + the 20 largest municipalities, 2021 census",
+                "ro": "București (toate sectoarele) + cele mai mari 20 de municipii, recensământul din 2021"
+              }
+            },
+            {
+              "kind": "text",
+              "label": {
+                "en": "Outline only: an amount without an address",
+                "ro": "Doar contur: o sumă fără adresă"
+              }
+            }
+          ],
+          "at": 5.5
+        },
+        "infoAfter": {
+          "at": 5.9,
+          "info": {
+            "en": "Budget execution · how much, but not where",
+            "ro": "Execuția bugetară · cât, dar nu unde"
+          },
+          "role": {
+            "kind": "gap",
+            "en": "the gap",
+            "ro": "golul"
+          }
+        },
+        "scaleBar": true,
+        "chartOnly": [
+          "16x9"
+        ]
+      },
+      "x-projection": "globe",
+      "x-chart": "budget_cities.cities-per-resident",
+      "x-chapter": {
+        "en": "2 · What do we know about the money?",
+        "ro": "2 · Ce știm despre bani?"
+      },
+      "x-info": {
+        "en": "Budget execution · Cluj-Napoca among Romania's largest cities",
+        "ro": "Execuția bugetară · Cluj-Napoca printre cele mai mari orașe"
+      },
+      "x-role": {
+        "kind": "context",
+        "en": "context",
+        "ro": "context"
+      },
+      "x-register": "budget",
+      "x-chartHeadline": {
+        "en": "Cluj-Napoca {budget_cities.cluj_rank_en}, after {budget_cities.above_en}",
+        "ro": "Cluj-Napoca {budget_cities.cluj_rank_ro_m}, după {budget_cities.above_ro}"
+      },
+      "x-flyCaps": 6,
+      "x-path": [
+        [
+          23.9,
+          46.6,
+          7.2,
+          0,
+          0
+        ]
+      ],
+      "x-modules": [
+        "bani-orase"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          24.5,
+          45.5
+        ],
+        "zoom": 6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 9.4,
+      "title": {
+        "en": "Where it went",
+        "ro": "Unde au ajuns banii"
+      },
+      "text": {
+        "en": "We know what was reported spent. These data don't show where it went: a budget line has no place on the map.",
+        "ro": "Știm ce s-a raportat cheltuit. Datele acestea nu arată unde s-au dus banii: o linie bugetară nu are un loc pe hartă."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": false
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": false
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": true
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": true
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": true
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": true
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Each city reported how much it spent on parks and green areas.",
+            "ro": "Fiecare oraș a raportat cât a cheltuit pe parcuri și zone verzi."
+          },
+          "start": 0.4,
+          "end": 4.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "But a budget line has no address: it does not say which park got the money.",
+            "ro": "Dar o linie de buget nu are adresă: nu spune ce parc a primit banii."
+          },
+          "start": 4.4
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "emptyCircles": {
+          "over": 0.8
+        },
+        "stepLegend": {
+          "modules": [],
+          "title": {
+            "en": "Amounts without an address",
+            "ro": "Sume fără adresă"
+          },
+          "extra": [
+            {
+              "kind": "text",
+              "label": {
+                "en": "Each outline is what a city reported spending on parks in a year. The budget says how much, not which park, street or neighborhood got it.",
+                "ro": "Fiecare contur e cât a raportat un oraș că a cheltuit pe parcuri într-un an. Bugetul spune cât, nu ce parc, ce stradă sau ce cartier a primit banii."
+              }
+            }
+          ]
+        },
+        "baseLabels": {
+          "opacity": 0
+        },
+        "camFor": {
+          "4x5": [
+            24.6,
+            46.02,
+            5.1,
+            0,
+            0
+          ],
+          "9x16": [
+            25.1,
+            45.2,
+            5.6,
+            0,
+            0
+          ]
+        },
+        "circleScaleFor": {
+          "4x5": 0.6,
+          "9x16": 0.6
+        },
+        "cityLabels": {
+          "from": "budget_cities"
+        }
+      },
+      "x-projection": "globe",
+      "x-chapter": {
+        "en": "2 · What do we know about the money?",
+        "ro": "2 · Ce știm despre bani?"
+      },
+      "x-info": {
+        "en": "Budget execution · how much, but not where",
+        "ro": "Execuția bugetară · cât, dar nu unde"
+      },
+      "x-role": {
+        "kind": "gap",
+        "en": "the gap",
+        "ro": "golul"
+      },
+      "x-register": "budget",
+      "x-modules": [
+        "bani-orase"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.614,
+          46.757
+        ],
+        "zoom": 11.1,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 10.3,
+      "flight": 1.6,
+      "title": {
+        "en": "What the citizens ask",
+        "ro": "Ce cer cetățenii"
+      },
+      "text": {
+        "en": "13 of the 65 local petitions on Declic from Cluj-Napoca (55), Florești (9) and both (1) are about the environment; 6 of them name a clear place. Grouped by hand from the title. Counts and places only. Petitions are not a poll.",
+        "ro": "13 din cele 65 de petiții locale de pe Declic din Cluj-Napoca (55), Florești (9) și ambele (1) sunt despre mediu; 6 au un loc clar. Grupate de mână după titlu. Doar numere și locuri. Petițiile nu sunt un sondaj."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": false
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": false
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": true
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": true
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The budget has no address. Some petitions do.",
+            "ro": "Bugetul n-are adresă. Unele petiții au."
+          },
+          "start": 0.9,
+          "end": 4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "65 Declic petitions in Cluj-Napoca and Florești.",
+            "ro": "65 de petiții Declic în Cluj-Napoca și Florești."
+          },
+          "start": 4,
+          "end": 7.1
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "13 on the environment, with 33,943 signatures.",
+            "ro": "13 despre mediu, cu 33 943 de semnături."
+          },
+          "start": 7.1
+        }
+      ],
+      "x-effects": {
+        "stepLegend": {
+          "modules": [],
+          "title": {
+            "en": "Petitions by subtheme",
+            "ro": "Petițiile pe subteme"
+          },
+          "extra": [
+            {
+              "kind": "petition-subthemes",
+              "label": {
+                "en": "",
+                "ro": ""
+              }
+            },
+            {
+              "kind": "text",
+              "label": {
+                "en": "Dashed: no clear place on the map",
+                "ro": "Punctat: fără un loc clar pe hartă"
+              }
+            },
+            {
+              "kind": "area",
+              "label": {
+                "en": "Circle size",
+                "ro": "Mărimea cercului"
+              },
+              "area": {
+                "scale": "petitions",
+                "values": [
+                  10000,
+                  1000
+                ],
+                "unit": {
+                  "en": "signatures",
+                  "ro": "semnături"
+                }
+              }
+            }
+          ]
+        },
+        "baseLabels": {
+          "opacity": 0.1
+        }
+      },
+      "x-projection": "globe",
+      "x-entry": "dissolve",
+      "x-petitionPack": {
+        "delay": 2.8,
+        "still": 4.1
+      },
+      "x-chapter": {
+        "en": "3 · What is missing?",
+        "ro": "3 · Ce ne lipsește?"
+      },
+      "x-info": {
+        "en": "Declic petitions · what people asked for, and where",
+        "ro": "Petițiile Declic · ce au cerut oamenii, și unde"
+      },
+      "x-role": {
+        "kind": "place",
+        "en": "with a place",
+        "ro": "cu loc pe hartă"
+      },
+      "x-register": "declic",
+      "x-flyCaps": 4,
+      "x-modules": [
+        "limite-uat"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.585,
+          46.765
+        ],
+        "zoom": 12.3,
+        "bearing": -15,
+        "pitch": 56
+      },
+      "duration": 10.1,
+      "title": {
+        "en": "What people observe",
+        "ro": "Ce observă oamenii"
+      },
+      "text": {
+        "en": "13,428 observations of 863 species, recorded in GBIF under open licenses (CC0, CC BY). The height is the number of species, and it follows the effort of looking (rank correlation 0.9), not the biodiversity: it shows where someone looked.",
+        "ro": "13 428 de observații ale a 863 de specii, puse în GBIF sub licențe deschise (CC0, CC BY). Înălțimea e numărul de specii și urmează efortul de a căuta (corelația de rang 0,9), nu biodiversitatea: arată unde s-a uitat cineva."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": true
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": true
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": true
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": true
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": true
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "13,428 open observations in and around the city; a taller tree means more species.",
+            "ro": "13 428 de observații deschise în oraș și împrejurimi; copac mai înalt, mai multe specii."
+          },
+          "start": 0.4,
+          "end": 5.9
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Where a tree was recorded, its species; elsewhere a generic tree.",
+            "ro": "Unde s-a notat un copac, specia lui; în rest, un copac generic."
+          },
+          "start": 5.9
+        }
+      ],
+      "x-effects": {
+        "stepLegend": {
+          "modules": [
+            "viata-deschis",
+            "arii-in-oras"
+          ],
+          "max": 6,
+          "title": {
+            "en": "Species recorded per hexagon (GBIF): observation effort, not biodiversity",
+            "ro": "Specii notate pe hexagon (GBIF): efort de observare, nu biodiversitate"
+          },
+          "extra": [
+            {
+              "kind": "trees",
+              "label": {
+                "en": "Tree = most recorded species; height = species recorded",
+                "ro": "Copacul = specia cea mai notată; înălțimea = speciile notate"
+              },
+              "trees": {
+                "maxFrom": "species.a_max_species",
+                "unit": {
+                  "en": "species",
+                  "ro": "specii"
+                }
+              }
+            },
+            {
+              "kind": "text",
+              "label": {
+                "en": "Hexagons of {species.hex_km2} km² (H3 resolution {species.hex_res})",
+                "ro": "Hexagoane de {species.hex_km2} km² (H3, rezoluția {species.hex_res})"
+              }
+            }
+          ]
+        },
+        "baseLabels": {
+          "opacity": 0.1
+        },
+        "hexTrees": {
+          "enabled": true,
+          "minM": 420,
+          "maxM": 1500,
+          "legendView": {
+            "pitch": 56,
+            "bearing": -15
+          }
+        }
+      },
+      "x-projection": "mercator",
+      "x-chapter": {
+        "en": "3 · What is missing?",
+        "ro": "3 · Ce ne lipsește?"
+      },
+      "x-info": {
+        "en": "GBIF · what people recorded living here",
+        "ro": "GBIF · ce au înregistrat oamenii că trăiește aici"
+      },
+      "x-role": {
+        "kind": "place",
+        "en": "with a place",
+        "ro": "cu loc pe hartă"
+      },
+      "x-register": "gbif",
+      "x-flyCaps": 4,
+      "x-modules": [
+        "osm-verde",
+        "arii-in-oras",
+        "viata-deschis"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.58679,
+          46.76799
+        ],
+        "zoom": 16.6,
+        "bearing": 70,
+        "pitch": 62
+      },
+      "duration": 8.6,
+      "title": {
+        "en": "Crows at dusk",
+        "ro": "Ciori la apus"
+      },
+      "text": {
+        "en": "A flock over the center at dusk, drawn to the places where people recorded rooks and jackdaws (557 records at least, in 18 hexagons). The birds and their flight are illustrative, not a count.",
+        "ro": "Un stol deasupra centrului, la apus, atras de locurile unde oamenii au notat cioare de semănătură și stancuțe (cel puțin 557 de observații, în 18 hexagoane). Păsările și zborul lor sunt ilustrative, nu o numărătoare."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": false
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": false
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Rooks and jackdaws were recorded here, so an illustrative flock flies at dusk.",
+            "ro": "Cioare și stancuțe au fost notate aici, așa că un stol ilustrativ zboară la apus."
+          },
+          "start": 0.4,
+          "end": 5.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "The birds are drawn, not counted.",
+            "ro": "Păsările sunt desenate, nu numărate."
+          },
+          "start": 5.6
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "crows": {
+          "size": 9,
+          "minHeight": 25,
+          "maxHeight": 80,
+          "radius": 260,
+          "count": 240
+        }
+      },
+      "x-projection": "globe",
+      "x-preset": "golden",
+      "x-t": "2026-11-16T16:10",
+      "x-t2": "2026-11-16T16:36",
+      "x-entry": "dissolve",
+      "x-path": [
+        [
+          23.58679,
+          46.76799,
+          16.6,
+          70,
+          62
+        ],
+        [
+          23.58686,
+          46.76801,
+          16.6,
+          70,
+          62
+        ],
+        [
+          23.58699,
+          46.76803,
+          16.6,
+          70,
+          62
+        ],
+        [
+          23.58714,
+          46.76806,
+          16.6,
+          70,
+          62
+        ],
+        [
+          23.58731,
+          46.7681,
+          16.6,
+          70,
+          62
+        ],
+        [
+          23.5875,
+          46.76814,
+          16.6,
+          70,
+          62
+        ],
+        [
+          23.5877,
+          46.76819,
+          16.6,
+          70,
+          62
+        ],
+        [
+          23.5879,
+          46.76823,
+          16.6,
+          70,
+          62
+        ],
+        [
+          23.5881,
+          46.76828,
+          16.6,
+          70,
+          62
+        ],
+        [
+          23.58829,
+          46.76833,
+          16.6,
+          70,
+          62
+        ],
+        [
+          23.58847,
+          46.76838,
+          16.6,
+          70,
+          62
+        ]
+      ],
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.652,
+          46.808
+        ],
+        "zoom": 9.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 10,
+      "title": {
+        "en": "Protected, and built beside",
+        "ro": "Protejat, și construit alături"
+      },
+      "text": {
+        "en": "5 protected areas enter the city, the Făget the largest. Within 500 m of them, 47 one-hectare cells (GHSL, 100 m) are dated 2011 to 2020; the 500 m buffer is our choice, and a cell counts whole.",
+        "ro": "5 arii protejate intră în oraș, Făgetul cea mai mare. La cel mult 500 m de ele, 47 de celule de 1 ha (GHSL, 100 m) sunt datate 2011 până în 2020; tamponul de 500 m e ales de noi, iar o celulă se numără întreagă."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": false
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": false
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": true
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": true
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": true
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "5 protected areas reach into Cluj-Napoca, drawn with their official boundaries.",
+            "ro": "5 arii protejate intră în Cluj-Napoca, desenate cu limitele lor oficiale."
+          },
+          "start": 0.4,
+          "end": 5.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Within 500 m of them, 47 one-hectare cells are dated 2011 to 2020.",
+            "ro": "La cel mult 500 m de ele, 47 de celule de 1 ha sunt datate 2011 până în 2020."
+          },
+          "start": 5.4
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "stepLegend": {
+          "modules": [
+            "arii-protejate"
+          ],
+          "max": 3,
+          "title": {
+            "en": "Protected areas",
+            "ro": "Arii protejate"
+          }
+        }
+      },
+      "x-projection": "globe",
+      "x-entry": "dissolve",
+      "x-modules": [
+        "arii-protejate"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5545,
+          46.776
+        ],
+        "zoom": 11.45,
+        "bearing": 0,
+        "pitch": 20
+      },
+      "duration": 8,
+      "title": {
+        "en": "The map people make",
+        "ro": "Harta pe care o fac oamenii"
+      },
+      "text": {
+        "en": "What people draw, what they ask, what they see and what the city pays for. What would you add to your city's map?",
+        "ro": "Ce desenează oamenii, ce cer, ce văd și ce plătește orașul. Tu ce ai adăuga pe harta orașului tău?"
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": false
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": false
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": true
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": true
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": true
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": true
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": true
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": true
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": true
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": true
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": true
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": true
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "People map the city's green spaces, petition, record wildlife, and town halls pay for parks and green areas.",
+            "ro": "Oamenii cartează spațiile verzi, fac petiții, notează viețuitoarele, iar primăriile plătesc pentru parcuri și zone verzi."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "clipMap": {
+          "ours": 0.5
+        },
+        "stepLegend": {
+          "extra": [
+            {
+              "label": {
+                "en": "Streets: OpenStreetMap",
+                "ro": "Străzi: OpenStreetMap"
+              },
+              "color": "#5b6068",
+              "kind": "line"
+            },
+            {
+              "label": {
+                "en": "Green areas mapped in OpenStreetMap",
+                "ro": "Spații verzi cartate în OpenStreetMap"
+              },
+              "color": "#3E9B3A",
+              "kind": "poly"
+            },
+            {
+              "label": {
+                "en": "Petitions from Cluj-Napoca (circle size = signatures)",
+                "ro": "Petiții din Cluj-Napoca (mărimea = semnături)"
+              },
+              "color": "#3E9B3A",
+              "kind": "point"
+            },
+            {
+              "label": {
+                "en": "Observations (hexagon height = species)",
+                "ro": "Observații (înălțimea = specii)"
+              },
+              "color": "#7CC06A",
+              "kind": "hex"
+            },
+            {
+              "label": {
+                "en": "Protected areas",
+                "ro": "Arii protejate"
+              },
+              "color": "#2b9666",
+              "kind": "poly"
+            },
+            {
+              "label": {
+                "en": "Parks spending: Cluj-Napoca and its neighbors, earlier charts",
+                "ro": "Cheltuieli pe parcuri: Cluj-Napoca și vecinii, graficele de mai devreme"
+              },
+              "kind": "text"
+            }
+          ],
+          "title": {
+            "en": "Layers of the map",
+            "ro": "Straturile hărții"
+          }
+        }
+      },
+      "x-projection": "globe",
+      "x-entry": "dissolve",
+      "x-kitCard": {
+        "kind": "takeaway",
+        "items": [
+          {
+            "value": "{green.year_a_n_now}",
+            "label": {
+              "en": "parks, gardens, playgrounds and sports grounds mapped in OpenStreetMap",
+              "ro": "parcuri, grădini, locuri de joacă și terenuri sportive cartate în OpenStreetMap"
+            }
+          },
+          {
+            "value": "{budget.a_last-d0} / {budget.b_last-d0}",
+            "label": {
+              "en": "lei per resident in {budget.last_year}, Cluj-Napoca and Florești",
+              "ro": "lei pe locuitor în {budget.last_year}, Cluj-Napoca și Florești"
+            }
+          },
+          {
+            "value": "{petitions.env_n} / {petitions.local}",
+            "label": {
+              "en": "local petitions from Cluj-Napoca on Declic are about the environment",
+              "ro": "petiții locale din Cluj-Napoca de pe Declic sunt despre mediu"
+            }
+          }
+        ],
+        "at": 1,
+        "to": 6.6
+      },
+      "x-modules": [
+        "cetateni",
+        "viata-deschis",
+        "arii-protejate",
+        "spatii-verzi-uat",
+        "limite-uat-tema"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.595,
+          46.765
+        ],
+        "zoom": 10.8,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 11.4,
+      "title": {
+        "en": "Behind this map",
+        "ro": "În spatele hărții"
+      },
+      "text": {
+        "en": "For this series: 19 requests for data since mid-October 2026. 4 said yes, all from independent sources. Public institutions, as of 16 Nov 2026: no datasets yet in answer to my requests (1 refusal, 12 within the 30-day legal limit, 2 others without data). OpenStreetMap: open to anyone, 744 green areas with no request needed. No single institution maps a city, and no single dataset tells its story. Thank you to everyone who opens their data.",
+        "ro": "Pentru această serie: 19 cereri de date de la jumătatea lui octombrie 2026. 4 au spus da, toate surse independente. Instituțiile publice, la 16 nov. 2026: încă niciun set de date ca răspuns la cererile mele (1 refuz, 12 în termenul legal de 30 de zile, 2 alte contacte fără date). OpenStreetMap: deschis oricui, 744 de spații verzi fără nicio cerere. Niciun oraș nu e cartat de o singură instituție și nicio poveste a lui nu încape într-un singur set de date. Mulțumesc tuturor celor care își deschid datele."
+      },
+      "layers": {
+        "osm-verde::osm-verde-fill": {
+          "visible": true
+        },
+        "osm-verde::osm-verde-contur": {
+          "visible": true
+        },
+        "cartiere-verzi::cartiere-limite": {
+          "visible": false
+        },
+        "viata-deschis::viata-deschis": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-n2k": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-contur": {
+          "visible": false
+        },
+        "arii-protejate::arii-protejate-nume": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-fill": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-contur": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-margine": {
+          "visible": false
+        },
+        "spatii-verzi-uat::spatii-verzi-limita-floresti": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-fill": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-contur-gol": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-cerc": {
+          "visible": false
+        },
+        "bani-vecini::bani-vecini-nume": {
+          "visible": false
+        },
+        "cetateni::cetateni": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-contur": {
+          "visible": false
+        },
+        "arii-in-oras::arii-in-oras-nume": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita-halo": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-granita": {
+          "visible": false
+        },
+        "limite-uat-tema::limite-uat-tema-linie": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-cerc": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-reper-nume": {
+          "visible": false
+        },
+        "bani-orase::bani-orase-nume": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-linie": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-oras": {
+          "visible": false
+        },
+        "limite-uat::limite-uat-nume": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "19 data requests; 4 yes, all from independent sources.",
+            "ro": "19 cereri de date; 4 de da, toate din surse independente."
+          },
+          "start": 0.4,
+          "end": 4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Public institutions: no datasets yet, in answer to my requests.",
+            "ro": "Instituțiile publice: încă niciun set de date la cererile mele."
+          },
+          "start": 4,
+          "end": 7.8
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Thank you to everyone who opens their data.",
+            "ro": "Mulțumesc tuturor celor care își deschid datele."
+          },
+          "start": 7.8,
+          "end": 10.8
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "What would you add to your city's map?",
+            "ro": "Ce ai adăuga pe harta orașului tău?"
+          },
+          "start": 10.8
+        }
+      ],
+      "x-effects": {
+        "baseLabels": {
+          "opacity": 0.1
+        }
+      },
+      "x-projection": "globe",
+      "x-entry": "dissolve",
+      "x-chapter": {
+        "en": "3 · What is missing?",
+        "ro": "3 · Ce ne lipsește?"
+      },
+      "x-heartCard": {
+        "at": 0.4,
+        "to": 10.8,
+        "heart": {
+          "en": "{green.year_a_n_now} green areas in OpenStreetMap\nopen to anyone, no request needed",
+          "ro": "{green.year_a_n_now} de spații verzi în OpenStreetMap\ndeschis oricui, fără nicio cerere"
+        },
+        "title": {
+          "en": "{requests.sent} requests for data since mid-October",
+          "ro": "{requests.sent} cereri de date din jumătatea lui octombrie"
+        },
+        "groups": [
+          {
+            "label": {
+              "en": "Public institutions and operators",
+              "ro": "Instituții publice și operatori"
+            },
+            "heart": "hollow",
+            "line": {
+              "en": "{requests.public_sent} requests · {requests.public_refused} refusal · {requests.public_pending} within the {requests.legal_limit_days}-day legal limit as of 16 Nov 2026 · {requests.public_datasets} datasets",
+              "ro": "{requests.public_sent} cereri · {requests.public_refused} refuz · {requests.public_pending} în termenul legal de {requests.legal_limit_days} de zile la 16 nov. 2026 · {requests.public_datasets} seturi de date"
+            },
+            "squares": [
+              {
+                "status": "refused",
+                "n": "{requests.public_refused}"
+              },
+              {
+                "status": "yes",
+                "n": "{requests.public_yes}"
+              },
+              {
+                "status": "nodata",
+                "n": "{requests.public_nodata}"
+              },
+              {
+                "status": "pending",
+                "n": "{requests.public_pending}"
+              }
+            ],
+            "note": {
+              "en": "{requests.public_datasets} datasets",
+              "ro": "{requests.public_datasets} seturi de date"
+            },
+            "noteWarm": true
+          },
+          {
+            "label": {
+              "en": "Independent sources and researchers",
+              "ro": "Surse independente și cercetători"
+            },
+            "line": {
+              "en": "{requests.other_sent} requests · {requests.other_yes} yes · {requests.other_nodata} without data",
+              "ro": "{requests.other_sent} cereri · {requests.other_yes} da · {requests.other_nodata} fără date"
+            },
+            "squares": [
+              {
+                "status": "yes",
+                "n": "{requests.other_yes}"
+              },
+              {
+                "status": "refused",
+                "n": "{requests.other_refused}"
+              },
+              {
+                "status": "nodata",
+                "n": "{requests.other_nodata}"
+              },
+              {
+                "status": "pending",
+                "n": "{requests.other_pending}"
+              }
+            ]
+          }
+        ],
+        "key": {
+          "yes": {
+            "en": "yes",
+            "ro": "da"
+          },
+          "refused": {
+            "en": "refusal",
+            "ro": "refuz"
+          },
+          "pending": {
+            "en": "within the {requests.legal_limit_days}-day legal limit as of 16 Nov 2026",
+            "ro": "în termenul legal de {requests.legal_limit_days} de zile la 16 nov. 2026"
+          },
+          "nodata": {
+            "en": "no data",
+            "ro": "fără date"
+          }
+        }
+      },
+      "x-info": {
+        "en": "Data requests · what institutions sent",
+        "ro": "Cererile de date · ce au trimis instituțiile"
+      },
+      "x-role": {
+        "kind": "answer",
+        "en": "the answer",
+        "ro": "răspunsul"
+      },
+      "x-register": "institutions",
+      "x-flyCaps": 4,
+      "x-modules": [
+        "osm-verde"
+      ]
+    }
+  ]
+}

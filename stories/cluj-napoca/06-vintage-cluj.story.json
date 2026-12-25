@@ -1,0 +1,800 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "06-vintage-cluj",
+  "title": {
+    "ro": "Clujul de pe harta de atunci",
+    "en": "Cluj on the map of its time"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "pen-paper-posted",
+  "x-audio": {
+    "src": "music/vjgalaxy-french-music-02-481005.mp3",
+    "credit": "Music: Alejandro Piñero Amerio (Pixabay)",
+    "license": "Pixabay Content License, ID 481005 (\"French Music 02\"; from 0 s, faded out on a phrase boundary at the end)"
+  },
+  "x-modules": [
+    "relief",
+    "istorie",
+    "cladiri-3d",
+    "nume"
+  ],
+  "x-cover": {
+    "step": 2,
+    "at": 9.5,
+    "text": {
+      "en": "What was there before your neighborhood?",
+      "ro": "Ce era acolo înainte de cartierul tău?"
+    }
+  },
+  "x-t": "2026-11-06T12:00",
+  "x-flyOutLabels": false,
+  "x-clip": {
+    "text": "short"
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.587,
+          46.758
+        ],
+        "zoom": 13.27,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 12,
+      "title": {
+        "en": "The sheet of 1955, drawn",
+        "ro": "Foaia din 1955, desenată"
+      },
+      "text": {
+        "en": "On blank paper the 1955 sheet stands already drawn from its own lines, traced from the scan; then the color comes: the orchards as washes, the houses as patches, the trees. ~9,900 houses and ~9,800 orchard trees are printed on it.",
+        "ro": "Pe hârtie goală foaia din 1955 stă deja desenată din propriile linii, trasate de pe scan; apoi vine culoarea: livezile ca spălături, casele ca pete, pomii. Pe ea sunt tipărite ~9 900 de case și ~9 800 de pomi."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "istorie::istorie": {
+          "visible": false
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "nume::nume-strazi": {
+          "visible": false
+        },
+        "nume::nume-locuri": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "What did Cluj look like before the blocks? A 1955 map, drawn again by hand.",
+            "ro": "Cum arăta Clujul înainte de blocuri? O hartă din 1955, desenată din nou."
+          },
+          "start": 0.1,
+          "end": 5
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "1955 · ~9,900 HOUSES, ~9,800 ORCHARD TREES ON THE SHEET",
+            "ro": "1955 · ~9 900 DE CASE, ~9 800 DE POMI PE FOAIE"
+          },
+          "start": 5.1,
+          "end": 11.7
+        }
+      ],
+      "x-effects": {
+        "grade": {
+          "lut": "warm-film",
+          "warmth": 0.4,
+          "live": true
+        },
+        "reliefRuler": {
+          "enabled": false
+        },
+        "drawn": {
+          "enabled": true,
+          "sheet": 1,
+          "cx": 0.52,
+          "cy": 0.55,
+          "order": "length",
+          "vignette": 0,
+          "stagger": 0.12,
+          "buildingsFrom": "sheet-1955-houses",
+          "marksFrom": "marks-1955",
+          "trace": true,
+          "reveal": 0,
+          "wipe": 0,
+          "delay": 0,
+          "inkTime": 6,
+          "settle": 0.3,
+          "washTime": 9.5,
+          "dry": 0.5,
+          "keep": "1955",
+          "strokesFrom": "sheet-1955-strokes",
+          "washFrom": 0.4
+        },
+        "clipMap": {
+          "labels": "nothing",
+          "extrusions": false
+        }
+      },
+      "x-chart": "chronology.sheets",
+      "x-chartFocus": "sheet-1955-strokes",
+      "x-modules": [
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.587,
+          46.758
+        ],
+        "zoom": 13.27,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 12,
+      "title": {
+        "en": "Today, drawn",
+        "ro": "Azi, desenat"
+      },
+      "text": {
+        "en": "The paper tears open again and today is drawn with the same pen from today's map: the streets, the water, the buildings of now. An estimated 26% of the built-up area is newer than 2000.",
+        "ro": "Hârtia se rupe din nou și azi se desenează cu aceeași peniță din harta de azi: străzile, apa, clădirile de acum. Estimat, 26% din suprafața construită e de după 2000."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "istorie::istorie": {
+          "visible": false
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "nume::nume-strazi": {
+          "visible": false
+        },
+        "nume::nume-locuri": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "TODAY · 26% OF THE BUILT-UP AREA IS NEWER THAN 2000",
+            "ro": "AZI · 26% DIN SUPRAFAȚA CONSTRUITĂ E DE DUPĂ 2000"
+          },
+          "start": 1.6,
+          "end": 11.7
+        }
+      ],
+      "x-effects": {
+        "grade": {
+          "lut": "warm-film",
+          "warmth": 0.4,
+          "live": true
+        },
+        "reliefRuler": {
+          "enabled": false
+        },
+        "drawn": {
+          "enabled": true,
+          "sheet": 1,
+          "cx": 0.52,
+          "cy": 0.55,
+          "order": "streets",
+          "vignette": 0,
+          "stagger": 0.12,
+          "buildingsFrom": "",
+          "marksFrom": "",
+          "wipe": 7.5,
+          "delay": 0,
+          "inkTime": 0.05,
+          "settle": 0.2,
+          "washTime": 3.8,
+          "dry": 0.4,
+          "washFrom": 7.6
+        },
+        "clipMap": {
+          "labels": "nothing",
+          "extrusions": false
+        }
+      },
+      "x-chart": "chronology.sheets",
+      "x-chartFocus": "today",
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.587,
+          46.758
+        ],
+        "zoom": 13.27,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 14,
+      "title": {
+        "en": "The window on 1955",
+        "ro": "Fereastra spre 1955"
+      },
+      "text": {
+        "en": "On today's drawing a window opens on the drawing of the 1955 sheet and stops three times: in Mănăștur, where the sheet prints rows of tree signs and today stand apartment blocks; by the Calvaria church, where the sheet has about a dozen houses and today blocks stand round it; and to the south-east, where the sheet prints no house and today there is a district. An estimated 27,600 people live today on what the sheet shows as tree rows and fields.",
+        "ro": "Pe desenul de azi se deschide o fereastră spre desenul foii din 1955 și se oprește de trei ori: la Mănăștur, unde foaia tipărește rânduri de pomi și azi sunt blocuri; lângă biserica Calvaria, unde foaia are vreo douăsprezece case și azi sunt blocuri în jur; și spre sud-est, unde foaia nu are nicio casă și azi e un cartier. Estimat, 27 600 de oameni locuiesc azi pe ce arată foaia ca rânduri de pomi și câmp."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "istorie::istorie": {
+          "visible": false
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "nume::nume-strazi": {
+          "visible": false
+        },
+        "nume::nume-locuri": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "1955: ROWS OF TREE SIGNS · TODAY: APARTMENT BLOCKS",
+            "ro": "1955: RÂNDURI DE POMI · AZI: BLOCURI"
+          },
+          "start": 0.6,
+          "end": 4.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "1955: A DOZEN HOUSES BY CALVARIA · TODAY: BLOCKS",
+            "ro": "1955: CASE LÂNGĂ CALVARIA · AZI: BLOCURI"
+          },
+          "start": 4.4,
+          "end": 7.75
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "1955: NO HOUSE ON THE SHEET · TODAY: A DISTRICT",
+            "ro": "1955: NICIO CASĂ · AZI: UN CARTIER"
+          },
+          "start": 7.95,
+          "end": 10.95
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "~27,600 people here today, estimated",
+            "ro": "~27 600 de oameni aici azi, estimat"
+          },
+          "start": 11,
+          "end": 13.7
+        }
+      ],
+      "x-effects": {
+        "grade": {
+          "lut": "warm-film",
+          "warmth": 0.4,
+          "live": true
+        },
+        "reliefRuler": {
+          "enabled": false
+        },
+        "drawn": {
+          "enabled": true,
+          "sheet": 1,
+          "cx": 0.52,
+          "cy": 0.55,
+          "order": "streets",
+          "vignette": 0,
+          "stagger": 0.12,
+          "buildingsFrom": "",
+          "marksFrom": "",
+          "continue": true,
+          "delay": 0,
+          "inkTime": 0.05,
+          "settle": 0.05,
+          "washTime": 0.05,
+          "dry": 0.05,
+          "window": true,
+          "windowReveal": 0,
+          "windowFrom": "1955",
+          "windowHalo": "warm",
+          "drape": true,
+          "windowLens": true
+        },
+        "portal": {
+          "enabled": true,
+          "mode": "buildings",
+          "radius": 700,
+          "path": [
+            [
+              23.55156,
+              46.7576
+            ],
+            [
+              23.55746,
+              46.76167
+            ],
+            [
+              23.59877,
+              46.7576
+            ]
+          ],
+          "seconds": 2.8,
+          "delay": 0.4,
+          "ring": 0,
+          "ringOpacity": 0,
+          "grow": 0,
+          "growSeconds": 0,
+          "dwell": 2.6
+        },
+        "clipMap": {
+          "labels": "nothing",
+          "extrusions": false
+        }
+      },
+      "x-chartFocus": "sheet-1955-strokes",
+      "x-chart": "chronology.sheets",
+      "x-modules": [
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.548,
+          46.768
+        ],
+        "zoom": 13.6,
+        "bearing": 92,
+        "pitch": 72
+      },
+      "duration": 9.5,
+      "title": {
+        "en": "The sheet itself: Cluj, 1955",
+        "ro": "Foaia însăși: Cluj, 1955"
+      },
+      "text": {
+        "en": "The source of the second frame: sheet 2969 Cluj of the Romanian military topographic plans (Planurile Directoare de Tragere) 1:20,000, first edition, 1955, scanned and georeferenced by the geo-spatial.org community in its eHarta project, CC BY-SA 3.0.",
+        "ro": "Sursa celui de-al doilea cadru: foaia 2969 Cluj a Planurilor Directoare de Tragere 1:20.000, ediția 1, 1955, scanată și georeferențiată de comunitatea geo-spatial.org în proiectul eHarta, CC BY-SA 3.0."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "istorie::istorie": {
+          "visible": false
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "nume::nume-strazi": {
+          "visible": false
+        },
+        "nume::nume-locuri": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "FROM THIS SHEET: ROADS, RIVERS, HOUSES, TREES (STEP 2)",
+            "ro": "DIN ACEASTĂ FOAIE: DRUMURI, RÂURI, CASE, POMI (PASUL 2)"
+          },
+          "start": 1.4,
+          "end": 5.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "GEOREFERENCED BY GEO-SPATIAL.ORG VOLUNTEERS · CC BY-SA",
+            "ro": "GEOREFERENȚIATĂ DE VOLUNTARII GEO-SPATIAL.ORG · CC BY-SA"
+          },
+          "start": 5.6,
+          "end": 9.2
+        }
+      ],
+      "x-effects": {
+        "grade": {
+          "lut": "warm-film",
+          "warmth": 0.4,
+          "live": true
+        },
+        "reliefRuler": {
+          "enabled": false
+        },
+        "clipMap": {
+          "labels": "nothing",
+          "relief": true,
+          "extrusions": false
+        },
+        "contourLines": {
+          "enabled": true,
+          "interval": 50,
+          "labels": false,
+          "opacity": 0.45,
+          "color": "#4a4740"
+        },
+        "hillshade": {
+          "module": 0.45
+        },
+        "terrainLift": {
+          "factor": 2,
+          "seconds": 0,
+          "delay": 0
+        },
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-image": {
+        "src": "data/cluj-napoca/foi/cluj-1955.jpg",
+        "key": "geo-spatial",
+        "alt": {
+          "ro": "Foaia 2969 Cluj a Planurilor Directoare de Tragere, ediția 1, 1955",
+          "en": "Sheet 2969 Cluj of the Romanian military topographic plans, 1st edition, 1955"
+        },
+        "credit": "Romanian military topographic sheet 2969 Cluj, ed. 1, 1955 (Planurile Directoare de Tragere): eHarta, geo-spatial.org community, CC BY-SA 3.0",
+        "fadeIn": 0.05
+      },
+      "x-cut": true,
+      "x-chartFocus": "sheet-1955-strokes",
+      "x-modules": [
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.548,
+          46.768
+        ],
+        "zoom": 13.6,
+        "bearing": 92,
+        "pitch": 72
+      },
+      "duration": 11.5,
+      "title": {
+        "en": "Claudiopolis, 1617, beside today's hills",
+        "ro": "Claudiopolis, 1617, lângă dealurile de azi"
+      },
+      "text": {
+        "en": "The engraving of 1617, after a painting by Egidius van der Rye, published by Braun & Hogenberg, beside the hills of today seen from the same side: St Michael's church stands in both.",
+        "ro": "Gravura din 1617, după o pictură de Egidius van der Rye, publicată de Braun & Hogenberg, lângă dealurile de azi văzute din aceeași parte: biserica Sf. Mihail stă în amândouă."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "istorie::istorie": {
+          "visible": false
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "nume::nume-strazi": {
+          "visible": false
+        },
+        "nume::nume-locuri": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "1617 · CLUJ SEEN FROM THE WEST",
+            "ro": "1617 · CLUJUL VĂZUT DINSPRE VEST"
+          },
+          "start": 0.2,
+          "end": 2.2
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "After Egidius van der Rye: St Michael's church in the middle, the Someș meadow in front",
+            "ro": "După Egidius van der Rye: biserica Sf. Mihail în mijloc, lunca Someșului în față"
+          },
+          "start": 2.2,
+          "end": 7.5
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "THE SAME HILLS, FROM THE SAME SIDE",
+            "ro": "ACELEAȘI DEALURI, DIN ACEEAȘI PARTE"
+          },
+          "start": 7.7,
+          "end": 9.95
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "What was there before your neighborhood?",
+            "ro": "Ce era acolo înainte de cartierul tău?"
+          },
+          "start": 10.15
+        }
+      ],
+      "x-effects": {
+        "grade": {
+          "lut": "warm-film",
+          "warmth": 0.4,
+          "live": true
+        },
+        "reliefRuler": {
+          "enabled": false
+        },
+        "clipMap": {
+          "labels": "nothing",
+          "relief": true,
+          "extrusions": false
+        },
+        "terrainLift": {
+          "factor": 2,
+          "seconds": 0,
+          "delay": 0
+        },
+        "contourLines": {
+          "enabled": true,
+          "interval": 50,
+          "labels": false,
+          "opacity": 0.45,
+          "color": "#4a4740"
+        },
+        "hillshade": {
+          "module": 0.45
+        },
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-image": {
+        "src": "data/cluj-napoca/vedute/claudiopolis-1617.jpg",
+        "key": "bnf-claudiopolis",
+        "alt": {
+          "ro": "Gravura Claudiopolis, Cluj văzut dinspre vest, 1617, alături de dealurile de azi din același unghi",
+          "en": "The engraving Claudiopolis, Cluj seen from the west, 1617, beside today's hills from the same angle"
+        },
+        "credit": "Claudiopolis, 1617: after a painting by Egidius van der Rye, published by Braun & Hogenberg (Civitates Orbis Terrarum VI); Bibliothèque nationale de France, Gallica, via Wikimedia Commons, public domain",
+        "inset": {
+          "side": "bottom-right",
+          "width": 0.32,
+          "alpha": 1,
+          "seconds": 0.9,
+          "hold": 2
+        }
+      },
+      "x-cut": false,
+      "x-chartFocus": "today",
+      "x-veduta": "claudiopolis-1617",
+      "x-modules": [
+        "relief"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.59,
+          46.77
+        ],
+        "zoom": 14.2,
+        "bearing": -20,
+        "pitch": 55
+      },
+      "duration": 7,
+      "title": {
+        "ro": "Clujul de pe harta de atunci",
+        "en": "Cluj on the map of its time"
+      },
+      "text": {
+        "en": "The center around St Michael's church and the Someș on the 1955 sheet, with today's names over it.",
+        "ro": "Centrul din jurul bisericii Sf. Mihail și Someșul pe foaia din 1955, cu numele de azi peste ea."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "istorie::istorie": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "nume::nume-strazi": {
+          "visible": true
+        },
+        "nume::nume-locuri": {
+          "visible": true
+        }
+      },
+      "x-video": false,
+      "x-effects": {
+        "reliefRuler": {
+          "enabled": false
+        },
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-modules": [
+        "relief",
+        "istorie",
+        "nume"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.8,
+        "bearing": -20,
+        "pitch": 55
+      },
+      "duration": 7,
+      "title": {
+        "ro": "Clujul de pe harta de atunci",
+        "en": "Cluj on the map of its time"
+      },
+      "text": {
+        "en": "Then the Romanian military sheets of 1916-1959 (Planurile Directoare de Tragere, 1:20,000), scanned at the University of Cluj and georeferenced by the geo-spatial.org community; the Cluj sheet shown is the 1955 edition.",
+        "ro": "Apoi foile militare românești din 1916-1959 (Planurile Directoare de Tragere, 1:20.000), scanate la Universitatea din Cluj și georeferențiate de comunitatea geo-spatial.org; foaia Cluj arătată e ediția din 1955."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "istorie::istorie": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "nume::nume-strazi": {
+          "visible": false
+        },
+        "nume::nume-locuri": {
+          "visible": false
+        }
+      },
+      "x-video": false,
+      "x-effects": {
+        "reliefRuler": {
+          "enabled": false
+        },
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-modules": [
+        "relief",
+        "istorie"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.59,
+          46.77
+        ],
+        "zoom": 15,
+        "bearing": -20,
+        "pitch": 60
+      },
+      "duration": 7,
+      "title": {
+        "ro": "Clujul de pe harta de atunci",
+        "en": "Cluj on the map of its time"
+      },
+      "text": {
+        "en": "The center, with the streets of 1955. The Someș runs where it runs today.",
+        "ro": "Centrul, cu străzile din 1955. Someșul curge pe unde curge azi."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "istorie::istorie": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "nume::nume-strazi": {
+          "visible": false
+        },
+        "nume::nume-locuri": {
+          "visible": false
+        }
+      },
+      "x-video": false,
+      "x-effects": {
+        "reliefRuler": {
+          "enabled": false
+        },
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-modules": [
+        "relief",
+        "istorie"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5806,
+          46.7762
+        ],
+        "zoom": 15.2,
+        "bearing": 165,
+        "pitch": 75
+      },
+      "duration": 7,
+      "title": {
+        "ro": "Clujul de pe harta de atunci",
+        "en": "Cluj on the map of its time"
+      },
+      "text": {
+        "en": "From Cetățuia the hills are the same.",
+        "ro": "De pe Cetățuie dealurile sunt aceleași."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "istorie::istorie": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "nume::nume-strazi": {
+          "visible": false
+        },
+        "nume::nume-locuri": {
+          "visible": false
+        }
+      },
+      "x-video": false,
+      "x-effects": {
+        "reliefRuler": {
+          "enabled": false
+        },
+        "drawn": {
+          "enabled": false
+        }
+      },
+      "x-modules": [
+        "relief",
+        "istorie"
+      ]
+    }
+  ]
+}

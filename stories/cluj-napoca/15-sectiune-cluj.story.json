@@ -1,0 +1,1510 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "15-sectiune-cluj",
+  "title": {
+    "ro": "Apa pe care nu o vezi",
+    "en": "The water you cannot see"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "lake-posted",
+  "x-audio": {
+    "src": "music/tomomi_kato-in-search-of-hidden-treasure-415928.mp3",
+    "credit": "Music: Tomomi Kato (Pixabay)",
+    "license": "Pixabay Content License, ID 415928"
+  },
+  "x-modules": [
+    "relief",
+    "satelit",
+    "ortofoto",
+    "ape",
+    "cladiri-3d",
+    "geologie"
+  ],
+  "x-cover": {
+    "step": 4,
+    "at": 4,
+    "text": {
+      "ro": "Apa pe care nu o vezi",
+      "en": "The water you cannot see"
+    }
+  },
+  "x-t": "2026-11-15T12:00",
+  "x-clip": {
+    "text": "short",
+    "timecode": false,
+    "weather": false,
+    "landmarks": false
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.12,
+          46.56
+        ],
+        "zoom": 8.3,
+        "bearing": 10,
+        "pitch": 30
+      },
+      "duration": 7,
+      "title": {
+        "en": "Canalul Morii, Cluj-Napoca",
+        "ro": "Canalul Morii, Cluj-Napoca"
+      },
+      "text": {
+        "en": "The Someșul Mic, from the Apuseni Mountains to Cluj-Napoca. Sentinel-2 imagery on the real relief.",
+        "ro": "Someșul Mic, din Munții Apuseni până la Cluj-Napoca. Imagini Sentinel-2 pe relieful real."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "satelit::satelit": {
+          "visible": true
+        },
+        "ortofoto::ortofoto": {
+          "visible": false
+        },
+        "ape::ape-lacuri": {
+          "visible": true
+        },
+        "ape::ape-halo": {
+          "visible": true
+        },
+        "ape::ape": {
+          "visible": true
+        },
+        "ape::ape-ascunse": {
+          "visible": true
+        },
+        "ape::ape-nume": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "geologie::geologie": {
+          "visible": false
+        },
+        "geologie::geologie-limite": {
+          "visible": false
+        },
+        "geologie::geologie-simbol": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Canalul Morii, Cluj-Napoca.",
+            "ro": "Canalul Morii, Cluj-Napoca."
+          },
+          "start": 0.4,
+          "end": 2.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "The Someșul Mic, from the Apuseni Mountains to Cluj-Napoca.",
+            "ro": "Someșul Mic, din Munții Apuseni până la Cluj-Napoca."
+          },
+          "start": 2.6
+        }
+      ],
+      "x-effects": {
+        "leaderLabels": {
+          "enabled": true,
+          "labels": [
+            {
+              "at": [
+                22.793906,
+                46.75919
+              ],
+              "text": {
+                "en": "{mountains.p2_name} {mountains.p2_ele_m} m",
+                "ro": "{mountains.p2_name} {mountains.p2_ele_m} m"
+              },
+              "dx": 6,
+              "dy": -12
+            },
+            {
+              "at": [
+                23.237408,
+                46.490269
+              ],
+              "text": {
+                "en": "{mountains.p3_name} {mountains.p3_ele_m} m",
+                "ro": "{mountains.p3_name} {mountains.p3_ele_m} m"
+              },
+              "dx": 6,
+              "dy": -12
+            },
+            {
+              "at": [
+                23.5899,
+                46.7697
+              ],
+              "text": {
+                "en": "Cluj-Napoca",
+                "ro": "Cluj-Napoca"
+              },
+              "dx": -6,
+              "dy": -12
+            }
+          ]
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Water",
+          "ro": "Apă"
+        },
+        "items": [
+          {
+            "color": "#1f7fb0",
+            "label": {
+              "en": "River, stream, canal",
+              "ro": "Râu, pârâu, canal"
+            }
+          },
+          {
+            "color": "#c2185b",
+            "label": {
+              "en": "Runs hidden (mapped in a culvert)",
+              "ro": "Curge ascuns (cartat în conductă)"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap waterways",
+          "ro": "cursuri de apă OpenStreetMap"
+        }
+      },
+      "x-path": [
+        [
+          23.12,
+          46.56,
+          8.3,
+          10,
+          30
+        ],
+        [
+          23.3,
+          46.64,
+          9,
+          20,
+          42
+        ]
+      ],
+      "x-modules": [
+        "relief",
+        "satelit",
+        "ape"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.3,
+          46.64
+        ],
+        "zoom": 9,
+        "bearing": 20,
+        "pitch": 42
+      },
+      "duration": 13,
+      "title": {
+        "en": "Where the water comes from",
+        "ro": "De unde vine apa"
+      },
+      "text": {
+        "en": "The canal is fed from the Someșul Mic at the Mănăștur dam; about 1,200 km², mostly in the Apuseni Mountains, drain to that intake (modeled from the Copernicus GLO-30 terrain). Topographic basin, approximate. Reservoirs and hydropower plants regulate the flow. The pulses show the direction, not a measured flow.",
+        "ro": "Canalul e alimentat din Someșul Mic la barajul Mănăștur; circa 1 200 km², mai ales în Munții Apuseni, se scurg spre această priză (modelat din terenul Copernicus GLO-30). Bazin topografic, aproximativ. Lacurile de acumulare și hidrocentralele reglează debitul. Pulsurile arată sensul, nu un debit măsurat."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "satelit::satelit": {
+          "visible": true
+        },
+        "ortofoto::ortofoto": {
+          "visible": false
+        },
+        "ape::ape-lacuri": {
+          "visible": true
+        },
+        "ape::ape-halo": {
+          "visible": true
+        },
+        "ape::ape": {
+          "visible": true
+        },
+        "ape::ape-ascunse": {
+          "visible": true
+        },
+        "ape::ape-nume": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "geologie::geologie": {
+          "visible": false
+        },
+        "geologie::geologie-limite": {
+          "visible": false
+        },
+        "geologie::geologie-simbol": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Where the water comes from.",
+            "ro": "De unde vine apa."
+          },
+          "start": 0.4,
+          "end": 2.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "The canal is fed from the Someșul Mic at the Mănăștur dam.",
+            "ro": "Canalul e alimentat din Someșul Mic la barajul Mănăștur."
+          },
+          "start": 2.6,
+          "end": 6.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "About 1,200 km², mostly in the Apuseni Mountains, drain to that intake (modeled from the terrain).",
+            "ro": "Circa 1 200 km², mai ales în Munții Apuseni, se scurg spre această priză (modelat din teren)."
+          },
+          "start": 6.6
+        }
+      ],
+      "x-effects": {
+        "riverPulses": {
+          "enabled": true,
+          "basinOutAt": 0
+        },
+        "frameNote": {
+          "en": "Topographic basin, approximate. Reservoirs and hydropower plants regulate the flow.",
+          "ro": "Bazin topografic, aproximativ. Lacurile de acumulare și hidrocentralele reglează debitul."
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Water",
+          "ro": "Apă"
+        },
+        "items": [
+          {
+            "color": "#1f7fb0",
+            "label": {
+              "en": "River, stream, canal",
+              "ro": "Râu, pârâu, canal"
+            }
+          },
+          {
+            "color": "#c2185b",
+            "label": {
+              "en": "Runs hidden (mapped in a culvert)",
+              "ro": "Curge ascuns (cartat în conductă)"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap waterways. The basin: a terrain model, approximate.",
+          "ro": "Cursuri de apă OpenStreetMap. Bazinul: model de teren, aproximativ."
+        }
+      },
+      "x-path": [
+        [
+          23.3,
+          46.64,
+          9,
+          20,
+          42
+        ],
+        [
+          23.36,
+          46.66,
+          9.25,
+          24,
+          45
+        ]
+      ],
+      "x-modules": [
+        "relief",
+        "satelit",
+        "ape"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5824,
+          46.7779
+        ],
+        "zoom": 12.9,
+        "bearing": 20,
+        "pitch": 58
+      },
+      "duration": 8,
+      "title": {
+        "en": "One canal, two ends",
+        "ro": "Un canal, două capete"
+      },
+      "text": {
+        "en": "Canalul Morii, the old mill race: 7.2 km mapped across Cluj-Napoca, a drop of 25 m from the intake to the outfall (heights from the Copernicus GLO-30 surface model).",
+        "ro": "Canalul Morii, vechiul canal al morilor: 7,2 km cartați prin Cluj-Napoca, o cădere de 25 m de la priză la vărsare (înălțimi din modelul de suprafață Copernicus GLO-30)."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "satelit::satelit": {
+          "visible": true
+        },
+        "ortofoto::ortofoto": {
+          "visible": true
+        },
+        "ape::ape-lacuri": {
+          "visible": true
+        },
+        "ape::ape-halo": {
+          "visible": true
+        },
+        "ape::ape": {
+          "visible": true
+        },
+        "ape::ape-ascunse": {
+          "visible": true
+        },
+        "ape::ape-nume": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "geologie::geologie": {
+          "visible": false
+        },
+        "geologie::geologie-limite": {
+          "visible": false
+        },
+        "geologie::geologie-simbol": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "One canal, two ends, 25 m apart.",
+            "ro": "Un canal, două capete, la 25 m diferență."
+          },
+          "start": 0.4,
+          "end": 3.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "It leaves the Someșul Mic at 350 m and returns to it at 325 m.",
+            "ro": "Pleacă din Someșul Mic la 350 m și se întoarce în el la 325 m."
+          },
+          "start": 3.4
+        }
+      ],
+      "x-effects": {
+        "leaderLabels": {
+          "enabled": true,
+          "labels": [
+            {
+              "at": [
+                23.550849,
+                46.764289
+              ],
+              "text": {
+                "en": "Intake {canal.z_in_m} m",
+                "ro": "Priză {canal.z_in_m} m"
+              },
+              "dx": 6,
+              "dy": -10
+            },
+            {
+              "at": [
+                23.613939,
+                46.791532
+              ],
+              "text": {
+                "en": "Outfall {canal.z_out_m} m",
+                "ro": "Vărsare {canal.z_out_m} m"
+              },
+              "dx": -6,
+              "dy": -10
+            },
+            {
+              "at": [
+                23.59407,
+                46.773935
+              ],
+              "text": {
+                "en": "{canal.drop_m} m height difference",
+                "ro": "{canal.drop_m} m diferență de nivel"
+              },
+              "dx": 0,
+              "dy": -14
+            }
+          ]
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Water",
+          "ro": "Apă"
+        },
+        "items": [
+          {
+            "color": "#1f7fb0",
+            "label": {
+              "en": "River, stream, canal",
+              "ro": "Râu, pârâu, canal"
+            }
+          },
+          {
+            "color": "#c2185b",
+            "label": {
+              "en": "Runs hidden (mapped in a culvert)",
+              "ro": "Curge ascuns (cartat în conductă)"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap waterways",
+          "ro": "cursuri de apă OpenStreetMap"
+        }
+      },
+      "x-path": [
+        [
+          23.5824,
+          46.7779,
+          12.9,
+          20,
+          58
+        ],
+        [
+          23.5824,
+          46.7779,
+          13.05,
+          26,
+          58
+        ]
+      ],
+      "x-cut": true,
+      "x-modules": [
+        "relief",
+        "satelit",
+        "ortofoto",
+        "ape"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5824,
+          46.7779
+        ],
+        "zoom": 13.2,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 6,
+      "title": {
+        "en": "The whole canal",
+        "ro": "Tot canalul"
+      },
+      "text": {
+        "en": "The whole canal, 7.2 km in OpenStreetMap; 579.5 m of it mapped in culverts, in 5 stretches.",
+        "ro": "Tot canalul, 7,2 km în OpenStreetMap; 579,5 m cartați în podețe, în 5 bucăți."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "satelit::satelit": {
+          "visible": true
+        },
+        "ortofoto::ortofoto": {
+          "visible": true
+        },
+        "ape::ape-lacuri": {
+          "visible": true
+        },
+        "ape::ape-halo": {
+          "visible": true
+        },
+        "ape::ape": {
+          "visible": true
+        },
+        "ape::ape-ascunse": {
+          "visible": true
+        },
+        "ape::ape-nume": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "geologie::geologie": {
+          "visible": false
+        },
+        "geologie::geologie-limite": {
+          "visible": false
+        },
+        "geologie::geologie-simbol": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The whole canal, 7.2 km.",
+            "ro": "Tot canalul, 7,2 km."
+          },
+          "start": 0.4,
+          "end": 2.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "579.5 m of it mapped in culverts, in 5 stretches.",
+            "ro": "579,5 m cartați în podețe, în 5 bucăți."
+          },
+          "start": 2.4
+        }
+      ],
+      "x-effects": {
+        "sectionBlock": {
+          "enabled": true,
+          "whole": true,
+          "block": false,
+          "labels": false,
+          "dissolve": {
+            "seconds": 0
+          }
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Water",
+          "ro": "Apă"
+        },
+        "items": [
+          {
+            "color": "#1f7fb0",
+            "label": {
+              "en": "River, stream, canal",
+              "ro": "Râu, pârâu, canal"
+            }
+          },
+          {
+            "color": "#c2185b",
+            "label": {
+              "en": "Runs hidden (mapped in a culvert)",
+              "ro": "Curge ascuns (cartat în conductă)"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap waterways",
+          "ro": "cursuri de apă OpenStreetMap"
+        }
+      },
+      "x-cut": true,
+      "x-modules": [
+        "relief",
+        "satelit",
+        "ortofoto",
+        "ape"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5975,
+          46.7735
+        ],
+        "zoom": 15.2,
+        "bearing": 90,
+        "pitch": 62
+      },
+      "duration": 11,
+      "title": {
+        "en": "Inside the city",
+        "ro": "În interiorul orașului"
+      },
+      "text": {
+        "en": "Cut in two across the covered stretch, line and block from the terrain model, the height exaggerated four times. The canal's tube is drawn at the surface height, its depth is not known. The rock is only a note: the 1:1,000,000 map is generalised and gives one unit along the line.",
+        "ro": "Tăiat în două peste bucata acoperită, linia și blocul din modelul terenului, cu înălțimea exagerată de patru ori. Tubul canalului e desenat la înălțimea suprafeței, adâncimea lui nu se cunoaște. Roca e doar o notă: harta 1:1.000.000 e generalizată și dă o singură unitate pe linie."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "satelit::satelit": {
+          "visible": true
+        },
+        "ortofoto::ortofoto": {
+          "visible": true
+        },
+        "ape::ape-lacuri": {
+          "visible": true
+        },
+        "ape::ape-halo": {
+          "visible": true
+        },
+        "ape::ape": {
+          "visible": true
+        },
+        "ape::ape-ascunse": {
+          "visible": true
+        },
+        "ape::ape-nume": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "geologie::geologie": {
+          "visible": false
+        },
+        "geologie::geologie-limite": {
+          "visible": false
+        },
+        "geologie::geologie-simbol": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Inside the city.",
+            "ro": "În interiorul orașului."
+          },
+          "start": 0.4,
+          "end": 2.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "The ground cut across the longest covered stretch, 278.5 m.",
+            "ro": "Terenul tăiat peste cea mai lungă bucată acoperită, 278,5 m."
+          },
+          "start": 2.4,
+          "end": 6.5
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Height x4; no rock, no depth shown. Cetățuia is not on the line.",
+            "ro": "Înălțime x4; fără rocă, fără adâncime. Cetățuia nu e pe linie."
+          },
+          "start": 6.5
+        }
+      ],
+      "x-effects": {
+        "sectionBlock": {
+          "enabled": true,
+          "tube": [
+            [
+              23.59231,
+              46.77386
+            ],
+            [
+              23.59583,
+              46.77401
+            ]
+          ],
+          "exag": 4,
+          "labels": true,
+          "dissolve": {
+            "seconds": 0
+          }
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Water",
+          "ro": "Apă"
+        },
+        "items": [
+          {
+            "color": "#1f7fb0",
+            "label": {
+              "en": "River, stream, canal",
+              "ro": "Râu, pârâu, canal"
+            }
+          },
+          {
+            "color": "#c2185b",
+            "label": {
+              "en": "Runs hidden (mapped in a culvert)",
+              "ro": "Curge ascuns (cartat în conductă)"
+            }
+          }
+        ],
+        "note": {
+          "en": "Section: terrain model, height ×4. The depth of the canal is not known.",
+          "ro": "Secțiune: model de teren, înălțime ×4. Adâncimea canalului nu e cunoscută."
+        }
+      },
+      "x-profile": [
+        [
+          23.594,
+          46.781
+        ],
+        [
+          23.594,
+          46.766
+        ]
+      ],
+      "x-cut": true,
+      "x-modules": [
+        "relief",
+        "satelit",
+        "ortofoto",
+        "ape"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5824,
+          46.7779
+        ],
+        "zoom": 13.6,
+        "bearing": 20,
+        "pitch": 55
+      },
+      "duration": 7,
+      "title": {
+        "en": "As a diagram",
+        "ro": "Ca schemă"
+      },
+      "text": {
+        "en": "The tube turns into a diagram in place, then into the profile: 350 m at the intake, 325 m at the outfall. Schematic, not to scale.",
+        "ro": "Tubul devine schemă pe loc, apoi profil: 350 m la priză, 325 m la vărsare. Schematic, nu la scară."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "satelit::satelit": {
+          "visible": true
+        },
+        "ortofoto::ortofoto": {
+          "visible": true
+        },
+        "ape::ape-lacuri": {
+          "visible": true
+        },
+        "ape::ape-halo": {
+          "visible": true
+        },
+        "ape::ape": {
+          "visible": true
+        },
+        "ape::ape-ascunse": {
+          "visible": true
+        },
+        "ape::ape-nume": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "geologie::geologie": {
+          "visible": false
+        },
+        "geologie::geologie-limite": {
+          "visible": false
+        },
+        "geologie::geologie-simbol": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The same water, as a diagram.",
+            "ro": "Aceeași apă, ca schemă."
+          },
+          "start": 0.4,
+          "end": 2.7
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Intake, 5 covered stretches, outfall. Schematic, not to scale.",
+            "ro": "Priză, 5 bucăți acoperite, vărsare. Schematic, nu la scară."
+          },
+          "start": 2.7
+        }
+      ],
+      "x-effects": {
+        "sectionBlock": {
+          "enabled": true,
+          "whole": true,
+          "block": false,
+          "labels": true,
+          "schematic": {
+            "at": 0.3,
+            "seconds": 1.8
+          },
+          "dissolve": {
+            "at": 3.2,
+            "seconds": 1.8
+          }
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Water",
+          "ro": "Apă"
+        },
+        "items": [
+          {
+            "color": "#1f7fb0",
+            "label": {
+              "en": "River, stream, canal",
+              "ro": "Râu, pârâu, canal"
+            }
+          },
+          {
+            "color": "#c2185b",
+            "label": {
+              "en": "Runs hidden (mapped in a culvert)",
+              "ro": "Curge ascuns (cartat în conductă)"
+            }
+          }
+        ],
+        "note": {
+          "en": "Diagram: schematic, not to scale.",
+          "ro": "Schemă: schematic, nu la scară."
+        }
+      },
+      "x-modules": [
+        "relief",
+        "satelit",
+        "ortofoto",
+        "ape"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6105,
+          46.7895
+        ],
+        "zoom": 15.4,
+        "bearing": 60,
+        "pitch": 64
+      },
+      "duration": 4,
+      "title": {
+        "en": "The Someșul Mic",
+        "ro": "Someșul Mic"
+      },
+      "text": {
+        "en": "The Someșul Mic, where the canal ends.",
+        "ro": "Someșul Mic, unde se termină canalul."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "satelit::satelit": {
+          "visible": true
+        },
+        "ortofoto::ortofoto": {
+          "visible": true
+        },
+        "ape::ape-lacuri": {
+          "visible": true
+        },
+        "ape::ape-halo": {
+          "visible": true
+        },
+        "ape::ape": {
+          "visible": true
+        },
+        "ape::ape-ascunse": {
+          "visible": true
+        },
+        "ape::ape-nume": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "geologie::geologie": {
+          "visible": false
+        },
+        "geologie::geologie-limite": {
+          "visible": false
+        },
+        "geologie::geologie-simbol": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The Someșul Mic, where the canal returns its water.",
+            "ro": "Someșul Mic, unde canalul își întoarce apa."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {},
+      "x-key": {
+        "title": {
+          "en": "Water",
+          "ro": "Apă"
+        },
+        "items": [
+          {
+            "color": "#1f7fb0",
+            "label": {
+              "en": "River, stream, canal",
+              "ro": "Râu, pârâu, canal"
+            }
+          },
+          {
+            "color": "#c2185b",
+            "label": {
+              "en": "Runs hidden (mapped in a culvert)",
+              "ro": "Curge ascuns (cartat în conductă)"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap waterways",
+          "ro": "cursuri de apă OpenStreetMap"
+        }
+      },
+      "x-path": [
+        [
+          23.6105,
+          46.7895,
+          15.4,
+          60,
+          64
+        ],
+        [
+          23.6115,
+          46.7899,
+          15.5,
+          66,
+          64
+        ]
+      ],
+      "x-cut": true,
+      "x-modules": [
+        "relief",
+        "satelit",
+        "ortofoto",
+        "ape"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5824,
+          46.7779
+        ],
+        "zoom": 13.6,
+        "bearing": 20,
+        "pitch": 55
+      },
+      "duration": 11,
+      "title": {
+        "en": "Flowing",
+        "ro": "Curge"
+      },
+      "text": {
+        "en": "The canal as one line, west to east: 7.2 km, 579.5 m of it mapped in culverts, in 5 stretches (4 m, 138 m, 107 m, 278 m and 52 m). The pulses are illustrative.",
+        "ro": "Canalul ca o singură linie, de la vest la est: 7,2 km, din care 579,5 m cartați în podețe, în 5 bucăți (4 m, 138 m, 107 m, 278 m și 52 m). Pulsurile sunt ilustrative."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "satelit::satelit": {
+          "visible": true
+        },
+        "ortofoto::ortofoto": {
+          "visible": true
+        },
+        "ape::ape-lacuri": {
+          "visible": true
+        },
+        "ape::ape-halo": {
+          "visible": true
+        },
+        "ape::ape": {
+          "visible": true
+        },
+        "ape::ape-ascunse": {
+          "visible": true
+        },
+        "ape::ape-nume": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "geologie::geologie": {
+          "visible": false
+        },
+        "geologie::geologie-limite": {
+          "visible": false
+        },
+        "geologie::geologie-simbol": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Flowing west to east, one way.",
+            "ro": "Curge de la vest la est, într-un singur sens."
+          },
+          "start": 0.4,
+          "end": 3.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "The pulses show the direction, not a measured flow.",
+            "ro": "Pulsurile arată sensul, nu un debit măsurat."
+          },
+          "start": 3.6,
+          "end": 7.2
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "5 covered stretches: 4 m, 138 m, 107 m, 278 m and 52 m.",
+            "ro": "5 bucăți acoperite: 4 m, 138 m, 107 m, 278 m și 52 m."
+          },
+          "start": 7.2
+        }
+      ],
+      "x-effects": {
+        "sectionBlock": {
+          "enabled": true,
+          "whole": true,
+          "block": false,
+          "labels": true,
+          "dissolve": {
+            "seconds": 0
+          },
+          "pulses": {
+            "spacing": 240,
+            "speed": 60
+          }
+        },
+        "leaderLabels": {
+          "enabled": true,
+          "labels": [
+            {
+              "at": [
+                23.587056,
+                46.772895
+              ],
+              "text": {
+                "en": "Mapped as open, {canal.between_a_m} m",
+                "ro": "Cartat deschis, {canal.between_a_m} m"
+              },
+              "dx": -8,
+              "dy": -12
+            },
+            {
+              "at": [
+                23.590143,
+                46.773649
+              ],
+              "text": {
+                "en": "Mapped as open, {canal.between_b_m} m",
+                "ro": "Cartat deschis, {canal.between_b_m} m"
+              },
+              "dx": 8,
+              "dy": -16
+            }
+          ]
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Water",
+          "ro": "Apă"
+        },
+        "items": [
+          {
+            "color": "#1f7fb0",
+            "label": {
+              "en": "River, stream, canal",
+              "ro": "Râu, pârâu, canal"
+            }
+          },
+          {
+            "color": "#c2185b",
+            "label": {
+              "en": "Runs hidden (mapped in a culvert)",
+              "ro": "Curge ascuns (cartat în conductă)"
+            }
+          }
+        ],
+        "note": {
+          "en": "Pulses: direction only, illustrative.",
+          "ro": "Pulsuri: doar sensul, ilustrativ."
+        }
+      },
+      "x-cut": true,
+      "x-modules": [
+        "relief",
+        "satelit",
+        "ortofoto",
+        "ape"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 13.4,
+        "bearing": -20,
+        "pitch": 60
+      },
+      "duration": 7,
+      "title": {
+        "en": "The water is still there",
+        "ro": "Apa e tot acolo"
+      },
+      "text": {
+        "en": "In parts out of sight, in parts not yet mapped. Which stretches are covered but not yet mapped? Day 15 of 30.",
+        "ro": "Pe alocuri nu se vede, pe alocuri încă nu e cartată. Ce bucăți sunt acoperite, dar încă necartate? Ziua 15 din 30."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "satelit::satelit": {
+          "visible": true
+        },
+        "ortofoto::ortofoto": {
+          "visible": true
+        },
+        "ape::ape-lacuri": {
+          "visible": true
+        },
+        "ape::ape-halo": {
+          "visible": true
+        },
+        "ape::ape": {
+          "visible": true
+        },
+        "ape::ape-ascunse": {
+          "visible": true
+        },
+        "ape::ape-nume": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "geologie::geologie": {
+          "visible": false
+        },
+        "geologie::geologie-limite": {
+          "visible": false
+        },
+        "geologie::geologie-simbol": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The water is still there.",
+            "ro": "Apa e tot acolo."
+          },
+          "start": 0.4,
+          "end": 2.5
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "In parts out of sight, in parts not yet mapped.",
+            "ro": "Pe alocuri nu se vede, pe alocuri încă nu e cartată."
+          },
+          "start": 2.5,
+          "end": 6.1
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Which stretches are covered but not yet mapped?",
+            "ro": "Ce bucăți sunt acoperite, dar încă necartate?"
+          },
+          "start": 6.1
+        }
+      ],
+      "x-effects": {
+        "leaderLabels": {
+          "enabled": true,
+          "labels": [
+            {
+              "at": [
+                23.587056,
+                46.772895
+              ],
+              "text": {
+                "en": "Mapped as open, {canal.between_a_m} m",
+                "ro": "Cartat deschis, {canal.between_a_m} m"
+              },
+              "dx": -8,
+              "dy": -12
+            },
+            {
+              "at": [
+                23.590143,
+                46.773649
+              ],
+              "text": {
+                "en": "Mapped as open, {canal.between_b_m} m",
+                "ro": "Cartat deschis, {canal.between_b_m} m"
+              },
+              "dx": 8,
+              "dy": -16
+            }
+          ]
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Water",
+          "ro": "Apă"
+        },
+        "items": [
+          {
+            "color": "#1f7fb0",
+            "label": {
+              "en": "River, stream, canal",
+              "ro": "Râu, pârâu, canal"
+            }
+          },
+          {
+            "color": "#c2185b",
+            "label": {
+              "en": "Runs hidden (mapped in a culvert)",
+              "ro": "Curge ascuns (cartat în conductă)"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap waterways",
+          "ro": "cursuri de apă OpenStreetMap"
+        }
+      },
+      "x-modules": [
+        "relief",
+        "satelit",
+        "ortofoto",
+        "ape"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 13.4,
+        "bearing": -20,
+        "pitch": 60
+      },
+      "duration": 5.5,
+      "title": {
+        "en": "The water you cannot see",
+        "ro": "Apa pe care nu o vezi"
+      },
+      "text": {
+        "en": "Canalul Morii, 7.2 km mapped across Cluj-Napoca.",
+        "ro": "Canalul Morii, 7,2 km cartați prin Cluj-Napoca."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "satelit::satelit": {
+          "visible": true
+        },
+        "ortofoto::ortofoto": {
+          "visible": true
+        },
+        "ape::ape-lacuri": {
+          "visible": true
+        },
+        "ape::ape-halo": {
+          "visible": true
+        },
+        "ape::ape": {
+          "visible": true
+        },
+        "ape::ape-ascunse": {
+          "visible": true
+        },
+        "ape::ape-nume": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "geologie::geologie": {
+          "visible": false
+        },
+        "geologie::geologie-limite": {
+          "visible": false
+        },
+        "geologie::geologie-simbol": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Which stretches are covered but not yet mapped?",
+            "ro": "Ce bucăți sunt acoperite, dar încă necartate?"
+          }
+        }
+      ],
+      "x-effects": {},
+      "x-key": {
+        "title": {
+          "en": "Water",
+          "ro": "Apă"
+        },
+        "items": [
+          {
+            "color": "#1f7fb0",
+            "label": {
+              "en": "River, stream, canal",
+              "ro": "Râu, pârâu, canal"
+            }
+          },
+          {
+            "color": "#c2185b",
+            "label": {
+              "en": "Runs hidden (mapped in a culvert)",
+              "ro": "Curge ascuns (cartat în conductă)"
+            }
+          }
+        ],
+        "note": {
+          "en": "OpenStreetMap waterways",
+          "ro": "cursuri de apă OpenStreetMap"
+        }
+      },
+      "x-modules": [
+        "relief",
+        "satelit",
+        "ortofoto",
+        "ape"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5439,
+          46.757
+        ],
+        "zoom": 15.6,
+        "bearing": 60,
+        "pitch": 68
+      },
+      "duration": 8,
+      "title": {
+        "ro": "Apa pe care nu o vezi",
+        "en": "The water you cannot see"
+      },
+      "text": {
+        "ro": "Cat de inalt e inalt: cea mai inalta cladire cartata a orasului, West City Tower, are 95 m; Burj Khalifa e de 8,7 ori mai inalt. Doar cladirile cu inaltimea in OpenStreetMap; gigantii dupa CTBUH.",
+        "en": "How tall is tall: the city's tallest mapped building, West City Tower, is 95 m; the Burj Khalifa is 8.7 times taller. Only the buildings with a height in OpenStreetMap; the giants as CTBUH lists them."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": false
+        },
+        "satelit::satelit": {
+          "visible": false
+        },
+        "ortofoto::ortofoto": {
+          "visible": false
+        },
+        "ape::ape-lacuri": {
+          "visible": false
+        },
+        "ape::ape-halo": {
+          "visible": false
+        },
+        "ape::ape": {
+          "visible": false
+        },
+        "ape::ape-ascunse": {
+          "visible": false
+        },
+        "ape::ape-nume": {
+          "visible": false
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "geologie::geologie": {
+          "visible": false
+        },
+        "geologie::geologie-limite": {
+          "visible": false
+        },
+        "geologie::geologie-simbol": {
+          "visible": false
+        }
+      },
+      "x-video": false,
+      "x-effects": {},
+      "x-chart": "tallest.tallest_vs_giants",
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    }
+  ]
+}

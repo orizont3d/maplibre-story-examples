@@ -1,0 +1,860 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "05-vederea-cluj",
+  "title": {
+    "ro": "Ce vezi de pe Cetățuie",
+    "en": "What you see from Cetatuia"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "teren-cald-vedere-posted",
+  "x-audio": {
+    "src": "music/andriih-love-love-music-601632.mp3",
+    "credit": "Music: Andrii Hroza (Pixabay)",
+    "license": "Pixabay Content License, ID 601632 (\"Love - Love Music\"; from 0 s, faded out on a phrase boundary at the end)"
+  },
+  "x-modules": [
+    "relief",
+    "cladiri-3d",
+    "vedere"
+  ],
+  "x-cover": {
+    "step": 2,
+    "at": 9,
+    "text": {
+      "en": "HOW MUCH OF CLUJ CAN YOU SEE?",
+      "ro": "CÂT DIN CLUJ VEZI?"
+    }
+  },
+  "x-t": "2026-11-05T12:00",
+  "x-clip": {
+    "text": "short"
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.5838,
+          46.7728
+        ],
+        "zoom": 15.6,
+        "bearing": 125,
+        "pitch": 78
+      },
+      "duration": 5,
+      "title": {
+        "en": "The question",
+        "ro": "Întrebarea"
+      },
+      "text": {
+        "en": "Noon on 5 November, time held. How much of Cluj can you see?",
+        "ro": "Amiaza pe 5 noiembrie, timpul oprit. Cât din Cluj vezi de aici?"
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": false
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "vedere::vedere": {
+          "visible": false
+        },
+        "vedere::vedere-contur": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "How much of Cluj can you see from Cetățuia?",
+            "ro": "Cât din Cluj vezi de pe Cetățuia?"
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "grade": {
+          "vignette": 0.12,
+          "warmth": 0.04
+        },
+        "facades": {
+          "enabled": true
+        },
+        "miniGlobe": {
+          "enabled": true
+        },
+        "poiLabels": {
+          "enabled": true
+        },
+        "sightLine": {
+          "enabled": true,
+          "eyeOnly": true,
+          "color": "#00b4d8",
+          "eyeColor": "#b7791f"
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Line of sight",
+          "ro": "Linia privirii"
+        },
+        "items": [
+          {
+            "color": "#00b4d8",
+            "label": {
+              "en": "The line of sight from the belvedere",
+              "ro": "Linia privirii de pe belvedere"
+            }
+          },
+          {
+            "color": "#b7791f",
+            "label": {
+              "en": "The eye on the belvedere, 2 m above the ground",
+              "ro": "Ochiul pe belvedere, la 2 m de sol"
+            }
+          }
+        ],
+        "note": {
+          "en": "bare ground · Terrain Tiles",
+          "ro": "pământ gol · Terrain Tiles"
+        }
+      },
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5838,
+          46.7728
+        ],
+        "zoom": 15.8,
+        "bearing": 125,
+        "pitch": 78
+      },
+      "duration": 6,
+      "title": {
+        "en": "St Michael's",
+        "ro": "Sf. Mihail"
+      },
+      "text": {
+        "en": "To the south-east, St Michael's, 662 m away, is in view, as in photos from the terrace.",
+        "ro": "Spre sud-est, Sf. Mihail, la 662 m, se vede, ca în fotografiile de pe terasă."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": false
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "vedere::vedere": {
+          "visible": false
+        },
+        "vedere::vedere-contur": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "St Michael's, 662 m away: in view.",
+            "ro": "Sf. Mihail, la 662 m: se vede."
+          },
+          "start": 0.5
+        }
+      ],
+      "x-effects": {
+        "grade": {
+          "vignette": 0.12,
+          "warmth": 0.04
+        },
+        "facades": {
+          "enabled": true
+        },
+        "sightLine": {
+          "enabled": true,
+          "probe": "sf-mihail",
+          "target": "ov/2e0f42c1-603b-4666-8dc0-439e857ca9a7",
+          "color": "#00b4d8",
+          "eyeColor": "#b7791f"
+        },
+        "poiLabels": {
+          "enabled": true
+        }
+      },
+      "x-annotations": [
+        {
+          "at": [
+            23.58907,
+            46.77001
+          ],
+          "label": {
+            "en": "St Michael's",
+            "ro": "Sf. Mihail"
+          },
+          "value": "662 m"
+        }
+      ],
+      "x-big": {
+        "en": "IN VIEW",
+        "ro": "SE VEDE"
+      },
+      "x-bigAt": 1,
+      "x-key": {
+        "title": {
+          "en": "Line of sight",
+          "ro": "Linia privirii"
+        },
+        "items": [
+          {
+            "color": "#00b4d8",
+            "label": {
+              "en": "The scan from the belvedere to St Michael's: in view",
+              "ro": "Scanul de pe belvedere spre Sf. Mihail: se vede"
+            }
+          },
+          {
+            "color": "#b7791f",
+            "label": {
+              "en": "The eye on the belvedere, 2 m above the ground",
+              "ro": "Ochiul pe belvedere, la 2 m de sol"
+            }
+          }
+        ],
+        "note": {
+          "en": "bare ground · Terrain Tiles",
+          "ro": "pământ gol · Terrain Tiles"
+        }
+      },
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6088,
+          46.7759
+        ],
+        "zoom": 10.67,
+        "bearing": 200,
+        "pitch": 45
+      },
+      "duration": 12,
+      "title": {
+        "en": "What the hill sees",
+        "ro": "Ce vede dealul"
+      },
+      "text": {
+        "en": "About a fifth of Cluj in view, ~35 km²: bare ground (~26 m), eye at 2 m, the standard. An upper bound.",
+        "ro": "Circa o cincime din Cluj se vede, ~35 km²: pământ gol (~26 m), ochiul la 2 m, standardul. O limită de sus."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "vedere::vedere": {
+          "visible": false
+        },
+        "vedere::vedere-contur": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "About a fifth of Cluj in view: ~35 km²",
+            "ro": "Circa o cincime din Cluj se vede: ~35 km²"
+          },
+          "start": 1.2,
+          "end": 5.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "On bare ground, observer at 2 m (standard height). Estimated.",
+            "ro": "Pe pământ gol, observator la 2 m (înălțimea standard). Estimat."
+          },
+          "start": 5.8
+        }
+      ],
+      "x-effects": {
+        "viewshedReveal": {
+          "enabled": true,
+          "bound": "city",
+          "seenKey": "seen_cetatuia",
+          "ringColor": "#2f2a22"
+        },
+        "grade": {
+          "vignette": 0.12,
+          "warmth": 0.04
+        },
+        "fogHeight": {
+          "enabled": true,
+          "thickness": 200,
+          "density": 0.0015
+        },
+        "terrain": {
+          "maxzoom": 12
+        }
+      },
+      "x-big": {
+        "en": "~{viewshed.cetatuia_city_km2-r5} KM²",
+        "ro": "~{viewshed.cetatuia_city_km2-r5} KM²"
+      },
+      "x-bigAt": 3,
+      "x-key": {
+        "title": {
+          "en": "Seen",
+          "ro": "Se vede"
+        },
+        "items": [
+          {
+            "color": "#24699a",
+            "label": {
+              "en": "In view, inside the city",
+              "ro": "Se vede, în oraș"
+            }
+          },
+          {
+            "color": "#2f2a22",
+            "label": {
+              "en": "The city's boundary (OSM)",
+              "ro": "Limita orașului (OSM)"
+            }
+          }
+        ],
+        "note": {
+          "en": "Terrain · ~26 m · estimate · estimated building heights",
+          "ro": "Teren · ~26 m · estimare · înălțimi estimate ale clădirilor"
+        }
+      },
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.563,
+          46.765
+        ],
+        "zoom": 14.1,
+        "bearing": 215,
+        "pitch": 55
+      },
+      "duration": 12,
+      "title": {
+        "en": "A tower 3.4 km away",
+        "ro": "Un turn la 3,4 km"
+      },
+      "text": {
+        "en": "To the west, the line of sight reaches West City Tower, 3.4 km away. The section is on bare ground.",
+        "ro": "Spre vest, linia privirii ajunge la West City Tower, la 3,4 km. Secțiunea e pe pământ gol."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "vedere::vedere": {
+          "visible": false
+        },
+        "vedere::vedere-contur": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "From here you can see a tower 3.4 km away.",
+            "ro": "De aici se vede un turn la 3,4 km."
+          },
+          "start": 0.6
+        }
+      ],
+      "x-effects": {
+        "legendNone": "This step shows no legend.",
+        "grade": {
+          "vignette": 0.12,
+          "warmth": 0.04
+        },
+        "sightLine": {
+          "enabled": true,
+          "probe": "west-city",
+          "color": "#00b4d8",
+          "target": "ov/a4bea58b-701a-4246-8cf5-5bf867a457ad",
+          "eyeColor": "#b7791f",
+          "width": 4,
+          "head": 0.3
+        },
+        "terrain": {
+          "maxzoom": 12
+        }
+      },
+      "x-profile": [
+        [
+          23.5821454,
+          46.7736174
+        ],
+        [
+          23.5439,
+          46.757
+        ]
+      ],
+      "x-annotations": [
+        {
+          "at": [
+            23.5439,
+            46.757
+          ],
+          "label": {
+            "en": "West City Tower",
+            "ro": "West City Tower"
+          },
+          "value": {
+            "en": "3.4 km",
+            "ro": "3,4 km"
+          }
+        }
+      ],
+      "x-chart": "sight.west-city",
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5887826,
+          46.7697362
+        ],
+        "zoom": 16.8,
+        "bearing": 225,
+        "pitch": 40
+      },
+      "duration": 6.5,
+      "title": {
+        "en": "Below the tower",
+        "ro": "Sub turn"
+      },
+      "text": {
+        "en": "From Piața Unirii, at street level, the buildings close the view in a few hundred meters.",
+        "ro": "Din Piața Unirii, la nivelul străzii, clădirile închid priveliștea în câteva sute de metri."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "vedere::vedere": {
+          "visible": false
+        },
+        "vedere::vedere-contur": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "From the hill: about 35 km² of the city.",
+            "ro": "De pe deal: circa 35 km² din oraș."
+          },
+          "start": 0.2,
+          "end": 3.1
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "From the square below the tower: about 2.5 ha.",
+            "ro": "Din piața de sub turn: circa 2,5 ha."
+          },
+          "start": 3.2
+        }
+      ],
+      "x-effects": {
+        "viewshedReveal": {
+          "enabled": true,
+          "source": "isovist",
+          "mode": "sweep",
+          "fromBearing": 0,
+          "radiusKm": 1.6,
+          "ring": 0,
+          "delay": 0.2,
+          "seconds": 4.5,
+          "edge": 0.04,
+          "seenKey": "seen_unirii"
+        },
+        "grade": {
+          "vignette": 0.12,
+          "warmth": 0.04
+        },
+        "facades": {
+          "enabled": true
+        },
+        "terrain": {
+          "maxzoom": 12
+        },
+        "poiLabels": {
+          "enabled": true
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Seen from the square",
+          "ro": "Se vede din piață"
+        },
+        "items": [
+          {
+            "color": "#24699a",
+            "label": {
+              "en": "In view at street level",
+              "ro": "Se vede de la nivelul străzii"
+            }
+          },
+          {
+            "color": "#eae9e5",
+            "label": {
+              "en": "Buildings",
+              "ro": "Clădiri"
+            }
+          }
+        ],
+        "note": {
+          "en": "estimated building heights",
+          "ro": "înălțimi estimate ale clădirilor"
+        }
+      },
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5805,
+          46.7728
+        ],
+        "zoom": 15.2,
+        "bearing": 235,
+        "pitch": 80
+      },
+      "duration": 5,
+      "title": {
+        "en": "The day in ten seconds",
+        "ro": "Ziua în zece secunde"
+      },
+      "text": {
+        "en": "5 November from 07:13 to 17:04 in ten seconds. Over the hills the Sun rises at 07:17; with a flat horizon it would rise at 07:13.",
+        "ro": "5 noiembrie de la 07:13 la 17:04 în zece secunde. Peste dealuri soarele răsare la 07:17; cu orizont plat ar răsări la 07:13."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "vedere::vedere": {
+          "visible": false
+        },
+        "vedere::vedere-contur": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Sunrise here 07:17; on a flat horizon 07:13.",
+            "ro": "Răsăritul aici 07:17; pe orizont plat 07:13."
+          },
+          "start": 0.2
+        }
+      ],
+      "x-effects": {
+        "sunArc": {
+          "enabled": true
+        },
+        "grade": {
+          "vignette": 0.12,
+          "warmth": 0.04
+        },
+        "facades": {
+          "enabled": true
+        },
+        "twilightSky": true,
+        "lensFlare": {
+          "enabled": true
+        },
+        "terrain": {
+          "maxzoom": 12
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Daylight",
+          "ro": "Lumina zilei"
+        },
+        "items": [
+          {
+            "color": "#f2b84b",
+            "label": {
+              "en": "Over the hills",
+              "ro": "Peste dealuri"
+            }
+          },
+          {
+            "color": "#8a94a6",
+            "label": {
+              "en": "Flat horizon (no hills)",
+              "ro": "Orizont plat (fără dealuri)"
+            }
+          }
+        ],
+        "note": {
+          "en": "bare ground · NOAA sun times",
+          "ro": "pământ gol · orele soarelui NOAA"
+        }
+      },
+      "x-t": "2026-11-05T07:14",
+      "x-t2": "2026-11-05T12:10",
+      "x-big": {
+        "en": "SUNRISE {viewshed.cetatuia_sunrise_hills}",
+        "ro": "RĂSĂRIT {viewshed.cetatuia_sunrise_hills}"
+      },
+      "x-bigAt": 0.5,
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5805,
+          46.7728
+        ],
+        "zoom": 15.2,
+        "bearing": 235,
+        "pitch": 80
+      },
+      "duration": 5,
+      "title": {
+        "en": "The day in ten seconds, its end",
+        "ro": "Ziua în zece secunde, sfârșitul"
+      },
+      "text": {
+        "en": "Over the hills the Sun sets at 16:55; with a flat horizon it would set at 17:04.",
+        "ro": "Peste dealuri soarele apune la 16:55; cu orizont plat ar apune la 17:04."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "vedere::vedere": {
+          "visible": false
+        },
+        "vedere::vedere-contur": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Sunset here 16:55; on a flat horizon 17:04: the hills take the last minutes.",
+            "ro": "Apusul aici 16:55; pe orizont plat 17:04: dealurile iau ultimele minute."
+          },
+          "start": 0.2
+        }
+      ],
+      "x-effects": {
+        "sunArc": {
+          "enabled": true
+        },
+        "grade": {
+          "vignette": 0.12,
+          "warmth": 0.04
+        },
+        "facades": {
+          "enabled": true
+        },
+        "twilightSky": true,
+        "lensFlare": {
+          "enabled": true
+        },
+        "terrain": {
+          "maxzoom": 12
+        }
+      },
+      "x-key": {
+        "title": {
+          "en": "Daylight",
+          "ro": "Lumina zilei"
+        },
+        "items": [
+          {
+            "color": "#f2b84b",
+            "label": {
+              "en": "Over the hills",
+              "ro": "Peste dealuri"
+            }
+          },
+          {
+            "color": "#8a94a6",
+            "label": {
+              "en": "Flat horizon (no hills)",
+              "ro": "Orizont plat (fără dealuri)"
+            }
+          }
+        ],
+        "note": {
+          "en": "bare ground · NOAA sun times",
+          "ro": "pământ gol · orele soarelui NOAA"
+        }
+      },
+      "x-t": "2026-11-05T12:10",
+      "x-t2": "2026-11-05T17:05",
+      "x-big": {
+        "en": "SUNSET {viewshed.cetatuia_sunset_hills}",
+        "ro": "APUS {viewshed.cetatuia_sunset_hills}"
+      },
+      "x-bigAt": 0.5,
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5805,
+          46.7728
+        ],
+        "zoom": 15.2,
+        "bearing": 235,
+        "pitch": 80
+      },
+      "duration": 8,
+      "title": {
+        "en": "The hills and the day",
+        "ro": "Dealurile și ziua"
+      },
+      "text": {
+        "en": "From Cetățuia you see a fifth of Cluj, and the day is 13 minutes shorter than it would be on a flat horizon (NOAA sun times): 4 minutes at sunrise, 9 at sunset. How much of your city can you see from your hill?",
+        "ro": "De pe Cetățuie vezi o cincime din Cluj, și ziua e cu 13 minute mai scurtă decât ar fi pe un orizont plat (orele soarelui NOAA): 4 minute la răsărit, 9 la apus. Cât din orașul tău vezi de pe dealul tău?"
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "vedere::vedere": {
+          "visible": false
+        },
+        "vedere::vedere-contur": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "From Cetățuia you see a fifth of Cluj, and the day is 13 minutes shorter than it would be on a flat horizon.",
+            "ro": "De pe Cetățuie vezi o cincime din Cluj, și ziua e cu 13 minute mai scurtă decât ar fi pe un orizont plat."
+          },
+          "end": 2.67
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "From Cetățuia: a fifth of Cluj; the day 13 minutes shorter.",
+            "ro": "De pe Cetățuie: o cincime din Cluj; ziua, 13 minute mai scurtă."
+          },
+          "start": 2.67,
+          "end": 7.2
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "How much of your city can you see from your hill?",
+            "ro": "Cât din orașul tău vezi de pe dealul tău?"
+          },
+          "start": 7.2
+        }
+      ],
+      "x-effects": {
+        "grade": {
+          "vignette": 0.12,
+          "warmth": 0.04
+        },
+        "facades": {
+          "enabled": true
+        },
+        "twilightSky": true,
+        "lensFlare": {
+          "enabled": true
+        },
+        "terrain": {
+          "maxzoom": 12
+        }
+      },
+      "x-t": "2026-11-05T17:05",
+      "x-key": {
+        "title": {
+          "en": "Daylight",
+          "ro": "Lumina zilei"
+        },
+        "items": [
+          {
+            "color": "#f2b84b",
+            "label": {
+              "en": "Over the hills",
+              "ro": "Peste dealuri"
+            }
+          },
+          {
+            "color": "#8a94a6",
+            "label": {
+              "en": "Flat horizon (no hills)",
+              "ro": "Orizont plat (fără dealuri)"
+            }
+          }
+        ],
+        "note": {
+          "en": "bare ground · NOAA sun times",
+          "ro": "pământ gol · orele soarelui NOAA"
+        }
+      },
+      "x-modules": [
+        "relief",
+        "cladiri-3d"
+      ]
+    }
+  ]
+}

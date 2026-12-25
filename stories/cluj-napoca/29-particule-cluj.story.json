@@ -1,0 +1,829 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "29-particule-cluj",
+  "title": {
+    "en": "Have you ever seen Cluj-Napoca as a point cloud?",
+    "ro": "Ai văzut vreodată Cluj-Napoca ca un nor de puncte?"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "particule-noapte",
+  "x-audio": {
+    "src": "music/evgeny_bardyuzha-atmospheric-phonk-synthwave-password-infinity-123276.mp3",
+    "credit": "Music: Password Infinity by Evgeny Bardyuzha (Pixabay)",
+    "license": "Pixabay Content License, ID 123276 (\"Password Infinity\"; a fragment from 0 s, faded out at the end; Content ID registered)"
+  },
+  "x-modules": [
+    "ortofoto"
+  ],
+  "x-cover": {
+    "step": 0,
+    "at": 0,
+    "text": {
+      "en": "Have you ever seen Cluj-Napoca as a point cloud?",
+      "ro": "Ai văzut vreodată Cluj-Napoca ca un nor de puncte?"
+    },
+    "dek": {
+      "en": "Every pixel of a 1.5 m photo at a modeled height. Not LiDAR.",
+      "ro": "Fiecare pixel al unei fotografii de 1,5 m, la o înălțime modelată. Nu e LiDAR."
+    }
+  },
+  "x-t": "2026-11-29T12:00",
+  "x-clip": {
+    "text": "short",
+    "chartCard": "kit",
+    "clock": false,
+    "yearCounter": false,
+    "lineScaleFor": {
+      "4x5": 0.8,
+      "9x16": 0.9
+    },
+    "safeBottomFor": {
+      "4x5": 0.06,
+      "9x16": 0.19
+    },
+    "climax": 4,
+    "endSources": {
+      "en": "MApN orthophoto 1:5000, 2017-2020 (CC BY 4.0) · Copernicus DEM GLO-30 (c) DLR / Airbus · Meta and WRI canopy height 2024 (CC BY 4.0), imagery (c) Maxar · Overture Maps buildings (ODbL; CDLA Permissive 2.0) · Copernicus Urban Atlas BBH 2021, modified · © OpenStreetMap contributors (ODbL) · Facade colors and points: Mapillary (CC BY-SA 4.0) · This clip: CC BY-SA 4.0",
+      "ro": "Ortofotoplan MApN 1:5000, 2017-2020 (CC BY 4.0) · Copernicus DEM GLO-30 (c) DLR / Airbus · Meta și WRI, înălțimea coronamentului 2024 (CC BY 4.0), imagini (c) Maxar · Clădiri Overture Maps (ODbL; CDLA Permissive 2.0) · Copernicus Urban Atlas BBH 2021, modificat · © contribuitorii OpenStreetMap (ODbL) · Culorile și punctele fațadelor: Mapillary (CC BY-SA 4.0) · Acest clip: CC BY-SA 4.0"
+    },
+    "north": false,
+    "layout": "harta-turistica",
+    "chapterLabel": "kicker",
+    "chapterOnFirst": true,
+    "ringThumbs": {
+      "28": "28-glob-cluj"
+    }
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.585,
+          46.77
+        ],
+        "zoom": 14.9,
+        "bearing": 20,
+        "pitch": 35
+      },
+      "duration": 3.5,
+      "title": {
+        "en": "Cluj-Napoca as a point cloud",
+        "ro": "Cluj-Napoca ca nor de puncte"
+      },
+      "text": {
+        "en": "Have you ever seen Cluj-Napoca as a point cloud? Every point is one pixel of a photo, lifted to a modeled height.",
+        "ro": "Ai văzut vreodată Cluj-Napoca ca un nor de puncte? Fiecare punct e un pixel dintr-o fotografie, ridicat la o înălțime modelată."
+      },
+      "layers": {
+        "ortofoto::ortofoto": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Have you ever seen Cluj-Napoca as a point cloud?",
+            "ro": "Ai văzut vreodată Cluj-Napoca ca un nor de puncte?"
+          },
+          "start": 0.3
+        }
+      ],
+      "x-effects": {
+        "pixelCloud": {
+          "enabled": true,
+          "url": "data/cluj-napoca/tiles3d/particule-centru/tileset.json",
+          "lift": [
+            1,
+            1
+          ],
+          "terrain": {
+            "enabled": true,
+            "url": "data/cluj-napoca/terrain.pmtiles",
+            "hillshade": 0.35
+          },
+          "colorMode": "style",
+          "style": "data/cluj-napoca/particles-style.json"
+        },
+        "camFor": {
+          "4x5": [
+            23.585,
+            46.77,
+            14.65,
+            20,
+            35
+          ],
+          "9x16": [
+            23.585,
+            46.77,
+            14.3,
+            20,
+            35
+          ]
+        }
+      },
+      "x-chapter": {
+        "en": "Have you ever seen Cluj-Napoca as a point cloud?",
+        "ro": "Ai văzut vreodată Cluj-Napoca ca un nor de puncte?"
+      },
+      "x-opacity": {
+        "ortofoto": 0
+      },
+      "x-modules": [
+        "ortofoto"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5845,
+          46.7712
+        ],
+        "zoom": 14.75,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 6.5,
+      "flight": 4,
+      "title": {
+        "en": "The photo",
+        "ro": "Fotografia"
+      },
+      "text": {
+        "en": "A photo of Cluj-Napoca from above, the army's orthophoto: 1.5 m per pixel. Photo 2017 to 2020 · heights 2021 · canopy 2024.",
+        "ro": "O fotografie a orașului Cluj-Napoca de sus, ortofotoplanul armatei: 1,5 m pe pixel. Fotografie din 2017 până în 2020 · înălțimi 2021 · coronament 2024."
+      },
+      "layers": {
+        "ortofoto::ortofoto": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "A photo of Cluj-Napoca from above. 1.5 m per pixel.",
+            "ro": "O fotografie a orașului Cluj-Napoca de sus. 1,5 m pe pixel."
+          },
+          "start": 2.6
+        }
+      ],
+      "x-effects": {
+        "pixelCloud": {
+          "enabled": true,
+          "url": "data/cluj-napoca/tiles3d/particule-centru/tileset.json",
+          "lift": [
+            1,
+            1
+          ],
+          "seconds": 0.8,
+          "delay": 0,
+          "terrain": {
+            "enabled": true,
+            "url": "data/cluj-napoca/terrain.pmtiles",
+            "hillshade": 0.35
+          },
+          "colorMode": "style",
+          "style": "data/cluj-napoca/particles-style.json",
+          "show": [
+            1,
+            0
+          ]
+        },
+        "camFor": {
+          "4x5": [
+            23.5845,
+            46.7712,
+            14.5,
+            0,
+            0
+          ],
+          "9x16": [
+            23.5845,
+            46.7712,
+            14.15,
+            0,
+            0
+          ]
+        }
+      },
+      "x-ease": "cruise",
+      "x-chapter": {
+        "en": "What does a photo from above hold?",
+        "ro": "Ce ține o fotografie de sus?"
+      },
+      "x-opacity": {
+        "ortofoto": 1
+      },
+      "x-modules": [
+        "ortofoto"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.588,
+          46.7705
+        ],
+        "zoom": 18.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 7.5,
+      "flight": 5,
+      "title": {
+        "en": "The photo, flat",
+        "ro": "Fotografia, plată"
+      },
+      "text": {
+        "en": "The same photo, now as points: one point for every pixel. Up close, 1 pixel = 1.5 m.",
+        "ro": "Aceeași fotografie, acum ca puncte: un punct pentru fiecare pixel. De aproape, 1 pixel = 1,5 m."
+      },
+      "layers": {
+        "ortofoto::ortofoto": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "1 pixel = 1.5 m.",
+            "ro": "1 pixel = 1,5 m."
+          },
+          "start": 5
+        }
+      ],
+      "x-effects": {
+        "pixelCloud": {
+          "enabled": true,
+          "url": "data/cluj-napoca/tiles3d/particule-centru/tileset.json",
+          "lift": [
+            0,
+            0
+          ],
+          "seconds": 1.2,
+          "delay": 0,
+          "terrain": {
+            "enabled": true,
+            "url": "data/cluj-napoca/terrain.pmtiles",
+            "hillshade": 0.35
+          },
+          "colorMode": "style",
+          "style": "data/cluj-napoca/particles-style.json",
+          "square": 1,
+          "show": [
+            0,
+            1
+          ]
+        },
+        "camFor": {
+          "4x5": [
+            23.588,
+            46.7705,
+            18.1,
+            0,
+            0
+          ],
+          "9x16": [
+            23.588,
+            46.7705,
+            17.9,
+            0,
+            0
+          ]
+        }
+      },
+      "x-ease": "cruise",
+      "x-chapter": {
+        "en": "What is a pixel, up close?",
+        "ro": "Ce e un pixel, de aproape?"
+      },
+      "x-opacity": {
+        "ortofoto": 0
+      },
+      "x-modules": [
+        "ortofoto"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5845,
+          46.769
+        ],
+        "zoom": 15.1,
+        "bearing": 20,
+        "pitch": 55
+      },
+      "duration": 8.5,
+      "flight": 6.9,
+      "title": {
+        "en": "Every pixel lifted",
+        "ro": "Fiecare pixel ridicat"
+      },
+      "text": {
+        "en": "Lift every pixel to its height: the ground from a 30 m terrain model, the roofs from mapped or modeled building heights, the trees from a canopy model. The walls are generated.",
+        "ro": "Ridică fiecare pixel la înălțimea lui: terenul dintr-un model de 30 m, acoperișurile din înălțimi cartate sau modelate, copacii dintr-un model al coronamentului. Pereții sunt generați."
+      },
+      "layers": {
+        "ortofoto::ortofoto": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Lift every pixel to its height.",
+            "ro": "Ridică fiecare pixel la înălțimea lui."
+          },
+          "start": 2.5
+        }
+      ],
+      "x-effects": {
+        "pixelCloud": {
+          "enabled": true,
+          "url": "data/cluj-napoca/tiles3d/particule-centru/tileset.json",
+          "lift": [
+            0,
+            1
+          ],
+          "seconds": 5,
+          "delay": 2.5,
+          "terrain": {
+            "enabled": true,
+            "url": "data/cluj-napoca/terrain.pmtiles",
+            "hillshade": 0.35
+          },
+          "colorMode": "style",
+          "style": "data/cluj-napoca/particles-style.json"
+        },
+        "camFor": {
+          "4x5": [
+            23.5845,
+            46.769,
+            14.85,
+            20,
+            55
+          ],
+          "9x16": [
+            23.5845,
+            46.769,
+            14.5,
+            20,
+            55
+          ]
+        }
+      },
+      "x-ease": "cruise",
+      "x-chapter": {
+        "en": "What if every pixel had a height?",
+        "ro": "Dacă fiecare pixel ar avea o înălțime?"
+      },
+      "x-opacity": {
+        "ortofoto": 0
+      },
+      "x-modules": [
+        "ortofoto"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5775,
+          46.7728
+        ],
+        "zoom": 16.6,
+        "bearing": 25,
+        "pitch": 66
+      },
+      "duration": 12,
+      "flight": 3,
+      "title": {
+        "en": "Through the cloud",
+        "ro": "Prin nor"
+      },
+      "text": {
+        "en": "From the Cetățuia hill to Piața Unirii and the Someș: 4.7 million points. It looks like a laser scan.",
+        "ro": "De pe Cetățuie spre Piața Unirii și Someș: 4,7 milioane de puncte. Arată ca o scanare laser."
+      },
+      "layers": {
+        "ortofoto::ortofoto": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "4.7 million points. It looks like a laser scan.",
+            "ro": "4,7 milioane de puncte. Arată ca o scanare laser."
+          },
+          "start": 1
+        }
+      ],
+      "x-effects": {
+        "pixelCloud": {
+          "enabled": true,
+          "url": "data/cluj-napoca/tiles3d/particule-centru/tileset.json",
+          "lift": [
+            1,
+            1
+          ],
+          "terrain": {
+            "enabled": true,
+            "url": "data/cluj-napoca/terrain.pmtiles",
+            "hillshade": 0.35
+          },
+          "colorMode": "style",
+          "style": "data/cluj-napoca/particles-style.json"
+        },
+        "camFor": {
+          "4x5": [
+            23.5775,
+            46.7728,
+            16.4,
+            25,
+            66
+          ],
+          "9x16": [
+            23.5775,
+            46.7728,
+            16.2,
+            25,
+            66
+          ]
+        }
+      },
+      "x-ease": "cruise",
+      "x-path": [
+        [
+          23.5832,
+          46.7712,
+          16.9,
+          30,
+          68
+        ],
+        [
+          23.5893,
+          46.769,
+          17,
+          20,
+          66
+        ]
+      ],
+      "x-info": {
+        "en": "Not LiDAR · a 1.5 m photo lifted on a 30 m terrain, building heights, 1 m canopy",
+        "ro": "Nu e LiDAR · foto de 1,5 m ridicată pe teren de 30 m, clădiri, coronament de 1 m"
+      },
+      "x-chapter": {
+        "en": "Is this a laser scan?",
+        "ro": "E o scanare laser?"
+      },
+      "x-opacity": {
+        "ortofoto": 0
+      },
+      "x-modules": [
+        "ortofoto"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5885,
+          46.7684
+        ],
+        "zoom": 19,
+        "bearing": 20,
+        "pitch": 55
+      },
+      "duration": 8,
+      "flight": 3,
+      "title": {
+        "en": "One house",
+        "ro": "O casă"
+      },
+      "text": {
+        "en": "It isn't. The photo samples the ground every 1.5 m: a house is about 9.4 points across, and many heights are guessed. The boxes are the 3D Tiles the points stream in.",
+        "ro": "Nu e. Fotografia eșantionează solul la fiecare 1,5 m: o casă are cam 9,4 puncte în lățime, iar multe înălțimi sunt ghicite. Cutiile sunt dalele 3D Tiles în care vin punctele."
+      },
+      "layers": {
+        "ortofoto::ortofoto": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "It isn't. The photo samples the ground every 1.5 m.",
+            "ro": "Nu e. Fotografia eșantionează solul la fiecare 1,5 m."
+          },
+          "start": 0.8,
+          "end": 4.2
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "The boxes are the 3D Tiles the points stream in.",
+            "ro": "Cutiile sunt dalele 3D Tiles în care vin punctele."
+          },
+          "start": 4.4
+        }
+      ],
+      "x-effects": {
+        "pixelCloud": {
+          "enabled": true,
+          "url": "data/cluj-napoca/tiles3d/particule-centru/tileset.json",
+          "lift": [
+            1,
+            1
+          ],
+          "boxes": [
+            0,
+            0.7
+          ],
+          "seconds": 1.5,
+          "delay": 3.2,
+          "terrain": {
+            "enabled": true,
+            "url": "data/cluj-napoca/terrain.pmtiles",
+            "hillshade": 0.35
+          },
+          "colorMode": "style",
+          "style": "data/cluj-napoca/particles-style.json"
+        },
+        "camFor": {
+          "4x5": [
+            23.5885,
+            46.7684,
+            18.8,
+            20,
+            55
+          ],
+          "9x16": [
+            23.5885,
+            46.7684,
+            18.6,
+            20,
+            55
+          ]
+        }
+      },
+      "x-ease": "cruise",
+      "x-info": {
+        "en": "Not LiDAR · 1.5 m photo pixels, modeled heights; some walls from street photos",
+        "ro": "Nu e LiDAR · pixeli de 1,5 m, înălțimi modelate; unii pereți din poze de stradă"
+      },
+      "x-chapter": {
+        "en": "How sharp is one house?",
+        "ro": "Cât de clară e o casă?"
+      },
+      "x-opacity": {
+        "ortofoto": 0
+      },
+      "x-modules": [
+        "ortofoto"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5875,
+          46.769
+        ],
+        "zoom": 15.9,
+        "bearing": 20,
+        "pitch": 55
+      },
+      "duration": 8.5,
+      "flight": 5.1,
+      "title": {
+        "en": "The source of each height",
+        "ro": "Sursa fiecărei înălțimi"
+      },
+      "text": {
+        "en": "Colored by where each height comes from, as a 3D Tiles style. No building height here was measured. Only 1 of 2,894 was even recorded: St Michael's, in OpenStreetMap.",
+        "ro": "Colorate după sursa fiecărei înălțimi, ca stil 3D Tiles. Nicio înălțime de clădire de aici nu e măsurată. Doar 1 din 2 894 e măcar înregistrată: Sfântul Mihail, în OpenStreetMap."
+      },
+      "layers": {
+        "ortofoto::ortofoto": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "No building height here was measured. Only 1 of 2,894 was even recorded.",
+            "ro": "Nicio înălțime de clădire de aici nu e măsurată. Doar 1 din 2 894 e măcar înregistrată."
+          },
+          "start": 3
+        }
+      ],
+      "x-effects": {
+        "pixelCloud": {
+          "enabled": true,
+          "url": "data/cluj-napoca/tiles3d/particule-centru/tileset.json",
+          "lift": [
+            1,
+            1
+          ],
+          "recolor": [
+            0,
+            1
+          ],
+          "seconds": 1.4,
+          "delay": 0.3,
+          "terrain": {
+            "enabled": true,
+            "url": "data/cluj-napoca/terrain.pmtiles",
+            "hillshade": 0.35
+          },
+          "colorMode": "style",
+          "style": "data/cluj-napoca/particles-style.json"
+        },
+        "camFor": {
+          "4x5": [
+            23.5875,
+            46.769,
+            15.65,
+            20,
+            55
+          ],
+          "9x16": [
+            23.5875,
+            46.769,
+            15.3,
+            20,
+            55
+          ]
+        }
+      },
+      "x-ease": "cruise",
+      "x-key": {
+        "title": {
+          "en": "Where each height comes from",
+          "ro": "De unde vine fiecare înălțime"
+        },
+        "items": [
+          {
+            "color": "#007a5a",
+            "label": {
+              "en": "From floor counts",
+              "ro": "Din numărul de etaje"
+            },
+            "of": "pixelCloud.colors.levels"
+          },
+          {
+            "color": "#56b4e9",
+            "label": {
+              "en": "Urban Atlas model",
+              "ro": "Model Urban Atlas"
+            },
+            "of": "pixelCloud.colors.urban_atlas"
+          },
+          {
+            "color": "#a83f00",
+            "label": {
+              "en": "Unknown, set to 9 m",
+              "ro": "Necunoscută, pusă la 9 m"
+            },
+            "of": "pixelCloud.colors.unknown_9m"
+          },
+          {
+            "color": "#ffffff",
+            "label": {
+              "en": "Facades: photogrammetry (Mapillary)",
+              "ro": "Fațade: fotogrammetrie (Mapillary)"
+            },
+            "of": "pixelCloud.colors.mapillary_sfm"
+          },
+          {
+            "color": "#e05fa0",
+            "label": {
+              "en": "Landmarks: modeled by hand",
+              "ro": "Repere: modelate de mână"
+            },
+            "of": "pixelCloud.colors.landmark_model"
+          },
+          {
+            "color": "#a6d96a",
+            "label": {
+              "en": "Trees: canopy height model",
+              "ro": "Copaci: model de coronament"
+            },
+            "of": "pixelCloud.colors.canopy_chm"
+          },
+          {
+            "color": "#6b6f76",
+            "label": {
+              "en": "Ground: 30 m terrain model",
+              "ro": "Teren: model de 30 m"
+            },
+            "of": "pixelCloud.colors.ground_glo30"
+          }
+        ]
+      },
+      "x-chapter": {
+        "en": "Which heights were measured?",
+        "ro": "Care înălțimi au fost măsurate?"
+      },
+      "x-opacity": {
+        "ortofoto": 0
+      },
+      "x-modules": [
+        "ortofoto"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5845,
+          46.7712
+        ],
+        "zoom": 14.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 8.7,
+      "flight": 6.9,
+      "title": {
+        "en": "Back to a sheet",
+        "ro": "Înapoi într-o foaie"
+      },
+      "text": {
+        "en": "The cloud folds back into the photo it came from. Most of this cloud is built from a photo and height models. It is not a LiDAR scan. Which building would you scan for real?",
+        "ro": "Norul se strânge înapoi în fotografia din care a venit. Cea mai mare parte a norului vine dintr-o fotografie și din modele de înălțime. Nu e o scanare LiDAR. Ce clădire ai scana cu adevărat?"
+      },
+      "layers": {
+        "ortofoto::ortofoto": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Which building would you scan for real?",
+            "ro": "Ce clădire ai scana cu adevărat?"
+          },
+          "start": 2
+        }
+      ],
+      "x-effects": {
+        "pixelCloud": {
+          "enabled": true,
+          "url": "data/cluj-napoca/tiles3d/particule-centru/tileset.json",
+          "lift": [
+            1,
+            0
+          ],
+          "recolor": [
+            1,
+            0
+          ],
+          "seconds": 3,
+          "delay": 2.5,
+          "terrain": {
+            "enabled": true,
+            "url": "data/cluj-napoca/terrain.pmtiles",
+            "hillshade": 0.35
+          },
+          "colorMode": "style",
+          "style": "data/cluj-napoca/particles-style.json"
+        },
+        "camFor": {
+          "4x5": [
+            23.5845,
+            46.7712,
+            14.35,
+            0,
+            0
+          ],
+          "9x16": [
+            23.5845,
+            46.7712,
+            14,
+            0,
+            0
+          ]
+        }
+      },
+      "x-ease": "cruise",
+      "x-chapter": {
+        "en": "Is denser sharper?",
+        "ro": "Mai dens înseamnă mai clar?"
+      },
+      "x-opacity": {
+        "ortofoto": 0
+      },
+      "x-modules": [
+        "ortofoto"
+      ]
+    }
+  ]
+}

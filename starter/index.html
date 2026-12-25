@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- A map story from one file: story.json next to this page. Copy this folder, edit story.json, put it on any static host. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map story</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="./lib/page.css">
+  <style>html, body, #story { margin: 0; height: 100%; } .map-stage { position: absolute; inset: 0; } .story-error { font: 16px/1.5 system-ui, sans-serif; padding: 2rem; max-width: 40rem; }</style>
+  <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5/dist/maplibre-gl.js"></script>
+</head>
+<body>
+  <main id="story"></main>
+  <script type="module">
+    import { mountStory, resolveText } from "./lib/index.js";
+    // the story: ?src=<a story file> or story.json; the language: ?lang=fr or the story's first
+    const q = new URLSearchParams(location.search);
+    const lang = q.get("lang") || undefined;
+    const root = document.getElementById("story");
+    const fail = (text) => { const p = document.createElement("p"); p.className = "story-error"; p.setAttribute("role", "alert"); p.textContent = text; root.replaceChildren(p); };
+    mountStory(root, new URL(q.get("src") || "story.json", location.href), { lang })
+      .then(({ story }) => { if (lang) document.documentElement.lang = lang; document.title = `${resolveText(story.title, lang ?? "en", story) ?? "Map story"} · Map story`; })
+      .catch(() => fail("This story could not be shown. Check that story.json sits next to this page and is a valid story (open the browser's console for the reason)."));
+  </script>
+</body>
+</html>

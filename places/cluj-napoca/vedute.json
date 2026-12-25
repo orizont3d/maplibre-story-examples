@@ -1,0 +1,16 @@
+{
+ "_source": "places/cluj-napoca/place.json (vedute), copied for the page's cards",
+ "vedute": [
+  {
+   "id": "claudiopolis-1617",
+   "title": {
+    "ro": "Claudiopolis, Cluj vazut dinspre vest",
+    "en": "Claudiopolis, Cluj seen from the west"
+   },
+   "year": "1617",
+   "author": "after a painting by Egidius van der Rye, published by Georg Braun & Frans Hogenberg, Civitates Orbis Terrarum VI (1617)",
+   "credit": "Bibliotheque nationale de France (Gallica btv1b531946055), via Wikimedia Commons, public domain",
+   "url": "data/cluj-napoca/vedute/claudiopolis-1617.jpg"
+  }
+ ]
+}

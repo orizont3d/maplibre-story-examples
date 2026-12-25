@@ -1,0 +1,1242 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "12-energia-cluj",
+  "title": {
+    "en": "Follow the Energy",
+    "ro": "Urmărește energia"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "noapte",
+  "x-audio": {
+    "src": "music/jean-paul-v-chant-du-vent-solaire-sur-une-planete-lointaine-309876.mp3",
+    "credit": "Music: Jean-Paul Verpeaux (Pixabay)",
+    "license": "Pixabay Content License, ID 309876"
+  },
+  "x-modules": [
+    "cladiri-3d",
+    "energie"
+  ],
+  "x-cover": {
+    "step": 7,
+    "at": 3,
+    "text": {
+      "en": "The city that consumes could produce.",
+      "ro": "Orașul care consumă ar putea produce."
+    }
+  },
+  "x-t": "2026-11-12T05:50",
+  "x-flyOutLabels": false,
+  "x-clip": {
+    "text": "short"
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.668,
+          46.797
+        ],
+        "zoom": 14.1,
+        "bearing": -80,
+        "pitch": 72
+      },
+      "duration": 5,
+      "title": {
+        "en": "The line",
+        "ro": "Linia"
+      },
+      "text": {
+        "en": "Follow the wires. A high-voltage line, mapped in OpenStreetMap, ends at a substation east of the city. A diagram of the grid, not proof of where the power comes from.",
+        "ro": "Urmărește firele. O linie de înaltă tensiune, cartată în OpenStreetMap, ajunge la o stație electrică la est de oraș. O schemă a rețelei, nu o dovadă a locului de unde vine curentul."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "energie::energie-acoperisuri": {
+          "visible": true
+        },
+        "energie::energie-halo": {
+          "visible": true
+        },
+        "energie::energie": {
+          "visible": true
+        },
+        "energie::energie-noduri": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "A high-voltage line, east of the city",
+            "ro": "O linie de înaltă tensiune, la est de oraș"
+          },
+          "start": 1
+        }
+      ],
+      "x-effects": {
+        "powerPulses": {
+          "enabled": true,
+          "direction": "grid",
+          "from": [
+            23.73,
+            46.811
+          ]
+        },
+        "energyRoofs": {
+          "enabled": true,
+          "hide": true
+        },
+        "soundLegend": {
+          "kind": "grid"
+        },
+        "sunriseFront": {
+          "enabled": true,
+          "from": "06:35",
+          "to": "07:45",
+          "seconds": 0
+        },
+        "sunShadows": {
+          "enabled": true,
+          "minAltitude": 0.5,
+          "opacity": 0.38,
+          "maxLength": 400,
+          "softness": 1.8
+        },
+        "sunWarmth": {
+          "enabled": true
+        },
+        "twilightSky": "full",
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "source": "manual",
+          "sky": "scattered",
+          "opacity": 0.8,
+          "shadows": 0.15,
+          "underlit": true,
+          "altitude": 180,
+          "drift": 8,
+          "size": 400,
+          "thickness": 60
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#6f7c8a",
+          "unknownColor": "#6f7c8a",
+          "opacity": 1
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "traffic": "on",
+        "cars": {
+          "enabled": false,
+          "realistic": true,
+          "share": 0.8
+        }
+      },
+      "x-modules": [
+        "cladiri-3d",
+        "energie"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6387,
+          46.7953
+        ],
+        "zoom": 15,
+        "bearing": -85,
+        "pitch": 62
+      },
+      "duration": 4.8,
+      "title": {
+        "en": "The substation",
+        "ro": "Stația"
+      },
+      "text": {
+        "en": "A substation, as mapped in OpenStreetMap. The pulses are illustrative: they show direction, not measured flow.",
+        "ro": "O stație electrică, așa cum e cartată în OpenStreetMap. Pulsurile sunt ilustrative: arată direcția, nu fluxul măsurat."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "energie::energie-acoperisuri": {
+          "visible": true
+        },
+        "energie::energie-halo": {
+          "visible": true
+        },
+        "energie::energie": {
+          "visible": true
+        },
+        "energie::energie-noduri": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The substation, in the east",
+            "ro": "Stația, în estul orașului"
+          },
+          "start": 0.3,
+          "end": 2.2
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Pulses show direction, not measured flow",
+            "ro": "Pulsurile arată direcția, nu fluxul măsurat"
+          },
+          "start": 2.2
+        }
+      ],
+      "x-effects": {
+        "powerPulses": {
+          "enabled": true,
+          "direction": "grid",
+          "from": [
+            23.73,
+            46.811
+          ]
+        },
+        "energyRoofs": {
+          "enabled": true,
+          "hide": true
+        },
+        "soundLegend": {
+          "kind": "grid"
+        },
+        "sunriseFront": {
+          "enabled": true,
+          "from": "06:35",
+          "to": "07:45",
+          "seconds": 0
+        },
+        "sunShadows": {
+          "enabled": true,
+          "minAltitude": 0.5,
+          "opacity": 0.38,
+          "maxLength": 400,
+          "softness": 1.8
+        },
+        "sunWarmth": {
+          "enabled": true
+        },
+        "twilightSky": "full",
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "source": "manual",
+          "sky": "scattered",
+          "opacity": 0.8,
+          "shadows": 0.15,
+          "underlit": true,
+          "altitude": 180,
+          "drift": 8,
+          "size": 400,
+          "thickness": 60
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#6f7c8a",
+          "unknownColor": "#6f7c8a",
+          "opacity": 1
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "traffic": "on",
+        "cars": {
+          "enabled": false,
+          "realistic": true,
+          "share": 0.8
+        }
+      },
+      "x-modules": [
+        "cladiri-3d",
+        "energie"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.615,
+          46.787
+        ],
+        "zoom": 14.7,
+        "bearing": -100,
+        "pitch": 62
+      },
+      "duration": 4.6,
+      "title": {
+        "en": "Towards the neighborhoods",
+        "ro": "Spre cartiere"
+      },
+      "text": {
+        "en": "West of the substation, smaller lines are mapped. How the power reaches each neighborhood is not mapped: the pulses are illustrative. The camera follows without a cut.",
+        "ro": "La vest de stație sunt cartate linii mai mici. Cum ajunge curentul în fiecare cartier nu e cartat: pulsurile sunt ilustrative. Camera urmează fără tăietură."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "energie::energie-acoperisuri": {
+          "visible": true
+        },
+        "energie::energie-halo": {
+          "visible": true
+        },
+        "energie::energie": {
+          "visible": true
+        },
+        "energie::energie-noduri": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Smaller lines run west of the substation",
+            "ro": "Linii mai mici merg spre vest de stație"
+          },
+          "start": 0.3
+        }
+      ],
+      "x-effects": {
+        "powerPulses": {
+          "enabled": true,
+          "direction": "grid",
+          "from": [
+            23.73,
+            46.811
+          ]
+        },
+        "energyRoofs": {
+          "enabled": true,
+          "hide": true
+        },
+        "soundLegend": {
+          "kind": "grid"
+        },
+        "sunriseFront": {
+          "enabled": true,
+          "from": "06:35",
+          "to": "07:45",
+          "seconds": 0
+        },
+        "sunShadows": {
+          "enabled": true,
+          "minAltitude": 0.5,
+          "opacity": 0.38,
+          "maxLength": 400,
+          "softness": 1.8
+        },
+        "sunWarmth": {
+          "enabled": true
+        },
+        "twilightSky": "full",
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "source": "manual",
+          "sky": "scattered",
+          "opacity": 0.8,
+          "shadows": 0.15,
+          "underlit": true,
+          "altitude": 180,
+          "drift": 8,
+          "size": 400,
+          "thickness": 60
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#6f7c8a",
+          "unknownColor": "#6f7c8a",
+          "opacity": 1
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "traffic": "on",
+        "cars": {
+          "enabled": false,
+          "realistic": true,
+          "share": 0.8
+        }
+      },
+      "x-modules": [
+        "cladiri-3d",
+        "energie"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6038647,
+          46.7765376
+        ],
+        "zoom": 17.7,
+        "bearing": 253,
+        "pitch": 67
+      },
+      "duration": 6,
+      "title": {
+        "en": "One rooftop",
+        "ro": "Un acoperiș"
+      },
+      "text": {
+        "en": "What could it look like? Illustrative layout, not a design · 1,676 modules, rows along the roof, facing SSE",
+        "ro": "Cum ar putea arăta? Layout ilustrativ, nu un proiect · 1 676 de module, rânduri paralele cu acoperișul, spre SSE"
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "energie::energie-acoperisuri": {
+          "visible": true
+        },
+        "energie::energie-halo": {
+          "visible": true
+        },
+        "energie::energie": {
+          "visible": true
+        },
+        "energie::energie-noduri": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "What could it look like? Illustrative layout, not a design · 1,676 modules",
+            "ro": "Cum ar putea arăta? Layout ilustrativ, nu un proiect · 1 676 de module"
+          },
+          "start": 0.6
+        }
+      ],
+      "x-effects": {
+        "sunriseFront": {
+          "enabled": true,
+          "from": "06:35",
+          "to": "07:45",
+          "seconds": 0
+        },
+        "sunShadows": {
+          "enabled": true,
+          "minAltitude": 0.5,
+          "opacity": 0.38,
+          "maxLength": 400,
+          "softness": 1.8
+        },
+        "sunWarmth": {
+          "enabled": true
+        },
+        "frameNote": {
+          "en": "Sun: real position over Cluj-Napoca, 12 Nov · light effects and clouds decorative",
+          "ro": "Soare: poziția reală deasupra Cluj-Napoca, 12 nov · efectele de lumină și norii decorativi"
+        },
+        "solarPanels": {
+          "enabled": true,
+          "delay": 0.6,
+          "seconds": 2.6,
+          "tilt": 12,
+          "reflection": 1,
+          "glint": 1,
+          "spacing": "window",
+          "orientation": "south"
+        },
+        "soundLegend": {
+          "kind": "grid"
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 280,
+          "density": 0.0014,
+          "falloff": 3.2,
+          "slices": 8,
+          "color": "",
+          "aerial": true,
+          "sunGlow": 0.7,
+          "sunGlowColor": "#ffd2a0",
+          "sunGlowPower": 6,
+          "clearNear": 500
+        },
+        "traffic": "on",
+        "godRays": {
+          "enabled": true,
+          "intensity": 0.45,
+          "threshold": 0.55,
+          "radius": 0.5,
+          "color": "#ffe2b8",
+          "core": 0.03,
+          "halo": 0.25
+        },
+        "lensFlare": {
+          "enabled": true,
+          "strength": 0.35,
+          "disc": 1
+        },
+        "cars": {
+          "enabled": false,
+          "realistic": true,
+          "share": 0.8
+        },
+        "energyRoofs": {
+          "enabled": true,
+          "hide": true
+        },
+        "twilightSky": "full",
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "source": "manual",
+          "sky": "scattered",
+          "opacity": 0.8,
+          "shadows": 0.15,
+          "underlit": true,
+          "altitude": 180,
+          "drift": 8,
+          "size": 400,
+          "thickness": 60
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#6f7c8a",
+          "unknownColor": "#6f7c8a",
+          "opacity": 1
+        },
+        "streetLamps": {
+          "enabled": false
+        }
+      },
+      "x-t": "2026-11-12T06:00",
+      "x-modules": [
+        "cladiri-3d",
+        "energie"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6038647,
+          46.7765376
+        ],
+        "zoom": 17.7,
+        "bearing": 253,
+        "pitch": 67
+      },
+      "duration": 11,
+      "title": {
+        "en": "One module",
+        "ro": "Un modul"
+      },
+      "text": {
+        "en": "This roof: about 0.8 GWh a year, as much as ~422 homes use",
+        "ro": "Acest acoperiș: circa 0,8 GWh pe an, cât folosesc ~422 de locuințe"
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "energie::energie-acoperisuri": {
+          "visible": true
+        },
+        "energie::energie-halo": {
+          "visible": true
+        },
+        "energie::energie": {
+          "visible": true
+        },
+        "energie::energie-noduri": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "This roof: about 0.8 GWh a year, what ~422 homes use",
+            "ro": "Acest acoperiș: circa 0,8 GWh pe an, cât ~422 de locuințe"
+          },
+          "start": 0.4,
+          "end": 6.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "November is one of the weakest months: ~32 MWh, ~98 in June",
+            "ro": "Noiembrie e printre cele mai slabe luni: ~32 MWh, ~98 în iunie"
+          },
+          "start": 6.4,
+          "end": 10.8
+        }
+      ],
+      "x-effects": {
+        "sunriseFront": {
+          "enabled": false,
+          "from": "06:35",
+          "to": "07:45",
+          "seconds": 0
+        },
+        "sunShadows": {
+          "enabled": true,
+          "minAltitude": 0.5,
+          "opacity": 0.38,
+          "maxLength": 400,
+          "softness": 1.8
+        },
+        "sunWarmth": {
+          "enabled": false
+        },
+        "frameNote": {
+          "en": "Sun: real position over Cluj-Napoca, 12 Nov · light effects and clouds decorative",
+          "ro": "Soare: poziția reală deasupra Cluj-Napoca, 12 nov · efectele de lumină și norii decorativi"
+        },
+        "solarPanels": {
+          "enabled": true,
+          "delay": 0,
+          "seconds": 0,
+          "tilt": 12,
+          "reflection": 1,
+          "glint": 1,
+          "spacing": "window",
+          "orientation": "south"
+        },
+        "soundLegend": {
+          "kind": "grid"
+        },
+        "fogHeight": {
+          "enabled": false
+        },
+        "traffic": "on",
+        "godRays": {
+          "enabled": true,
+          "intensity": 0.45,
+          "threshold": 0.55,
+          "radius": 0.5,
+          "color": "#ffe2b8",
+          "core": 0.03,
+          "halo": 0.25
+        },
+        "lensFlare": {
+          "enabled": true,
+          "strength": 0.35,
+          "disc": 1
+        },
+        "energyRoofs": {
+          "enabled": true,
+          "hide": true
+        },
+        "twilightSky": "full",
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "source": "manual",
+          "sky": "scattered",
+          "opacity": 0.8,
+          "shadows": 0.15,
+          "underlit": true,
+          "altitude": 180,
+          "drift": 8,
+          "size": 400,
+          "thickness": 60
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#6f7c8a",
+          "unknownColor": "#6f7c8a",
+          "opacity": 1
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false,
+          "realistic": true,
+          "share": 0.8
+        }
+      },
+      "x-t": "2026-11-12T06:15",
+      "x-chart": "power.hero_month_kwh",
+      "x-chartScale": {
+        "16x9": 1.6,
+        "4x5": 1.25
+      },
+      "x-modules": [
+        "cladiri-3d",
+        "energie"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.60296,
+          46.77587
+        ],
+        "zoom": 19.588,
+        "bearing": 253,
+        "pitch": 76
+      },
+      "duration": 19,
+      "title": {
+        "en": "To the sunset",
+        "ro": "Până la apus"
+      },
+      "text": {
+        "en": "One November day on this roof, from noon to the sunset",
+        "ro": "O zi de noiembrie pe acest acoperiș, de la amiază la apus"
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "energie::energie-acoperisuri": {
+          "visible": true
+        },
+        "energie::energie-halo": {
+          "visible": true
+        },
+        "energie::energie": {
+          "visible": true
+        },
+        "energie::energie-noduri": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "One November day on this roof, from noon to the sunset",
+            "ro": "O zi de noiembrie pe acest acoperiș, de la amiază la apus"
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "sunriseFront": {
+          "enabled": false,
+          "from": "06:35",
+          "to": "07:45",
+          "seconds": 0
+        },
+        "sunShadows": {
+          "enabled": true,
+          "minAltitude": 0.5,
+          "opacity": 0.38,
+          "maxLength": 400,
+          "softness": 1.8
+        },
+        "sunWarmth": {
+          "enabled": false
+        },
+        "frameNote": {
+          "en": "Sun: real position over Cluj-Napoca, 12 Nov · light effects and clouds decorative",
+          "ro": "Soare: poziția reală deasupra Cluj-Napoca, 12 nov · efectele de lumină și norii decorativi"
+        },
+        "solarPanels": {
+          "enabled": true,
+          "delay": 0,
+          "seconds": 0,
+          "tilt": 12,
+          "reflection": 1,
+          "glint": 1,
+          "spacing": "window",
+          "orientation": "south"
+        },
+        "soundLegend": {
+          "kind": "grid"
+        },
+        "fogHeight": {
+          "enabled": false
+        },
+        "traffic": "on",
+        "godRays": {
+          "enabled": true,
+          "intensity": 0.45,
+          "threshold": 0.55,
+          "radius": 0.5,
+          "color": "#ffe2b8",
+          "core": 0.03,
+          "halo": 0.25
+        },
+        "lensFlare": {
+          "enabled": true,
+          "strength": 0.35,
+          "disc": 1
+        },
+        "energyRoofs": {
+          "enabled": true,
+          "hide": true
+        },
+        "twilightSky": "full",
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "source": "manual",
+          "sky": "scattered",
+          "opacity": 0.8,
+          "shadows": 0.15,
+          "underlit": true,
+          "altitude": 180,
+          "drift": 8,
+          "size": 400,
+          "thickness": 60
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#a9c4e0",
+          "unknownColor": "#a9c4e0",
+          "opacity": 1,
+          "nightColor": "#6f7c8a",
+          "dayFrom": 10
+        },
+        "light": {
+          "neutral": true,
+          "minAltitude": 35
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false,
+          "realistic": true,
+          "share": 0.8
+        },
+        "fog": {
+          "neutral": true
+        }
+      },
+      "x-t": "2026-11-12T11:00",
+      "x-t2": "2026-11-12T16:30",
+      "x-chart": "power.hero_hour_kwh",
+      "x-tSlow": 1.6,
+      "x-modules": [
+        "cladiri-3d",
+        "energie"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6075,
+          46.7795
+        ],
+        "zoom": 15.3,
+        "bearing": -110,
+        "pitch": 60
+      },
+      "duration": 11,
+      "title": {
+        "en": "The roofs",
+        "ro": "Acoperișurile"
+      },
+      "text": {
+        "en": "Rising from this roof, the large or flat roofs light up in gold, starting here: about 465 ha of the city's mapped buildings.",
+        "ro": "Urcând de pe acest acoperiș, acoperișurile mari sau plate se aprind în auriu, începând de aici: circa 465 ha din clădirile cartate ale orașului."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "energie::energie-acoperisuri": {
+          "visible": true
+        },
+        "energie::energie-halo": {
+          "visible": true
+        },
+        "energie::energie": {
+          "visible": true
+        },
+        "energie::energie-noduri": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Large or flat roofs in Cluj-Napoca: about 465 ha of mapped buildings",
+            "ro": "Acoperișuri mari sau plate în Cluj-Napoca: circa 465 ha din clădirile cartate"
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "energyRoofs": {
+          "enabled": true,
+          "reveal": 5,
+          "from": "ov/0367c8e3-4c0e-4360-9651-647ac89eae64",
+          "heroFor": 1.5,
+          "fromStart": true,
+          "heroAt": 2
+        },
+        "soundLegend": {
+          "kind": "roofs"
+        },
+        "sunriseFront": {
+          "enabled": false,
+          "from": "06:35",
+          "to": "07:45",
+          "seconds": 0
+        },
+        "sunShadows": {
+          "enabled": true,
+          "minAltitude": 0.5,
+          "opacity": 0.38,
+          "maxLength": 400,
+          "softness": 1.8
+        },
+        "sunWarmth": {
+          "enabled": false
+        },
+        "light": {
+          "neutral": true,
+          "minAltitude": 35
+        },
+        "twilightSky": "full",
+        "clouds": {
+          "mode": "off",
+          "style": "puffs",
+          "source": "manual",
+          "sky": "scattered",
+          "opacity": 0.8,
+          "shadows": 0.15,
+          "underlit": true,
+          "altitude": 180,
+          "drift": 8,
+          "size": 400,
+          "thickness": 60
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#a9c4e0",
+          "unknownColor": "#a9c4e0",
+          "opacity": 1,
+          "nightColor": "#6f7c8a",
+          "dayFrom": 10
+        },
+        "solarPanels": {
+          "enabled": true,
+          "delay": 0,
+          "seconds": 0,
+          "tilt": 12,
+          "reflection": 1,
+          "glint": 1,
+          "spacing": "window",
+          "orientation": "south"
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "traffic": "on",
+        "cars": {
+          "enabled": false,
+          "realistic": true,
+          "share": 0.8
+        },
+        "frameNote": {
+          "en": "Sun: real position over Cluj-Napoca, 12 Nov · light effects and clouds decorative",
+          "ro": "Soare: poziția reală deasupra Cluj-Napoca, 12 nov · efectele de lumină și norii decorativi"
+        },
+        "fog": {
+          "neutral": true
+        }
+      },
+      "x-t": "2026-11-12T16:32",
+      "x-modules": [
+        "cladiri-3d",
+        "energie"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6075,
+          46.7795
+        ],
+        "zoom": 15.3,
+        "bearing": -110,
+        "pitch": 60
+      },
+      "duration": 11,
+      "title": {
+        "en": "The turn",
+        "ro": "Întoarcerea"
+      },
+      "text": {
+        "en": "The same camera: the pulses now flow back, from the roofs into the grid. Illustrative, not measured.",
+        "ro": "Aceeași cameră: pulsurile curg acum înapoi, de pe acoperișuri în rețea. Ilustrativ, nu măsurat."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "energie::energie-acoperisuri": {
+          "visible": true
+        },
+        "energie::energie-halo": {
+          "visible": true
+        },
+        "energie::energie": {
+          "visible": true
+        },
+        "energie::energie-noduri": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The city that consumes could produce.",
+            "ro": "Orașul care consumă ar putea produce."
+          },
+          "start": 0.4,
+          "end": 2.8
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "City hall panels: 1,726.55 MWh in total (10 November 2026)",
+            "ro": "Panourile primăriei: 1 726,55 MWh în total (10 noiembrie 2026)"
+          },
+          "start": 6.8,
+          "end": 10.8
+        }
+      ],
+      "x-effects": {
+        "powerPulses": {
+          "enabled": true,
+          "direction": "roofs",
+          "from": [
+            23.73,
+            46.811
+          ],
+          "flash": true
+        },
+        "soundLegend": {
+          "kind": "roofs"
+        },
+        "sunriseFront": {
+          "enabled": false,
+          "from": "06:35",
+          "to": "07:45",
+          "seconds": 0
+        },
+        "sunShadows": {
+          "enabled": true,
+          "minAltitude": 0.5,
+          "opacity": 0.38,
+          "maxLength": 400,
+          "softness": 1.8
+        },
+        "sunWarmth": {
+          "enabled": false
+        },
+        "frameNote": {
+          "en": "Sun: real position over Cluj-Napoca, 12 Nov · light effects and clouds decorative",
+          "ro": "Soare: poziția reală deasupra Cluj-Napoca, 12 nov · efectele de lumină și norii decorativi"
+        },
+        "light": {
+          "neutral": true,
+          "minAltitude": 35
+        },
+        "twilightSky": "full",
+        "clouds": {
+          "mode": "off",
+          "style": "puffs",
+          "source": "manual",
+          "sky": "scattered",
+          "opacity": 0.8,
+          "shadows": 0.15,
+          "underlit": true,
+          "altitude": 180,
+          "drift": 8,
+          "size": 400,
+          "thickness": 60
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#a9c4e0",
+          "unknownColor": "#a9c4e0",
+          "opacity": 1,
+          "nightColor": "#6f7c8a",
+          "dayFrom": 10
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "traffic": "on",
+        "cars": {
+          "enabled": false,
+          "realistic": true,
+          "share": 0.8
+        },
+        "fog": {
+          "neutral": true
+        }
+      },
+      "x-t": "2026-11-12T16:38",
+      "x-t2": "2026-11-12T16:46",
+      "x-modules": [
+        "cladiri-3d",
+        "energie"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.6012823,
+          46.7752979
+        ],
+        "zoom": 18.199,
+        "bearing": 243,
+        "pitch": 78
+      },
+      "duration": 5.8,
+      "title": {
+        "en": "The question",
+        "ro": "Întrebarea"
+      },
+      "text": {
+        "en": "Where would you put the first panel in your city? Day 12 of 30.",
+        "ro": "Unde ai pune primul panou în orașul tău? Ziua 12 din 30."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        },
+        "energie::energie-acoperisuri": {
+          "visible": true
+        },
+        "energie::energie-halo": {
+          "visible": true
+        },
+        "energie::energie": {
+          "visible": true
+        },
+        "energie::energie-noduri": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Where would you put the first panel in your city?",
+            "ro": "Unde ai pune primul panou în orașul tău?"
+          },
+          "start": 5
+        }
+      ],
+      "x-effects": {
+        "legendNone": "This step shows no legend.",
+        "sunriseFront": {
+          "enabled": false,
+          "from": "06:35",
+          "to": "07:45",
+          "seconds": 0
+        },
+        "sunShadows": {
+          "enabled": true,
+          "minAltitude": 0.5,
+          "opacity": 0.38,
+          "maxLength": 400,
+          "softness": 1.8
+        },
+        "sunWarmth": {
+          "enabled": false
+        },
+        "frameNote": {
+          "en": "Sun: real position over Cluj-Napoca, 12 Nov · light effects and clouds decorative",
+          "ro": "Soare: poziția reală deasupra Cluj-Napoca, 12 nov · efectele de lumină și norii decorativi"
+        },
+        "fogHeight": {
+          "enabled": false
+        },
+        "traffic": "on",
+        "light": {
+          "neutral": true,
+          "minAltitude": 35
+        },
+        "solarPanels": {
+          "enabled": true,
+          "delay": 0,
+          "seconds": 0,
+          "tilt": 12,
+          "reflection": 1,
+          "glint": 1,
+          "spacing": "window",
+          "orientation": "south"
+        },
+        "godRays": {
+          "enabled": true,
+          "intensity": 0.45,
+          "threshold": 0.55,
+          "radius": 0.5,
+          "color": "#ffe2b8",
+          "core": 0.03,
+          "halo": 0.25
+        },
+        "lensFlare": {
+          "enabled": true,
+          "strength": 0.35,
+          "disc": 1
+        },
+        "twilightSky": "full",
+        "clouds": {
+          "mode": "off",
+          "style": "puffs",
+          "source": "manual",
+          "sky": "scattered",
+          "opacity": 0.8,
+          "shadows": 0.15,
+          "underlit": true,
+          "altitude": 180,
+          "drift": 8,
+          "size": 400,
+          "thickness": 60
+        },
+        "extrusion": {
+          "mode": "mono",
+          "color": "#a9c4e0",
+          "unknownColor": "#a9c4e0",
+          "opacity": 1,
+          "nightColor": "#6f7c8a",
+          "dayFrom": 10
+        },
+        "streetLamps": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false,
+          "realistic": true,
+          "share": 0.8
+        },
+        "fog": {
+          "neutral": true
+        }
+      },
+      "x-t": "2026-11-12T16:52",
+      "x-t2": "2026-11-12T16:56",
+      "x-modules": [
+        "cladiri-3d",
+        "energie"
+      ]
+    }
+  ]
+}

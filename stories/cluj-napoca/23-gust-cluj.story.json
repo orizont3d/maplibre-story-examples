@@ -1,0 +1,2302 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "23-gust-cluj",
+  "title": {
+    "ro": "Abia ai ajuns în Cluj-Napoca. Unde mănânci?",
+    "en": "Just arrived in Cluj-Napoca. Where do you eat?"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "civic-gust",
+  "x-audio": {
+    "src": "music/bartok-romanian-folk-dances-breemer-cc0-ziua-23-v4.mp3",
+    "credit": "Music: Béla Bartók, Romanian Folk Dances (Buciumeana, Poarga), piano: Chris Breemer, CC0, via IMSLP",
+    "license": "Creative Commons Zero 1.0 (IMSLP #991622, Chris Breemer, 2025)"
+  },
+  "x-modules": [
+    "paine-ursus"
+  ],
+  "x-cover": {
+    "step": 7,
+    "at": 3,
+    "text": {
+      "en": "Cluj-Napoca on a plate",
+      "ro": "Cluj-Napoca în farfurie"
+    },
+    "dek": {
+      "en": "Just arrived. Where do you eat?",
+      "ro": "Abia ai ajuns. Unde mănânci?"
+    }
+  },
+  "x-t": "2026-11-23T16:30",
+  "x-cartouche": {
+    "zone": {
+      "en": "Cluj-Napoca",
+      "ro": "Cluj-Napoca"
+    },
+    "subject": {
+      "en": "Where the city eats, as mapped in OpenStreetMap",
+      "ro": "Unde mănâncă orașul, așa cum e cartat în OpenStreetMap"
+    },
+    "source": {
+      "en": "OpenStreetMap contributors (ODbL)",
+      "ro": "Contribuitorii OpenStreetMap (ODbL)"
+    },
+    "dateOf": "dish-places",
+    "dateStat": "osm_data_date",
+    "ornament": "basil"
+  },
+  "x-clip": {
+    "text": "short",
+    "climax": 2,
+    "north": false,
+    "layout": "harta-turistica",
+    "chapterLabel": "kicker",
+    "chapterOnFirst": true,
+    "endSources": {
+      "en": "OpenStreetMap contributors (ODbL) · Füreder Balázs (OSZK) · Telex 2025 · Adevărul · Photos, Wikimedia Commons: Andrei, Korinna, RitaE, Ordercrazy, 妖精書士 (CC0); user “Cluj Napoca” (CC BY 2.0); Drejwen (CC BY 4.0)",
+      "ro": "OpenStreetMap contributors (ODbL) · Füreder Balázs (OSZK) · Telex 2025 · Adevărul · Fotografii, Wikimedia Commons: Andrei, Korinna, RitaE, Ordercrazy, 妖精書士 (CC0); utilizatorul „Cluj Napoca” (CC BY 2.0); Drejwen (CC BY 4.0)"
+    }
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.61304,
+          46.75547
+        ],
+        "zoom": 12.49,
+        "bearing": -40,
+        "pitch": 50
+      },
+      "duration": 6.8,
+      "title": {
+        "en": "The table is set",
+        "ro": "Masa e pusă"
+      },
+      "text": {
+        "en": "Evening in Cluj-Napoca. You have just arrived and you are hungry; the table is set, the plate is empty, and the city waits outside the window. Where do you eat?",
+        "ro": "Seară în Cluj-Napoca. Abia ai ajuns și ți-e foame; masa e pusă, farfuria e goală, iar orașul așteaptă dincolo de fereastră. Unde mănânci?"
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Cluj-Napoca, early evening. A table by the window, a clean plate, and a city warming up outside.",
+            "ro": "Cluj-Napoca, seară devreme. O masă la fereastră, o farfurie curată și un oraș care se încălzește afară."
+          },
+          "start": 0.3
+        }
+      ],
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "cabbage",
+          "kernel": "gaussian",
+          "sigma": 375,
+          "cell": 30,
+          "breaks": [
+            10,
+            25,
+            50,
+            100
+          ],
+          "ramp": [
+            "#E3EBC2",
+            "#B4CC84",
+            "#6C9F58",
+            "#2C6440"
+          ],
+          "height": 700,
+          "center": [
+            23.5899,
+            46.7697
+          ],
+          "blockW": 13000,
+          "blockH": 9500,
+          "relief": 2,
+          "ripple": 0,
+          "veins": 1,
+          "grainSize": 24,
+          "leafAt": -1,
+          "leafEvery": 2,
+          "leafRise": 2,
+          "grainsAt": 0,
+          "grainsFall": 0,
+          "plate": true,
+          "plateR": 3900,
+          "ribs": 7,
+          "keyAzimuth": 275,
+          "keyElevation": 22,
+          "keySoft": 0.3,
+          "shadow": 0.5,
+          "ao": 0.4,
+          "grainPx": 6,
+          "env": true,
+          "aces": true,
+          "wall": true,
+          "wallAt": 3,
+          "wallBearing": -40,
+          "grains": false,
+          "plateIn": 0,
+          "windowOnDisc": 0.85,
+          "fill": 0.25,
+          "neutral": true,
+          "scene": {
+            "light": {
+              "wallAt": 7.6,
+              "soft": 0.005
+            },
+            "wood": {
+              "dusk": 40
+            },
+            "sunset": 0.15,
+            "napkin": {
+              "onCloth": true,
+              "cutlery": true,
+              "color": "#F1EEE6",
+              "wide": [
+                -1.95,
+                -0.6
+              ],
+              "size": [
+                0.9,
+                2.2
+              ],
+              "turn": 4
+            },
+            "scale": {
+              "enabled": true
+            }
+          },
+          "gobo": true,
+          "line": 1,
+          "moundTerrace": 0.22,
+          "moundEdge": 0.12,
+          "leafWave": 12,
+          "edgeGlow": 0.12
+        },
+        "clipMap": {
+          "buildings": false
+        },
+        "camFor": {
+          "4x5": [
+            23.60154,
+            46.76493,
+            12.39,
+            -40,
+            50
+          ],
+          "9x16": [
+            23.60614,
+            46.76114,
+            12.39,
+            -40,
+            50
+          ]
+        }
+      },
+      "x-chapter": {
+        "en": "1 · Just arrived. Where do you eat?",
+        "ro": "1 · Abia ai ajuns. Unde mănânci?"
+      },
+      "x-photoCard": {
+        "id": "unirii",
+        "src": "data/cluj-napoca/photos/23/unirii.jpg",
+        "key": "photos-23",
+        "at": 1,
+        "side": "left",
+        "title": {
+          "en": "You are here",
+          "ro": "Ești aici"
+        },
+        "storyOnly": true
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.61304,
+          46.75547
+        ],
+        "zoom": 12.49,
+        "bearing": -40,
+        "pitch": 50
+      },
+      "duration": 8.1,
+      "title": {
+        "en": "Spices in the plate",
+        "ro": "Condimente în farfurie"
+      },
+      "text": {
+        "en": "Into the plate fall 821 of the city's 846 mapped places to eat and drink (restaurants, fast food, cafes, bakeries, bars, markets), one grain each, colored by kind like a spice. The other 25 lie beyond the plate, on the table.",
+        "ro": "În farfurie cad 821 din cele 846 de locuri cartate unde se mănâncă și se bea (restaurante, fast-food, cafenele, brutării, baruri, piețe), câte un bob fiecare, colorat după fel ca un condiment. Celelalte 25 stau în afara farfuriei, pe masă."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "First, the seasoning: 821 of the city's 846 mapped places to eat, sprinkled in, each kind with its own spice.",
+            "ro": "Întâi, condimentele: 821 din cele 846 de locuri cartate unde se mănâncă, presărate în farfurie, fiecare fel cu mirodenia lui."
+          },
+          "start": 0.3
+        }
+      ],
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "cabbage",
+          "kernel": "gaussian",
+          "sigma": 375,
+          "cell": 30,
+          "breaks": [
+            10,
+            25,
+            50,
+            100
+          ],
+          "ramp": [
+            "#E3EBC2",
+            "#B4CC84",
+            "#6C9F58",
+            "#2C6440"
+          ],
+          "height": 700,
+          "center": [
+            23.5899,
+            46.7697
+          ],
+          "blockW": 13000,
+          "blockH": 9500,
+          "relief": 2,
+          "ripple": 0,
+          "veins": 1,
+          "grainSize": 24,
+          "leafAt": -1,
+          "leafEvery": 2,
+          "leafRise": 2,
+          "grainsAt": 0,
+          "grainsFall": 0,
+          "plate": true,
+          "plateR": 3900,
+          "ribs": 7,
+          "keyAzimuth": 275,
+          "keyElevation": 22,
+          "keySoft": 0.3,
+          "shadow": 0.5,
+          "ao": 0.4,
+          "grainPx": 6,
+          "env": true,
+          "aces": true,
+          "wall": true,
+          "wallAt": 3,
+          "wallBearing": -40,
+          "grains": false,
+          "spices": {
+            "enabled": true,
+            "at": 0.6,
+            "fall": 5.5,
+            "beyond": true
+          },
+          "windowOnDisc": 0.85,
+          "fill": 0.25,
+          "neutral": true,
+          "scene": {
+            "light": {
+              "wallAt": 7.6,
+              "soft": 0.005
+            },
+            "wood": {
+              "dusk": 40
+            },
+            "sunset": 0.15,
+            "napkin": {
+              "onCloth": true,
+              "cutlery": true,
+              "color": "#F1EEE6",
+              "wide": [
+                -1.95,
+                -0.6
+              ],
+              "size": [
+                0.9,
+                2.2
+              ],
+              "turn": 4
+            },
+            "scale": {
+              "enabled": true
+            }
+          },
+          "gobo": true,
+          "line": 1,
+          "moundTerrace": 0.22,
+          "moundEdge": 0.12,
+          "leafWave": 12,
+          "edgeGlow": 0.12
+        },
+        "clipMap": {
+          "buildings": false
+        },
+        "camFor": {
+          "4x5": [
+            23.60154,
+            46.76493,
+            12.39,
+            -40,
+            50
+          ],
+          "9x16": [
+            23.60614,
+            46.76114,
+            12.39,
+            -40,
+            50
+          ]
+        }
+      },
+      "x-chapter": {
+        "en": "1 · Just arrived. Where do you eat?",
+        "ro": "1 · Abia ai ajuns. Unde mănânci?"
+      },
+      "x-key": {
+        "title": {
+          "en": "The city's spices",
+          "ro": "Condimentele orașului"
+        },
+        "note": {
+          "en": "One grain = one place. {dish-places.places-minus-on_plate} lie beyond the plate, on the table.",
+          "ro": "Un bob = un loc. {dish-places.places-minus-on_plate} sunt în afara farfuriei, pe masă."
+        },
+        "items": [
+          {
+            "color": "#B3261E",
+            "ground": "#2B3A42",
+            "label": {
+              "en": "Restaurant: paprika",
+              "ro": "Restaurant: paprică"
+            },
+            "ring": "#681611"
+          },
+          {
+            "color": "#B07A4A",
+            "ground": "#2B3A42",
+            "label": {
+              "en": "Cafe: cinnamon",
+              "ro": "Cafenea: scorțișoară"
+            },
+            "ring": "#66472B"
+          },
+          {
+            "color": "#E8D9B4",
+            "ground": "#2B3A42",
+            "label": {
+              "en": "Bakery: flour",
+              "ro": "Brutărie: făină"
+            },
+            "ring": "#877E68"
+          },
+          {
+            "color": "#E0A81C",
+            "ground": "#2B3A42",
+            "label": {
+              "en": "Fast food: mustard",
+              "ro": "Fast-food: muștar"
+            },
+            "ring": "#826110"
+          },
+          {
+            "color": "#2A2623",
+            "ground": "#2B3A42",
+            "label": {
+              "en": "Other: pepper",
+              "ro": "Altele: piper"
+            },
+            "ring": "#44413F"
+          }
+        ]
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.57,
+          46.77
+        ],
+        "zoom": 12.2,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 9,
+      "title": {
+        "ro": "Miroși înainte să guști",
+        "en": "You smell it before you taste it"
+      },
+      "text": {
+        "en": "182 bakeries and pastry shops are mapped; 10 are marked as baking on site, where the smell of bread could come from. Assumed, not measured.",
+        "ro": "182 brutării și patiserii sunt cartate; 10 sunt marcate că fac pâine pe loc, de unde ar putea veni mirosul. Presupus, nu măsurat."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": true
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "182 bakeries and pastry shops are mapped; 10 are marked as baking on site, where the smell of bread could come from. Assumed, not measured.",
+            "ro": "182 brutării și patiserii sunt cartate; 10 sunt marcate că fac pâine pe loc, de unde ar putea veni mirosul. Presupus, nu măsurat."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-video": false,
+      "x-chart": "food-access.bread_places",
+      "x-chartStyle": {
+        "ink": "#B4432F"
+      },
+      "x-modules": [
+        "paine-ursus"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.2,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 9.5,
+      "title": {
+        "en": "How close is food?",
+        "ro": "Cât de aproape e mâncarea?"
+      },
+      "text": {
+        "en": "For most people, food is a five-minute walk away: about 65.7% of residents live within five minutes of a mapped food shop, and 12.5% more than 10 minutes away. A shop nobody mapped does not exist for the model.",
+        "ro": "Pentru cei mai mulți, mâncarea e la cinci minute de mers pe jos: aproximativ 65,7% dintre locuitori stau la cel mult cinci minute de un magazin alimentar cartat, iar 12,5% la peste 10 minute. Un magazin pe care nu l-a cartat nimeni nu există pentru model."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "For most people, food is a five-minute walk away.",
+            "ro": "Pentru cei mai mulți, mâncarea e la cinci minute de mers pe jos."
+          },
+          "start": 3
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "scaleBar": true,
+        "walkScale": "food-access.walk_kmh",
+        "clipMap": {
+          "buildings": false
+        },
+        "tasteRelief": {
+          "enabled": true,
+          "content": "walk",
+          "kernel": "gaussian",
+          "sigma": 110,
+          "coverage": 0.5,
+          "cell": 40,
+          "breaks": [
+            5,
+            10,
+            15
+          ],
+          "ramp": [
+            "#DCE5E8",
+            "#9DB4BC",
+            "#5B7F8C",
+            "#2E5266"
+          ],
+          "height": 360,
+          "terrace": 1,
+          "center": [
+            23.5899,
+            46.7697
+          ],
+          "blockW": 13000,
+          "blockH": 9500,
+          "plinth": 80,
+          "grains": false,
+          "rise": 2,
+          "riseDelay": 0.6
+        }
+      },
+      "x-chart": "food-access.residents_by_walk_to_food",
+      "x-chartHeadline": {
+        "en": "About {food-access.pct_0_5}% of residents live within a five-minute walk of a mapped food shop",
+        "ro": "Aproximativ {food-access.pct_0_5}% dintre locuitori stau la cel mult cinci minute de mers pe jos de un magazin alimentar cartat"
+      },
+      "x-chartDek": {
+        "en": "Minutes on foot to the nearest mapped shop selling food (convenience stores included) or market, in five-minute bands. Modeled walk on the OSM network at {food-access.walk_kmh} km/h, slopes ignored; residents estimated (GHS-POP). Unmapped shops push the far share up; the hills make real walks longer. An estimate, not a bound. OpenStreetMap, extract of {dish-places.osm_data_date}.",
+        "ro": "Minute de mers pe jos până la cel mai apropiat magazin cartat care vinde mâncare (inclusiv magazinele de proximitate) sau piață, în benzi de cinci minute. Mers modelat pe rețeaua OSM, cu {food-access.walk_kmh} km/h, fără pante; locuitori estimați (GHS-POP). Magazinele necartate urcă partea celor de departe; dealurile fac mersul real mai lung. O estimare, nu o limită. OpenStreetMap, extrasul din {dish-places.osm_data_date}."
+      },
+      "x-chartStyle": {
+        "barColors": [
+          "#DCE5E8",
+          "#9DB4BC",
+          "#5B7F8C",
+          "#2E5266"
+        ],
+        "barStroke": "#2B3A42"
+      },
+      "x-chapter": {
+        "en": "2 · How close is food?",
+        "ro": "2 · Cât de aproape e mâncarea?"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.59335,
+          46.77472
+        ],
+        "zoom": 15.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 8,
+      "title": {
+        "en": "Where is the market?",
+        "ro": "Unde e piața?"
+      },
+      "text": {
+        "en": "Markets are on the map too: 11 are mapped. The closest to the center is the covered food market on Ploiești Street; the neighborhoods have their own, Mărăști, Hermes, Zorilor, Flora. The opening hours are worth checking before you go.",
+        "ro": "Și piețele sunt pe hartă: 11 sunt cartate. Cea mai aproape de centru e Piața Agroalimentară (Str. Ploiești); cartierele le au pe ale lor, Mărăști, Hermes, Zorilor, Flora. Programul merită verificat înainte să pleci."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The closest market to the center is the covered food market on Ploiești Street.",
+            "ro": "Cea mai aproape de centru e Piața Agroalimentară (Str. Ploiești)."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "grains",
+          "grainSize": 9
+        }
+      },
+      "x-photoCard": {
+        "id": "peppers",
+        "src": "data/cluj-napoca/photos/23/peppers.jpg",
+        "key": "photos-23",
+        "side": "left"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.4,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 7.5,
+      "title": {
+        "en": "Where is the table set?",
+        "ro": "Unde e pusă masa?"
+      },
+      "text": {
+        "en": "The center sets the table. Centru has by far the most mapped restaurants per thousand residents. Mărăști, Zorilor, Gheorgheni and Gruia come in between. Mănăștur, Grigorescu, Iris and Dâmbul Rotund have far fewer mapped. Fewer mapped places can mean less mapping, not less food.",
+        "ro": "Centrul pune masa. Centrul are de departe cele mai multe restaurante cartate la mia de locuitori. Mărăști, Zorilor, Gheorgheni și Gruia sunt la mijloc. Mănăștur, Grigorescu, Iris și Dâmbul Rotund au mult mai puține cartate. Mai puține locuri cartate poate însemna mai puțină cartare, nu mai puțină mâncare."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The center sets the table.",
+            "ro": "Centrul pune masa."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "clipMap": {
+          "buildings": false
+        },
+        "tasteRelief": {
+          "enabled": true,
+          "content": "districts",
+          "series": "food-access.restaurants_per_1000_by_district",
+          "breaks": [
+            0.5,
+            1,
+            2
+          ],
+          "cell": 100,
+          "height": 0,
+          "center": [
+            23.5899,
+            46.7697
+          ],
+          "blockW": 13000,
+          "blockH": 9500,
+          "plinth": 80,
+          "grains": false
+        }
+      },
+      "x-chapter": {
+        "en": "3 · Where is the table set?",
+        "ro": "3 · Unde e pusă masa?"
+      },
+      "x-chart": "food-access.restaurants_per_1000_by_district",
+      "x-chartHeadline": {
+        "en": "Centru has by far the most mapped restaurants per thousand residents",
+        "ro": "Centrul are de departe cele mai multe restaurante cartate la mia de locuitori"
+      },
+      "x-chartDek": {
+        "en": "Mapped restaurants, fast food and food courts (cafes not counted) per 1,000 residents, OpenStreetMap, extract of {dish-places.osm_data_date}. Each bar is a district, the longest first; places and residents are summed on small cells (~{food-access.cell_km2} km²), each counted in the district that holds its center; residents are estimated (GHS-POP), and only districts with at least {food-access.district_min_residents} residents are shown. Fewer mapped places can mean less mapping, not less food.",
+        "ro": "Restaurante, fast-food și food court-uri cartate (fără cafenele) la 1.000 de locuitori, OpenStreetMap, extrasul din {dish-places.osm_data_date}. Fiecare bară e un cartier, cea mai lungă prima; locurile și locuitorii se adună pe celule mici (~{food-access.cell_km2} km²), fiecare numărată în cartierul care îi conține centrul; locuitorii sunt estimați (GHS-POP) și apar doar cartierele cu cel puțin {food-access.district_min_residents} de locuitori. Mai puține locuri cartate poate însemna mai puțină cartare, nu mai puțină mâncare."
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.60581,
+          46.76141
+        ],
+        "zoom": 12.34,
+        "bearing": -40,
+        "pitch": 60
+      },
+      "duration": 9.3,
+      "title": {
+        "en": "The landscape rises",
+        "ro": "Peisajul se ridică"
+      },
+      "text": {
+        "en": "The landscape rises leaf by leaf. Each leaf is a class of the density of mapped places to eat (a Gaussian kernel smoothed over 375 m): the higher the leaf, the more places nearby. The peak, in the old center, is about 226 places per km² on the smoothed surface. The leaves' edges are the data's contours; their curl and ribs are drawn.",
+        "ro": "Peisajul se ridică frunză cu frunză. Fiecare frunză e o clasă a densității locurilor cartate unde se mănâncă (nucleu gaussian, netezit pe 375 m): cu cât frunza e mai sus, cu atât sunt mai multe locuri în jur. Vârful, în centrul vechi, are cam 226 de locuri pe km² pe suprafața netezită. Marginile frunzelor sunt curbele datelor; curbura și nervurile sunt desenate."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Then the plate rises, leaf by leaf. The higher the mound, the closer the tables stand.",
+            "ro": "Apoi farfuria se ridică, frunză cu frunză. Cu cât movila e mai înaltă, cu atât mesele stau mai aproape."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "cabbage",
+          "kernel": "gaussian",
+          "sigma": 375,
+          "cell": 30,
+          "breaks": [
+            10,
+            25,
+            50,
+            100
+          ],
+          "ramp": [
+            "#E3EBC2",
+            "#B4CC84",
+            "#6C9F58",
+            "#2C6440"
+          ],
+          "height": 700,
+          "center": [
+            23.5899,
+            46.7697
+          ],
+          "blockW": 13000,
+          "blockH": 9500,
+          "relief": 2,
+          "ripple": 0,
+          "veins": 1,
+          "grainSize": 24,
+          "leafAt": 1,
+          "leafEvery": 2,
+          "leafRise": 2,
+          "grainsAt": 0,
+          "grainsFall": 0,
+          "plate": true,
+          "plateR": 3900,
+          "ribs": 7,
+          "keyAzimuth": 275,
+          "keyElevation": 22,
+          "keySoft": 0.3,
+          "shadow": 0.5,
+          "ao": 0.4,
+          "grainPx": 6,
+          "env": true,
+          "aces": true,
+          "wall": true,
+          "wallAt": 3,
+          "wallBearing": -40,
+          "grains": false,
+          "spices": {
+            "enabled": true,
+            "at": 0,
+            "fall": 0,
+            "beyond": true
+          },
+          "windowOnDisc": 0.85,
+          "form": "mounds",
+          "fill": 0.25,
+          "neutral": true,
+          "scene": {
+            "light": {
+              "wallAt": 7.6,
+              "soft": 0.005
+            },
+            "wood": {
+              "dusk": 40
+            },
+            "sunset": 0.15,
+            "napkin": {
+              "onCloth": true,
+              "cutlery": true,
+              "color": "#F1EEE6",
+              "wide": [
+                -1.95,
+                -0.6
+              ],
+              "size": [
+                0.9,
+                2.2
+              ],
+              "turn": 4
+            },
+            "scale": {
+              "enabled": true
+            }
+          },
+          "gobo": true,
+          "line": 1,
+          "moundTerrace": 0.22,
+          "moundEdge": 0.12,
+          "leafWave": 12,
+          "edgeGlow": 0.12
+        },
+        "clipMap": {
+          "buildings": false
+        },
+        "camFor": {
+          "4x5": [
+            23.59694,
+            46.76871,
+            12.37,
+            -40,
+            56
+          ],
+          "9x16": [
+            23.60614,
+            46.76114,
+            12.39,
+            -40,
+            50
+          ]
+        }
+      },
+      "x-chapter": {
+        "en": "4 · The cabbage",
+        "ro": "4 · Varza"
+      },
+      "x-key": {
+        "title": {
+          "en": "The city's cabbage",
+          "ro": "Varza orașului"
+        },
+        "note": {
+          "en": "Higher = more places nearby. Smoothed over 375 m. Plate, table, ripples and ribs are drawn.",
+          "ro": "Mai înalt = mai multe locuri aproape. Netezit pe 375 m. Farfuria, masa, ondulările, nervurile: desenate."
+        },
+        "items": [
+          {
+            "color": "#E3EBC2",
+            "ground": "#2B3A42",
+            "label": {
+              "en": "10 per km²",
+              "ro": "10 pe km²"
+            }
+          },
+          {
+            "color": "#B4CC84",
+            "ground": "#2B3A42",
+            "label": {
+              "en": "25",
+              "ro": "25"
+            }
+          },
+          {
+            "color": "#6C9F58",
+            "ground": "#2B3A42",
+            "label": {
+              "en": "50",
+              "ro": "50"
+            }
+          },
+          {
+            "color": "#2C6440",
+            "ground": "#2B3A42",
+            "label": {
+              "en": "100 or more",
+              "ro": "100 sau mai multe"
+            }
+          }
+        ]
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.60581,
+          46.76141
+        ],
+        "zoom": 12.34,
+        "bearing": -40,
+        "pitch": 60
+      },
+      "duration": 7.6,
+      "title": {
+        "en": "The flag in the heart",
+        "ro": "Steguletul din inimă"
+      },
+      "text": {
+        "en": "A toothpick flag stands in the heart of the cabbage, with the dish's two names: Varză à la Cluj and Kolozsvári káposzta. In the old center the smoothed density reaches about 226 places per km².",
+        "ro": "Un steguleț de scobitoare stă în inima verzei, cu cele două nume ale felului: Varză à la Cluj și Kolozsvári káposzta. În centrul vechi, densitatea netezită ajunge la aproximativ 226 de locuri pe km²."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The heart of it is the old center, about 226 places to the square kilometer. One dish, two names, one city.",
+            "ro": "Inima ei e centrul vechi, cam 226 de locuri pe kilometru pătrat. Un fel, două nume, un oraș."
+          },
+          "start": 0.2
+        }
+      ],
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "cabbage",
+          "kernel": "gaussian",
+          "sigma": 375,
+          "cell": 30,
+          "breaks": [
+            10,
+            25,
+            50,
+            100
+          ],
+          "ramp": [
+            "#E3EBC2",
+            "#B4CC84",
+            "#6C9F58",
+            "#2C6440"
+          ],
+          "height": 700,
+          "center": [
+            23.5899,
+            46.7697
+          ],
+          "blockW": 13000,
+          "blockH": 9500,
+          "relief": 2,
+          "ripple": 0,
+          "veins": 1,
+          "grainSize": 24,
+          "leafAt": 0,
+          "leafEvery": 0,
+          "leafRise": 0,
+          "grainsAt": 0,
+          "grainsFall": 0,
+          "plate": true,
+          "plateR": 3900,
+          "ribs": 7,
+          "keyAzimuth": 275,
+          "keyElevation": 22,
+          "keySoft": 0.3,
+          "shadow": 0.5,
+          "ao": 0.4,
+          "grainPx": 6,
+          "env": true,
+          "aces": true,
+          "wall": true,
+          "wallAt": 3,
+          "wallBearing": -40,
+          "grains": false,
+          "spices": {
+            "enabled": true,
+            "at": 0,
+            "fall": 0,
+            "beyond": true
+          },
+          "flag": {
+            "enabled": true,
+            "at": 0.5,
+            "rise": 1.1,
+            "unfurl": 0.9
+          },
+          "windowOnDisc": 0.85,
+          "form": "mounds",
+          "fill": 0.25,
+          "neutral": true,
+          "scene": {
+            "light": {
+              "wallAt": 7.6,
+              "soft": 0.005
+            },
+            "wood": {
+              "dusk": 40
+            },
+            "sunset": 0.15,
+            "napkin": {
+              "onCloth": true,
+              "cutlery": true,
+              "color": "#F1EEE6",
+              "wide": [
+                -1.95,
+                -0.6
+              ],
+              "size": [
+                0.9,
+                2.2
+              ],
+              "turn": 4
+            },
+            "scale": {
+              "enabled": true
+            }
+          },
+          "leaders": {
+            "enabled": true,
+            "at": 2.4,
+            "fade": 0.6,
+            "until": 6.6
+          },
+          "gobo": true,
+          "line": 1,
+          "moundTerrace": 0.22,
+          "moundEdge": 0.12,
+          "leafWave": 12,
+          "edgeGlow": 0.12
+        },
+        "clipMap": {
+          "buildings": false
+        },
+        "camFor": {
+          "4x5": [
+            23.59694,
+            46.76871,
+            12.37,
+            -40,
+            56
+          ],
+          "9x16": [
+            23.60614,
+            46.76114,
+            12.39,
+            -40,
+            50
+          ]
+        }
+      },
+      "x-chapter": {
+        "en": "4 · The cabbage",
+        "ro": "4 · Varza"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.60581,
+          46.76141
+        ],
+        "zoom": 12.34,
+        "bearing": -40,
+        "pitch": 60
+      },
+      "duration": 8.6,
+      "title": {
+        "en": "What do you order? Varză à la Cluj",
+        "ro": "Ce comanzi? Varză à la Cluj"
+      },
+      "text": {
+        "en": "Cabbage, meat and rice, often with sour cream. A cabbage dish “in the Cluj way” was already printed here in a cookbook of the 1690s, but it is another recipe: the layered version with rice and sour cream is written down only in the 20th century. The historian who translated the book says the name may come from the city's reputation, and calls that a deduction, not proof. Source: the historian Lukács József, quoted by Adevărul; Füreder Balázs (EPA, OSZK).",
+        "ro": "Varză, carne și orez, de multe ori cu smântână. O varză „în felul Clujului” era tipărită aici deja într-o carte de bucate din anii 1690, dar e altă rețetă: varianta în straturi, cu orez și smântână, e scrisă abia în secolul XX. Istoricul care a tradus cartea spune că numele ar putea veni din reputația orașului și numește asta o deducție, nu o dovadă. Sursa: istoricul Lukács József, citat de Adevărul; Füreder Balázs (EPA, OSZK)."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "A cookbook printed here in the 1690s opened with cabbage. The version you know, with rice and sour cream, is written down in 1931.",
+            "ro": "O carte de bucate tipărită aici în anii 1690 începea cu varza. Varianta pe care o știi, cu orez și smântână, apare scrisă în 1931."
+          },
+          "start": 0.1
+        }
+      ],
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "cabbage",
+          "kernel": "gaussian",
+          "sigma": 375,
+          "cell": 30,
+          "breaks": [
+            10,
+            25,
+            50,
+            100
+          ],
+          "ramp": [
+            "#E3EBC2",
+            "#B4CC84",
+            "#6C9F58",
+            "#2C6440"
+          ],
+          "height": 700,
+          "center": [
+            23.5899,
+            46.7697
+          ],
+          "blockW": 13000,
+          "blockH": 9500,
+          "relief": 2,
+          "ripple": 0,
+          "veins": 1,
+          "grainSize": 24,
+          "leafAt": 0,
+          "leafEvery": 0,
+          "leafRise": 0,
+          "grainsAt": 0,
+          "grainsFall": 0,
+          "plate": true,
+          "plateR": 3900,
+          "ribs": 7,
+          "keyAzimuth": 275,
+          "keyElevation": 22,
+          "keySoft": 0.3,
+          "shadow": 0.5,
+          "ao": 0.4,
+          "grainPx": 6,
+          "env": true,
+          "aces": true,
+          "wall": true,
+          "wallAt": 3,
+          "wallBearing": -40,
+          "grains": false,
+          "spices": {
+            "enabled": true,
+            "at": 0,
+            "fall": 0,
+            "beyond": true
+          },
+          "flag": {
+            "enabled": true,
+            "at": 0,
+            "rise": 0,
+            "unfurl": 0
+          },
+          "windowOnDisc": 0.85,
+          "form": "inverted",
+          "morphAt": 0.5,
+          "morph": 2.5,
+          "gather": true,
+          "gatherAt": 0.5,
+          "gatherFall": 2.9,
+          "fill": 0.25,
+          "neutral": true,
+          "scene": {
+            "light": {
+              "wallAt": 7.6,
+              "soft": 0.005
+            },
+            "wood": {
+              "dusk": 40
+            },
+            "sunset": 0.15,
+            "napkin": {
+              "onCloth": true,
+              "cutlery": true,
+              "color": "#F1EEE6",
+              "wide": [
+                -1.95,
+                -0.6
+              ],
+              "size": [
+                0.9,
+                2.2
+              ],
+              "turn": 4
+            },
+            "scale": {
+              "enabled": true
+            }
+          },
+          "gobo": true,
+          "line": 1,
+          "moundTerrace": 0.22,
+          "moundEdge": 0.12,
+          "leafWave": 12,
+          "edgeGlow": 0.12
+        },
+        "clipMap": {
+          "buildings": false
+        },
+        "camFor": {
+          "4x5": [
+            23.59694,
+            46.76871,
+            12.37,
+            -40,
+            56
+          ],
+          "9x16": [
+            23.60614,
+            46.76114,
+            12.39,
+            -40,
+            50
+          ]
+        }
+      },
+      "x-photoCard": {
+        "id": "varza",
+        "src": "data/cluj-napoca/photos/23/varza.jpg",
+        "key": "photos-23",
+        "side": "left",
+        "storyOnly": true
+      },
+      "x-historyCard": {
+        "rows": [
+          {
+            "year": "1690s",
+            "name": "Kolozsvár",
+            "label": {
+              "en": "cabbage “the Kolozsvár way”",
+              "ro": "varză „în felul Clujului”"
+            },
+            "items": {
+              "en": [
+                "sauerkraut",
+                "hen or goose",
+                "bacon",
+                "pepper",
+                "wine"
+              ],
+              "ro": [
+                "varză murată",
+                "găină sau gâscă",
+                "slănină",
+                "piper",
+                "vin"
+              ]
+            },
+            "at": 0.3
+          },
+          {
+            "year": "1931",
+            "name": "Varză à la Cluj",
+            "label": {
+              "en": "today's version, with rice",
+              "ro": "varianta de azi, cu orez"
+            },
+            "items": {
+              "en": [
+                "rice",
+                "minced pork",
+                "sausage",
+                "sour cream"
+              ],
+              "ro": [
+                "orez",
+                "carne tocată de porc",
+                "cârnați",
+                "smântână"
+              ]
+            },
+            "at": 3.8
+          }
+        ]
+      },
+      "x-chapter": {
+        "en": "5 · The recipe",
+        "ro": "5 · Rețeta"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.5,
+        "bearing": -15,
+        "pitch": 32
+      },
+      "duration": 5.95,
+      "title": {
+        "en": "The recipe changed",
+        "ro": "Rețeta s-a schimbat"
+      },
+      "text": {
+        "en": "That recipe was another dish. Today's version, with rice and sour cream, is in a 1931 cookbook, so the layers are old and the rice is not. What goes in, as listed in the sources, drawn and with no amounts, so every layer is the same height. The Kolozsvár recipe of the 1690s, the first in the book, Káposzta kolozsvári módon: sauerkraut, hen or half a goose, bacon, pepper and wine, in layers. The press piece lists them; the cookbook's table of contents gives the title and the recipe's place in the book, not the ingredients. The 1931 recipe, in Novák Mária's cookbook: rice, minced pork, sausage and sour cream, in layers with cabbage. One press source for the list; the cookbook itself is not checked here. The second recipe in the copy of the 1690s book is stuffed cabbage, another dish, and is not on the card. Source: Füreder Balázs (EPA, OSZK), level A for the title and its place; Telex, 2025, level C for the ingredients.",
+        "ro": "Rețeta aceea era alt fel. Varianta de azi, cu orez și smântână, e într-o carte din 1931, deci straturile sunt vechi, iar orezul nu. Ce se pune, cum dau sursele, desenat și fără cantități, așa că toate straturile au aceeași înălțime. Rețeta clujeană din anii 1690, prima din carte, Káposzta kolozsvári módon: varză murată, găină sau jumătate de gâscă, slănină, piper și vin, în straturi. Le dă articolul din presă; cuprinsul cărții dă doar titlul și locul rețetei în carte, nu ingredientele. Rețeta din 1931, din cartea lui Novák Mária: orez, carne tocată de porc, cârnați și smântână, în straturi cu varză. O singură sursă din presă pentru listă; cartea însăși nu e verificată aici. A doua rețetă din copia cărții din anii 1690 e varza umplută, alt preparat, și nu e pe fișă. Sursa: Füreder Balázs (EPA, OSZK), treapta A pentru titlu și locul lui; Telex, 2025, treapta C pentru ingrediente."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Not this one, though. The layers of rice and sour cream came later, written down in 1931.",
+            "ro": "Dar nu varza asta. Straturile cu orez și smântână au venit mai târziu, scrise abia în 1931."
+          },
+          "start": 0.2
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "cabbage",
+          "kernel": "gaussian",
+          "sigma": 375,
+          "cell": 30,
+          "breaks": [
+            10,
+            25,
+            50,
+            100
+          ],
+          "ramp": [
+            "#E3EBC2",
+            "#B4CC84",
+            "#6C9F58",
+            "#2C6440"
+          ],
+          "height": 700,
+          "center": [
+            23.5899,
+            46.7697
+          ],
+          "blockW": 13000,
+          "blockH": 9500,
+          "relief": 2,
+          "ripple": 0,
+          "veins": 1,
+          "grainSize": 24,
+          "leafAt": 0,
+          "leafEvery": 0,
+          "leafRise": 0,
+          "grainsAt": 0,
+          "grainsFall": 0,
+          "plate": true,
+          "plateR": 3900,
+          "ribs": 7,
+          "keyAzimuth": 275,
+          "keyElevation": 22,
+          "keySoft": 0.3,
+          "shadow": 0.5,
+          "ao": 0.4,
+          "grainPx": 6,
+          "env": true,
+          "aces": true,
+          "wall": true,
+          "wallAt": 3,
+          "wallBearing": -40,
+          "grains": false,
+          "spices": {
+            "enabled": true,
+            "at": 0,
+            "fall": 0,
+            "beyond": true
+          },
+          "flag": {
+            "enabled": true,
+            "at": 0,
+            "rise": 0,
+            "unfurl": 0
+          },
+          "windowOnDisc": 0.85,
+          "gather": true,
+          "fill": 0.25,
+          "neutral": true,
+          "scene": {
+            "light": {
+              "wallAt": 7.6,
+              "soft": 0.005
+            },
+            "wood": {
+              "dusk": 40
+            },
+            "sunset": 0.15,
+            "napkin": {
+              "onCloth": true,
+              "cutlery": true,
+              "color": "#F1EEE6",
+              "wide": [
+                -1.95,
+                -0.6
+              ],
+              "size": [
+                0.9,
+                2.2
+              ],
+              "turn": 4
+            },
+            "scale": {
+              "enabled": true
+            }
+          },
+          "gobo": true,
+          "line": 1,
+          "moundTerrace": 0.22,
+          "moundEdge": 0.12,
+          "leafWave": 12,
+          "edgeGlow": 0.12
+        },
+        "clipMap": {
+          "buildings": false
+        }
+      },
+      "x-chapter": {
+        "en": "5 · The recipe",
+        "ro": "5 · Rețeta"
+      },
+      "x-fov": "portrait",
+      "x-recipeCard": {
+        "title": {
+          "en": "Two recipes, one name",
+          "ro": "Două rețete, un nume"
+        },
+        "columns": [
+          {
+            "period": {
+              "en": "1690s",
+              "ro": "Anii 1690"
+            },
+            "name": {
+              "en": "Káposzta kolozsvári módon",
+              "ro": "Káposzta kolozsvári módon"
+            },
+            "items": [
+              {
+                "en": "sauerkraut",
+                "ro": "varză murată"
+              },
+              {
+                "en": "hen or half a goose",
+                "ro": "găină sau jumătate de gâscă"
+              },
+              {
+                "en": "bacon",
+                "ro": "slănină"
+              },
+              {
+                "en": "pepper",
+                "ro": "piper"
+              },
+              {
+                "en": "wine",
+                "ro": "vin"
+              }
+            ],
+            "source": {
+              "en": "Füreder Balázs (EPA, OSZK) for the title and its place in the book (level A); Telex, 2025, for the ingredients (level C)",
+              "ro": "Füreder Balázs (EPA, OSZK) pentru titlu și locul lui în carte (treapta A); Telex, 2025, pentru ingrediente (treapta C)"
+            }
+          },
+          {
+            "period": {
+              "en": "1931",
+              "ro": "1931"
+            },
+            "name": {
+              "en": "Novák Mária's cookbook",
+              "ro": "Cartea lui Novák Mária"
+            },
+            "items": [
+              {
+                "en": "rice",
+                "ro": "orez"
+              },
+              {
+                "en": "minced pork",
+                "ro": "carne tocată de porc"
+              },
+              {
+                "en": "sausage",
+                "ro": "cârnați"
+              },
+              {
+                "en": "sour cream",
+                "ro": "smântână"
+              },
+              {
+                "en": "cabbage, in layers",
+                "ro": "varză, în straturi"
+              }
+            ],
+            "source": {
+              "en": "One press source for the list (Telex, 2025, level C); the cookbook itself is not checked here",
+              "ro": "O singură sursă din presă pentru listă (Telex, 2025, treapta C); cartea însăși nu e verificată aici"
+            }
+          }
+        ],
+        "note": {
+          "en": "Drawn from the sources, no amounts.",
+          "ro": "Desenată după surse, fără cantități."
+        }
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.70968,
+          46.80954
+        ],
+        "zoom": 12.69,
+        "bearing": -32,
+        "pitch": 46
+      },
+      "duration": 6.7,
+      "title": {
+        "en": "The rest of the table",
+        "ro": "Restul mesei"
+      },
+      "text": {
+        "en": "Beside the plate, the menu: sarmale, papanași, goulash, kürtőskalács, lángos, broscuța, găluște cu prune, mici, each with its photo (Wikimedia Commons). Photos, in no order. None is only from Cluj-Napoca as far as the sources say; where each comes from is not studied here.",
+        "ro": "Lângă farfurie, meniul: sarmale, papanași, gulaș, kürtőskalács, lángos, broscuță, găluște cu prune, mici, fiecare cu poza lui (Wikimedia Commons). Poze, în nicio ordine. Niciunul nu e doar din Cluj-Napoca după surse; de unde vine fiecare nu e studiat aici."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The menu reads like the city: sarmale, papanași, lángos, kürtőskalács, and more.",
+            "ro": "Meniul se citește ca orașul: sarmale, papanași, langoși, kürtőskalács și altele."
+          },
+          "start": 0.2
+        }
+      ],
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "cabbage",
+          "kernel": "gaussian",
+          "sigma": 375,
+          "cell": 30,
+          "breaks": [
+            10,
+            25,
+            50,
+            100
+          ],
+          "ramp": [
+            "#E3EBC2",
+            "#B4CC84",
+            "#6C9F58",
+            "#2C6440"
+          ],
+          "height": 700,
+          "center": [
+            23.5899,
+            46.7697
+          ],
+          "blockW": 13000,
+          "blockH": 9500,
+          "relief": 2,
+          "ripple": 0,
+          "veins": 1,
+          "grainSize": 24,
+          "leafAt": 0,
+          "leafEvery": 0,
+          "leafRise": 0,
+          "grainsAt": 0,
+          "grainsFall": 0,
+          "plate": true,
+          "plateR": 3900,
+          "ribs": 7,
+          "keyAzimuth": 275,
+          "keyElevation": 22,
+          "keySoft": 0.3,
+          "shadow": 0.5,
+          "ao": 0.4,
+          "grainPx": 6,
+          "env": true,
+          "aces": true,
+          "wall": true,
+          "wallAt": 3,
+          "wallBearing": -40,
+          "grains": false,
+          "spices": {
+            "enabled": true,
+            "at": 0,
+            "fall": 0,
+            "beyond": true
+          },
+          "flag": {
+            "enabled": true,
+            "at": 0,
+            "rise": 0,
+            "unfurl": 0
+          },
+          "windowOnDisc": 0.85,
+          "gather": true,
+          "fill": 0.25,
+          "neutral": true,
+          "scene": {
+            "light": {
+              "wallAt": 7.6,
+              "soft": 0.005
+            },
+            "wood": {
+              "dusk": 40
+            },
+            "sunset": 0.15,
+            "napkin": {
+              "onCloth": true,
+              "cutlery": true,
+              "color": "#F1EEE6",
+              "wide": [
+                -1.95,
+                -0.6
+              ],
+              "size": [
+                0.9,
+                2.2
+              ],
+              "turn": 4
+            },
+            "scale": {
+              "enabled": true
+            }
+          },
+          "gobo": true,
+          "line": 1,
+          "moundTerrace": 0.22,
+          "moundEdge": 0.12,
+          "leafWave": 12,
+          "edgeGlow": 0.12
+        },
+        "clipMap": {
+          "buildings": false
+        },
+        "camFor": {
+          "4x5": [
+            23.71623,
+            46.80965,
+            12.54,
+            -32,
+            46
+          ],
+          "9x16": [
+            23.7182,
+            46.80802,
+            12.62,
+            -32,
+            46
+          ]
+        }
+      },
+      "x-chapter": {
+        "en": "6 · The rest of the table",
+        "ro": "6 · Restul mesei"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.65248,
+          46.7944
+        ],
+        "zoom": 12.22,
+        "bearing": -40,
+        "pitch": 50
+      },
+      "duration": 5.9,
+      "title": {
+        "en": "Step back from the table",
+        "ro": "Un pas înapoi de la masă"
+      },
+      "text": {
+        "en": "The dish folds back into its mounds and every grain returns to its place. We counted the places. We drew the dish. The taste is yours to find. The plate shows places mapped in OpenStreetMap, not taste.",
+        "ro": "Felul se strânge înapoi în movile și fiecare bob se întoarce la locul lui. Am numărat locurile. Am desenat felul. Gustul îl afli tu. Farfuria arată locuri cartate în OpenStreetMap, nu gust."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "We counted the places. We drew the dish. The taste is yours to find.",
+            "ro": "Am numărat locurile. Am desenat felul. Gustul îl afli tu."
+          },
+          "start": 0.2
+        }
+      ],
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "cabbage",
+          "kernel": "gaussian",
+          "sigma": 375,
+          "cell": 30,
+          "breaks": [
+            10,
+            25,
+            50,
+            100
+          ],
+          "ramp": [
+            "#E3EBC2",
+            "#B4CC84",
+            "#6C9F58",
+            "#2C6440"
+          ],
+          "height": 700,
+          "center": [
+            23.5899,
+            46.7697
+          ],
+          "blockW": 13000,
+          "blockH": 9500,
+          "relief": 2,
+          "ripple": 0,
+          "veins": 1,
+          "grainSize": 24,
+          "leafAt": 0,
+          "leafEvery": 0,
+          "leafRise": 0,
+          "grainsAt": 0,
+          "grainsFall": 0,
+          "plate": true,
+          "plateR": 3900,
+          "ribs": 7,
+          "keyAzimuth": 275,
+          "keyElevation": 22,
+          "keySoft": 0.3,
+          "shadow": 0.5,
+          "ao": 0.4,
+          "grainPx": 6,
+          "env": true,
+          "aces": true,
+          "wall": true,
+          "wallAt": 3,
+          "wallBearing": -40,
+          "grains": false,
+          "spices": {
+            "enabled": true,
+            "at": 0,
+            "fall": 0,
+            "beyond": true
+          },
+          "flag": {
+            "enabled": true,
+            "at": 0,
+            "rise": 0,
+            "unfurl": 0
+          },
+          "windowOnDisc": 0.85,
+          "morphAt": 0.3,
+          "morph": 2,
+          "gather": true,
+          "gatherAt": 0.2,
+          "gatherFall": 2.3,
+          "fill": 0.25,
+          "neutral": true,
+          "scene": {
+            "light": {
+              "wallAt": 7.6,
+              "soft": 0.005
+            },
+            "wood": {
+              "dusk": 40
+            },
+            "sunset": 0.15,
+            "napkin": {
+              "onCloth": true,
+              "cutlery": true,
+              "color": "#F1EEE6",
+              "wide": [
+                -1.95,
+                -0.6
+              ],
+              "size": [
+                0.9,
+                2.2
+              ],
+              "turn": 4
+            },
+            "scale": {
+              "enabled": true
+            }
+          },
+          "form": "mounds",
+          "gatherBack": true,
+          "gobo": true,
+          "line": 1,
+          "moundTerrace": 0.22,
+          "moundEdge": 0.12,
+          "leafWave": 12,
+          "edgeGlow": 0.12,
+          "leaders": {
+            "enabled": true,
+            "at": 2.6,
+            "fade": 0.4,
+            "until": 4
+          }
+        },
+        "clipMap": {
+          "buildings": false
+        },
+        "camFor": {
+          "4x5": [
+            23.60154,
+            46.76493,
+            12.39,
+            -40,
+            50
+          ],
+          "9x16": [
+            23.60614,
+            46.76114,
+            12.39,
+            -40,
+            50
+          ]
+        }
+      },
+      "x-chapter": {
+        "en": "7 · Real or artifact?",
+        "ro": "7 · Real sau artefact?"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 12.7,
+        "bearing": -25,
+        "pitch": 45
+      },
+      "duration": 9,
+      "title": {
+        "ro": "Real sau artefact?",
+        "en": "Real or artifact?"
+      },
+      "text": {
+        "en": "The busiest places also hold most of everything else mapped: 58.5% of it. A busy center and uneven mapping look the same here; this map cannot tell them apart.",
+        "ro": "Locurile cele mai pline au și cea mai mare parte din tot restul cartat: 58,5%. Un centru aglomerat și o cartare inegală arată la fel aici; harta asta nu le poate deosebi."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The busiest places also hold most of everything else mapped.",
+            "ro": "Locurile cele mai pline au și cea mai mare parte din tot restul cartat."
+          },
+          "start": 2.5
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "density",
+          "kernel": "gaussian",
+          "sigma": 375,
+          "cell": 30,
+          "breaks": [
+            10,
+            25,
+            50,
+            100
+          ],
+          "height": 1100,
+          "terrace": 1,
+          "center": [
+            23.5899,
+            46.7697
+          ],
+          "blockW": 9600,
+          "blockH": 7200,
+          "plinth": 420,
+          "grainSize": 40,
+          "rise": 0,
+          "grains": false,
+          "top10": true,
+          "topAt": 2,
+          "topFade": 1.4
+        },
+        "clipMap": {
+          "buildings": false
+        }
+      },
+      "x-chart": "food-access.top_cells_share",
+      "x-chartStyle": {
+        "lit": [
+          "Restaurants, fast food and cafes"
+        ]
+      },
+      "x-chartHeadline": {
+        "en": "The {food-access.top10_fraction_pct}% of small cells with the most restaurants, fast food and cafes hold {food-access.top10_cells_eat_pct}% of them and {food-access.top10_cells_residents_pct}% of the residents",
+        "ro": "Cele {food-access.top10_fraction_pct}% dintre celulele mici cu cele mai multe restaurante, fast-food și cafenele au {food-access.top10_cells_eat_pct}% dintre ele și {food-access.top10_cells_residents_pct}% dintre locuitori"
+      },
+      "x-chartDek": {
+        "en": "In the {food-access.top10_fraction_pct}% of small cells of about {food-access.cell_km2} km² each with the most restaurants, fast food and cafes, among the {food-access.cells} that hold residents or mapped places, how much of each there is. Places mapped in OSM, residents modeled (GHS-POP). OpenStreetMap, extract of {dish-places.osm_data_date}.",
+        "ro": "În cele {food-access.top10_fraction_pct}% de celule mici, de aproximativ {food-access.cell_km2} km² fiecare, cu cele mai multe restaurante, fast-food și cafenele, din cele {food-access.cells} care au locuitori sau locuri cartate, cât din fiecare se află. Locuri cartate în OSM, locuitori modelați (GHS-POP). OpenStreetMap, extrasul din {dish-places.osm_data_date}."
+      },
+      "x-chapter": {
+        "en": "7 · Real or artifact?",
+        "ro": "7 · Real sau artefact?"
+      },
+      "x-fov": "portrait",
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5889,
+          46.7702
+        ],
+        "zoom": 15.4,
+        "bearing": -25,
+        "pitch": 45
+      },
+      "duration": 7.5,
+      "title": {
+        "en": "What the map does not know",
+        "ro": "Ce nu știe harta"
+      },
+      "text": {
+        "en": "And the map does not know the price, the taste, or who is still open. Of the 846 places to eat and drink, 349 have opening hours the map can read and 27 have hours it cannot; the rest have none. Unknown is not closed.",
+        "ro": "Iar harta nu știe prețul, gustul și nici cine mai e deschis. Din cele 846 de locuri unde se mănâncă și se bea, 349 au un program pe care harta îl poate citi, iar 27 unul pe care nu îl poate citi; restul nu au niciunul. Necunoscut nu înseamnă închis."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "And the map does not know the price, the taste, or who is still open.",
+            "ro": "Iar harta nu știe prețul, gustul și nici cine mai e deschis."
+          },
+          "start": 0.8
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "grains",
+          "grainSize": 9
+        }
+      },
+      "x-chapter": {
+        "en": "7 · Real or artifact?",
+        "ro": "7 · Real sau artefact?"
+      },
+      "x-photoCard": {
+        "id": "sweets",
+        "src": "data/cluj-napoca/photos/23/sweets.jpg",
+        "key": "photos-23",
+        "at": 2,
+        "side": "right"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5889,
+          46.7702
+        ],
+        "zoom": 15.2,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 8,
+      "title": {
+        "en": "Open on Sunday?",
+        "ro": "Deschis duminica?"
+      },
+      "text": {
+        "en": "Open on Sunday? The map's clock is set to a Sunday at lunchtime: the solid dots are open by their mapped hours, the faint ones closed, the ones in between have no hours the map can read. Unknown is not closed.",
+        "ro": "Deschis duminica? Ceasul hărții e pus pe o duminică la prânz: punctele pline sunt deschise după programul cartat, cele șterse închise, cele dintre ele nu au un program pe care harta să îl poată citi. Necunoscut nu înseamnă închis."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "On a Sunday at lunchtime: open, closed, or simply unknown.",
+            "ro": "Duminica la prânz: deschis, închis sau pur și simplu necunoscut."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "grains",
+          "grainSize": 9
+        }
+      },
+      "x-t": "2026-11-29T13:00",
+      "x-photoCard": {
+        "id": "terrace",
+        "src": "data/cluj-napoca/photos/23/terrace.jpg",
+        "key": "photos-23",
+        "side": "right"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.58873,
+          46.76973
+        ],
+        "zoom": 15.6,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 8,
+      "title": {
+        "en": "When the city fills up",
+        "ro": "Când se umple orașul"
+      },
+      "text": {
+        "en": "Electric Castle in July, at Bonțida, Untold in August, and the Christmas market in Piața Unirii from late November to New Year. A calendar, not a layer of the map: the dates come from the press and change every year, so check them before you go.",
+        "ro": "Electric Castle în iulie, la Bonțida, Untold în august și târgul de Crăciun din Piața Unirii, de la sfârșitul lui noiembrie până la Anul Nou. Un calendar, nu un strat al hărții: datele vin din presă și se schimbă în fiecare an, așa că verifică-le înainte să pleci."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Festivals in July and August, the Christmas market from late November.",
+            "ro": "Festivaluri în iulie și august, târgul de Crăciun de la sfârșitul lui noiembrie."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-video": false,
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "grains",
+          "grainSize": 9
+        }
+      },
+      "x-photoCard": {
+        "id": "christmas-market",
+        "src": "data/cluj-napoca/photos/23/christmas-market.jpg",
+        "key": "photos-23",
+        "side": "left"
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.65248,
+          46.7944
+        ],
+        "zoom": 12.22,
+        "bearing": -40,
+        "pitch": 50
+      },
+      "duration": 3.5,
+      "title": {
+        "en": "Which table would you add?",
+        "ro": "Ce masă ai adăuga?"
+      },
+      "text": {
+        "en": "Which table would you add to it? The map shows what volunteers mapped in OpenStreetMap: mapped places, not taste. If yours is missing, you can add it.",
+        "ro": "Ce masă ai adăuga tu? Harta arată ce au cartat voluntarii în OpenStreetMap: locuri cartate, nu gust. Dacă al tău lipsește, îl poți adăuga."
+      },
+      "layers": {
+        "paine-ursus::paine-ursus-halo": {
+          "visible": false
+        },
+        "paine-ursus::paine-ursus": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Which table would you add?",
+            "ro": "Ce masă ai adăuga tu?"
+          },
+          "start": 0.3,
+          "end": 3.2
+        }
+      ],
+      "x-effects": {
+        "tasteRelief": {
+          "enabled": true,
+          "content": "cabbage",
+          "kernel": "gaussian",
+          "sigma": 375,
+          "cell": 30,
+          "breaks": [
+            10,
+            25,
+            50,
+            100
+          ],
+          "ramp": [
+            "#E3EBC2",
+            "#B4CC84",
+            "#6C9F58",
+            "#2C6440"
+          ],
+          "height": 700,
+          "center": [
+            23.5899,
+            46.7697
+          ],
+          "blockW": 13000,
+          "blockH": 9500,
+          "relief": 2,
+          "ripple": 0,
+          "veins": 1,
+          "grainSize": 24,
+          "leafAt": 0,
+          "leafEvery": 0,
+          "leafRise": 0,
+          "grainsAt": 0,
+          "grainsFall": 0,
+          "plate": true,
+          "plateR": 3900,
+          "ribs": 7,
+          "keyAzimuth": 275,
+          "keyElevation": 22,
+          "keySoft": 0.3,
+          "shadow": 0.5,
+          "ao": 0.4,
+          "grainPx": 6,
+          "env": true,
+          "aces": true,
+          "wall": true,
+          "wallAt": 3,
+          "wallBearing": -40,
+          "grains": false,
+          "spices": {
+            "enabled": true,
+            "at": 0,
+            "fall": 0,
+            "beyond": true
+          },
+          "flag": {
+            "enabled": true,
+            "at": 0,
+            "rise": 0,
+            "unfurl": 0
+          },
+          "windowOnDisc": 0.85,
+          "fill": 0.25,
+          "neutral": true,
+          "scene": {
+            "light": {
+              "wallAt": 7.6,
+              "soft": 0.005
+            },
+            "wood": {
+              "dusk": 40
+            },
+            "sunset": 0.15,
+            "napkin": {
+              "onCloth": true,
+              "cutlery": true,
+              "color": "#F1EEE6",
+              "wide": [
+                -1.95,
+                -0.6
+              ],
+              "size": [
+                0.9,
+                2.2
+              ],
+              "turn": 4
+            },
+            "scale": {
+              "enabled": true
+            }
+          },
+          "form": "mounds",
+          "gobo": true,
+          "line": 1,
+          "moundTerrace": 0.22,
+          "moundEdge": 0.12,
+          "leafWave": 12,
+          "edgeGlow": 0.12
+        },
+        "clipMap": {
+          "buildings": false
+        },
+        "camFor": {
+          "4x5": [
+            23.60154,
+            46.76493,
+            12.39,
+            -40,
+            50
+          ],
+          "9x16": [
+            23.60614,
+            46.76114,
+            12.39,
+            -40,
+            50
+          ]
+        }
+      },
+      "x-modules": []
+    }
+  ]
+}

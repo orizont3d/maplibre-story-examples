@@ -1,0 +1,3444 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "21-osm-cluj-v6",
+  "title": {
+    "en": "What to do around Cluj-Napoca",
+    "ro": "Ce poți face în jurul Clujului-Napoca"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "teren-turistic",
+  "x-audio": {
+    "src": "music/jean-paul-v-ballade-a-travers-les-usa-315736.mp3",
+    "credit": "Music: Jean-Paul-V (Pixabay)",
+    "license": "Pixabay Content License, ID 315736"
+  },
+  "x-modules": [
+    "relief",
+    "limite-admin",
+    "arii-protejate-tur",
+    "drumuri-moto",
+    "partii",
+    "trasee-tur",
+    "semne-tur",
+    "activitati",
+    "locuri-tur",
+    "etichete-tur",
+    "limite-2011",
+    "nume-inzel",
+    "ortofoto-lin",
+    "sectiune-chei",
+    "izocrone-mers"
+  ],
+  "x-cover": {
+    "step": 0,
+    "at": 0.7,
+    "text": {
+      "en": "What to do around Cluj-Napoca?",
+      "ro": "Ce poți face în jurul Clujului-Napoca?"
+    },
+    "dek": {
+      "en": "Day 21 · OpenStreetMap",
+      "ro": "Ziua 21 · OpenStreetMap"
+    }
+  },
+  "x-card": {
+    "conclusion": {
+      "text": {
+        "en": "What we know about the trails is what volunteers mapped. Almost every one of the {hiking-around.routes} has a name ({hiking-around.with_name_pct}%) and a mark ({hiking-around.with_symbol_pct}%), {hiking-around.with_check_date_pct}% a check date.",
+        "ro": "Ce știm despre trasee e ce au cartat voluntarii. Aproape toate cele {hiking-around.routes} au nume ({hiking-around.with_name_pct}%) și marcaj ({hiking-around.with_symbol_pct}%), {hiking-around.with_check_date_pct}% o dată de verificare."
+      },
+      "layer": "hiking-around"
+    }
+  },
+  "x-t": "2026-11-21T12:00",
+  "x-clip": {
+    "text": "short",
+    "endHold": 1,
+    "endingFly": 3.5,
+    "maxSeconds": {
+      "tiktok": 90,
+      "mastodon": 90
+    },
+    "furniture": "tourist",
+    "layout": "harta-turistica",
+    "zoneMap": {
+      "labels": "data/cluj-napoca/tour-labels.geojson",
+      "photos": "data/cluj-napoca/photos-chei.geojson",
+      "country": "data/cluj-napoca/romania-counties.geojson",
+      "zones": "data/cluj-napoca/tour-zones-outline.geojson",
+      "region": "data/cluj-napoca/tour-region.geojson",
+      "lines": "data/cluj-napoca/overview-lines.geojson",
+      "trails": "data/cluj-napoca/hiking-around.geojson",
+      "protected": "data/cluj-napoca/protected-areas.geojson",
+      "admin": "data/cluj-napoca/tour-admin.geojson",
+      "city": [
+        23.5899,
+        46.7697
+      ],
+      "bbox": [
+        22.95,
+        46.28,
+        23.9,
+        46.86
+      ],
+      "marks": [
+        {
+          "name": "Cluj-Napoca",
+          "at": [
+            23.5899,
+            46.7697
+          ],
+          "kind": "town"
+        },
+        {
+          "name": "Turda",
+          "at": [
+            23.7848,
+            46.5677
+          ],
+          "kind": "town"
+        },
+        {
+          "name": "Aiud",
+          "at": [
+            23.7186,
+            46.3087
+          ],
+          "kind": "town"
+        },
+        {
+          "name": "Cluj County",
+          "at": [
+            23.25,
+            46.8
+          ],
+          "kind": "county"
+        },
+        {
+          "name": "Alba",
+          "at": [
+            23.25,
+            46.35
+          ],
+          "kind": "county"
+        }
+      ],
+      "short": {
+        "chei": "Chei Aiud",
+        "rimetea": "Rimetea",
+        "turzii": "Chei Turzii",
+        "baisoara": "Băișoara",
+        "marisel": "Mărișel",
+        "tarnita": "Tarnița",
+        "faget": "Făget",
+        "cluj": "Cluj-Napoca"
+      }
+    },
+    "lineScaleTall": 0.85,
+    "sourceBottom": {
+      "4x5": 0.035,
+      "16x9": 0.03,
+      "9x16": 0.15
+    },
+    "sourceCenter": true,
+    "sourcesTall": {
+      "en": "OpenStreetMap, Copernicus, ANCPI, MMAP, EEA, GBIF, MApN, LAKI II; Photos: Cristina Alexa, Partonez, M. Dumke, G. Rusu · Music: Jean-Paul-V (Pixabay)",
+      "ro": "OpenStreetMap, Copernicus, ANCPI, MMAP, EEA, GBIF, MApN, LAKI II; Foto: Cristina Alexa, Partonez, M. Dumke, G. Rusu · Muzică: Jean-Paul-V (Pixabay)"
+    },
+    "endNoSources": true
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.55,
+          46.575
+        ],
+        "zoom": 10,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 6,
+      "title": {
+        "en": "The trails around Cluj-Napoca",
+        "ro": "Traseele din jurul Clujului-Napoca"
+      },
+      "text": {
+        "en": "Every marked trail within 45 km of Cluj-Napoca, in the color of its mark, on the terrain.",
+        "ro": "Toate traseele marcate pe 45 km în jurul Clujului-Napoca, în culoarea marcajului, pe relief."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "limite-admin::limite-judet": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-linie": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-nume": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-halo": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto-casing": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto-neasfaltat": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto-necunoscut": {
+          "visible": false
+        },
+        "partii::partii-casing": {
+          "visible": true
+        },
+        "partii::partii": {
+          "visible": true
+        },
+        "partii::partii-instalatii": {
+          "visible": true
+        },
+        "trasee-tur::tur-halo": {
+          "visible": true
+        },
+        "trasee-tur::tur-casing": {
+          "visible": true
+        },
+        "trasee-tur::tur-galben-casing": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur-secundar": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-start": {
+          "visible": false
+        },
+        "semne-tur::semne-tur-scut": {
+          "visible": false
+        },
+        "semne-tur::semne-tur-varf": {
+          "visible": false
+        },
+        "activitati::activitati": {
+          "visible": false
+        },
+        "activitati::activitati-trasee": {
+          "visible": false
+        },
+        "locuri-tur::locuri-tur-nume": {
+          "visible": true
+        },
+        "etichete-tur::etichete-tur-rau": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-varf": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-sat": {
+          "visible": false
+        },
+        "limite-2011::limite-2011": {
+          "visible": false
+        },
+        "nume-inzel::nume-inzel": {
+          "visible": false
+        },
+        "ortofoto-lin::ortofoto-lin": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-halo": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-capete": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-litere": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-3": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-2": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-1": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-0": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-drum": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Around Cluj-Napoca: gorges, ridges, old villages, 84 trails. Come along.",
+            "ro": "Lângă Cluj-Napoca: chei, creste, sate vechi, 84 de trasee. Hai cu noi."
+          },
+          "start": 0.4,
+          "end": 5.75
+        }
+      ],
+      "x-effects": {
+        "labels": [
+          "Cluj-Napoca",
+          "Turda",
+          "Aiud",
+          "Câmpia Turzii",
+          "Arieș",
+          "Someșul Mic"
+        ],
+        "contourLines": {
+          "enabled": false
+        },
+        "protectedNames": [
+          "Parcul Natural Apuseni"
+        ],
+        "legend": [
+          {
+            "t": "mark",
+            "color": "red",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "blue",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "yellow",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "county"
+          }
+        ],
+        "minorLabels": [
+          {
+            "name": "Cheile Turenilor",
+            "at": [
+              23.7127,
+              46.6043
+            ],
+            "kind": "place"
+          },
+          {
+            "name": "Mărișel",
+            "at": [
+              23.1155,
+              46.6831
+            ],
+            "kind": "place"
+          },
+          {
+            "name": "Muntele Mare",
+            "at": [
+              23.2374,
+              46.4903
+            ],
+            "kind": "peak"
+          },
+          {
+            "name": "Scărița-Belioara",
+            "at": [
+              23.3757,
+              46.4973
+            ],
+            "kind": "place"
+          },
+          {
+            "name": "Piatra Secuiului",
+            "at": [
+              23.5877,
+              46.4464
+            ],
+            "kind": "peak"
+          },
+          {
+            "name": "Lacul Fântânele",
+            "at": [
+              23.0313,
+              46.6816
+            ],
+            "kind": "water"
+          },
+          {
+            "name": "Huda lui Papară",
+            "at": [
+              23.4612,
+              46.3776
+            ],
+            "kind": "place"
+          }
+        ]
+      },
+      "x-modules": [
+        "relief",
+        "limite-admin",
+        "arii-protejate-tur",
+        "partii",
+        "trasee-tur",
+        "locuri-tur"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.58654,
+          46.3791
+        ],
+        "zoom": 13.75,
+        "bearing": 15,
+        "pitch": 55
+      },
+      "duration": 13,
+      "title": {
+        "en": "Cheile Aiudului",
+        "ro": "Cheile Aiudului"
+      },
+      "text": {
+        "en": "Cheile Aiudului and its marked trails.",
+        "ro": "Cheile Aiudului și traseele lor marcate."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "limite-admin::limite-judet": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-linie": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-nume": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-halo": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-casing": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-neasfaltat": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-necunoscut": {
+          "visible": true
+        },
+        "partii::partii-casing": {
+          "visible": true
+        },
+        "partii::partii": {
+          "visible": true
+        },
+        "partii::partii-instalatii": {
+          "visible": true
+        },
+        "trasee-tur::tur-halo": {
+          "visible": true
+        },
+        "trasee-tur::tur-casing": {
+          "visible": true
+        },
+        "trasee-tur::tur-galben-casing": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur-secundar": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-start": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-scut": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-varf": {
+          "visible": true
+        },
+        "activitati::activitati": {
+          "visible": true
+        },
+        "activitati::activitati-trasee": {
+          "visible": true
+        },
+        "locuri-tur::locuri-tur-nume": {
+          "visible": true
+        },
+        "etichete-tur::etichete-tur-rau": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-varf": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-sat": {
+          "visible": false
+        },
+        "limite-2011::limite-2011": {
+          "visible": true
+        },
+        "nume-inzel::nume-inzel": {
+          "visible": true
+        },
+        "ortofoto-lin::ortofoto-lin": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-halo": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-capete": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-litere": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-3": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-2": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-1": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-0": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-drum": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "We start in Cheile Aiudului, a limestone gorge with marked trails all around it.",
+            "ro": "Începem cu Cheile Aiudului, tăiate în calcar, cu trasee marcate de jur împrejur."
+          },
+          "start": 0.4,
+          "end": 6.1
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Along the road: climbing walls, wild flowers, falcons and lizards, and an old garrison castle.",
+            "ro": "De-a lungul drumului: pereți de cățărare, flori sălbatice, șoimi și gușteri, și un fost castel-garnizoană."
+          },
+          "start": 6.4,
+          "end": 12.75
+        }
+      ],
+      "x-effects": {
+        "trailZone": "chei",
+        "highlightTrails": [
+          "r/9706040"
+        ],
+        "photoIds": [
+          "castel-2025",
+          "chei8-camping",
+          "chei9",
+          "chei1",
+          "chei23",
+          "lacerta-viridis",
+          "falco-peregrinus",
+          "dictamnus-albus"
+        ],
+        "castel": true,
+        "circuit": {
+          "line": [
+            [
+              23.59121,
+              46.39187
+            ],
+            [
+              23.59046,
+              46.39066
+            ],
+            [
+              23.58931,
+              46.38958
+            ],
+            [
+              23.58883,
+              46.38829
+            ],
+            [
+              23.58857,
+              46.38703
+            ],
+            [
+              23.58855,
+              46.38573
+            ],
+            [
+              23.58818,
+              46.38442
+            ],
+            [
+              23.58817,
+              46.38322
+            ],
+            [
+              23.58898,
+              46.38208
+            ],
+            [
+              23.58927,
+              46.38077
+            ],
+            [
+              23.58899,
+              46.37948
+            ],
+            [
+              23.58913,
+              46.37818
+            ],
+            [
+              23.58902,
+              46.37693
+            ],
+            [
+              23.58954,
+              46.37656
+            ],
+            [
+              23.59118,
+              46.376
+            ],
+            [
+              23.59274,
+              46.37593
+            ],
+            [
+              23.59295,
+              46.37482
+            ],
+            [
+              23.59187,
+              46.37372
+            ],
+            [
+              23.5918,
+              46.37245
+            ],
+            [
+              23.59106,
+              46.37122
+            ],
+            [
+              23.59119,
+              46.37017
+            ],
+            [
+              23.59074,
+              46.36888
+            ],
+            [
+              23.59001,
+              46.36867
+            ],
+            [
+              23.58846,
+              46.36948
+            ],
+            [
+              23.5878,
+              46.37073
+            ],
+            [
+              23.58735,
+              46.37192
+            ],
+            [
+              23.58637,
+              46.37307
+            ],
+            [
+              23.58502,
+              46.37401
+            ],
+            [
+              23.58377,
+              46.37505
+            ],
+            [
+              23.58293,
+              46.3762
+            ],
+            [
+              23.58271,
+              46.37755
+            ],
+            [
+              23.58238,
+              46.37884
+            ],
+            [
+              23.58187,
+              46.38009
+            ],
+            [
+              23.5815,
+              46.3814
+            ],
+            [
+              23.58116,
+              46.3827
+            ],
+            [
+              23.57993,
+              46.38372
+            ],
+            [
+              23.58052,
+              46.38445
+            ],
+            [
+              23.58193,
+              46.38533
+            ],
+            [
+              23.58242,
+              46.38638
+            ],
+            [
+              23.58388,
+              46.38695
+            ],
+            [
+              23.58382,
+              46.38794
+            ],
+            [
+              23.58257,
+              46.38883
+            ],
+            [
+              23.58165,
+              46.38952
+            ],
+            [
+              23.58104,
+              46.39049
+            ],
+            [
+              23.58191,
+              46.39155
+            ],
+            [
+              23.58275,
+              46.39274
+            ],
+            [
+              23.58133,
+              46.39336
+            ],
+            [
+              23.58085,
+              46.39441
+            ],
+            [
+              23.58148,
+              46.39542
+            ],
+            [
+              23.58319,
+              46.39554
+            ],
+            [
+              23.58459,
+              46.39607
+            ],
+            [
+              23.58333,
+              46.39696
+            ],
+            [
+              23.5839,
+              46.39808
+            ],
+            [
+              23.58553,
+              46.3986
+            ],
+            [
+              23.58729,
+              46.39863
+            ],
+            [
+              23.58907,
+              46.39884
+            ],
+            [
+              23.59058,
+              46.39806
+            ],
+            [
+              23.59179,
+              46.39701
+            ],
+            [
+              23.59303,
+              46.39596
+            ],
+            [
+              23.59329,
+              46.39464
+            ],
+            [
+              23.59284,
+              46.39333
+            ],
+            [
+              23.59173,
+              46.39223
+            ],
+            [
+              23.59115,
+              46.39162
+            ]
+          ],
+          "name": "Circuit Cheile Vălișoarei",
+          "km": 9.23
+        },
+        "iconNames": [
+          "Hornul cu Spini",
+          "Fisura Centrală",
+          "Școală",
+          "Camping Cheile Trascăului"
+        ],
+        "iconKinds": [
+          "climb",
+          "camp",
+          "cave"
+        ],
+        "labels": [
+          "Poiana Aiudului"
+        ],
+        "protectedNames": [
+          "Cheile Vălișoarei"
+        ],
+        "legend": [
+          {
+            "t": "mark",
+            "color": "red",
+            "shapes": [
+              "triangle"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "blue",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "yellow",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "paved"
+          },
+          {
+            "t": "unpaved"
+          },
+          {
+            "t": "protected"
+          },
+          {
+            "t": "shapes"
+          },
+          {
+            "t": "icons",
+            "kinds": [
+              "climb",
+              "camp",
+              "cave"
+            ]
+          }
+        ],
+        "photosAt": 6.4,
+        "protectedLabel": {
+          "en": "Cheile Vălișoarei Nature Reserve",
+          "ro": "Rezervația naturală Cheile Vălișoarei"
+        }
+      },
+      "x-capsScale": 6,
+      "x-flyCaps": 2,
+      "x-key": {
+        "title": {
+          "en": "Cheile Aiudului",
+          "ro": "Cheile Aiudului"
+        },
+        "corner": "top-left",
+        "scale": 0.85,
+        "items": [
+          {
+            "color": "#e5322d",
+            "shape": "line",
+            "label": {
+              "en": "{tour-zones.zone_chei_routes} marked trails, {tour-zones.zone_chei_km} km",
+              "ro": "{tour-zones.zone_chei_routes} trasee marcate, {tour-zones.zone_chei_km} km"
+            }
+          },
+          {
+            "color": "#13202a",
+            "shape": "dot",
+            "label": {
+              "en": "To see: the climbing walls (Hornul cu Spini, Fisura Centrală), the campsite by the road",
+              "ro": "De văzut: pereții de cățărare (Hornul cu Spini, Fisura Centrală), campingul de lângă drum"
+            }
+          },
+          {
+            "color": "",
+            "shape": "line",
+            "label": {
+              "en": "By motorcycle: DJ107M",
+              "ro": "Cu motocicleta: DJ107M"
+            }
+          }
+        ],
+        "at": 0.3
+      },
+      "x-elevation": {
+        "src": "data/cluj-napoca/focus-trails.json",
+        "trail": "r/9706040",
+        "still": true,
+        "title": {
+          "en": "Circuit Cheile Vălișoarei",
+          "ro": "Circuit Cheile Vălișoarei"
+        },
+        "color": "#00b8d9"
+      },
+      "x-ease": "linear",
+      "x-modules": [
+        "relief",
+        "limite-admin",
+        "arii-protejate-tur",
+        "limite-2011",
+        "drumuri-moto",
+        "partii",
+        "trasee-tur",
+        "semne-tur",
+        "activitati",
+        "locuri-tur",
+        "nume-inzel"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5758,
+          46.3784
+        ],
+        "zoom": 14.2,
+        "bearing": 161.2,
+        "pitch": 62
+      },
+      "duration": 9,
+      "title": {
+        "en": "The road through the gorge",
+        "ro": "Drumul prin chei"
+      },
+      "text": {
+        "en": "The road through the gorge, filmed from my motorcycle on 19 October 2024; the point follows the camera's own GPS. A road, not a marked trail.",
+        "ro": "Drumul prin chei, filmat de pe motocicleta mea pe 19 octombrie 2024; punctul urmează GPS-ul camerei. Un drum, nu un traseu marcat."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "limite-admin::limite-judet": {
+          "visible": false
+        },
+        "arii-protejate-tur::arii-linie": {
+          "visible": false
+        },
+        "arii-protejate-tur::arii-nume": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto-halo": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-casing": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-neasfaltat": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-necunoscut": {
+          "visible": true
+        },
+        "partii::partii-casing": {
+          "visible": false
+        },
+        "partii::partii": {
+          "visible": false
+        },
+        "partii::partii-instalatii": {
+          "visible": false
+        },
+        "trasee-tur::tur-halo": {
+          "visible": true
+        },
+        "trasee-tur::tur-casing": {
+          "visible": true
+        },
+        "trasee-tur::tur-galben-casing": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur-secundar": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-start": {
+          "visible": false
+        },
+        "semne-tur::semne-tur-scut": {
+          "visible": false
+        },
+        "semne-tur::semne-tur-varf": {
+          "visible": false
+        },
+        "activitati::activitati": {
+          "visible": false
+        },
+        "activitati::activitati-trasee": {
+          "visible": false
+        },
+        "locuri-tur::locuri-tur-nume": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-rau": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-varf": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-sat": {
+          "visible": false
+        },
+        "limite-2011::limite-2011": {
+          "visible": true
+        },
+        "nume-inzel::nume-inzel": {
+          "visible": true
+        },
+        "ortofoto-lin::ortofoto-lin": {
+          "visible": true
+        },
+        "sectiune-chei::sectiune-chei-halo": {
+          "visible": true
+        },
+        "sectiune-chei::sectiune-chei": {
+          "visible": true
+        },
+        "sectiune-chei::sectiune-chei-capete": {
+          "visible": true
+        },
+        "sectiune-chei::sectiune-chei-litere": {
+          "visible": true
+        },
+        "izocrone-mers::izocrone-arie-3": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-2": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-1": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-0": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-drum": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "I rode through it in October 2024, on the road along the stream.",
+            "ro": "Am trecut pe aici cu motocicleta în octombrie 2024, pe drumul de lângă pârâu."
+          },
+          "start": 0.4,
+          "end": 8.75
+        }
+      ],
+      "x-effects": {
+        "orthoWindow": {
+          "at": 0,
+          "fade": 1,
+          "hold": 7
+        },
+        "contourLines": {
+          "enabled": false
+        },
+        "rideReveal": true,
+        "rideLine": [
+          [
+            23.562226,
+            46.387846
+          ],
+          [
+            23.562583,
+            46.387562
+          ],
+          [
+            23.562907,
+            46.387358
+          ],
+          [
+            23.563167,
+            46.387279
+          ],
+          [
+            23.563308,
+            46.387274
+          ],
+          [
+            23.563724,
+            46.387343
+          ],
+          [
+            23.564829,
+            46.387667
+          ],
+          [
+            23.565416,
+            46.387792
+          ],
+          [
+            23.56648,
+            46.38787
+          ],
+          [
+            23.567252,
+            46.387851
+          ],
+          [
+            23.573842,
+            46.386686
+          ],
+          [
+            23.574144,
+            46.38662
+          ],
+          [
+            23.574555,
+            46.386453
+          ],
+          [
+            23.577154,
+            46.385114
+          ],
+          [
+            23.577498,
+            46.384909
+          ],
+          [
+            23.578158,
+            46.384357
+          ],
+          [
+            23.579341,
+            46.383218
+          ],
+          [
+            23.579873,
+            46.382899
+          ],
+          [
+            23.580223,
+            46.382755
+          ],
+          [
+            23.580717,
+            46.382606
+          ],
+          [
+            23.580832,
+            46.382555
+          ],
+          [
+            23.580995,
+            46.382419
+          ],
+          [
+            23.582588,
+            46.37932
+          ],
+          [
+            23.582732,
+            46.378965
+          ],
+          [
+            23.58278,
+            46.378691
+          ],
+          [
+            23.582657,
+            46.378165
+          ],
+          [
+            23.582677,
+            46.3778
+          ],
+          [
+            23.582975,
+            46.37594
+          ],
+          [
+            23.583035,
+            46.375693
+          ],
+          [
+            23.583108,
+            46.375547
+          ],
+          [
+            23.583304,
+            46.375347
+          ],
+          [
+            23.583741,
+            46.375085
+          ],
+          [
+            23.584052,
+            46.374848
+          ],
+          [
+            23.585136,
+            46.373868
+          ],
+          [
+            23.585311,
+            46.37375
+          ],
+          [
+            23.585954,
+            46.373457
+          ],
+          [
+            23.586736,
+            46.372743
+          ],
+          [
+            23.587162,
+            46.372055
+          ],
+          [
+            23.587582,
+            46.371776
+          ],
+          [
+            23.587763,
+            46.371523
+          ],
+          [
+            23.587809,
+            46.371388
+          ],
+          [
+            23.587815,
+            46.371248
+          ],
+          [
+            23.587697,
+            46.370776
+          ],
+          [
+            23.587779,
+            46.370498
+          ],
+          [
+            23.587972,
+            46.370121
+          ],
+          [
+            23.588234,
+            46.369844
+          ],
+          [
+            23.588427,
+            46.369551
+          ],
+          [
+            23.589246,
+            46.369044
+          ],
+          [
+            23.589322,
+            46.36906
+          ],
+          [
+            23.58933,
+            46.368947
+          ]
+        ],
+        "rideSpeed": 412.9,
+        "trailZone": "chei",
+        "iconNames": [
+          "Hornul cu Spini",
+          "Fisura Centrală",
+          "Școală",
+          "Camping Cheile Trascăului"
+        ],
+        "iconKinds": [
+          "climb",
+          "camp",
+          "cave"
+        ],
+        "labels": [
+          "Poiana Aiudului"
+        ],
+        "protectedNames": [
+          "Cheile Vălișoarei"
+        ],
+        "legend": [
+          {
+            "t": "ride"
+          },
+          {
+            "t": "mark",
+            "color": "red",
+            "shapes": [
+              "triangle"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "blue",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "yellow",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "paved"
+          },
+          {
+            "t": "unpaved"
+          },
+          {
+            "t": "protected"
+          },
+          {
+            "t": "icons",
+            "kinds": [
+              "climb",
+              "camp",
+              "cave"
+            ]
+          }
+        ],
+        "rideFilm": [
+          [
+            23.581884,
+            46.38061
+          ],
+          [
+            23.581909,
+            46.380553
+          ],
+          [
+            23.581936,
+            46.38049
+          ],
+          [
+            23.581965,
+            46.380423
+          ],
+          [
+            23.581995,
+            46.380357
+          ],
+          [
+            23.582029,
+            46.380288
+          ],
+          [
+            23.582064,
+            46.380215
+          ],
+          [
+            23.582102,
+            46.380136
+          ],
+          [
+            23.582141,
+            46.380059
+          ],
+          [
+            23.582179,
+            46.379986
+          ],
+          [
+            23.582223,
+            46.379902
+          ],
+          [
+            23.582263,
+            46.379822
+          ],
+          [
+            23.582303,
+            46.37974
+          ],
+          [
+            23.582349,
+            46.379654
+          ],
+          [
+            23.582389,
+            46.379574
+          ],
+          [
+            23.582435,
+            46.379494
+          ]
+        ]
+      },
+      "x-entry": "dissolve",
+      "x-dissolveS": 0.5,
+      "x-cut": true,
+      "x-elevation": {
+        "src": "data/cluj-napoca/section-chei-profile.json",
+        "trail": "section-chei",
+        "still": true,
+        "ends": [
+          "A",
+          "A'"
+        ]
+      },
+      "x-image": {
+        "src": "data/cheile-aiudului/gopro-b.mp4",
+        "key": "own-gps-chei",
+        "alt": {
+          "en": "My GoPro on the motorcycle, on the road through the gorge, the walls against the sun, 19 October 2024",
+          "ro": "GoPro-ul meu pe motocicletă, pe drumul prin chei, pereții în contra soarelui, 19 octombrie 2024"
+        },
+        "credit": "Own GoPro footage, 19 Oct 2024",
+        "caption": {
+          "en": "My ride, Cheile Aiudului, 19 October 2024",
+          "ro": "Drumul meu, Cheile Aiudului, 19 octombrie 2024"
+        },
+        "inset": {
+          "width": 0.28,
+          "alpha": 1,
+          "seconds": 0.1,
+          "hold": 0,
+          "side": "top-right"
+        },
+        "fadeIn": 0.4
+      },
+      "x-modules": [
+        "relief",
+        "ortofoto-lin",
+        "limite-2011",
+        "drumuri-moto",
+        "trasee-tur",
+        "sectiune-chei",
+        "nume-inzel"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.52688,
+          46.45072
+        ],
+        "zoom": 12.54,
+        "bearing": 20,
+        "pitch": 55
+      },
+      "duration": 6.5,
+      "title": {
+        "en": "Rimetea",
+        "ro": "Rimetea"
+      },
+      "text": {
+        "en": "Rimetea and its marked trails.",
+        "ro": "Rimetea și traseele marcate din jur."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "limite-admin::limite-judet": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-linie": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-nume": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-halo": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-casing": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-neasfaltat": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-necunoscut": {
+          "visible": true
+        },
+        "partii::partii-casing": {
+          "visible": true
+        },
+        "partii::partii": {
+          "visible": true
+        },
+        "partii::partii-instalatii": {
+          "visible": true
+        },
+        "trasee-tur::tur-halo": {
+          "visible": true
+        },
+        "trasee-tur::tur-casing": {
+          "visible": true
+        },
+        "trasee-tur::tur-galben-casing": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur-secundar": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-start": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-scut": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-varf": {
+          "visible": true
+        },
+        "activitati::activitati": {
+          "visible": true
+        },
+        "activitati::activitati-trasee": {
+          "visible": true
+        },
+        "locuri-tur::locuri-tur-nume": {
+          "visible": true
+        },
+        "etichete-tur::etichete-tur-rau": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-varf": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-sat": {
+          "visible": false
+        },
+        "limite-2011::limite-2011": {
+          "visible": false
+        },
+        "nume-inzel::nume-inzel": {
+          "visible": false
+        },
+        "ortofoto-lin::ortofoto-lin": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-halo": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-capete": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-litere": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-3": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-2": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-1": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-0": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-drum": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Over the hill sits Rimetea, under Piatra Secuiului, with trails up to the ridge.",
+            "ro": "Peste deal e Rimetea, sub Piatra Secuiului, cu trasee până pe creastă."
+          },
+          "start": 0.4,
+          "end": 6.25
+        }
+      ],
+      "x-effects": {
+        "trailZone": "rimetea",
+        "iconKinds": [
+          "castle",
+          "cave"
+        ],
+        "labels": [
+          "Rimetea",
+          "Colțești",
+          "Piatra Secuiului",
+          "Arieș"
+        ],
+        "trailList": {
+          "title": {
+            "en": "Trails here",
+            "ro": "Traseele de aici"
+          },
+          "more": 4,
+          "rows": [
+            {
+              "color": "blue",
+              "shape": "cross",
+              "name": "Rimetea - Colțești - Vidolm",
+              "km": 24.2,
+              "climb": 1000,
+              "time": "≈ 7 h 45"
+            },
+            {
+              "color": "yellow",
+              "shape": "cross",
+              "name": "Rimetea - Vf. Ugerului - Lunca Arieșului",
+              "km": 13,
+              "climb": 590,
+              "time": "≈ 4 h 15"
+            },
+            {
+              "color": "blue",
+              "shape": "triangle",
+              "name": "Centrul de Informare Turistică Rimetea - Fânațu Mare - sub Colții Trascăului",
+              "km": 5.4,
+              "climb": 260,
+              "time": "≈ 1 h 45"
+            },
+            {
+              "color": "red",
+              "shape": "triangle",
+              "name": "Rimetea - Portalul Kőluk - Colțești",
+              "km": 4.7,
+              "climb": 180,
+              "time": "≈ 1 h 30"
+            },
+            {
+              "color": "yellow",
+              "shape": "triangle",
+              "name": "Rimetea - Minele de Fier medievale - șa sub Vf. Corbu",
+              "km": 4.6,
+              "climb": 130,
+              "time": "≈ 1 h 20"
+            }
+          ]
+        },
+        "legend": [
+          {
+            "t": "mark",
+            "color": "red",
+            "shapes": [
+              "triangle"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "blue",
+            "shapes": [
+              "cross"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "yellow",
+            "shapes": [
+              "cross"
+            ]
+          },
+          {
+            "t": "paved"
+          },
+          {
+            "t": "unpaved"
+          },
+          {
+            "t": "protected"
+          },
+          {
+            "t": "icons",
+            "kinds": [
+              "castle",
+              "cave"
+            ]
+          }
+        ]
+      },
+      "x-entry": "dissolve",
+      "x-dissolveS": 0.5,
+      "x-cut": true,
+      "x-ease": "linear",
+      "x-key": {
+        "title": {
+          "en": "Rimetea",
+          "ro": "Rimetea"
+        },
+        "corner": "top-left",
+        "scale": 0.85,
+        "items": [
+          {
+            "color": "#e5322d",
+            "shape": "line",
+            "label": {
+              "en": "{tour-zones.zone_rimetea_routes} marked trails, {tour-zones.zone_rimetea_km} km",
+              "ro": "{tour-zones.zone_rimetea_routes} trasee marcate, {tour-zones.zone_rimetea_km} km"
+            }
+          },
+          {
+            "color": "#13202a",
+            "shape": "dot",
+            "label": {
+              "en": "To see: Cetatea Trascăului, Grota studenților",
+              "ro": "De văzut: Cetatea Trascăului, Grota studenților"
+            }
+          },
+          {
+            "color": "",
+            "shape": "line",
+            "label": {
+              "en": "By motorcycle: DJ107M",
+              "ro": "Cu motocicleta: DJ107M"
+            }
+          }
+        ],
+        "at": 0.5
+      },
+      "x-modules": [
+        "relief",
+        "limite-admin",
+        "arii-protejate-tur",
+        "drumuri-moto",
+        "partii",
+        "trasee-tur",
+        "semne-tur",
+        "activitati",
+        "locuri-tur"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.70165,
+          46.56893
+        ],
+        "zoom": 11.65,
+        "bearing": 100,
+        "pitch": 55
+      },
+      "duration": 6.5,
+      "title": {
+        "en": "Cheile Turzii",
+        "ro": "Cheile Turzii"
+      },
+      "text": {
+        "en": "Cheile Turzii and its marked trails.",
+        "ro": "Cheile Turzii și traseele marcate din jur."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "limite-admin::limite-judet": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-linie": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-nume": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-halo": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-casing": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-neasfaltat": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-necunoscut": {
+          "visible": true
+        },
+        "partii::partii-casing": {
+          "visible": true
+        },
+        "partii::partii": {
+          "visible": true
+        },
+        "partii::partii-instalatii": {
+          "visible": true
+        },
+        "trasee-tur::tur-halo": {
+          "visible": true
+        },
+        "trasee-tur::tur-casing": {
+          "visible": true
+        },
+        "trasee-tur::tur-galben-casing": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur-secundar": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-start": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-scut": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-varf": {
+          "visible": true
+        },
+        "activitati::activitati": {
+          "visible": true
+        },
+        "activitati::activitati-trasee": {
+          "visible": true
+        },
+        "locuri-tur::locuri-tur-nume": {
+          "visible": true
+        },
+        "etichete-tur::etichete-tur-rau": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-varf": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-sat": {
+          "visible": false
+        },
+        "limite-2011::limite-2011": {
+          "visible": false
+        },
+        "nume-inzel::nume-inzel": {
+          "visible": false
+        },
+        "ortofoto-lin::ortofoto-lin": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-halo": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-capete": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-litere": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-3": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-2": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-1": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-0": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-drum": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Then Cheile Turzii, by Turda, with a via ferrata and caves in its walls.",
+            "ro": "Apoi Cheile Turzii, lângă Turda, cu via ferrata și peșteri în pereți."
+          },
+          "start": 0.4,
+          "end": 6.25
+        }
+      ],
+      "x-effects": {
+        "trailZone": "turzii",
+        "iconKinds": [
+          "camp",
+          "cave"
+        ],
+        "labels": [
+          "Turda",
+          "Mihai Viteazu",
+          "Cheia"
+        ],
+        "protectedNames": [
+          "Cheile Turzii"
+        ],
+        "trailList": {
+          "title": {
+            "en": "Trails here",
+            "ro": "Traseele de aici"
+          },
+          "more": 5,
+          "rows": [
+            {
+              "color": "red",
+              "shape": "triangle",
+              "name": "Cabana Cheile Turzii - Cabana Buru",
+              "km": 12.2,
+              "climb": 380,
+              "time": "≈ 3 h 40"
+            },
+            {
+              "color": "blue",
+              "shape": "triangle",
+              "name": "Tureni - Izvorul Romanilor - Cabana Cheile Turzii",
+              "km": 9.8,
+              "climb": 170,
+              "time": "≈ 2 h 45"
+            },
+            {
+              "color": "red",
+              "shape": "dot",
+              "name": "Cheilor Turzii",
+              "km": 9.3,
+              "climb": 520,
+              "time": "≈ 3 h 10"
+            },
+            {
+              "color": "blue",
+              "shape": "band",
+              "name": "Tureni - Dl Petridului - Cheile Turzii",
+              "km": 9.3,
+              "climb": 140,
+              "time": "≈ 2 h 35"
+            },
+            {
+              "color": "yellow",
+              "shape": "band",
+              "name": "Cornești - Valea Arinei - Cabana Cheile Turzii",
+              "km": 9,
+              "climb": 270,
+              "time": "≈ 2 h 40"
+            }
+          ]
+        },
+        "legend": [
+          {
+            "t": "mark",
+            "color": "red",
+            "shapes": [
+              "cross"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "blue",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "yellow",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "paved"
+          },
+          {
+            "t": "unpaved"
+          },
+          {
+            "t": "protected"
+          },
+          {
+            "t": "icons",
+            "kinds": [
+              "camp",
+              "cave"
+            ]
+          }
+        ]
+      },
+      "x-entry": "dissolve",
+      "x-dissolveS": 0.5,
+      "x-cut": true,
+      "x-ease": "linear",
+      "x-key": {
+        "title": {
+          "en": "Cheile Turzii",
+          "ro": "Cheile Turzii"
+        },
+        "corner": "top-left",
+        "scale": 0.85,
+        "items": [
+          {
+            "color": "#e5322d",
+            "shape": "line",
+            "label": {
+              "en": "{tour-zones.zone_turzii_routes} marked trails, {tour-zones.zone_turzii_km} km",
+              "ro": "{tour-zones.zone_turzii_routes} trasee marcate, {tour-zones.zone_turzii_km} km"
+            }
+          },
+          {
+            "color": "#13202a",
+            "shape": "dot",
+            "label": {
+              "en": "To see: Cheile Turzii, Sărăturile Ocna Veche",
+              "ro": "De văzut: Cheile Turzii, Sărăturile Ocna Veche"
+            }
+          },
+          {
+            "color": "#3d4650",
+            "shape": "dot",
+            "label": {
+              "en": "Also here: via ferrata, caves.",
+              "ro": "Tot aici: via ferrata, peșteri."
+            }
+          }
+        ],
+        "at": 0.5
+      },
+      "x-modules": [
+        "relief",
+        "limite-admin",
+        "arii-protejate-tur",
+        "drumuri-moto",
+        "partii",
+        "trasee-tur",
+        "semne-tur",
+        "activitati",
+        "locuri-tur"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.36799,
+          46.51958
+        ],
+        "zoom": 11.72,
+        "bearing": 200,
+        "pitch": 55
+      },
+      "duration": 6.5,
+      "title": {
+        "en": "Muntele Băișorii",
+        "ro": "Muntele Băișorii"
+      },
+      "text": {
+        "en": "Muntele Băișorii and its marked trails.",
+        "ro": "Muntele Băișorii și traseele marcate din jur."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "limite-admin::limite-judet": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-linie": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-nume": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-halo": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-casing": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-neasfaltat": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-necunoscut": {
+          "visible": true
+        },
+        "partii::partii-casing": {
+          "visible": true
+        },
+        "partii::partii": {
+          "visible": true
+        },
+        "partii::partii-instalatii": {
+          "visible": true
+        },
+        "trasee-tur::tur-halo": {
+          "visible": true
+        },
+        "trasee-tur::tur-casing": {
+          "visible": true
+        },
+        "trasee-tur::tur-galben-casing": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur-secundar": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-start": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-scut": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-varf": {
+          "visible": true
+        },
+        "activitati::activitati": {
+          "visible": true
+        },
+        "activitati::activitati-trasee": {
+          "visible": true
+        },
+        "locuri-tur::locuri-tur-nume": {
+          "visible": true
+        },
+        "etichete-tur::etichete-tur-rau": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-varf": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-sat": {
+          "visible": false
+        },
+        "limite-2011::limite-2011": {
+          "visible": false
+        },
+        "nume-inzel::nume-inzel": {
+          "visible": false
+        },
+        "ortofoto-lin::ortofoto-lin": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-halo": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-capete": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-litere": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-3": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-2": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-1": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-0": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-drum": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Higher up, Muntele Băișorii: ski runs in winter, caves and ridge walks all year.",
+            "ro": "Mai sus, Muntele Băișorii: pârtii iarna, peșteri și creste tot anul."
+          },
+          "start": 0.4,
+          "end": 6.25
+        }
+      ],
+      "x-effects": {
+        "trailZone": "baisoara",
+        "iconKinds": [
+          "cave",
+          "camp",
+          "ski"
+        ],
+        "labels": [
+          "Băișoara",
+          "Muntele Băișorii",
+          "Săcel",
+          "Iara"
+        ],
+        "protectedNames": [
+          "Șesul Craiului - Scărița - Belioara"
+        ],
+        "trailList": {
+          "title": {
+            "en": "Trails here",
+            "ro": "Traseele de aici"
+          },
+          "more": 3,
+          "rows": [
+            {
+              "color": null,
+              "shape": "dot",
+              "name": "Maratonul Apuseni",
+              "km": 41.9,
+              "climb": 1560,
+              "time": "≈ 13 h 05"
+            },
+            {
+              "color": "blue",
+              "shape": "cross",
+              "name": "Stațiunea Muntele Băișorii - Rezervația Scărița Belioara - Runc",
+              "km": 19.6,
+              "climb": 650,
+              "time": "≈ 6 h 00"
+            },
+            {
+              "color": "red",
+              "shape": "cross",
+              "name": "La Cruce - sat Băișoara",
+              "km": 11.4,
+              "climb": 240,
+              "time": "≈ 3 h 15"
+            },
+            {
+              "color": "blue",
+              "shape": "triangle",
+              "name": "Runc - Vârful Scărița - Rezervația Scărița Belioara",
+              "km": 9.2,
+              "climb": 410,
+              "time": "≈ 3 h 00"
+            },
+            {
+              "color": "red",
+              "shape": "dot",
+              "name": "Scărița-Belioara",
+              "km": 8.6,
+              "climb": 560,
+              "time": "≈ 3 h 05"
+            }
+          ]
+        },
+        "legend": [
+          {
+            "t": "mark",
+            "color": "red",
+            "shapes": [
+              "cross"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "blue",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "paved"
+          },
+          {
+            "t": "unpaved"
+          },
+          {
+            "t": "protected"
+          },
+          {
+            "t": "icons",
+            "kinds": [
+              "cave",
+              "camp",
+              "ski"
+            ]
+          }
+        ]
+      },
+      "x-entry": "dissolve",
+      "x-dissolveS": 0.5,
+      "x-cut": true,
+      "x-ease": "linear",
+      "x-key": {
+        "title": {
+          "en": "Muntele Băișorii",
+          "ro": "Muntele Băișorii"
+        },
+        "corner": "top-left",
+        "scale": 0.85,
+        "items": [
+          {
+            "color": "#e5322d",
+            "shape": "line",
+            "label": {
+              "en": "{tour-zones.zone_baisoara_routes} marked trails, {tour-zones.zone_baisoara_km} km",
+              "ro": "{tour-zones.zone_baisoara_routes} trasee marcate, {tour-zones.zone_baisoara_km} km"
+            }
+          },
+          {
+            "color": "#13202a",
+            "shape": "dot",
+            "label": {
+              "en": "To see: Grota Coșul Boului, Peștera Casele Zmeilor",
+              "ro": "De văzut: Grota Coșul Boului, Peștera Casele Zmeilor"
+            }
+          },
+          {
+            "color": "#3d4650",
+            "shape": "dot",
+            "label": {
+              "en": "Also here: ski runs and lifts, caves.",
+              "ro": "Tot aici: pârtii și instalații, peșteri."
+            }
+          }
+        ],
+        "at": 0.5
+      },
+      "x-modules": [
+        "relief",
+        "limite-admin",
+        "arii-protejate-tur",
+        "drumuri-moto",
+        "partii",
+        "trasee-tur",
+        "semne-tur",
+        "activitati",
+        "locuri-tur"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.55861,
+          46.71809
+        ],
+        "zoom": 12.59,
+        "bearing": 340,
+        "pitch": 55
+      },
+      "duration": 6.5,
+      "title": {
+        "en": "Făget",
+        "ro": "Făget"
+      },
+      "text": {
+        "en": "Făget and its marked trails.",
+        "ro": "Făget și traseele marcate din jur."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "limite-admin::limite-judet": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-linie": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-nume": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-halo": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-casing": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-neasfaltat": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-necunoscut": {
+          "visible": true
+        },
+        "partii::partii-casing": {
+          "visible": true
+        },
+        "partii::partii": {
+          "visible": true
+        },
+        "partii::partii-instalatii": {
+          "visible": true
+        },
+        "trasee-tur::tur-halo": {
+          "visible": true
+        },
+        "trasee-tur::tur-casing": {
+          "visible": true
+        },
+        "trasee-tur::tur-galben-casing": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur-secundar": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-start": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-scut": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-varf": {
+          "visible": true
+        },
+        "activitati::activitati": {
+          "visible": true
+        },
+        "activitati::activitati-trasee": {
+          "visible": true
+        },
+        "locuri-tur::locuri-tur-nume": {
+          "visible": true
+        },
+        "etichete-tur::etichete-tur-rau": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-varf": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-sat": {
+          "visible": false
+        },
+        "limite-2011::limite-2011": {
+          "visible": false
+        },
+        "nume-inzel::nume-inzel": {
+          "visible": false
+        },
+        "ortofoto-lin::ortofoto-lin": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-halo": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-capete": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-litere": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-3": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-2": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-1": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-0": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-drum": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Back at the city's edge, Făget, the forest that looks out over Cluj-Napoca.",
+            "ro": "Înapoi la marginea orașului, Făgetul, pădurea cu vedere spre Cluj-Napoca."
+          },
+          "start": 0.4,
+          "end": 6.25
+        }
+      ],
+      "x-effects": {
+        "trailZone": "faget",
+        "iconKinds": [
+          "viewpoint",
+          "camp"
+        ],
+        "labels": [
+          "Cluj-Napoca",
+          "Feleacu",
+          "Someșul Mic"
+        ],
+        "protectedNames": [
+          "Făgetul Clujului"
+        ],
+        "trailList": {
+          "title": {
+            "en": "Trails here",
+            "ro": "Traseele de aici"
+          },
+          "more": 1,
+          "rows": [
+            {
+              "color": "blue",
+              "shape": "cross",
+              "name": "Mănăstur - Râtul Popii - Râtul Penii - Vârful Peana",
+              "km": 6.8,
+              "climb": 150,
+              "time": "≈ 1 h 55"
+            },
+            {
+              "color": "blue",
+              "shape": "band",
+              "name": "Camping Făget - Fântâna Bilașcu - Vârful Peana",
+              "km": 6.5,
+              "climb": 90,
+              "time": "≈ 1 h 45"
+            },
+            {
+              "color": "red",
+              "shape": "cross",
+              "name": "Izvorul Sfântul Ioan - Vârful Peana",
+              "km": 5.3,
+              "climb": 150,
+              "time": "≈ 1 h 35"
+            },
+            {
+              "color": "red",
+              "shape": "triangle",
+              "name": "Izvorul Sfântul Ioan - Râtul Penii",
+              "km": 4.8,
+              "climb": 80,
+              "time": "≈ 1 h 20"
+            },
+            {
+              "color": "yellow",
+              "shape": "band",
+              "name": "Mănăștur - Capul Dealului",
+              "km": 3.1,
+              "climb": 70,
+              "time": "≈ 55 min"
+            }
+          ]
+        },
+        "legend": [
+          {
+            "t": "mark",
+            "color": "red",
+            "shapes": [
+              "cross"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "blue",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "yellow",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "paved"
+          },
+          {
+            "t": "unpaved"
+          },
+          {
+            "t": "protected"
+          },
+          {
+            "t": "icons",
+            "kinds": [
+              "viewpoint",
+              "camp"
+            ]
+          }
+        ]
+      },
+      "x-entry": "dissolve",
+      "x-dissolveS": 0.5,
+      "x-cut": true,
+      "x-ease": "linear",
+      "x-key": {
+        "title": {
+          "en": "Făget",
+          "ro": "Făget"
+        },
+        "corner": "top-left",
+        "scale": 0.85,
+        "items": [
+          {
+            "color": "#e5322d",
+            "shape": "line",
+            "label": {
+              "en": "{tour-zones.zone_faget_routes} marked trails, {tour-zones.zone_faget_km} km",
+              "ro": "{tour-zones.zone_faget_routes} trasee marcate, {tour-zones.zone_faget_km} km"
+            }
+          },
+          {
+            "color": "#13202a",
+            "shape": "dot",
+            "label": {
+              "en": "To see: Belvedere Peana, Belvedere Bartha",
+              "ro": "De văzut: Belvedere Peana, Belvedere Bartha"
+            }
+          },
+          {
+            "color": "#3d4650",
+            "shape": "dot",
+            "label": {
+              "en": "Also here: camping.",
+              "ro": "Tot aici: camping."
+            }
+          }
+        ],
+        "at": 0.5
+      },
+      "x-modules": [
+        "relief",
+        "limite-admin",
+        "arii-protejate-tur",
+        "drumuri-moto",
+        "partii",
+        "trasee-tur",
+        "semne-tur",
+        "activitati",
+        "locuri-tur"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.56751,
+          46.73447
+        ],
+        "zoom": 13.2,
+        "bearing": 0,
+        "pitch": 55
+      },
+      "duration": 6.5,
+      "title": {
+        "en": "Cluj-Napoca",
+        "ro": "Cluj-Napoca"
+      },
+      "text": {
+        "en": "Cluj-Napoca and its marked trails.",
+        "ro": "Cluj-Napoca și traseele marcate din jur."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "limite-admin::limite-judet": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-linie": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-nume": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-halo": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-casing": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-neasfaltat": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-necunoscut": {
+          "visible": true
+        },
+        "partii::partii-casing": {
+          "visible": true
+        },
+        "partii::partii": {
+          "visible": true
+        },
+        "partii::partii-instalatii": {
+          "visible": true
+        },
+        "trasee-tur::tur-halo": {
+          "visible": true
+        },
+        "trasee-tur::tur-casing": {
+          "visible": true
+        },
+        "trasee-tur::tur-galben-casing": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur-secundar": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-start": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-scut": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-varf": {
+          "visible": true
+        },
+        "activitati::activitati": {
+          "visible": true
+        },
+        "activitati::activitati-trasee": {
+          "visible": true
+        },
+        "locuri-tur::locuri-tur-nume": {
+          "visible": true
+        },
+        "etichete-tur::etichete-tur-rau": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-varf": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-sat": {
+          "visible": false
+        },
+        "limite-2011::limite-2011": {
+          "visible": false
+        },
+        "nume-inzel::nume-inzel": {
+          "visible": false
+        },
+        "ortofoto-lin::ortofoto-lin": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-halo": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-capete": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-litere": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-3": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-2": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-1": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-0": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-drum": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Put together, they make a whole network of trails, all within reach of the city.",
+            "ro": "Puse laolaltă, formează o rețea întreagă de trasee, toate aproape de oraș."
+          },
+          "start": 0.4,
+          "end": 6.25
+        }
+      ],
+      "x-effects": {
+        "trailZone": "cluj",
+        "iconKinds": [],
+        "labels": [
+          "Cluj-Napoca",
+          "Someșul Mic"
+        ],
+        "trailList": {
+          "title": {
+            "en": "Trails here",
+            "ro": "Traseele de aici"
+          },
+          "more": 0,
+          "rows": [
+            {
+              "color": "yellow",
+              "shape": "band",
+              "name": "Mănăștur - Capul Dealului",
+              "km": 3.1,
+              "climb": 70,
+              "time": "≈ 55 min"
+            }
+          ]
+        },
+        "legend": [
+          {
+            "t": "mark",
+            "color": "yellow",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "paved"
+          },
+          {
+            "t": "unpaved"
+          },
+          {
+            "t": "protected"
+          }
+        ]
+      },
+      "x-entry": "dissolve",
+      "x-dissolveS": 0.5,
+      "x-cut": true,
+      "x-ease": "linear",
+      "x-key": {
+        "title": {
+          "en": "Cluj-Napoca",
+          "ro": "Cluj-Napoca"
+        },
+        "corner": "top-left",
+        "scale": 0.85,
+        "items": [
+          {
+            "color": "#e5322d",
+            "shape": "line",
+            "label": {
+              "en": "{hiking-around.routes_all} trails within {hiking-around.radius_km} km, {hiking-around.km_total_all} km",
+              "ro": "{hiking-around.routes_all} de trasee pe {hiking-around.radius_km} km, {hiking-around.km_total_all} km"
+            }
+          },
+          {
+            "color": "#13202a",
+            "shape": "dot",
+            "label": {
+              "en": "To see: Capu Dealului, Gălcer",
+              "ro": "De văzut: Capu Dealului, Gălcer"
+            }
+          },
+          {
+            "color": "",
+            "shape": "line",
+            "label": {
+              "en": "By motorcycle: DJ107R",
+              "ro": "Cu motocicleta: DJ107R"
+            }
+          }
+        ],
+        "at": 0.5
+      },
+      "x-modules": [
+        "relief",
+        "limite-admin",
+        "arii-protejate-tur",
+        "drumuri-moto",
+        "partii",
+        "trasee-tur",
+        "semne-tur",
+        "activitati",
+        "locuri-tur"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.625,
+          46.47
+        ],
+        "zoom": 11.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 7,
+      "title": {
+        "en": "How far from the road?",
+        "ro": "Cât de departe de drum?"
+      },
+      "text": {
+        "en": "And how far is each place from the road? The color is the walk to it, in minutes. Walking times from the nearest paved road, parking or stop, uphill slower (Tobler's hiking function), up to an hour.",
+        "ro": "Și cât de departe e fiecare loc de drum? Culoarea arată drumul pe jos până la el, în minute. Timpii de mers sunt de la cel mai apropiat drum asfaltat, parcare sau stație, mai încet la urcare (funcția de drumeție a lui Tobler), până la o oră."
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "limite-admin::limite-judet": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-linie": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-nume": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-halo": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto-casing": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto-neasfaltat": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto-necunoscut": {
+          "visible": false
+        },
+        "partii::partii-casing": {
+          "visible": false
+        },
+        "partii::partii": {
+          "visible": false
+        },
+        "partii::partii-instalatii": {
+          "visible": false
+        },
+        "trasee-tur::tur-halo": {
+          "visible": true
+        },
+        "trasee-tur::tur-casing": {
+          "visible": true
+        },
+        "trasee-tur::tur-galben-casing": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur-secundar": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-start": {
+          "visible": false
+        },
+        "semne-tur::semne-tur-scut": {
+          "visible": false
+        },
+        "semne-tur::semne-tur-varf": {
+          "visible": false
+        },
+        "activitati::activitati": {
+          "visible": false
+        },
+        "activitati::activitati-trasee": {
+          "visible": false
+        },
+        "locuri-tur::locuri-tur-nume": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-rau": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-varf": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-sat": {
+          "visible": false
+        },
+        "limite-2011::limite-2011": {
+          "visible": false
+        },
+        "nume-inzel::nume-inzel": {
+          "visible": false
+        },
+        "ortofoto-lin::ortofoto-lin": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-halo": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-capete": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-litere": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-3": {
+          "visible": true
+        },
+        "izocrone-mers::izocrone-arie-2": {
+          "visible": true
+        },
+        "izocrone-mers::izocrone-arie-1": {
+          "visible": true
+        },
+        "izocrone-mers::izocrone-arie-0": {
+          "visible": true
+        },
+        "izocrone-mers::izocrone-drum": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "And how far is each place from the road? The color is the walk to it, in minutes.",
+            "ro": "Și cât de departe e fiecare loc de drum? Culoarea arată drumul pe jos până la el, în minute."
+          },
+          "start": 0.4,
+          "end": 6.75
+        }
+      ],
+      "x-effects": {
+        "labels": [
+          "Cluj-Napoca",
+          "Aiud",
+          "Câmpia Turzii"
+        ],
+        "contourLines": {
+          "enabled": false
+        },
+        "riverInk": "#1f4e6e",
+        "isoSequence": true,
+        "legend": [
+          {
+            "t": "title",
+            "label": {
+              "en": "Minutes on foot from the road",
+              "ro": "Minute pe jos de la drum"
+            }
+          },
+          {
+            "t": "swatch",
+            "color": "#0f5e66",
+            "label": {
+              "en": "0-15 min",
+              "ro": "0-15 min"
+            }
+          },
+          {
+            "t": "swatch",
+            "color": "#2f7d84",
+            "label": {
+              "en": "15-30 min",
+              "ro": "15-30 min"
+            }
+          },
+          {
+            "t": "swatch",
+            "color": "#6fa9ab",
+            "label": {
+              "en": "30-45 min",
+              "ro": "30-45 min"
+            }
+          },
+          {
+            "t": "swatch",
+            "color": "#b5d3d2",
+            "label": {
+              "en": "45-60 min",
+              "ro": "45-60 min"
+            }
+          },
+          {
+            "t": "mark",
+            "color": "red",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "blue",
+            "shapes": [
+              "band"
+            ]
+          }
+        ],
+        "isoLabels": [
+          {
+            "name": "Cheile Turzii",
+            "min": 29,
+            "at": [
+              23.68025,
+              46.56322
+            ]
+          },
+          {
+            "name": "Cetatea Trascăului",
+            "min": 28,
+            "at": [
+              23.5442,
+              46.42479
+            ]
+          },
+          {
+            "name": "Amurgul",
+            "min": 26,
+            "at": [
+              23.58475,
+              46.37178
+            ]
+          },
+          {
+            "name": "Cascada Ciucaș",
+            "min": 15,
+            "at": [
+              23.67912,
+              46.5363
+            ]
+          }
+        ]
+      },
+      "x-entry": "dissolve",
+      "x-dissolveS": 0.5,
+      "x-cut": true,
+      "x-modules": [
+        "relief",
+        "limite-admin",
+        "arii-protejate-tur",
+        "izocrone-mers",
+        "trasee-tur"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.42,
+          46.6
+        ],
+        "zoom": 9.2,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5,
+      "title": {
+        "en": "Every trail here was walked and drawn by someone, in OpenStreetMap.",
+        "ro": "Fiecare traseu de aici a fost mers și desenat de cineva, în OpenStreetMap."
+      },
+      "text": {
+        "en": "Day 21 of 30. What would you add to this map?",
+        "ro": "Ziua 21 din 30. Ce ai adăuga pe harta asta?"
+      },
+      "layers": {
+        "relief::relief-umbra": {
+          "visible": true
+        },
+        "limite-admin::limite-judet": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-linie": {
+          "visible": true
+        },
+        "arii-protejate-tur::arii-nume": {
+          "visible": true
+        },
+        "drumuri-moto::drumuri-moto-halo": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto-casing": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto-neasfaltat": {
+          "visible": false
+        },
+        "drumuri-moto::drumuri-moto-necunoscut": {
+          "visible": false
+        },
+        "partii::partii-casing": {
+          "visible": true
+        },
+        "partii::partii": {
+          "visible": true
+        },
+        "partii::partii-instalatii": {
+          "visible": true
+        },
+        "trasee-tur::tur-halo": {
+          "visible": true
+        },
+        "trasee-tur::tur-casing": {
+          "visible": true
+        },
+        "trasee-tur::tur-galben-casing": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur": {
+          "visible": true
+        },
+        "trasee-tur::trasee-tur-secundar": {
+          "visible": true
+        },
+        "semne-tur::semne-tur-start": {
+          "visible": false
+        },
+        "semne-tur::semne-tur-scut": {
+          "visible": false
+        },
+        "semne-tur::semne-tur-varf": {
+          "visible": false
+        },
+        "activitati::activitati": {
+          "visible": false
+        },
+        "activitati::activitati-trasee": {
+          "visible": false
+        },
+        "locuri-tur::locuri-tur-nume": {
+          "visible": true
+        },
+        "etichete-tur::etichete-tur-rau": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-varf": {
+          "visible": false
+        },
+        "etichete-tur::etichete-tur-sat": {
+          "visible": false
+        },
+        "limite-2011::limite-2011": {
+          "visible": false
+        },
+        "nume-inzel::nume-inzel": {
+          "visible": false
+        },
+        "ortofoto-lin::ortofoto-lin": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-halo": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-capete": {
+          "visible": false
+        },
+        "sectiune-chei::sectiune-chei-litere": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-3": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-2": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-1": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-arie-0": {
+          "visible": false
+        },
+        "izocrone-mers::izocrone-drum": {
+          "visible": false
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "What would you add to this map?",
+            "ro": "Ce ai adăuga pe harta asta?"
+          },
+          "start": 0.4,
+          "end": 4.75
+        }
+      ],
+      "x-effects": {
+        "labels": [
+          "Cluj-Napoca",
+          "Turda",
+          "Aiud",
+          "Câmpia Turzii",
+          "Arieș",
+          "Someșul Mic"
+        ],
+        "contourLines": {
+          "enabled": false
+        },
+        "legend": [
+          {
+            "t": "mark",
+            "color": "red",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "blue",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "mark",
+            "color": "yellow",
+            "shapes": [
+              "band"
+            ]
+          },
+          {
+            "t": "county"
+          }
+        ],
+        "minorLabels": [
+          {
+            "name": "Cheile Turenilor",
+            "at": [
+              23.7127,
+              46.6043
+            ],
+            "kind": "place"
+          },
+          {
+            "name": "Mărișel",
+            "at": [
+              23.1155,
+              46.6831
+            ],
+            "kind": "place"
+          },
+          {
+            "name": "Muntele Mare",
+            "at": [
+              23.2374,
+              46.4903
+            ],
+            "kind": "peak"
+          },
+          {
+            "name": "Scărița-Belioara",
+            "at": [
+              23.3757,
+              46.4973
+            ],
+            "kind": "place"
+          },
+          {
+            "name": "Piatra Secuiului",
+            "at": [
+              23.5877,
+              46.4464
+            ],
+            "kind": "peak"
+          },
+          {
+            "name": "Lacul Fântânele",
+            "at": [
+              23.0313,
+              46.6816
+            ],
+            "kind": "water"
+          },
+          {
+            "name": "Huda lui Papară",
+            "at": [
+              23.4612,
+              46.3776
+            ],
+            "kind": "place"
+          }
+        ]
+      },
+      "x-entry": "dissolve",
+      "x-dissolveS": 0.5,
+      "x-cut": true,
+      "x-ease": "out",
+      "x-modules": [
+        "relief",
+        "limite-admin",
+        "arii-protejate-tur",
+        "partii",
+        "trasee-tur",
+        "locuri-tur"
+      ]
+    }
+  ]
+}

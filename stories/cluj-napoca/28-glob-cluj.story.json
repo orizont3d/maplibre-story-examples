@@ -1,0 +1,3185 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "28-glob-cluj",
+  "title": {
+    "en": "How does Cluj-Napoca feel, season by season?",
+    "ro": "Cum se simte Cluj-Napoca, anotimp cu anotimp?"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "glob-iarna",
+  "x-audio": {
+    "src": "music/ziua-28-hello-morning-x-let-it-snow-v4.mp3",
+    "credit": "Music: Hello, Morning by Vitaliy Levkin · Let it Snow Music Box by Anastasia Chubarova (Pixabay)",
+    "license": "Pixabay Content License, IDs 122692 and 122772 (both Content ID registered); mixed with a 2 s crossfade from 34.9 to 36.9 s, around the start of winter at 35.9 s on every cut (ffmpeg acrossfade, the first track cut at 36.9 s)"
+  },
+  "x-modules": [
+    "cladiri-3d"
+  ],
+  "x-cover": {
+    "step": 0,
+    "at": 0.7,
+    "text": {
+      "en": "How does Cluj-Napoca feel, season by season?",
+      "ro": "Cum se simte Cluj-Napoca, anotimp cu anotimp?"
+    }
+  },
+  "x-t": "2026-11-29T15:00",
+  "x-clip": {
+    "text": "short",
+    "climax": 6,
+    "north": false,
+    "endSources": {
+      "en": "OpenStreetMap contributors (ODbL) · Overture Maps · Contains modified Copernicus Land Monitoring Service information · ANM Cluj-Napoca station (CC BY 4.0) · Open-Meteo: ECMWF, DWD, NOAA, Météo-France, ECCC · ERA5 (Copernicus C3S) wind via Open-Meteo, Dec 2024 to Nov 2025 · Statue: illustrative",
+      "ro": "Contribuitorii OpenStreetMap (ODbL) · Overture Maps · Conține informații modificate Copernicus Land Monitoring Service · Stația ANM Cluj-Napoca (CC BY 4.0) · Open-Meteo: ECMWF, DWD, NOAA, Météo-France, ECCC · Vânt ERA5 (Copernicus C3S) prin Open-Meteo, din decembrie 2024 până în noiembrie 2025 · Statuia: ilustrativă"
+    },
+    "layout": "harta-turistica",
+    "chapterLabel": "kicker",
+    "chapterOnFirst": true,
+    "safeBottomFor": {
+      "4x5": 0.06,
+      "9x16": 0.19
+    },
+    "lineScaleFor": {
+      "4x5": 0.8,
+      "9x16": 0.9
+    },
+    "chartCard": "kit",
+    "weather": false,
+    "timecode": false,
+    "cardStyle": "snowglobe",
+    "holdLastLine": true
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.5895,
+          46.7697
+        ],
+        "zoom": 18.3,
+        "bearing": 25,
+        "pitch": 66
+      },
+      "duration": 6.5,
+      "title": {
+        "en": "How did Cluj-Napoca feel on 29 November?",
+        "ro": "Cum se simțea Cluj-Napoca pe 29 noiembrie?"
+      },
+      "text": {
+        "en": "0.5 °C at the station at 3 pm. It felt like -5.6 °C (model).",
+        "ro": "0,5 °C la stație, la ora 15. Se simțea ca -5,6 °C (model)."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "0.5 °C at the station at 3 pm. It felt like -5.6 °C (model).",
+            "ro": "0,5 °C la stație, la ora 15. Se simțea ca -5,6 °C (model)."
+          },
+          "start": 0.5,
+          "end": 6.1
+        }
+      ],
+      "x-effects": {
+        "glassDome": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "variant": "milk",
+          "opacity": 0,
+          "snow": {
+            "count": 8000,
+            "size": 0,
+            "fall": 14
+          },
+          "onlyGlobe": true,
+          "support": "gradient"
+        },
+        "sheetWindow": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "paper": "#d8f2ff",
+          "opacity": 1,
+          "ring": 0,
+          "ringOpacity": 0,
+          "labels": true,
+          "reach": 0.08,
+          "fadeZoom": [
+            14.4,
+            14.9
+          ]
+        },
+        "snow": {
+          "cover": "on"
+        },
+        "osmTrees": {
+          "enabled": true,
+          "max": 400,
+          "radius": 300,
+          "at": [
+            23.58955,
+            46.76995
+          ]
+        },
+        "seasonTrees": {
+          "enabled": true,
+          "season": "autumn",
+          "blend": 2,
+          "snow": 0
+        },
+        "petals": {
+          "enabled": true,
+          "mode": "drift",
+          "source": "smells",
+          "windWindow": "spring",
+          "perTree": 80,
+          "minPx": 10,
+          "max": 1500,
+          "size": 1.4,
+          "color": "#f29bbf",
+          "onlyMonths": [
+            3,
+            4,
+            5
+          ]
+        },
+        "weatherDance": {
+          "season": "autumn",
+          "blend": 2.5
+        },
+        "maquettes": {
+          "enabled": true,
+          "fit": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#7a4a3e"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "roofs": {
+          "enabled": true,
+          "parts": true,
+          "tagColours": true,
+          "color": "#a0614f",
+          "vary": 1,
+          "textures": true,
+          "textureScale": 2,
+          "textureStrength": 0.8,
+          "guess": true
+        },
+        "leaves": {
+          "enabled": true,
+          "from": "osmTrees",
+          "branches": false,
+          "season": "autumn",
+          "perTree": 2,
+          "max": 150
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "sky": "clear",
+          "wind": 135,
+          "drift": 1.4,
+          "shadows": 0.45,
+          "discAltitude": 140,
+          "discDrift": 6,
+          "source": "auto"
+        },
+        "extrusion": {
+          "shader": true,
+          "verticalGradient": true,
+          "contactShadow": 0.25,
+          "contactWidth": 6
+        },
+        "palettePerBuilding": {
+          "enabled": true,
+          "colors": [
+            "#e6dcc4",
+            "#e3cf8e",
+            "#e2b39a",
+            "#cfa461",
+            "#ddd0b6",
+            "#efe9dc",
+            "#e6c8a6",
+            "#d9bf8f"
+          ]
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true,
+          "glassFromH": 0,
+          "groundFloor": 4.5,
+          "plinth": 0.5,
+          "cornice": 0.6,
+          "recess": 0.26,
+          "ao": 0.56,
+          "aoHeight": 68,
+          "contact": 0.22,
+          "roofTone": 0.18,
+          "bounce": 0.25,
+          "plinthHeight": 0.9,
+          "plinthColor": "#8f8b85"
+        },
+        "facadeShader": {
+          "enabled": true,
+          "colour": 0,
+          "brick": 0,
+          "soot": 0.15,
+          "grime": 0.2,
+          "party": 0,
+          "roof": 0,
+          "ac": 0,
+          "mechEvery": 0,
+          "towers": 0,
+          "beltEvery": 6,
+          "sash": 1
+        },
+        "windows": {
+          "spacing": 2.6,
+          "storey": 3.7,
+          "width": 1.3,
+          "height": 2.146,
+          "sill": 0.777,
+          "vary": 1
+        },
+        "paving": {
+          "enabled": true,
+          "fromZoom": 17,
+          "color": "#8f8b85",
+          "joint": "#5f5b56"
+        },
+        "streetSurface": {
+          "enabled": false
+        },
+        "kerbs": {
+          "enabled": false
+        },
+        "roadLamps": "off",
+        "grade": {
+          "tone": "",
+          "lut": "",
+          "suppressGreen": 0,
+          "live": true,
+          "vignette": 0.06
+        },
+        "treeLod": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "detail": "max",
+        "frameNote": {
+          "en": "{weather-forecast.now_label_en}",
+          "ro": "{weather-forecast.now_label_ro}"
+        },
+        "sunShadows": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "minZoom": 13,
+          "softness": 1.8,
+          "heightField": false,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 400,
+          "trees": false,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "unknownHeights": true,
+          "metresPerPx": 1.3
+        },
+        "windowLights": "on",
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "glow": 1,
+          "scale": 1
+        },
+        "light": {
+          "moon": true,
+          "neutral": true,
+          "nightIntensity": 0.8
+        },
+        "discRain": {
+          "enabled": true,
+          "count": 14000,
+          "height": 120,
+          "speed": 9,
+          "wind": [
+            1.2,
+            -0.6
+          ],
+          "length": 5,
+          "width": 6,
+          "opacity": 0.85,
+          "color": "#8d9aa6",
+          "splash": 0.7,
+          "wetColor": "#1e2328",
+          "gloss": 0.9,
+          "skyColor": "#c9d3dc",
+          "rain": 0,
+          "wet": 0
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 40,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#d9d6cf",
+          "aerial": false,
+          "sunGlow": 0,
+          "sunGlowColor": "#fff1cc",
+          "sunGlowPower": 5,
+          "clearNear": 250,
+          "density": 0
+        },
+        "godRays": {
+          "enabled": true,
+          "source": "lit",
+          "threshold": 0.62,
+          "length": 0.35,
+          "resolution": 0.25,
+          "core": 0,
+          "halo": 0,
+          "radius": 0.45,
+          "intensity": 0.15,
+          "color": "#ffc98a"
+        },
+        "seasonWind": {
+          "enabled": true,
+          "source": "now",
+          "season": "autumn",
+          "opacity": 0,
+          "width": 0.9
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "series",
+          "window": "autumn",
+          "secondsPerDay": 0.09,
+          "startAt": 0,
+          "speed": 7,
+          "opacity": 0.55,
+          "color": "#8a6a52",
+          "spacing": 52,
+          "width": 2.4,
+          "preload": "spring,summer,winter",
+          "series": "now"
+        }
+      },
+      "x-t": "2026-11-29T15:00",
+      "x-chapter": {
+        "en": "How did Cluj-Napoca feel on 29 November?",
+        "ro": "Cum se simțea Cluj-Napoca pe 29 noiembrie?"
+      },
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5895,
+          46.7697
+        ],
+        "zoom": 18.3,
+        "bearing": 25,
+        "pitch": 66
+      },
+      "duration": 7,
+      "title": {
+        "en": "What came next?",
+        "ro": "Ce urma?"
+      },
+      "text": {
+        "en": "The forecast that day. No snow in sight for three days.",
+        "ro": "Prognoza din acea zi. Nicio ninsoare în următoarele trei zile."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "The forecast that day. No snow in sight for three days.",
+            "ro": "Prognoza din acea zi. Nicio ninsoare în următoarele trei zile."
+          },
+          "start": 0.5,
+          "end": 6.6
+        }
+      ],
+      "x-effects": {
+        "glassDome": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "variant": "milk",
+          "opacity": 0,
+          "snow": {
+            "count": 8000,
+            "size": 0,
+            "fall": 14
+          },
+          "onlyGlobe": true,
+          "support": "gradient"
+        },
+        "sheetWindow": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "paper": "#d8f2ff",
+          "opacity": 1,
+          "ring": 0,
+          "ringOpacity": 0,
+          "labels": true,
+          "reach": 0.08,
+          "fadeZoom": [
+            14.4,
+            14.9
+          ]
+        },
+        "snow": {
+          "cover": "on"
+        },
+        "osmTrees": {
+          "enabled": true,
+          "max": 400,
+          "radius": 300,
+          "at": [
+            23.58955,
+            46.76995
+          ]
+        },
+        "seasonTrees": {
+          "enabled": true,
+          "season": "autumn",
+          "blend": 2,
+          "snow": 0
+        },
+        "petals": {
+          "enabled": true,
+          "mode": "drift",
+          "source": "smells",
+          "windWindow": "spring",
+          "perTree": 80,
+          "minPx": 10,
+          "max": 1500,
+          "size": 1.4,
+          "color": "#f29bbf",
+          "onlyMonths": [
+            3,
+            4,
+            5
+          ]
+        },
+        "weatherDance": {
+          "season": "autumn",
+          "blend": 2.5
+        },
+        "maquettes": {
+          "enabled": true,
+          "fit": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#7a4a3e"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "roofs": {
+          "enabled": true,
+          "parts": true,
+          "tagColours": true,
+          "color": "#a0614f",
+          "vary": 1,
+          "textures": true,
+          "textureScale": 2,
+          "textureStrength": 0.8,
+          "guess": true
+        },
+        "leaves": {
+          "enabled": true,
+          "from": "osmTrees",
+          "branches": false,
+          "season": "autumn",
+          "perTree": 2,
+          "max": 150
+        },
+        "chartBox": {
+          "16x9": {
+            "w": 0.245,
+            "h": 0.66,
+            "text": 1.42
+          },
+          "4x5": {
+            "w": 0.68,
+            "h": 0.32,
+            "at": "tc",
+            "text": 1.07,
+            "top": 0.035
+          },
+          "9x16": {
+            "w": 0.6,
+            "h": 0.34,
+            "at": "tc",
+            "text": 1.03
+          }
+        },
+        "camFor": {
+          "4x5": [
+            23.5895,
+            46.7697,
+            17.9,
+            25,
+            66
+          ],
+          "9x16": [
+            23.5895,
+            46.7697,
+            17.9,
+            25,
+            62
+          ]
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "sky": "clear",
+          "wind": 135,
+          "drift": 1.4,
+          "shadows": 0.45,
+          "discAltitude": 140,
+          "discDrift": 6,
+          "source": "auto"
+        },
+        "extrusion": {
+          "shader": true,
+          "verticalGradient": true,
+          "contactShadow": 0.25,
+          "contactWidth": 6
+        },
+        "palettePerBuilding": {
+          "enabled": true,
+          "colors": [
+            "#e6dcc4",
+            "#e3cf8e",
+            "#e2b39a",
+            "#cfa461",
+            "#ddd0b6",
+            "#efe9dc",
+            "#e6c8a6",
+            "#d9bf8f"
+          ]
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true,
+          "glassFromH": 0,
+          "groundFloor": 4.5,
+          "plinth": 0.5,
+          "cornice": 0.6,
+          "recess": 0.26,
+          "ao": 0.56,
+          "aoHeight": 68,
+          "contact": 0.22,
+          "roofTone": 0.18,
+          "bounce": 0.25,
+          "plinthHeight": 0.9,
+          "plinthColor": "#8f8b85"
+        },
+        "facadeShader": {
+          "enabled": true,
+          "colour": 0,
+          "brick": 0,
+          "soot": 0.15,
+          "grime": 0.2,
+          "party": 0,
+          "roof": 0,
+          "ac": 0,
+          "mechEvery": 0,
+          "towers": 0,
+          "beltEvery": 6,
+          "sash": 1
+        },
+        "windows": {
+          "spacing": 2.6,
+          "storey": 3.7,
+          "width": 1.3,
+          "height": 2.146,
+          "sill": 0.777,
+          "vary": 1
+        },
+        "paving": {
+          "enabled": true,
+          "fromZoom": 17,
+          "color": "#8f8b85",
+          "joint": "#5f5b56"
+        },
+        "streetSurface": {
+          "enabled": false
+        },
+        "kerbs": {
+          "enabled": false
+        },
+        "roadLamps": "off",
+        "grade": {
+          "tone": "",
+          "lut": "",
+          "suppressGreen": 0,
+          "live": true,
+          "vignette": 0.06
+        },
+        "treeLod": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "detail": "max",
+        "sunShadows": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "minZoom": 13,
+          "softness": 1.8,
+          "heightField": false,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 400,
+          "trees": false,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "unknownHeights": true,
+          "metresPerPx": 1.3
+        },
+        "windowLights": "on",
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "glow": 1,
+          "scale": 1
+        },
+        "light": {
+          "moon": true,
+          "neutral": true,
+          "nightIntensity": 0.8
+        },
+        "discRain": {
+          "enabled": true,
+          "count": 14000,
+          "height": 120,
+          "speed": 9,
+          "wind": [
+            1.2,
+            -0.6
+          ],
+          "length": 5,
+          "width": 6,
+          "opacity": 0.85,
+          "color": "#8d9aa6",
+          "splash": 0.7,
+          "wetColor": "#1e2328",
+          "gloss": 0.9,
+          "skyColor": "#c9d3dc",
+          "rain": 0,
+          "wet": 0
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 40,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#d9d6cf",
+          "aerial": false,
+          "sunGlow": 0,
+          "sunGlowColor": "#fff1cc",
+          "sunGlowPower": 5,
+          "clearNear": 250,
+          "density": 0
+        },
+        "godRays": {
+          "enabled": true,
+          "source": "lit",
+          "threshold": 0.62,
+          "length": 0.35,
+          "resolution": 0.25,
+          "core": 0,
+          "halo": 0,
+          "radius": 0.45,
+          "intensity": 0.15,
+          "color": "#ffc98a"
+        },
+        "seasonWind": {
+          "enabled": true,
+          "source": "now",
+          "season": "autumn",
+          "opacity": 0,
+          "width": 0.9
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "series",
+          "window": "autumn",
+          "secondsPerDay": 0.09,
+          "startAt": 0,
+          "speed": 7,
+          "opacity": 0.55,
+          "color": "#8a6a52",
+          "spacing": 52,
+          "width": 2.4,
+          "preload": "spring,summer,winter",
+          "series": "now"
+        }
+      },
+      "x-t": "2026-11-29T15:00",
+      "x-chapter": {
+        "en": "What came next?",
+        "ro": "Ce urma?"
+      },
+      "x-chart": "weather-forecast.forecast_meteo",
+      "x-chartHeadline": {
+        "en": "{weather-forecast.frost_head_en}",
+        "ro": "{weather-forecast.frost_head_ro}"
+      },
+      "x-chartDek": {
+        "en": "Open-Meteo · median of {weather-forecast.multimodel_count} models · °C",
+        "ro": "Open-Meteo · mediana a {weather-forecast.multimodel_count} modele · °C"
+      },
+      "x-chartIn": 0.6,
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5895,
+          46.7697
+        ],
+        "zoom": 18.3,
+        "bearing": -20,
+        "pitch": 66
+      },
+      "duration": 6,
+      "flight": 6,
+      "title": {
+        "en": "What is spring like?",
+        "ro": "Cum e primăvara?"
+      },
+      "text": {
+        "en": "In April, 16.6 °C by day, 4.7 °C at night.",
+        "ro": "În aprilie, 16,6 °C ziua, 4,7 °C noaptea."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "In April, 16.6 °C by day, 4.7 °C at night.",
+            "ro": "În aprilie, 16,6 °C ziua, 4,7 °C noaptea."
+          },
+          "start": 0.5,
+          "end": 5.6
+        }
+      ],
+      "x-effects": {
+        "glassDome": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "variant": "milk",
+          "opacity": 0,
+          "snow": {
+            "count": 8000,
+            "size": 0,
+            "fall": 14
+          },
+          "onlyGlobe": true,
+          "support": "gradient"
+        },
+        "sheetWindow": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "paper": "#d8f2ff",
+          "opacity": 1,
+          "ring": 0,
+          "ringOpacity": 0,
+          "labels": true,
+          "reach": 0.08,
+          "fadeZoom": [
+            14.4,
+            14.9
+          ]
+        },
+        "snow": {
+          "cover": "on"
+        },
+        "osmTrees": {
+          "enabled": true,
+          "max": 400,
+          "radius": 300,
+          "at": [
+            23.58955,
+            46.76995
+          ]
+        },
+        "seasonTrees": {
+          "enabled": true,
+          "season": "spring",
+          "blend": 2,
+          "snow": 0
+        },
+        "petals": {
+          "enabled": true,
+          "mode": "drift",
+          "source": "smells",
+          "windWindow": "spring",
+          "perTree": 80,
+          "minPx": 10,
+          "max": 1500,
+          "size": 1.4,
+          "color": "#f29bbf",
+          "onlyMonths": [
+            3,
+            4,
+            5
+          ]
+        },
+        "weatherDance": {
+          "season": "spring",
+          "blend": 2.5
+        },
+        "maquettes": {
+          "enabled": true,
+          "fit": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#7a4a3e"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "roofs": {
+          "enabled": true,
+          "parts": true,
+          "tagColours": true,
+          "color": "#a0614f",
+          "vary": 1,
+          "textures": true,
+          "textureScale": 2,
+          "textureStrength": 0.8,
+          "guess": true
+        },
+        "leaves": {
+          "enabled": true,
+          "from": "osmTrees",
+          "branches": false,
+          "perTree": 2,
+          "max": 150
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "sky": "scattered",
+          "wind": 315,
+          "drift": 1.9,
+          "shadows": 0.5,
+          "discAltitude": 140,
+          "discDrift": 6,
+          "source": "manual"
+        },
+        "extrusion": {
+          "shader": true,
+          "verticalGradient": true,
+          "contactShadow": 0.25,
+          "contactWidth": 6
+        },
+        "palettePerBuilding": {
+          "enabled": true,
+          "colors": [
+            "#e6dcc4",
+            "#e3cf8e",
+            "#e2b39a",
+            "#cfa461",
+            "#ddd0b6",
+            "#efe9dc",
+            "#e6c8a6",
+            "#d9bf8f"
+          ]
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true,
+          "glassFromH": 0,
+          "groundFloor": 4.5,
+          "plinth": 0.5,
+          "cornice": 0.6,
+          "recess": 0.26,
+          "ao": 0.56,
+          "aoHeight": 68,
+          "contact": 0.22,
+          "roofTone": 0.18,
+          "bounce": 0.25,
+          "plinthHeight": 0.9,
+          "plinthColor": "#8f8b85"
+        },
+        "facadeShader": {
+          "enabled": true,
+          "colour": 0,
+          "brick": 0,
+          "soot": 0.15,
+          "grime": 0.2,
+          "party": 0,
+          "roof": 0,
+          "ac": 0,
+          "mechEvery": 0,
+          "towers": 0,
+          "beltEvery": 6,
+          "sash": 1
+        },
+        "windows": {
+          "spacing": 2.6,
+          "storey": 3.7,
+          "width": 1.3,
+          "height": 2.146,
+          "sill": 0.777,
+          "vary": 1
+        },
+        "paving": {
+          "enabled": true,
+          "fromZoom": 17,
+          "color": "#8f8b85",
+          "joint": "#5f5b56"
+        },
+        "streetSurface": {
+          "enabled": false
+        },
+        "kerbs": {
+          "enabled": false
+        },
+        "roadLamps": "off",
+        "grade": {
+          "tone": "",
+          "lut": "",
+          "suppressGreen": 0,
+          "live": true,
+          "vignette": 0.06
+        },
+        "treeLod": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "detail": "max",
+        "sunShadows": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "minZoom": 13,
+          "softness": 1.8,
+          "heightField": false,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 400,
+          "trees": false,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "unknownHeights": true,
+          "metresPerPx": 1.3
+        },
+        "windowLights": "on",
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "glow": 1,
+          "scale": 1
+        },
+        "light": {
+          "moon": true,
+          "neutral": true,
+          "nightIntensity": 0.8
+        },
+        "chartBox": {
+          "16x9": {
+            "w": 0.24,
+            "h": 0.52,
+            "at": "tr",
+            "text": 1.35
+          },
+          "4x5": {
+            "w": 0.68,
+            "h": 0.3,
+            "at": "tc",
+            "text": 1.07,
+            "top": 0.035
+          },
+          "9x16": {
+            "w": 0.6,
+            "h": 0.34,
+            "at": "tc",
+            "text": 1.03
+          }
+        },
+        "camFor": {
+          "4x5": [
+            23.5895,
+            46.7697,
+            18,
+            -20,
+            66
+          ],
+          "9x16": [
+            23.5895,
+            46.7697,
+            17.900000000000002,
+            -20,
+            62
+          ]
+        },
+        "discRain": {
+          "enabled": true,
+          "count": 14000,
+          "height": 120,
+          "speed": 9,
+          "wind": [
+            1.2,
+            -0.6
+          ],
+          "length": 5,
+          "width": 6,
+          "opacity": 0.85,
+          "color": "#8d9aa6",
+          "splash": 0.7,
+          "wetColor": "#1e2328",
+          "gloss": 0.9,
+          "skyColor": "#c9d3dc",
+          "rain": 0,
+          "wet": 0
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 40,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#d9d6cf",
+          "aerial": false,
+          "sunGlow": 0,
+          "sunGlowColor": "#fff1cc",
+          "sunGlowPower": 5,
+          "clearNear": 250,
+          "density": 0
+        },
+        "godRays": {
+          "enabled": true,
+          "source": "lit",
+          "threshold": 0.62,
+          "length": 0.35,
+          "resolution": 0.25,
+          "core": 0,
+          "halo": 0,
+          "radius": 0.45,
+          "intensity": 0.25,
+          "color": "#fff2d8"
+        },
+        "seasonWind": {
+          "enabled": true,
+          "source": "season",
+          "season": "spring",
+          "opacity": 0,
+          "width": 0.9
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "dominant",
+          "window": "spring",
+          "secondsPerDay": 0.09,
+          "startAt": 0,
+          "speed": 7,
+          "opacity": 0.55,
+          "color": "#d77fa6",
+          "spacing": 52,
+          "width": 2.4,
+          "preload": "spring,summer,winter"
+        }
+      },
+      "x-t": "2026-04-20T11:00",
+      "x-chapter": {
+        "en": "What is spring like?",
+        "ro": "Cum e primăvara?"
+      },
+      "x-ease": "cruise",
+      "x-chart": "weather-forecast.season_spring",
+      "x-chartHeadline": {
+        "en": "April reaches {weather.normal_month_apr_tmax_c} °C by day.",
+        "ro": "Aprilie ajunge la {weather.normal_month_apr_tmax_c} °C ziua."
+      },
+      "x-chartDek": {
+        "en": "ANM Cluj-Napoca station · mean daily high by month, °C, 1991 to 2020 · the map's seasons illustrated",
+        "ro": "Stația ANM Cluj-Napoca · maxima zilnică medie pe luni, °C, din 1991 până în 2020 · anotimpurile de pe hartă, ilustrate"
+      },
+      "x-chartIn": 0.4,
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5895,
+          46.7697
+        ],
+        "zoom": 18.3,
+        "bearing": -65,
+        "pitch": 66
+      },
+      "duration": 6,
+      "flight": 6,
+      "title": {
+        "en": "What is summer like?",
+        "ro": "Cum e vara?"
+      },
+      "text": {
+        "en": "In July, 21 days of 25 °C or more.",
+        "ro": "În iulie, 21 de zile cu 25 °C sau mai mult."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "In July, 21 days of 25 °C or more.",
+            "ro": "În iulie, 21 de zile cu 25 °C sau mai mult."
+          },
+          "start": 0.5,
+          "end": 5.6
+        }
+      ],
+      "x-effects": {
+        "glassDome": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "variant": "milk",
+          "opacity": 0,
+          "snow": {
+            "count": 8000,
+            "size": 0,
+            "fall": 14
+          },
+          "onlyGlobe": true,
+          "support": "gradient"
+        },
+        "sheetWindow": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "paper": "#d8f2ff",
+          "opacity": 1,
+          "ring": 0,
+          "ringOpacity": 0,
+          "labels": true,
+          "reach": 0.08,
+          "fadeZoom": [
+            14.4,
+            14.9
+          ]
+        },
+        "snow": {
+          "cover": "on"
+        },
+        "osmTrees": {
+          "enabled": true,
+          "max": 400,
+          "radius": 300,
+          "at": [
+            23.58955,
+            46.76995
+          ]
+        },
+        "seasonTrees": {
+          "enabled": true,
+          "season": "summer",
+          "blend": 2,
+          "snow": 0
+        },
+        "petals": {
+          "enabled": true,
+          "mode": "drift",
+          "source": "smells",
+          "windWindow": "spring",
+          "perTree": 80,
+          "minPx": 10,
+          "max": 1500,
+          "size": 1.4,
+          "color": "#f29bbf",
+          "onlyMonths": [
+            3,
+            4,
+            5
+          ]
+        },
+        "weatherDance": {
+          "season": "summer",
+          "blend": 2.5
+        },
+        "maquettes": {
+          "enabled": true,
+          "fit": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#7a4a3e"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "roofs": {
+          "enabled": true,
+          "parts": true,
+          "tagColours": true,
+          "color": "#a0614f",
+          "vary": 1,
+          "textures": true,
+          "textureScale": 2,
+          "textureStrength": 0.8,
+          "guess": true
+        },
+        "leaves": {
+          "enabled": true,
+          "from": "osmTrees",
+          "branches": false,
+          "perTree": 2,
+          "max": 150
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "sky": "clear",
+          "wind": 315,
+          "drift": 1.7,
+          "shadows": 0.5,
+          "discAltitude": 140,
+          "discDrift": 6,
+          "source": "manual"
+        },
+        "extrusion": {
+          "shader": true,
+          "verticalGradient": true,
+          "contactShadow": 0.25,
+          "contactWidth": 6
+        },
+        "palettePerBuilding": {
+          "enabled": true,
+          "colors": [
+            "#e6dcc4",
+            "#e3cf8e",
+            "#e2b39a",
+            "#cfa461",
+            "#ddd0b6",
+            "#efe9dc",
+            "#e6c8a6",
+            "#d9bf8f"
+          ]
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true,
+          "glassFromH": 0,
+          "groundFloor": 4.5,
+          "plinth": 0.5,
+          "cornice": 0.6,
+          "recess": 0.26,
+          "ao": 0.56,
+          "aoHeight": 68,
+          "contact": 0.22,
+          "roofTone": 0.18,
+          "bounce": 0.25,
+          "plinthHeight": 0.9,
+          "plinthColor": "#8f8b85"
+        },
+        "facadeShader": {
+          "enabled": true,
+          "colour": 0,
+          "brick": 0,
+          "soot": 0.15,
+          "grime": 0.2,
+          "party": 0,
+          "roof": 0,
+          "ac": 0,
+          "mechEvery": 0,
+          "towers": 0,
+          "beltEvery": 6,
+          "sash": 1
+        },
+        "windows": {
+          "spacing": 2.6,
+          "storey": 3.7,
+          "width": 1.3,
+          "height": 2.146,
+          "sill": 0.777,
+          "vary": 1
+        },
+        "paving": {
+          "enabled": true,
+          "fromZoom": 17,
+          "color": "#8f8b85",
+          "joint": "#5f5b56"
+        },
+        "streetSurface": {
+          "enabled": false
+        },
+        "kerbs": {
+          "enabled": false
+        },
+        "roadLamps": "off",
+        "grade": {
+          "tone": "",
+          "lut": "",
+          "suppressGreen": 0,
+          "live": true,
+          "vignette": 0.06
+        },
+        "treeLod": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "detail": "max",
+        "sunShadows": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "minZoom": 13,
+          "softness": 1.8,
+          "heightField": false,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 400,
+          "trees": false,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "unknownHeights": true,
+          "metresPerPx": 1.3
+        },
+        "windowLights": "on",
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "glow": 1,
+          "scale": 1
+        },
+        "light": {
+          "moon": true,
+          "neutral": true,
+          "nightIntensity": 0.8
+        },
+        "chartBox": {
+          "16x9": {
+            "w": 0.24,
+            "h": 0.52,
+            "at": "tr",
+            "text": 1.35
+          },
+          "4x5": {
+            "w": 0.68,
+            "h": 0.3,
+            "at": "tc",
+            "text": 1.07,
+            "top": 0.035
+          },
+          "9x16": {
+            "w": 0.6,
+            "h": 0.34,
+            "at": "tc",
+            "text": 1.03
+          }
+        },
+        "camFor": {
+          "4x5": [
+            23.5895,
+            46.7697,
+            18,
+            -65,
+            66
+          ],
+          "9x16": [
+            23.5895,
+            46.7697,
+            17.900000000000002,
+            -65,
+            62
+          ]
+        },
+        "discRain": {
+          "enabled": true,
+          "count": 14000,
+          "height": 120,
+          "speed": 9,
+          "wind": [
+            1.2,
+            -0.6
+          ],
+          "length": 5,
+          "width": 6,
+          "opacity": 0.85,
+          "color": "#8d9aa6",
+          "splash": 0.7,
+          "wetColor": "#1e2328",
+          "gloss": 0.9,
+          "skyColor": "#c9d3dc",
+          "rain": 0,
+          "wet": 0
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 40,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#d9d6cf",
+          "aerial": false,
+          "sunGlow": 0,
+          "sunGlowColor": "#fff1cc",
+          "sunGlowPower": 5,
+          "clearNear": 250,
+          "density": 0
+        },
+        "godRays": {
+          "enabled": true,
+          "source": "lit",
+          "threshold": 0.62,
+          "length": 0.35,
+          "resolution": 0.25,
+          "core": 0,
+          "halo": 0,
+          "radius": 0.45,
+          "intensity": 0.3,
+          "color": "#ffd59a"
+        },
+        "seasonWind": {
+          "enabled": true,
+          "source": "season",
+          "season": "summer",
+          "opacity": 0,
+          "width": 0.9
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "dominant",
+          "window": "summer",
+          "secondsPerDay": 0.09,
+          "startAt": 0,
+          "speed": 7,
+          "opacity": 0.55,
+          "color": "#d39232",
+          "spacing": 52,
+          "width": 2.4,
+          "preload": "spring,summer,winter"
+        }
+      },
+      "x-t": "2026-07-15T11:00",
+      "x-chapter": {
+        "en": "What is summer like?",
+        "ro": "Cum e vara?"
+      },
+      "x-ease": "cruise",
+      "x-chart": "weather-forecast.season_summer",
+      "x-chartHeadline": {
+        "en": "July has {weather.normal_month_jul_days_25_rounded} days of 25 °C or more.",
+        "ro": "Iulie are {weather.normal_month_jul_days_25_rounded} de zile cu 25 °C sau mai mult."
+      },
+      "x-chartDek": {
+        "en": "ANM Cluj-Napoca station · days of 25 °C or more by month, 1991 to 2020 · the map's seasons illustrated",
+        "ro": "Stația ANM Cluj-Napoca · zile cu 25 °C sau mai mult pe luni, din 1991 până în 2020 · anotimpurile de pe hartă, ilustrate"
+      },
+      "x-chartIn": 0.4,
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5895,
+          46.7697
+        ],
+        "zoom": 18.3,
+        "bearing": -110,
+        "pitch": 66
+      },
+      "duration": 6,
+      "flight": 6,
+      "title": {
+        "en": "What is autumn like?",
+        "ro": "Cum e toamna?"
+      },
+      "text": {
+        "en": "In October, 15.6 °C by day and 45 mm of rain.",
+        "ro": "În octombrie, 15,6 °C ziua și 45 mm de ploaie."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "In October, 15.6 °C by day and 45 mm of rain.",
+            "ro": "În octombrie, 15,6 °C ziua și 45 mm de ploaie."
+          },
+          "start": 0.5,
+          "end": 5.6
+        }
+      ],
+      "x-effects": {
+        "glassDome": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "variant": "milk",
+          "opacity": 0,
+          "snow": {
+            "count": 8000,
+            "size": 0,
+            "fall": 14
+          },
+          "onlyGlobe": true,
+          "support": "gradient"
+        },
+        "sheetWindow": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "paper": "#d8f2ff",
+          "opacity": 1,
+          "ring": 0,
+          "ringOpacity": 0,
+          "labels": true,
+          "reach": 0.08,
+          "fadeZoom": [
+            14.4,
+            14.9
+          ]
+        },
+        "snow": {
+          "cover": "on"
+        },
+        "osmTrees": {
+          "enabled": true,
+          "max": 400,
+          "radius": 300,
+          "at": [
+            23.58955,
+            46.76995
+          ]
+        },
+        "seasonTrees": {
+          "enabled": true,
+          "season": "autumn",
+          "blend": 2,
+          "snow": 0
+        },
+        "petals": {
+          "enabled": true,
+          "mode": "drift",
+          "source": "smells",
+          "windWindow": "spring",
+          "perTree": 80,
+          "minPx": 10,
+          "max": 1500,
+          "size": 1.4,
+          "color": "#f29bbf",
+          "onlyMonths": [
+            3,
+            4,
+            5
+          ]
+        },
+        "weatherDance": {
+          "season": "autumn",
+          "blend": 2.5
+        },
+        "maquettes": {
+          "enabled": true,
+          "fit": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#7a4a3e"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "roofs": {
+          "enabled": true,
+          "parts": true,
+          "tagColours": true,
+          "color": "#a0614f",
+          "vary": 1,
+          "textures": true,
+          "textureScale": 2,
+          "textureStrength": 0.8,
+          "guess": true
+        },
+        "leaves": {
+          "enabled": true,
+          "from": "osmTrees",
+          "branches": false,
+          "perTree": 8,
+          "max": 800
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "sky": "broken",
+          "wind": 135,
+          "drift": 1.7,
+          "shadows": 0.45,
+          "discAltitude": 140,
+          "discDrift": 6,
+          "source": "manual"
+        },
+        "extrusion": {
+          "shader": true,
+          "verticalGradient": true,
+          "contactShadow": 0.25,
+          "contactWidth": 6
+        },
+        "palettePerBuilding": {
+          "enabled": true,
+          "colors": [
+            "#e6dcc4",
+            "#e3cf8e",
+            "#e2b39a",
+            "#cfa461",
+            "#ddd0b6",
+            "#efe9dc",
+            "#e6c8a6",
+            "#d9bf8f"
+          ]
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true,
+          "glassFromH": 0,
+          "groundFloor": 4.5,
+          "plinth": 0.5,
+          "cornice": 0.6,
+          "recess": 0.26,
+          "ao": 0.56,
+          "aoHeight": 68,
+          "contact": 0.22,
+          "roofTone": 0.18,
+          "bounce": 0.25,
+          "plinthHeight": 0.9,
+          "plinthColor": "#8f8b85"
+        },
+        "facadeShader": {
+          "enabled": true,
+          "colour": 0,
+          "brick": 0,
+          "soot": 0.15,
+          "grime": 0.2,
+          "party": 0,
+          "roof": 0,
+          "ac": 0,
+          "mechEvery": 0,
+          "towers": 0,
+          "beltEvery": 6,
+          "sash": 1
+        },
+        "windows": {
+          "spacing": 2.6,
+          "storey": 3.7,
+          "width": 1.3,
+          "height": 2.146,
+          "sill": 0.777,
+          "vary": 1
+        },
+        "paving": {
+          "enabled": true,
+          "fromZoom": 17,
+          "color": "#8f8b85",
+          "joint": "#5f5b56"
+        },
+        "streetSurface": {
+          "enabled": false
+        },
+        "kerbs": {
+          "enabled": false
+        },
+        "roadLamps": "off",
+        "grade": {
+          "tone": "",
+          "lut": "",
+          "suppressGreen": 0,
+          "live": true,
+          "vignette": 0.06
+        },
+        "treeLod": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "detail": "max",
+        "sunShadows": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "minZoom": 13,
+          "softness": 1.8,
+          "heightField": false,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 400,
+          "trees": false,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "unknownHeights": true,
+          "metresPerPx": 1.3
+        },
+        "windowLights": "on",
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "glow": 1,
+          "scale": 1
+        },
+        "light": {
+          "moon": true,
+          "neutral": true,
+          "nightIntensity": 0.8
+        },
+        "chartBox": {
+          "16x9": {
+            "w": 0.24,
+            "h": 0.52,
+            "at": "tr",
+            "text": 1.35
+          },
+          "4x5": {
+            "w": 0.68,
+            "h": 0.3,
+            "at": "tc",
+            "text": 1.07,
+            "top": 0.035
+          },
+          "9x16": {
+            "w": 0.6,
+            "h": 0.34,
+            "at": "tc",
+            "text": 1.03
+          }
+        },
+        "camFor": {
+          "4x5": [
+            23.5895,
+            46.7697,
+            18,
+            -110,
+            66
+          ],
+          "9x16": [
+            23.5895,
+            46.7697,
+            17.900000000000002,
+            -110,
+            62
+          ]
+        },
+        "discRain": {
+          "enabled": true,
+          "count": 14000,
+          "height": 120,
+          "speed": 9,
+          "wind": [
+            1.2,
+            -0.6
+          ],
+          "length": 5,
+          "width": 6,
+          "opacity": 0.85,
+          "color": "#8d9aa6",
+          "splash": 0.7,
+          "wetColor": "#1e2328",
+          "gloss": 0.9,
+          "skyColor": "#c9d3dc",
+          "rain": 1,
+          "wet": 0.85
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 40,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#d9d6cf",
+          "aerial": false,
+          "sunGlow": 0,
+          "sunGlowColor": "#fff1cc",
+          "sunGlowPower": 5,
+          "clearNear": 250,
+          "density": 0.008
+        },
+        "godRays": {
+          "enabled": true,
+          "source": "lit",
+          "threshold": 0.62,
+          "length": 0.35,
+          "resolution": 0.25,
+          "core": 0,
+          "halo": 0,
+          "radius": 0.45,
+          "intensity": 0,
+          "color": "#fff2d8"
+        },
+        "seasonWind": {
+          "enabled": true,
+          "source": "season",
+          "season": "autumn",
+          "opacity": 0,
+          "width": 0.9
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "dominant",
+          "window": "autumn",
+          "secondsPerDay": 0.09,
+          "startAt": 0,
+          "speed": 7,
+          "opacity": 0.55,
+          "color": "#b5602a",
+          "spacing": 52,
+          "width": 2.4,
+          "preload": "spring,summer,winter"
+        }
+      },
+      "x-t": "2026-10-20T11:00",
+      "x-chapter": {
+        "en": "What is autumn like?",
+        "ro": "Cum e toamna?"
+      },
+      "x-ease": "cruise",
+      "x-chart": "weather-forecast.season_autumn",
+      "x-chartHeadline": {
+        "en": "October brings {weather.normal_month_oct_precip_mm_rounded} mm of rain.",
+        "ro": "Octombrie aduce {weather.normal_month_oct_precip_mm_rounded} mm de ploaie."
+      },
+      "x-chartDek": {
+        "en": "ANM Cluj-Napoca station · rain and snow by month, mm, 1991 to 2020 · the map's seasons illustrated",
+        "ro": "Stația ANM Cluj-Napoca · precipitații pe luni, mm, din 1991 până în 2020 · anotimpurile de pe hartă, ilustrate"
+      },
+      "x-chartIn": 0.4,
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5895,
+          46.7697
+        ],
+        "zoom": 18.3,
+        "bearing": -155,
+        "pitch": 66
+      },
+      "duration": 6,
+      "flight": 6,
+      "title": {
+        "en": "What is winter like?",
+        "ro": "Cum e iarna?"
+      },
+      "text": {
+        "en": "In January, 27 nights below zero.",
+        "ro": "În ianuarie, 27 de nopți sub zero."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "In January, 27 nights below zero.",
+            "ro": "În ianuarie, 27 de nopți sub zero."
+          },
+          "start": 0.5,
+          "end": 5.6
+        }
+      ],
+      "x-effects": {
+        "glassDome": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "variant": "milk",
+          "opacity": 0,
+          "snow": {
+            "count": 8000,
+            "size": 10,
+            "fall": 12
+          },
+          "onlyGlobe": true,
+          "support": "gradient"
+        },
+        "sheetWindow": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "paper": "#d8f2ff",
+          "opacity": 1,
+          "ring": 0,
+          "ringOpacity": 0,
+          "labels": true,
+          "reach": 0.08,
+          "fadeZoom": [
+            14.4,
+            14.9
+          ]
+        },
+        "snow": {
+          "cover": "on",
+          "ramp": 6
+        },
+        "osmTrees": {
+          "enabled": true,
+          "max": 400,
+          "radius": 300,
+          "at": [
+            23.58955,
+            46.76995
+          ]
+        },
+        "seasonTrees": {
+          "enabled": true,
+          "season": "winter",
+          "blend": 3,
+          "snow": 1
+        },
+        "petals": {
+          "enabled": true,
+          "mode": "drift",
+          "source": "smells",
+          "windWindow": "spring",
+          "perTree": 80,
+          "minPx": 10,
+          "max": 1500,
+          "size": 1.4,
+          "color": "#f29bbf",
+          "onlyMonths": [
+            3,
+            4,
+            5
+          ]
+        },
+        "weatherDance": {
+          "season": "winter",
+          "blend": 6
+        },
+        "maquettes": {
+          "enabled": true,
+          "fit": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#e9eef2"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "roofs": {
+          "enabled": true,
+          "parts": true,
+          "tagColours": true,
+          "color": "#a0614f",
+          "vary": 1,
+          "textures": true,
+          "textureScale": 2,
+          "textureStrength": 0.8,
+          "guess": true
+        },
+        "leaves": {
+          "enabled": true,
+          "from": "osmTrees",
+          "branches": false,
+          "perTree": 2,
+          "max": 150
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "sky": "overcast",
+          "wind": 135,
+          "drift": 1.4,
+          "shadows": 0.25,
+          "discAltitude": 140,
+          "discDrift": 6,
+          "source": "manual"
+        },
+        "extrusion": {
+          "shader": true,
+          "verticalGradient": true,
+          "contactShadow": 0.25,
+          "contactWidth": 6
+        },
+        "palettePerBuilding": {
+          "enabled": true,
+          "colors": [
+            "#e6dcc4",
+            "#e3cf8e",
+            "#e2b39a",
+            "#cfa461",
+            "#ddd0b6",
+            "#efe9dc",
+            "#e6c8a6",
+            "#d9bf8f"
+          ]
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true,
+          "glassFromH": 0,
+          "groundFloor": 4.5,
+          "plinth": 0.5,
+          "cornice": 0.6,
+          "recess": 0.26,
+          "ao": 0.56,
+          "aoHeight": 68,
+          "contact": 0.22,
+          "roofTone": 0.18,
+          "bounce": 0.25,
+          "plinthHeight": 0.9,
+          "plinthColor": "#8f8b85"
+        },
+        "facadeShader": {
+          "enabled": true,
+          "colour": 0,
+          "brick": 0,
+          "soot": 0.15,
+          "grime": 0.2,
+          "party": 0,
+          "roof": 0,
+          "ac": 0,
+          "mechEvery": 0,
+          "towers": 0,
+          "beltEvery": 6,
+          "sash": 1
+        },
+        "windows": {
+          "spacing": 2.6,
+          "storey": 3.7,
+          "width": 1.3,
+          "height": 2.146,
+          "sill": 0.777,
+          "vary": 1
+        },
+        "paving": {
+          "enabled": true,
+          "fromZoom": 17,
+          "color": "#8f8b85",
+          "joint": "#5f5b56"
+        },
+        "streetSurface": {
+          "enabled": false
+        },
+        "kerbs": {
+          "enabled": false
+        },
+        "roadLamps": "off",
+        "grade": {
+          "tone": "",
+          "lut": "",
+          "suppressGreen": 0,
+          "live": true,
+          "vignette": 0.06
+        },
+        "treeLod": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "detail": "max",
+        "sunShadows": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "minZoom": 13,
+          "softness": 1.8,
+          "heightField": false,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 400,
+          "trees": false,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "unknownHeights": true,
+          "metresPerPx": 1.3
+        },
+        "windowLights": "on",
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "glow": 1,
+          "scale": 1
+        },
+        "light": {
+          "moon": true,
+          "neutral": true,
+          "nightIntensity": 0.8
+        },
+        "chartBox": {
+          "16x9": {
+            "w": 0.24,
+            "h": 0.52,
+            "at": "tr",
+            "text": 1.35
+          },
+          "4x5": {
+            "w": 0.68,
+            "h": 0.3,
+            "at": "tc",
+            "text": 1.07,
+            "top": 0.035
+          },
+          "9x16": {
+            "w": 0.6,
+            "h": 0.34,
+            "at": "tc",
+            "text": 1.03
+          }
+        },
+        "camFor": {
+          "4x5": [
+            23.5895,
+            46.7697,
+            18,
+            -155,
+            66
+          ],
+          "9x16": [
+            23.5895,
+            46.7697,
+            17.900000000000002,
+            -155,
+            62
+          ]
+        },
+        "discRain": {
+          "enabled": true,
+          "count": 14000,
+          "height": 120,
+          "speed": 9,
+          "wind": [
+            1.2,
+            -0.6
+          ],
+          "length": 5,
+          "width": 6,
+          "opacity": 0.85,
+          "color": "#8d9aa6",
+          "splash": 0.7,
+          "wetColor": "#1e2328",
+          "gloss": 0.9,
+          "skyColor": "#c9d3dc",
+          "rain": 0,
+          "wet": 0
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 40,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#d9d6cf",
+          "aerial": false,
+          "sunGlow": 0,
+          "sunGlowColor": "#fff1cc",
+          "sunGlowPower": 5,
+          "clearNear": 250,
+          "density": 0
+        },
+        "godRays": {
+          "enabled": true,
+          "source": "lit",
+          "threshold": 0.62,
+          "length": 0.35,
+          "resolution": 0.25,
+          "core": 0,
+          "halo": 0,
+          "radius": 0.45,
+          "intensity": 0,
+          "color": "#eef2ff"
+        },
+        "seasonWind": {
+          "enabled": true,
+          "source": "season",
+          "season": "winter",
+          "opacity": 0,
+          "width": 0.9
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "dominant",
+          "window": "winter",
+          "secondsPerDay": 0.09,
+          "startAt": 0,
+          "speed": 7,
+          "opacity": 0.55,
+          "color": "#e8edf2",
+          "spacing": 52,
+          "width": 2.4,
+          "preload": "spring,summer,winter",
+          "halo": 0.8,
+          "haloColor": "#5b6878"
+        }
+      },
+      "x-t": "2026-01-15T11:00",
+      "x-chapter": {
+        "en": "What is winter like?",
+        "ro": "Cum e iarna?"
+      },
+      "x-ease": "cruise",
+      "x-chart": "weather-forecast.season_winter",
+      "x-chartHeadline": {
+        "en": "January has {weather.normal_month_jan_frost_days_rounded} nights below zero.",
+        "ro": "Ianuarie are {weather.normal_month_jan_frost_days_rounded} de nopți sub zero."
+      },
+      "x-chartDek": {
+        "en": "ANM Cluj-Napoca station · nights below zero by month, 1991 to 2020 · the map's seasons illustrated",
+        "ro": "Stația ANM Cluj-Napoca · nopți sub zero pe luni, din 1991 până în 2020 · anotimpurile de pe hartă, ilustrate"
+      },
+      "x-chartIn": 0.4,
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.58955,
+          46.77105
+        ],
+        "zoom": 16.1,
+        "bearing": -175,
+        "pitch": 52
+      },
+      "duration": 8,
+      "title": {
+        "en": "What is today's weather?",
+        "ro": "Ce e vremea de azi?"
+      },
+      "text": {
+        "en": "Today's weather is a moment.",
+        "ro": "Vremea de azi e o clipă."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Today's weather is a moment.",
+            "ro": "Vremea de azi e o clipă."
+          },
+          "start": 0.5,
+          "end": 7.6
+        }
+      ],
+      "x-effects": {
+        "glassDome": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "variant": "milk",
+          "opacity": 1,
+          "snow": {
+            "count": 8000,
+            "size": 10,
+            "fall": 12
+          },
+          "onlyGlobe": true,
+          "support": "gradient"
+        },
+        "sheetWindow": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "paper": "#d8f2ff",
+          "opacity": 1,
+          "ring": 0,
+          "ringOpacity": 0,
+          "labels": true,
+          "reach": 0.08,
+          "fadeZoom": [
+            14.4,
+            14.9
+          ]
+        },
+        "snow": {
+          "cover": "on"
+        },
+        "osmTrees": {
+          "enabled": true,
+          "max": 400,
+          "radius": 300,
+          "at": [
+            23.58955,
+            46.76995
+          ]
+        },
+        "seasonTrees": {
+          "enabled": true,
+          "season": "winter",
+          "blend": 2,
+          "snow": 1
+        },
+        "petals": {
+          "enabled": true,
+          "mode": "drift",
+          "source": "smells",
+          "windWindow": "spring",
+          "perTree": 80,
+          "minPx": 10,
+          "max": 1500,
+          "size": 1.4,
+          "color": "#f29bbf",
+          "onlyMonths": [
+            3,
+            4,
+            5
+          ]
+        },
+        "weatherDance": {
+          "season": "winter",
+          "blend": 2.5
+        },
+        "maquettes": {
+          "enabled": true,
+          "fit": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#e9eef2"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "roofs": {
+          "enabled": true,
+          "parts": true,
+          "tagColours": true,
+          "color": "#a0614f",
+          "vary": 1,
+          "textures": true,
+          "textureScale": 2,
+          "textureStrength": 0.8,
+          "guess": true
+        },
+        "leaves": {
+          "enabled": true,
+          "from": "osmTrees",
+          "branches": false,
+          "perTree": 2,
+          "max": 150
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "sky": "overcast",
+          "wind": 135,
+          "drift": 1.4,
+          "shadows": 0,
+          "opacity": 0,
+          "discAltitude": 140,
+          "discDrift": 6
+        },
+        "extrusion": {
+          "shader": true,
+          "verticalGradient": true,
+          "contactShadow": 0.25,
+          "contactWidth": 6
+        },
+        "palettePerBuilding": {
+          "enabled": true,
+          "colors": [
+            "#e6dcc4",
+            "#e3cf8e",
+            "#e2b39a",
+            "#cfa461",
+            "#ddd0b6",
+            "#efe9dc",
+            "#e6c8a6",
+            "#d9bf8f"
+          ]
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true,
+          "glassFromH": 0,
+          "groundFloor": 4.5,
+          "plinth": 0.5,
+          "cornice": 0.6,
+          "recess": 0.26,
+          "ao": 0.56,
+          "aoHeight": 68,
+          "contact": 0.22,
+          "roofTone": 0.18,
+          "bounce": 0.25,
+          "plinthHeight": 0.9,
+          "plinthColor": "#8f8b85"
+        },
+        "facadeShader": {
+          "enabled": true,
+          "colour": 0,
+          "brick": 0,
+          "soot": 0.15,
+          "grime": 0.2,
+          "party": 0,
+          "roof": 0,
+          "ac": 0,
+          "mechEvery": 0,
+          "towers": 0,
+          "beltEvery": 6,
+          "sash": 1
+        },
+        "windows": {
+          "spacing": 2.6,
+          "storey": 3.7,
+          "width": 1.3,
+          "height": 2.146,
+          "sill": 0.777,
+          "vary": 1
+        },
+        "paving": {
+          "enabled": true,
+          "fromZoom": 17,
+          "color": "#8f8b85",
+          "joint": "#5f5b56"
+        },
+        "streetSurface": {
+          "enabled": false
+        },
+        "kerbs": {
+          "enabled": false
+        },
+        "roadLamps": "off",
+        "grade": {
+          "tone": "",
+          "lut": "",
+          "suppressGreen": 0,
+          "live": true,
+          "vignette": 0.06
+        },
+        "treeLod": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "detail": "max",
+        "sunShadows": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "minZoom": 13,
+          "softness": 1.8,
+          "heightField": false,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 400,
+          "trees": false,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "unknownHeights": true,
+          "metresPerPx": 1.3
+        },
+        "windowLights": "on",
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "glow": 1,
+          "scale": 1
+        },
+        "light": {
+          "moon": true,
+          "neutral": true,
+          "nightIntensity": 0.8
+        },
+        "frameNote": {
+          "en": "Seasons illustrated · numbers ANM normals, 1991 to 2020",
+          "ro": "Anotimpuri ilustrate · cifre ANM, normala din 1991 până în 2020"
+        },
+        "discRain": {
+          "enabled": true,
+          "count": 14000,
+          "height": 120,
+          "speed": 9,
+          "wind": [
+            1.2,
+            -0.6
+          ],
+          "length": 5,
+          "width": 6,
+          "opacity": 0.85,
+          "color": "#8d9aa6",
+          "splash": 0.7,
+          "wetColor": "#1e2328",
+          "gloss": 0.9,
+          "skyColor": "#c9d3dc",
+          "rain": 0,
+          "wet": 0
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 40,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#d9d6cf",
+          "aerial": false,
+          "sunGlow": 0,
+          "sunGlowColor": "#fff1cc",
+          "sunGlowPower": 5,
+          "clearNear": 250,
+          "density": 0
+        },
+        "godRays": {
+          "enabled": true,
+          "source": "lit",
+          "threshold": 0.62,
+          "length": 0.35,
+          "resolution": 0.25,
+          "core": 0,
+          "halo": 0,
+          "radius": 0.45,
+          "intensity": 0,
+          "color": "#fff2d8"
+        },
+        "seasonWind": {
+          "enabled": true,
+          "source": "season",
+          "season": "winter",
+          "opacity": 0,
+          "width": 0.9
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "dominant",
+          "window": "winter",
+          "secondsPerDay": 0.09,
+          "startAt": 0,
+          "speed": 7,
+          "opacity": 0,
+          "color": "#e8edf2",
+          "spacing": 52,
+          "width": 2.4,
+          "preload": "spring,summer,winter",
+          "halo": 0.8,
+          "haloColor": "#5b6878"
+        },
+        "camFor": {
+          "4x5": [
+            23.58955,
+            46.77045,
+            15.95,
+            -175,
+            52
+          ],
+          "9x16": [
+            23.58955,
+            46.76995,
+            15.95,
+            -175,
+            52
+          ]
+        }
+      },
+      "x-t": "2026-01-15T11:15",
+      "x-chapter": {
+        "en": "What is today's weather?",
+        "ro": "Ce e vremea de azi?"
+      },
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.58955,
+          46.77105
+        ],
+        "zoom": 16.1,
+        "bearing": -185,
+        "pitch": 50
+      },
+      "duration": 5.5,
+      "title": {
+        "en": "And you?",
+        "ro": "Și tu?"
+      },
+      "text": {
+        "en": "Climate is the dance. How does your season feel?",
+        "ro": "Clima e dansul. Cum se simte anotimpul tău?"
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Climate is the dance. How does your season feel?",
+            "ro": "Clima e dansul. Cum se simte anotimpul tău?"
+          },
+          "start": 0.5,
+          "end": 5.1
+        }
+      ],
+      "x-effects": {
+        "glassDome": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "variant": "milk",
+          "opacity": 1,
+          "snow": {
+            "count": 8000,
+            "size": 10,
+            "fall": 12
+          },
+          "onlyGlobe": true,
+          "support": "gradient"
+        },
+        "sheetWindow": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "paper": "#d8f2ff",
+          "opacity": 1,
+          "ring": 0,
+          "ringOpacity": 0,
+          "labels": true,
+          "reach": 0.08,
+          "fadeZoom": [
+            14.4,
+            14.9
+          ]
+        },
+        "snow": {
+          "cover": "on"
+        },
+        "osmTrees": {
+          "enabled": true,
+          "max": 400,
+          "radius": 300,
+          "at": [
+            23.58955,
+            46.76995
+          ]
+        },
+        "seasonTrees": {
+          "enabled": true,
+          "season": "winter",
+          "blend": 2,
+          "snow": 1
+        },
+        "petals": {
+          "enabled": true,
+          "mode": "drift",
+          "source": "smells",
+          "windWindow": "spring",
+          "perTree": 80,
+          "minPx": 10,
+          "max": 1500,
+          "size": 1.4,
+          "color": "#f29bbf",
+          "onlyMonths": [
+            3,
+            4,
+            5
+          ]
+        },
+        "weatherDance": {
+          "season": "winter",
+          "blend": 2.5
+        },
+        "maquettes": {
+          "enabled": true,
+          "fit": true,
+          "plaster": true,
+          "walls": {
+            "sf-mihail": "#b3a58c",
+            "matei-corvin-placeholder": "#c4bba9"
+          },
+          "roofs": {
+            "sf-mihail": "#e9eef2"
+          },
+          "show": [
+            "matei-corvin-placeholder",
+            "teren-bollard_row-1",
+            "teren-planter-*",
+            "teren-street_lamp-*",
+            "teren-step_edge-1",
+            "osm-*"
+          ]
+        },
+        "roofs": {
+          "enabled": true,
+          "parts": true,
+          "tagColours": true,
+          "color": "#a0614f",
+          "vary": 1,
+          "textures": true,
+          "textureScale": 2,
+          "textureStrength": 0.8,
+          "guess": true
+        },
+        "leaves": {
+          "enabled": true,
+          "from": "osmTrees",
+          "branches": false,
+          "perTree": 2,
+          "max": 150
+        },
+        "clouds": {
+          "mode": "sprite",
+          "style": "puffs",
+          "sky": "overcast",
+          "wind": 135,
+          "drift": 1.4,
+          "shadows": 0,
+          "opacity": 0,
+          "discAltitude": 140,
+          "discDrift": 6
+        },
+        "extrusion": {
+          "shader": true,
+          "verticalGradient": true,
+          "contactShadow": 0.25,
+          "contactWidth": 6
+        },
+        "palettePerBuilding": {
+          "enabled": true,
+          "colors": [
+            "#e6dcc4",
+            "#e3cf8e",
+            "#e2b39a",
+            "#cfa461",
+            "#ddd0b6",
+            "#efe9dc",
+            "#e6c8a6",
+            "#d9bf8f"
+          ]
+        },
+        "realFacade": {
+          "enabled": true,
+          "typeMix": true,
+          "glassFromH": 0,
+          "groundFloor": 4.5,
+          "plinth": 0.5,
+          "cornice": 0.6,
+          "recess": 0.26,
+          "ao": 0.56,
+          "aoHeight": 68,
+          "contact": 0.22,
+          "roofTone": 0.18,
+          "bounce": 0.25,
+          "plinthHeight": 0.9,
+          "plinthColor": "#8f8b85"
+        },
+        "facadeShader": {
+          "enabled": true,
+          "colour": 0,
+          "brick": 0,
+          "soot": 0.15,
+          "grime": 0.2,
+          "party": 0,
+          "roof": 0,
+          "ac": 0,
+          "mechEvery": 0,
+          "towers": 0,
+          "beltEvery": 6,
+          "sash": 1
+        },
+        "windows": {
+          "spacing": 2.6,
+          "storey": 3.7,
+          "width": 1.3,
+          "height": 2.146,
+          "sill": 0.777,
+          "vary": 1
+        },
+        "paving": {
+          "enabled": true,
+          "fromZoom": 17,
+          "color": "#8f8b85",
+          "joint": "#5f5b56"
+        },
+        "streetSurface": {
+          "enabled": false
+        },
+        "kerbs": {
+          "enabled": false
+        },
+        "roadLamps": "off",
+        "grade": {
+          "tone": "",
+          "lut": "",
+          "suppressGreen": 0,
+          "live": true,
+          "vignette": 0.06
+        },
+        "treeLod": {
+          "enabled": false
+        },
+        "cars": {
+          "enabled": false
+        },
+        "transit": {
+          "enabled": false
+        },
+        "detail": "max",
+        "sunShadows": {
+          "enabled": true,
+          "centre": [
+            23.58955,
+            46.76995
+          ],
+          "radius": 300,
+          "minZoom": 13,
+          "softness": 1.8,
+          "heightField": false,
+          "opacity": 0.36,
+          "color": "#4a4a7c",
+          "maxLength": 400,
+          "trees": false,
+          "dapple": 0.4,
+          "minAltitude": 0.5,
+          "treeColor": "#3f6a86",
+          "unknownHeights": true,
+          "metresPerPx": 1.3
+        },
+        "windowLights": "on",
+        "streetLamps": {
+          "enabled": true,
+          "source": "osm",
+          "glow": 1,
+          "scale": 1
+        },
+        "light": {
+          "moon": true,
+          "neutral": true,
+          "nightIntensity": 0.8
+        },
+        "frameNote": {
+          "en": "Seasons illustrated · numbers ANM normals, 1991 to 2020",
+          "ro": "Anotimpuri ilustrate · cifre ANM, normala din 1991 până în 2020"
+        },
+        "discRain": {
+          "enabled": true,
+          "count": 14000,
+          "height": 120,
+          "speed": 9,
+          "wind": [
+            1.2,
+            -0.6
+          ],
+          "length": 5,
+          "width": 6,
+          "opacity": 0.85,
+          "color": "#8d9aa6",
+          "splash": 0.7,
+          "wetColor": "#1e2328",
+          "gloss": 0.9,
+          "skyColor": "#c9d3dc",
+          "rain": 0,
+          "wet": 0
+        },
+        "fogHeight": {
+          "enabled": true,
+          "base": -1,
+          "thickness": 40,
+          "falloff": 1.6,
+          "slices": 10,
+          "color": "#d9d6cf",
+          "aerial": false,
+          "sunGlow": 0,
+          "sunGlowColor": "#fff1cc",
+          "sunGlowPower": 5,
+          "clearNear": 250,
+          "density": 0
+        },
+        "godRays": {
+          "enabled": true,
+          "source": "lit",
+          "threshold": 0.62,
+          "length": 0.35,
+          "resolution": 0.25,
+          "core": 0,
+          "halo": 0,
+          "radius": 0.45,
+          "intensity": 0,
+          "color": "#fff2d8"
+        },
+        "seasonWind": {
+          "enabled": true,
+          "source": "season",
+          "season": "winter",
+          "opacity": 0,
+          "width": 0.9
+        },
+        "windFlow": {
+          "enabled": true,
+          "style": "manga",
+          "mode": "dominant",
+          "window": "winter",
+          "secondsPerDay": 0.09,
+          "startAt": 0,
+          "speed": 7,
+          "opacity": 0,
+          "color": "#e8edf2",
+          "spacing": 52,
+          "width": 2.4,
+          "preload": "spring,summer,winter",
+          "halo": 0.8,
+          "haloColor": "#5b6878"
+        },
+        "camFor": {
+          "4x5": [
+            23.58955,
+            46.77045,
+            15.95,
+            -185,
+            50
+          ],
+          "9x16": [
+            23.58955,
+            46.76995,
+            15.95,
+            -185,
+            50
+          ]
+        }
+      },
+      "x-t": "2026-01-15T11:30",
+      "x-chapter": {
+        "en": "And you?",
+        "ro": "Și tu?"
+      },
+      "x-modules": [
+        "cladiri-3d"
+      ]
+    }
+  ]
+}

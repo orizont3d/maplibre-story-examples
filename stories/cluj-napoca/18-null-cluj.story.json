@@ -1,0 +1,593 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "18-null-cluj",
+  "title": {
+    "en": "What the map does not know",
+    "ro": "Ce nu știe harta"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "null-zi",
+  "x-audio": {
+    "src": "music/elisaveta_stoycheva-saturns-rings_-the-hidden-soundtrack-356803.mp3",
+    "credit": "Music: Elisaveta Stoycheva (Pixabay)",
+    "license": "Pixabay Content License, ID 356803 (\"Saturn's Rings: The Hidden Soundtrack\"; from 0 s)"
+  },
+  "x-modules": [
+    "cladiri-3d",
+    "cladiri-timewalk"
+  ],
+  "x-cover": {
+    "step": 0,
+    "at": 0.8,
+    "text": {
+      "en": "The buildings of Cluj-Napoca. How many have a date?",
+      "ro": "Clădirile din Cluj-Napoca. Câte au o dată?"
+    },
+    "dek": {
+      "en": "When was it built?",
+      "ro": "Când a fost construită?"
+    }
+  },
+  "x-card": {
+    "hook": {
+      "en": "What does the map know about a building?",
+      "ro": "Ce știe harta despre o clădire?"
+    },
+    "conclusion": {
+      "text": {
+        "en": "Only {district_sources.city_year_n} of {district_sources.city_n} buildings in Cluj-Napoca have a year or period on the map. The others are not new; their dates are missing.",
+        "ro": "Doar {district_sources.city_year_n} din {district_sources.city_n} clădiri din Cluj-Napoca au un an sau o perioadă pe hartă. Celelalte nu sunt noi; le lipsește data."
+      },
+      "layer": "district_sources"
+    }
+  },
+  "x-t": "2026-11-18T14:00",
+  "x-clip": {
+    "text": "short",
+    "chartCard": "kit",
+    "clock": false,
+    "endHold": 2,
+    "endingFly": 3.5,
+    "lineScaleFor": {
+      "4x5": 0.8,
+      "9x16": 0.9,
+      "16x9": 0.9
+    },
+    "creditScale": 1.15,
+    "safeBottomFor": {
+      "4x5": 0.06,
+      "9x16": 0.19
+    }
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.5905,
+          46.7688
+        ],
+        "zoom": 16.8,
+        "bearing": -30,
+        "pitch": 62
+      },
+      "duration": 8.1,
+      "title": {
+        "en": "What does the map know about a building?",
+        "ro": "Ce știe harta despre o clădire?"
+      },
+      "text": {
+        "en": "Cluj-Napoca has 43,234 buildings on the map. Each one was built in some year. We let the years run.",
+        "ro": "Cluj-Napoca are 43 234 de clădiri pe hartă. Fiecare a fost ridicată într-un an. Lăsăm anii să curgă."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "cladiri-timewalk::cladiri-timewalk": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Cluj-Napoca has 43,234 buildings on the map. Each one was built in some year.",
+            "ro": "Cluj-Napoca are 43 234 de clădiri pe hartă. Fiecare a fost ridicată într-un an."
+          },
+          "start": 0.8,
+          "end": 6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "We let the years run.",
+            "ro": "Lăsăm anii să curgă."
+          },
+          "start": 6
+        }
+      ],
+      "x-effects": {
+        "reveal": {
+          "style": "timewalk",
+          "from": 2026,
+          "to": 2026,
+          "yearsPerSecond": 1,
+          "rise": 1,
+          "glassYears": 0.01,
+          "fill": "",
+          "unknownAt": 0,
+          "counterSize": 0,
+          "panels": false,
+          "detail": true
+        }
+      },
+      "x-role": {
+        "kind": "place",
+        "en": "the question",
+        "ro": "întrebarea"
+      },
+      "x-kitCard": {
+        "kind": "open",
+        "headline": {
+          "en": "What does the map [[know]] about a building?",
+          "ro": "Ce [[știe]] harta despre o clădire?"
+        },
+        "dek": {
+          "en": "When was it built?",
+          "ro": "Când a fost construită?"
+        },
+        "at": 0.2,
+        "to": 4.6
+      },
+      "x-epochRun": true,
+      "x-modules": [
+        "cladiri-timewalk"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.58766,
+          46.77128
+        ],
+        "zoom": 19,
+        "bearing": -36,
+        "pitch": 58
+      },
+      "duration": 6.5,
+      "flight": 2.5,
+      "title": {
+        "en": "When was the city built?",
+        "ro": "Când a fost construit orașul?"
+      },
+      "text": {
+        "en": "Casa Matia, the Gothic house where Matthias Corvinus was born. The map knows only its century.",
+        "ro": "Casa Matia, casa gotică în care s-a născut Matei Corvin. Harta îi știe doar secolul."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "cladiri-timewalk::cladiri-timewalk": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Casa Matia, the Gothic house where Matthias Corvinus was born. The map knows only its century.",
+            "ro": "Casa Matia, casa gotică în care s-a născut Matei Corvin. Harta îi știe doar secolul."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "reveal": {
+          "style": "timewalk",
+          "from": 1398,
+          "to": 1476,
+          "yearsPerSecond": 20,
+          "delay": 2.6,
+          "rise": 12,
+          "glassYears": 24,
+          "fill": "",
+          "detail": true,
+          "unknownAt": 9999,
+          "counterSize": 0,
+          "hold": 0,
+          "panelFrom": 1400,
+          "panelTo": 2026,
+          "label": {
+            "lng": 23.587587,
+            "lat": 46.771114,
+            "from": 1398,
+            "en": "15th century",
+            "ro": "secolul al XV-lea",
+            "h": 13
+          }
+        },
+        "camFor": {
+          "4x5": [
+            23.58766,
+            46.77144,
+            18.8,
+            -36,
+            58
+          ],
+          "9x16": [
+            23.58766,
+            46.77128,
+            18.7,
+            -36,
+            58
+          ]
+        }
+      },
+      "x-role": {
+        "kind": "gap",
+        "en": "the year",
+        "ro": "anul"
+      },
+      "x-epochRun": true,
+      "x-capsScale": 10,
+      "x-flyCaps": 10,
+      "x-modules": [
+        "cladiri-timewalk"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5936,
+          46.76898
+        ],
+        "zoom": 19,
+        "bearing": 6,
+        "pitch": 58
+      },
+      "duration": 6.7,
+      "flight": 2.5,
+      "title": {
+        "en": "When was the city built?",
+        "ro": "Când a fost construit orașul?"
+      },
+      "text": {
+        "en": "Then Casa Aurarului, a goldsmith's house from the early 1700s. OpenStreetMap says 1724.",
+        "ro": "Apoi Casa Aurarului, casa unui aurar de la începutul anilor 1700. OpenStreetMap spune 1724."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "cladiri-timewalk::cladiri-timewalk": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Then Casa Aurarului, a goldsmith's house. 1724 is carved in its stone lintels.",
+            "ro": "Apoi Casa Aurarului, casa unui aurar. 1724 e sculptat în buiandrugii de piatră."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "reveal": {
+          "style": "timewalk",
+          "from": 1722,
+          "to": 1800,
+          "yearsPerSecond": 20,
+          "delay": 2.6,
+          "rise": 12,
+          "glassYears": 24,
+          "fill": "",
+          "detail": true,
+          "unknownAt": 9999,
+          "counterSize": 0,
+          "hold": 0,
+          "panelFrom": 1400,
+          "panelTo": 2026,
+          "label": {
+            "lng": 23.59336,
+            "lat": 46.76885,
+            "from": 1722,
+            "en": "1724",
+            "ro": "1724",
+            "h": 12
+          }
+        },
+        "camFor": {
+          "4x5": [
+            23.5936,
+            46.76914,
+            18.8,
+            6,
+            58
+          ],
+          "9x16": [
+            23.5936,
+            46.76898,
+            18.7,
+            6,
+            58
+          ]
+        }
+      },
+      "x-role": {
+        "kind": "gap",
+        "en": "the year",
+        "ro": "anul"
+      },
+      "x-epochRun": true,
+      "x-capsScale": 10,
+      "x-flyCaps": 10,
+      "x-modules": [
+        "cladiri-timewalk"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.58952,
+          46.76898
+        ],
+        "zoom": 18.7,
+        "bearing": -134,
+        "pitch": 58
+      },
+      "duration": 6.9,
+      "flight": 2.5,
+      "title": {
+        "en": "When was the city built?",
+        "ro": "Când a fost construit orașul?"
+      },
+      "text": {
+        "en": "Palatul Jósika, the house on legs. 1828 is the year of its facade.",
+        "ro": "Palatul Jósika, casa cu picioare. 1828 e anul fațadei."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "cladiri-timewalk::cladiri-timewalk": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Palatul Jósika, the house on legs. 1828 is the year of its facade.",
+            "ro": "Palatul Jósika, casa cu picioare. 1828 e anul fațadei."
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "reveal": {
+          "style": "timewalk",
+          "from": 1826,
+          "to": 1904,
+          "yearsPerSecond": 20,
+          "delay": 2.6,
+          "rise": 12,
+          "glassYears": 24,
+          "fill": "",
+          "detail": true,
+          "unknownAt": 9999,
+          "counterSize": 0,
+          "hold": 0,
+          "panelFrom": 1400,
+          "panelTo": 2026,
+          "label": {
+            "lng": 23.58948,
+            "lat": 46.76898,
+            "from": 1826,
+            "en": "1828, facade",
+            "ro": "1828, fațada",
+            "h": 17.5
+          }
+        },
+        "camFor": {
+          "4x5": [
+            23.58952,
+            46.76914,
+            18.5,
+            -134,
+            58
+          ],
+          "9x16": [
+            23.58952,
+            46.76898,
+            18.4,
+            -134,
+            58
+          ]
+        }
+      },
+      "x-role": {
+        "kind": "gap",
+        "en": "the year",
+        "ro": "anul"
+      },
+      "x-epochRun": true,
+      "x-capsScale": 10,
+      "x-flyCaps": 10,
+      "x-modules": [
+        "cladiri-timewalk"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 16.9,
+        "bearing": -20,
+        "pitch": 58
+      },
+      "duration": 15,
+      "title": {
+        "en": "When was the city built?",
+        "ro": "Când a fost construit orașul?"
+      },
+      "text": {
+        "en": "A building rises only if the map knows its year. Only 21 do. The other 43,213 have no year on the map.",
+        "ro": "O clădire se ridică doar dacă harta îi știe anul. Doar 21 îl au. Celelalte 43 213 n-au an pe hartă."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "cladiri-timewalk::cladiri-timewalk": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "A building rises only if the map knows its year.",
+            "ro": "O clădire se ridică doar dacă harta îi știe anul."
+          },
+          "start": 0.4,
+          "end": 3.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Only 21 have a year or period on the map.",
+            "ro": "Doar 21 au un an sau o perioadă pe hartă."
+          },
+          "start": 3.4,
+          "end": 6.2
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "For the other 43,213, the date is missing.",
+            "ro": "Pentru celelalte 43 213, data lipsește."
+          },
+          "start": 6.2
+        }
+      ],
+      "x-effects": {
+        "reveal": {
+          "style": "timewalk",
+          "from": 1904,
+          "to": 2698,
+          "yearsPerSecond": 120,
+          "delay": 2.8,
+          "rise": 24,
+          "glassYears": 44,
+          "fill": "",
+          "detail": true,
+          "unknownAt": 2026,
+          "counterSize": 0,
+          "hold": 0,
+          "panelFrom": 1400,
+          "panelTo": 2026,
+          "unknownSpan": 600
+        }
+      },
+      "x-role": {
+        "kind": "gap",
+        "en": "the year",
+        "ro": "anul"
+      },
+      "x-epochRun": true,
+      "x-flyCaps": 10,
+      "x-modules": [
+        "cladiri-timewalk"
+      ]
+    },
+    {
+      "camera": {
+        "center": [
+          23.5899,
+          46.7697
+        ],
+        "zoom": 14.2,
+        "bearing": 0,
+        "pitch": 48
+      },
+      "duration": 12.4,
+      "title": {
+        "en": "What's missing from your city's map?",
+        "ro": "Ce lipsește de pe harta orașului tău?"
+      },
+      "text": {
+        "en": "Null is not zero. It is a page no one has written yet. Know when a building was built? Add the year to OpenStreetMap.",
+        "ro": "Null nu e zero. E o pagină pe care n-a scris-o încă nimeni. Știi când a fost construită o clădire? Adaugă anul în OpenStreetMap."
+      },
+      "layers": {
+        "cladiri-3d::cladiri-3d": {
+          "visible": false
+        },
+        "cladiri-timewalk::cladiri-timewalk": {
+          "visible": true
+        }
+      },
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Null is not zero. The city has a history. The map holds only fragments of it.",
+            "ro": "Null nu e zero. Orașul are o istorie. Harta are doar fragmente din ea."
+          },
+          "start": 0.6,
+          "end": 5.4
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "Know when a building was built? Add the year to OpenStreetMap.",
+            "ro": "Știi când a fost construită o clădire? Adaugă anul în OpenStreetMap."
+          },
+          "start": 5.4,
+          "end": 9.5
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "What's missing from your city's map?",
+            "ro": "Ce lipsește de pe harta orașului tău?"
+          },
+          "start": 9.5
+        }
+      ],
+      "x-effects": {
+        "reveal": {
+          "style": "timewalk",
+          "from": 2026,
+          "to": 2026,
+          "yearsPerSecond": 1,
+          "rise": 1,
+          "glassYears": 0.01,
+          "fill": "",
+          "detail": true,
+          "unknownAt": 0,
+          "counterSize": 0,
+          "hold": 0,
+          "panels": false
+        }
+      },
+      "x-role": {
+        "kind": "answer",
+        "en": "the answer",
+        "ro": "răspunsul"
+      },
+      "x-flyCaps": 6,
+      "x-epochRun": true,
+      "x-modules": [
+        "cladiri-timewalk"
+      ]
+    }
+  ]
+}

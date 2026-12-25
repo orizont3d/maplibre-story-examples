@@ -1,0 +1,527 @@
+{
+  "$schema": "https://orizont3d.com/schemas/story/v1.json",
+  "version": 1,
+  "id": "10-intrebari-cluj",
+  "title": {
+    "ro": "Întreabă harta",
+    "en": "Ask the map"
+  },
+  "x-layers": "after-flight",
+  "x-place": "cluj-napoca",
+  "x-theme": "civic-posted",
+  "x-audio": {
+    "src": "music/berrydeep-ambient-technology-engineering-565402.mp3",
+    "credit": "Music: Oleg Motoshin (Pixabay)",
+    "license": "Pixabay Content License, ID 565402 (\"Ambient Technology Engineering\"; from 0 s, faded out at the end)"
+  },
+  "x-modules": [],
+  "x-cover": {
+    "step": 4,
+    "at": 6,
+    "text": {
+      "en": "Can you ask a map?",
+      "ro": "Poți întreba o hartă?"
+    },
+    "byLang": {
+      "en": {
+        "step": 5,
+        "at": 6.6,
+        "text": {
+          "en": "{school-walk.n_circle} in a straight line, {school-walk.n_walk} on foot (estimated)",
+          "ro": "{school-walk.n_circle} în linie dreaptă, {school-walk.n_walk} pe jos (estimat)"
+        }
+      }
+    }
+  },
+  "x-t": "2026-11-10T11:00",
+  "x-flyOutLabels": false,
+  "x-clip": {
+    "text": "short",
+    "intro": {
+      "scenario": "scenarios/ziua-10-intro-ask-{lang}.json"
+    }
+  },
+  "steps": [
+    {
+      "camera": {
+        "center": [
+          23.5893,
+          46.77
+        ],
+        "zoom": 12.9,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5,
+      "title": {
+        "en": "The question",
+        "ro": "Întrebarea"
+      },
+      "text": {
+        "en": "The question is typed in the map's question field and sent to the query service, which reads it by fixed rules: from where, what to count, how far.",
+        "ro": "Întrebarea se scrie în câmpul hărții și pleacă la serviciul de interogare, care o citește după reguli fixe: de unde, ce numărăm, cât de departe."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "How many schools within 10 minutes?",
+            "ro": "Câte școli sunt la 10 minute?"
+          },
+          "start": 0.4
+        }
+      ],
+      "x-effects": {
+        "askMap": {
+          "enabled": true,
+          "base": 5,
+          "question": {
+            "en": "How many schools within 10 minutes' walk of Piața Mihai Viteazu?",
+            "ro": "Câte școli sunt la 10 minute de mers de Piața Mihai Viteazu?"
+          },
+          "pulse": 4.1,
+          "hl": {
+            "role": "place",
+            "at": 4.4
+          }
+        }
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5893,
+          46.7752
+        ],
+        "zoom": 14.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 4.5,
+      "flight": 2.2,
+      "title": {
+        "en": "From where",
+        "ro": "De unde"
+      },
+      "text": {
+        "en": "Piața Mihai Viteazu, its point among the 1,872 names mapped in OpenStreetMap.",
+        "ro": "Piața Mihai Viteazu, punctul ei dintre cele 1 872 de nume cartate în OpenStreetMap."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "From where · Piața Mihai Viteazu",
+            "ro": "De unde · Piața Mihai Viteazu"
+          },
+          "start": 0.6
+        }
+      ],
+      "x-effects": {
+        "askMap": {
+          "enabled": true,
+          "base": 4.5,
+          "question": {
+            "en": "How many schools within 10 minutes' walk of Piața Mihai Viteazu?",
+            "ro": "Câte școli sunt la 10 minute de mers de Piața Mihai Viteazu?"
+          },
+          "hl": {
+            "role": "place",
+            "at": 0
+          },
+          "origin": [
+            1.8,
+            2.4
+          ]
+        }
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5893,
+          46.7752
+        ],
+        "zoom": 14.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 4,
+      "title": {
+        "en": "What to count",
+        "ro": "Ce numărăm"
+      },
+      "text": {
+        "en": "The schools mapped in OpenStreetMap (amenity=school), kindergartens left out.",
+        "ro": "Școlile cartate în OpenStreetMap (amenity=school), fără grădinițe."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "What · schools from OpenStreetMap",
+            "ro": "Ce · școli din OpenStreetMap"
+          },
+          "start": 0.3
+        }
+      ],
+      "x-effects": {
+        "askMap": {
+          "enabled": true,
+          "base": 4,
+          "question": {
+            "en": "How many schools within 10 minutes' walk of Piața Mihai Viteazu?",
+            "ro": "Câte școli sunt la 10 minute de mers de Piața Mihai Viteazu?"
+          },
+          "hl": {
+            "role": "what",
+            "at": 0
+          },
+          "origin": true,
+          "schools": [
+            0.15,
+            0.9
+          ]
+        }
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5893,
+          46.7752
+        ],
+        "zoom": 14.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 4.5,
+      "title": {
+        "en": "How far",
+        "ro": "Cât de departe"
+      },
+      "text": {
+        "en": "10 minutes read as 750 m in a straight line (at 4.5 km/h), a circle around the square.",
+        "ro": "10 minute citite ca 750 m în linie dreaptă (cu 4,5 km/h), un cerc în jurul pieței."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Rule 1 · 750 m in a straight line",
+            "ro": "Regula 1 · 750 m în linie dreaptă"
+          },
+          "start": 0.3
+        }
+      ],
+      "x-effects": {
+        "askMap": {
+          "enabled": true,
+          "base": 4.5,
+          "question": {
+            "en": "How many schools within 10 minutes' walk of Piața Mihai Viteazu?",
+            "ro": "Câte școli sunt la 10 minute de mers de Piața Mihai Viteazu?"
+          },
+          "hl": {
+            "role": "distance",
+            "at": 0
+          },
+          "origin": true,
+          "schools": true,
+          "circle": [
+            0.4,
+            1.5
+          ]
+        }
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5893,
+          46.7752
+        ],
+        "zoom": 14.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 7,
+      "title": {
+        "en": "9 schools in the circle",
+        "ro": "9 școli în cerc"
+      },
+      "text": {
+        "en": "The schools inside the circle, counted: 9. But 750 m in a straight line is not a walking route.",
+        "ro": "Școlile din cerc, numărate: 9. Dar 750 m în linie dreaptă nu sunt un traseu de mers."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "9 schools inside the circle",
+            "ro": "9 școli în cerc"
+          },
+          "start": 1.6,
+          "end": 3.6
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "750 m in a straight line, not a walking route",
+            "ro": "750 m în linie dreaptă, nu un traseu de mers"
+          },
+          "start": 3.6
+        }
+      ],
+      "x-effects": {
+        "askMap": {
+          "enabled": true,
+          "base": 7,
+          "question": {
+            "en": "How many schools within 10 minutes' walk of Piața Mihai Viteazu?",
+            "ro": "Câte școli sunt la 10 minute de mers de Piața Mihai Viteazu?"
+          },
+          "origin": true,
+          "schools": true,
+          "circle": true,
+          "count": [
+            0.3,
+            3
+          ],
+          "counter": [
+            0.3,
+            0.7
+          ]
+        }
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5893,
+          46.7752
+        ],
+        "zoom": 14.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 7,
+      "title": {
+        "en": "7 in the walking isochrone (estimated)",
+        "ro": "7 în izocrona pe jos (estimată)"
+      },
+      "text": {
+        "en": "The same question on the street network: the zone walked in 10 minutes at 4.5 km/h on OpenStreetMap's streets, paths and sidewalks (a model: no slopes, no waiting at crossings). 9 in a straight line, 7 in the walking isochrone (estimated).",
+        "ro": "Aceeași întrebare pe rețeaua de străzi: zona parcursă în 10 minute cu 4,5 km/h pe străzile, aleile și trotuarele din OpenStreetMap (un model: fără pante, fără așteptat la treceri). 9 în linie dreaptă, 7 în izocrona pe jos (estimată)."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Rule 2 · 10-min walk (estimated)",
+            "ro": "Regula 2 · 10 min pe jos (estimat)"
+          },
+          "start": 0.6,
+          "end": 3.1
+        },
+        {
+          "kind": "line",
+          "text": {
+            "en": "9 in a straight line, 7 in the walking isochrone (estimated)",
+            "ro": "9 în linie dreaptă, 7 în izocrona pe jos (estimată)"
+          },
+          "start": 3.1
+        }
+      ],
+      "x-effects": {
+        "askMap": {
+          "enabled": true,
+          "base": 7,
+          "question": {
+            "en": "How many schools within 10 minutes' walk of Piața Mihai Viteazu?",
+            "ro": "Câte școli sunt la 10 minute de mers de Piața Mihai Viteazu?"
+          },
+          "origin": true,
+          "schools": true,
+          "circle": true,
+          "count": true,
+          "counter": true,
+          "walk": [
+            0.8,
+            3
+          ],
+          "toggle": 0.4
+        }
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5893,
+          46.7752
+        ],
+        "zoom": 14.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 4.5,
+      "title": {
+        "en": "Two rules",
+        "ro": "Două reguli"
+      },
+      "text": {
+        "en": "The same question, two rules: the circle and the walk, side by side.",
+        "ro": "Aceeași întrebare, două reguli: cercul și mersul, alăturate."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Same question. Two rules.",
+            "ro": "Aceeași întrebare. Două reguli."
+          },
+          "start": 0.3
+        }
+      ],
+      "x-effects": {
+        "askMap": {
+          "enabled": true,
+          "base": 4.5,
+          "question": {
+            "en": "How many schools within 10 minutes' walk of Piața Mihai Viteazu?",
+            "ro": "Câte școli sunt la 10 minute de mers de Piața Mihai Viteazu?"
+          },
+          "origin": true,
+          "schools": true,
+          "circle": true,
+          "count": true,
+          "walk": true,
+          "bars": [
+            0.2,
+            0.9
+          ]
+        }
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5893,
+          46.7752
+        ],
+        "zoom": 14.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 10,
+      "flight": 0.5,
+      "title": {
+        "en": "Across the center",
+        "ro": "În piețele din centru"
+      },
+      "text": {
+        "en": "The same question from nine central squares: in each of them, the walk reaches fewer schools than the circle.",
+        "ro": "Aceeași întrebare din nouă piețe din centru: în fiecare, mersul pe jos ajunge la mai puține școli decât cercul."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "Nine squares: fewer on foot than in the circle",
+            "ro": "Nouă piețe: mai puține pe jos decât în cerc"
+          },
+          "start": 0.3
+        }
+      ],
+      "x-effects": {
+        "askMap": {
+          "enabled": true,
+          "base": 10,
+          "question": {
+            "en": "How many schools within 10 minutes' walk of Piața Mihai Viteazu?",
+            "ro": "Câte școli sunt la 10 minute de mers de Piața Mihai Viteazu?"
+          },
+          "origin": true,
+          "schools": true,
+          "circle": true,
+          "count": true,
+          "walk": true,
+          "field": false
+        }
+      },
+      "x-chart": "school-walk.squares",
+      "x-chartShare": 0.55,
+      "x-chartScale": {
+        "16x9": 2.6,
+        "4x5": 1
+      },
+      "x-chartRows": {
+        "at": 0.2,
+        "each": 0.35
+      },
+      "x-modules": []
+    },
+    {
+      "camera": {
+        "center": [
+          23.5893,
+          46.7752
+        ],
+        "zoom": 14.3,
+        "bearing": 0,
+        "pitch": 0
+      },
+      "duration": 5.5,
+      "title": {
+        "en": "How it got it",
+        "ro": "Cum a fost obținut"
+      },
+      "text": {
+        "en": "A good question does not only give a number. It shows how it got it. Day 10 of 30.",
+        "ro": "O întrebare bună nu produce doar un număr. Arată și cum a fost obținut. Ziua 10 din 30."
+      },
+      "layers": {},
+      "x-overlay": [
+        {
+          "kind": "headline",
+          "text": {
+            "en": "A good question does not only give a number. It shows how it got it.",
+            "ro": "O întrebare bună nu produce doar un număr. Arată și cum a fost obținut."
+          },
+          "start": 0.2
+        }
+      ],
+      "x-effects": {
+        "askMap": {
+          "enabled": true,
+          "base": 5.5,
+          "question": {
+            "en": "How many schools within 10 minutes' walk of Piața Mihai Viteazu?",
+            "ro": "Câte școli sunt la 10 minute de mers de Piața Mihai Viteazu?"
+          },
+          "origin": true,
+          "schools": true,
+          "circle": true,
+          "count": true,
+          "walk": true
+        }
+      },
+      "x-modules": []
+    }
+  ]
+}
