@@ -104,6 +104,7 @@
         "items": [
           {
             "color": "#00b4d8",
+            "shape": "line",
             "label": {
               "en": "The line of sight from the belvedere",
               "ro": "Linia privirii de pe belvedere"
@@ -111,6 +112,7 @@
           },
           {
             "color": "#b7791f",
+            "shape": "dot",
             "label": {
               "en": "The eye on the belvedere, 2 m above the ground",
               "ro": "Ochiul pe belvedere, la 2 m de sol"
@@ -214,6 +216,7 @@
         "items": [
           {
             "color": "#00b4d8",
+            "shape": "line",
             "label": {
               "en": "The scan from the belvedere to St Michael's: in view",
               "ro": "Scanul de pe belvedere spre Sf. Mihail: se vede"
@@ -221,6 +224,7 @@
           },
           {
             "color": "#b7791f",
+            "shape": "dot",
             "label": {
               "en": "The eye on the belvedere, 2 m above the ground",
               "ro": "Ochiul pe belvedere, la 2 m de sol"
@@ -328,6 +332,7 @@
           },
           {
             "color": "#2f2a22",
+            "shape": "line",
             "label": {
               "en": "The city's boundary (OSM)",
               "ro": "Limita orașului (OSM)"

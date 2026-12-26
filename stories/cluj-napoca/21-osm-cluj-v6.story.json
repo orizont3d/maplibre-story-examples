@@ -147,7 +147,11 @@
       "en": "OpenStreetMap, Copernicus, ANCPI, MMAP, EEA, GBIF, MApN, LAKI II; Photos: Cristina Alexa, Partonez, M. Dumke, G. Rusu · Music: Jean-Paul-V (Pixabay)",
       "ro": "OpenStreetMap, Copernicus, ANCPI, MMAP, EEA, GBIF, MApN, LAKI II; Foto: Cristina Alexa, Partonez, M. Dumke, G. Rusu · Muzică: Jean-Paul-V (Pixabay)"
     },
-    "endNoSources": true
+    "endNoSources": true,
+    "minorLabelsTall": [
+      "Cheile Turenilor",
+      "Mărișel"
+    ]
   },
   "steps": [
     {
@@ -574,6 +578,11 @@
           "lacerta-viridis",
           "falco-peregrinus",
           "dictamnus-albus"
+        ],
+        "photoIdsTall": [
+          "castel-2025",
+          "chei8-camping",
+          "lacerta-viridis"
         ],
         "castel": true,
         "circuit": {

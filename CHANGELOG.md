@@ -4,6 +4,20 @@ All notable changes to these examples are written here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versions follow
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+
+- The landmark models (St Michael's Church, the Orthodox Cathedral, the National Theatre, the Tailors' Bastion, the
+  Reformed Church, the statue and the square's objects) are back on days 14 and 28: the scene engine reads them at run
+  time beside the page (`places/cluj-napoca/`), where `tools/maquettes.mjs` copies them from the source through its
+  public cleaner. Outlines from OpenStreetMap (ODbL).
+- "Layers and legend" draws a line with a short line in its color, width and dash, a point with a dot and an area with
+  a square (maplibre-story's layout with the legend fix); the stories' keys and the place's legends say each entry's
+  kind, and `tools/check.mjs` checks it (check 11).
+- The reading of day 21 draws the ride's GPS line as the step scrolls (the whole line at once with reduced motion), its
+  legend rows as in the Video, and the GoPro film in the step's card, muted, with its controls and caption.
+
 ## [0.1.0] - 2026-12-25
 
 First public release.

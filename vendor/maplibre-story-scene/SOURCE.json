@@ -2,9 +2,9 @@
  "entry": "packages/story-scene/src/scene/host.tsx",
  "files": {
   "dem.ts": "1c3963514a85d7aeb65cad60237605e1d8942e464124efcf5cb2c5c2bfff44a4",
-  "host.tsx": "0dc4d58c12133fa22eee384b9da43d4e0c181087f9316b0252215b065d93f063",
+  "host.tsx": "752e285f08c86a89285655987a887ca3688fdacf5d36a5c4d6812b34cf9edac0",
   "reading-clip.ts": "2d903704b39c192ecd104102cd4762e9693b3124c88ad4a6f7f71449e65bb5b4",
   "step-chart.tsx": "69504200bc39451c559a6bd66e2b95c3256b7bd425a3bfe029fecb7d2040888b",
-  "story-overlay.ts": "29cf67036f06f3d28f1e9ac6745306801d4c891142e4a805c50b5d6f6027dbad"
+  "story-overlay.ts": "6a60dea374f12116c7460c024c5a9edb18d4ddc4b0049a7d55d145b1a7a8770a"
  }
 }

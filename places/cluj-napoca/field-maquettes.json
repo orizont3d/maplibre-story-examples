@@ -1,0 +1,1258 @@
+{
+ "about": "The field details as simple maquettes; not OSM, approximate.",
+ "maquettes": [
+  {
+   "id": "teren-hedge-1",
+   "osm": "",
+   "hide": [],
+   "optIn": true,
+   "label": {
+    "ro": "din pozele mele, aproximativ",
+    "en": "field-mapped from my photos, approximate"
+   },
+   "name": {
+    "ro": "gard viu (din teren)",
+    "en": "hedge (field-mapped)"
+   },
+   "sources": [
+    {
+     "what": "own photos, Piata Unirii, 30 Oct 2024 (phone GPS 5-15 m)",
+     "url": "https://maptheclouds.com/"
+    }
+   ],
+   "estimated": {
+    "ro": "pozitia (+-3 m) si formele simple",
+    "en": "the place (+-3 m) and the simple shapes"
+   },
+   "volumes": [
+    {
+     "ring": [
+      [
+       23.5896817,
+       46.7695091
+      ],
+      [
+       23.5896903,
+       46.7695019
+      ],
+      [
+       23.5896843,
+       46.7694985
+      ],
+      [
+       23.5896757,
+       46.7695057
+      ],
+      [
+       23.5896817,
+       46.7695091
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5896895,
+       46.7695024
+      ],
+      [
+       23.5896993,
+       46.7694977
+      ],
+      [
+       23.5896949,
+       46.7694933
+      ],
+      [
+       23.5896851,
+       46.769498
+      ],
+      [
+       23.5896895,
+       46.7695024
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5896975,
+       46.7694982
+      ],
+      [
+       23.589789,
+       46.7694922
+      ],
+      [
+       23.5897882,
+       46.7694868
+      ],
+      [
+       23.5896967,
+       46.7694928
+      ],
+      [
+       23.5896975,
+       46.7694982
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897893,
+       46.7694922
+      ],
+      [
+       23.5898062,
+       46.76949
+      ],
+      [
+       23.5898048,
+       46.7694846
+      ],
+      [
+       23.5897879,
+       46.7694868
+      ],
+      [
+       23.5897893,
+       46.7694922
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.589805,
+       46.76949
+      ],
+      [
+       23.5898347,
+       46.7694925
+      ],
+      [
+       23.5898357,
+       46.7694871
+      ],
+      [
+       23.589806,
+       46.7694846
+      ],
+      [
+       23.589805,
+       46.76949
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898333,
+       46.7694922
+      ],
+      [
+       23.5898498,
+       46.7694985
+      ],
+      [
+       23.5898536,
+       46.7694937
+      ],
+      [
+       23.5898371,
+       46.7694874
+      ],
+      [
+       23.5898333,
+       46.7694922
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.589849,
+       46.7694981
+      ],
+      [
+       23.5898577,
+       46.7695036
+      ],
+      [
+       23.5898631,
+       46.7694996
+      ],
+      [
+       23.5898544,
+       46.7694941
+      ],
+      [
+       23.589849,
+       46.7694981
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898579,
+       46.7695037
+      ],
+      [
+       23.5899413,
+       46.7695514
+      ],
+      [
+       23.5899463,
+       46.7695472
+      ],
+      [
+       23.5898629,
+       46.7694995
+      ],
+      [
+       23.5898579,
+       46.7695037
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5899405,
+       46.7695507
+      ],
+      [
+       23.5899488,
+       46.7695599
+      ],
+      [
+       23.5899554,
+       46.7695571
+      ],
+      [
+       23.5899471,
+       46.7695479
+      ],
+      [
+       23.5899405,
+       46.7695507
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5899482,
+       46.7695588
+      ],
+      [
+       23.5899496,
+       46.7695681
+      ],
+      [
+       23.5899574,
+       46.7695675
+      ],
+      [
+       23.589956,
+       46.7695582
+      ],
+      [
+       23.5899482,
+       46.7695588
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5899496,
+       46.7695675
+      ],
+      [
+       23.5899484,
+       46.7695748
+      ],
+      [
+       23.5899562,
+       46.7695754
+      ],
+      [
+       23.5899574,
+       46.7695681
+      ],
+      [
+       23.5899496,
+       46.7695675
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5899491,
+       46.7695735
+      ],
+      [
+       23.5899394,
+       46.7695825
+      ],
+      [
+       23.5899458,
+       46.7695857
+      ],
+      [
+       23.5899555,
+       46.7695767
+      ],
+      [
+       23.5899491,
+       46.7695735
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5899425,
+       46.7695814
+      ],
+      [
+       23.5897822,
+       46.7695852
+      ],
+      [
+       23.5897824,
+       46.7695906
+      ],
+      [
+       23.5899427,
+       46.7695868
+      ],
+      [
+       23.5899425,
+       46.7695814
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.589785,
+       46.7695859
+      ],
+      [
+       23.589691,
+       46.7695236
+      ],
+      [
+       23.5896856,
+       46.7695276
+      ],
+      [
+       23.5897796,
+       46.7695899
+      ],
+      [
+       23.589785,
+       46.7695859
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5896915,
+       46.769524
+      ],
+      [
+       23.5896835,
+       46.7695164
+      ],
+      [
+       23.5896771,
+       46.7695196
+      ],
+      [
+       23.5896851,
+       46.7695272
+      ],
+      [
+       23.5896915,
+       46.769524
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5896842,
+       46.7695177
+      ],
+      [
+       23.5896826,
+       46.7695071
+      ],
+      [
+       23.5896748,
+       46.7695077
+      ],
+      [
+       23.5896764,
+       46.7695183
+      ],
+      [
+       23.5896842,
+       46.7695177
+      ]
+     ],
+     "base": 0,
+     "top": 0.8,
+     "roof": "flat",
+     "color": "#3f5e2f",
+     "roofColor": "#4f7036",
+     "fine": true
+    }
+   ]
+  },
+  {
+   "id": "teren-bollard_row-1",
+   "osm": "",
+   "hide": [],
+   "optIn": true,
+   "label": {
+    "ro": "din pozele mele, aproximativ",
+    "en": "field-mapped from my photos, approximate"
+   },
+   "name": {
+    "ro": "bolarzi (din teren)",
+    "en": "bollards (field-mapped)"
+   },
+   "sources": [
+    {
+     "what": "own photos, Piata Unirii, 30 Oct 2024 (phone GPS 5-15 m)",
+     "url": "https://maptheclouds.com/"
+    }
+   ],
+   "estimated": {
+    "ro": "pozitia (+-5 m) si formele simple",
+    "en": "the place (+-5 m) and the simple shapes"
+   },
+   "volumes": [
+    {
+     "centre": [
+      23.5907858,
+      46.7695081
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5907762,
+      46.7695249
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5907665,
+      46.7695418
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5907569,
+      46.7695586
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5907472,
+      46.7695754
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5907376,
+      46.7695922
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5907279,
+      46.7696091
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5907183,
+      46.7696259
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5907086,
+      46.7696427
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.590699,
+      46.7696595
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5906893,
+      46.7696764
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5906797,
+      46.7696932
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.59067,
+      46.76971
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5906604,
+      46.7697268
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5906508,
+      46.7697437
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5906411,
+      46.7697605
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5906315,
+      46.7697773
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5906218,
+      46.7697941
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5906122,
+      46.769811
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5906025,
+      46.7698278
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5905929,
+      46.7698446
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5905832,
+      46.7698614
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5905736,
+      46.7698783
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5905639,
+      46.7698951
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5905543,
+      46.7699119
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5905447,
+      46.7699287
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.590535,
+      46.7699456
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5905254,
+      46.7699624
+     ],
+     "radius": 0.1,
+     "sides": 8,
+     "base": 0,
+     "top": 0.9,
+     "roof": "dome",
+     "color": "#1b1b1b",
+     "fine": true
+    }
+   ]
+  },
+  {
+   "id": "teren-planter-1",
+   "osm": "",
+   "hide": [],
+   "optIn": true,
+   "label": {
+    "ro": "din pozele mele, aproximativ",
+    "en": "field-mapped from my photos, approximate"
+   },
+   "name": {
+    "ro": "jardiniera (din teren)",
+    "en": "planter (field-mapped)"
+   },
+   "sources": [
+    {
+     "what": "own photos, Piata Unirii, 30 Oct 2024 (phone GPS 5-15 m)",
+     "url": "https://maptheclouds.com/"
+    }
+   ],
+   "estimated": {
+    "ro": "pozitia (+-12 m) si formele simple",
+    "en": "the place (+-12 m) and the simple shapes"
+   },
+   "volumes": [
+    {
+     "centre": [
+      23.5902724,
+      46.7699777
+     ],
+     "radius": 0.6,
+     "sides": 16,
+     "base": 0,
+     "top": 0.55,
+     "roof": "flat",
+     "color": "#9a958c",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5902724,
+      46.7699777
+     ],
+     "radius": 0.51,
+     "sides": 16,
+     "base": 0.55,
+     "top": 0.85,
+     "roof": "dome",
+     "color": "#4f7a34",
+     "roofColor": "#c2507e",
+     "fine": true
+    }
+   ]
+  },
+  {
+   "id": "teren-planter-2",
+   "osm": "",
+   "hide": [],
+   "optIn": true,
+   "label": {
+    "ro": "din pozele mele, aproximativ",
+    "en": "field-mapped from my photos, approximate"
+   },
+   "name": {
+    "ro": "jardiniera (din teren)",
+    "en": "planter (field-mapped)"
+   },
+   "sources": [
+    {
+     "what": "own photos, Piata Unirii, 30 Oct 2024 (phone GPS 5-15 m)",
+     "url": "https://maptheclouds.com/"
+    }
+   ],
+   "estimated": {
+    "ro": "pozitia (+-12 m) si formele simple",
+    "en": "the place (+-12 m) and the simple shapes"
+   },
+   "volumes": [
+    {
+     "centre": [
+      23.5902593,
+      46.7700227
+     ],
+     "radius": 0.6,
+     "sides": 16,
+     "base": 0,
+     "top": 0.55,
+     "roof": "flat",
+     "color": "#9a958c",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5902593,
+      46.7700227
+     ],
+     "radius": 0.51,
+     "sides": 16,
+     "base": 0.55,
+     "top": 0.85,
+     "roof": "dome",
+     "color": "#4f7a34",
+     "roofColor": "#c2507e",
+     "fine": true
+    }
+   ]
+  },
+  {
+   "id": "teren-planter-3",
+   "osm": "",
+   "hide": [],
+   "optIn": true,
+   "label": {
+    "ro": "din pozele mele, aproximativ",
+    "en": "field-mapped from my photos, approximate"
+   },
+   "name": {
+    "ro": "jardiniera (din teren)",
+    "en": "planter (field-mapped)"
+   },
+   "sources": [
+    {
+     "what": "own photos, Piata Unirii, 30 Oct 2024 (phone GPS 5-15 m)",
+     "url": "https://maptheclouds.com/"
+    }
+   ],
+   "estimated": {
+    "ro": "pozitia (+-12 m) si formele simple",
+    "en": "the place (+-12 m) and the simple shapes"
+   },
+   "volumes": [
+    {
+     "centre": [
+      23.5902331,
+      46.7700676
+     ],
+     "radius": 0.6,
+     "sides": 16,
+     "base": 0,
+     "top": 0.55,
+     "roof": "flat",
+     "color": "#9a958c",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5902331,
+      46.7700676
+     ],
+     "radius": 0.51,
+     "sides": 16,
+     "base": 0.55,
+     "top": 0.85,
+     "roof": "dome",
+     "color": "#4f7a34",
+     "roofColor": "#c2507e",
+     "fine": true
+    }
+   ]
+  },
+  {
+   "id": "teren-street_lamp-1",
+   "osm": "",
+   "hide": [],
+   "optIn": true,
+   "label": {
+    "ro": "din pozele mele, aproximativ",
+    "en": "field-mapped from my photos, approximate"
+   },
+   "name": {
+    "ro": "felinar (din teren)",
+    "en": "lamp (field-mapped)"
+   },
+   "sources": [
+    {
+     "what": "own photos, Piata Unirii, 30 Oct 2024 (phone GPS 5-15 m)",
+     "url": "https://maptheclouds.com/"
+    }
+   ],
+   "estimated": {
+    "ro": "pozitia (+-15 m) si formele simple",
+    "en": "the place (+-15 m) and the simple shapes"
+   },
+   "volumes": [
+    {
+     "centre": [
+      23.590115,
+      46.7697978
+     ],
+     "radius": 0.12,
+     "sides": 4,
+     "base": 0,
+     "top": 8.1,
+     "roof": "flat",
+     "color": "#7d8087",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.590115,
+      46.7697978
+     ],
+     "radius": 0.32,
+     "sides": 8,
+     "base": 8.1,
+     "top": 8.5,
+     "roof": "flat",
+     "color": "#5b5e63",
+     "fine": true
+    }
+   ]
+  },
+  {
+   "id": "teren-street_lamp-2",
+   "osm": "",
+   "hide": [],
+   "optIn": true,
+   "label": {
+    "ro": "din pozele mele, aproximativ",
+    "en": "field-mapped from my photos, approximate"
+   },
+   "name": {
+    "ro": "felinar (din teren)",
+    "en": "lamp (field-mapped)"
+   },
+   "sources": [
+    {
+     "what": "own photos, Piata Unirii, 30 Oct 2024 (phone GPS 5-15 m)",
+     "url": "https://maptheclouds.com/"
+    }
+   ],
+   "estimated": {
+    "ro": "pozitia (+-15 m) si formele simple",
+    "en": "the place (+-15 m) and the simple shapes"
+   },
+   "volumes": [
+    {
+     "centre": [
+      23.5896163,
+      46.7690784
+     ],
+     "radius": 0.12,
+     "sides": 4,
+     "base": 0,
+     "top": 8.1,
+     "roof": "flat",
+     "color": "#7d8087",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5896163,
+      46.7690784
+     ],
+     "radius": 0.32,
+     "sides": 8,
+     "base": 8.1,
+     "top": 8.5,
+     "roof": "flat",
+     "color": "#5b5e63",
+     "fine": true
+    }
+   ]
+  },
+  {
+   "id": "teren-topiary_column-1",
+   "osm": "",
+   "hide": [],
+   "optIn": true,
+   "label": {
+    "ro": "din pozele mele, aproximativ",
+    "en": "field-mapped from my photos, approximate"
+   },
+   "name": {
+    "ro": "coloana tunsa (din teren)",
+    "en": "clipped column (field-mapped)"
+   },
+   "sources": [
+    {
+     "what": "own photos, Piata Unirii, 30 Oct 2024 (phone GPS 5-15 m)",
+     "url": "https://maptheclouds.com/"
+    }
+   ],
+   "estimated": {
+    "ro": "pozitia (+-8 m) si formele simple",
+    "en": "the place (+-8 m) and the simple shapes"
+   },
+   "volumes": [
+    {
+     "centre": [
+      23.5895835,
+      46.768993
+     ],
+     "radius": 0.45,
+     "sides": 12,
+     "base": 0,
+     "top": 2.5,
+     "roof": "dome",
+     "color": "#3d5a2c",
+     "fine": true
+    }
+   ]
+  },
+  {
+   "id": "teren-step_edge-1",
+   "osm": "",
+   "hide": [],
+   "optIn": true,
+   "label": {
+    "ro": "din pozele mele, aproximativ",
+    "en": "field-mapped from my photos, approximate"
+   },
+   "name": {
+    "ro": "treapta (din teren)",
+    "en": "step (field-mapped)"
+   },
+   "sources": [
+    {
+     "what": "own photos, Piata Unirii, 30 Oct 2024 (phone GPS 5-15 m)",
+     "url": "https://maptheclouds.com/"
+    }
+   ],
+   "estimated": {
+    "ro": "pozitia (+-5 m) si formele simple",
+    "en": "the place (+-5 m) and the simple shapes"
+   },
+   "volumes": [
+    {
+     "ring": [
+      [
+       23.5907077,
+       46.7694868
+      ],
+      [
+       23.5904452,
+       46.7699446
+      ],
+      [
+       23.590455,
+       46.7699472
+      ],
+      [
+       23.5907175,
+       46.7694894
+      ],
+      [
+       23.5907077,
+       46.7694868
+      ]
+     ],
+     "base": 0,
+     "top": 0.15,
+     "roof": "flat",
+     "color": "#b7b0a2",
+     "fine": true
+    }
+   ]
+  }
+ ]
+}
