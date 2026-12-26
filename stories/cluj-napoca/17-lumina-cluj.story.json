@@ -329,6 +329,7 @@
         "items": [
           {
             "color": "#cfe3ff",
+            "shape": "line",
             "label": {
               "en": "Recorded flight track",
               "ro": "Traseu de zbor înregistrat"
@@ -503,6 +504,7 @@
         "items": [
           {
             "color": "#e0b25a",
+            "shape": "dot",
             "label": {
               "en": "Mapped street lamp",
               "ro": "Felinar cartat"
@@ -723,6 +725,7 @@
         "items": [
           {
             "color": "#ff4d6a",
+            "shape": "line",
             "label": {
               "en": "Main roads",
               "ro": "Drumuri principale"
@@ -731,6 +734,7 @@
           },
           {
             "color": "#ffc23d",
+            "shape": "line",
             "label": {
               "en": "Connecting streets",
               "ro": "Străzi de legătură"
@@ -739,6 +743,7 @@
           },
           {
             "color": "#3ad6cf",
+            "shape": "line",
             "label": {
               "en": "Local streets",
               "ro": "Străzi locale"
@@ -936,6 +941,7 @@
         "items": [
           {
             "color": "#e0b25a",
+            "shape": "dot",
             "label": {
               "en": "Mapped street lamp",
               "ro": "Felinar cartat"
@@ -944,6 +950,7 @@
           },
           {
             "color": "#ff4d6a",
+            "shape": "line",
             "label": {
               "en": "Main roads",
               "ro": "Drumuri principale"
@@ -952,6 +959,7 @@
           },
           {
             "color": "#ffc23d",
+            "shape": "line",
             "label": {
               "en": "Connecting streets",
               "ro": "Străzi de legătură"
@@ -960,6 +968,7 @@
           },
           {
             "color": "#3ad6cf",
+            "shape": "line",
             "label": {
               "en": "Local streets",
               "ro": "Străzi locale"
@@ -1230,6 +1239,7 @@
         "items": [
           {
             "color": "#e0b25a",
+            "shape": "dot",
             "label": {
               "en": "Mapped street lamp",
               "ro": "Felinar cartat"
@@ -1238,6 +1248,7 @@
           },
           {
             "color": "#5f9a52",
+            "shape": "dot",
             "label": {
               "en": "Tree, mapped (bright) or modeled (faint)",
               "ro": "Copac, cartat (luminos) sau modelat (slab)"
@@ -1502,6 +1513,7 @@
         "items": [
           {
             "color": "#e0b25a",
+            "shape": "dot",
             "label": {
               "en": "Mapped street lamp",
               "ro": "Felinar cartat"
@@ -1768,6 +1780,7 @@
         "items": [
           {
             "color": "#e0b25a",
+            "shape": "dot",
             "label": {
               "en": "Mapped street lamp",
               "ro": "Felinar cartat"
@@ -2055,6 +2068,7 @@
         "items": [
           {
             "color": "#e0b25a",
+            "shape": "dot",
             "label": {
               "en": "Mapped street lamp",
               "ro": "Felinar cartat"

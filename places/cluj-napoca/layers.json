@@ -10027,7 +10027,7 @@
      "en": "more transparent = fewer residents (estimated)"
     },
     "color": "#7fd6ff",
-    "kind": "point"
+    "kind": "fill"
    }
   ],
   "vedere": [
@@ -10080,49 +10080,56 @@
      "en": "under 50 dB",
      "ro": "sub 50 dB"
     },
-    "color": "#4bd1a0"
+    "color": "#4bd1a0",
+    "kind": "line"
    },
    {
     "label": {
      "en": "50-55 dB",
      "ro": "50-55 dB"
     },
-    "color": "#e8f3c6"
+    "color": "#e8f3c6",
+    "kind": "line"
    },
    {
     "label": {
      "en": "55-60 dB",
      "ro": "55-60 dB"
     },
-    "color": "#c9d94a"
+    "color": "#c9d94a",
+    "kind": "line"
    },
    {
     "label": {
      "en": "60-65 dB",
      "ro": "60-65 dB"
     },
-    "color": "#f2b134"
+    "color": "#f2b134",
+    "kind": "line"
    },
    {
     "label": {
      "en": "65-70 dB",
      "ro": "65-70 dB"
     },
-    "color": "#f26b3a"
+    "color": "#f26b3a",
+    "kind": "line"
    },
    {
     "label": {
      "en": "70-75 dB",
      "ro": "70-75 dB"
     },
-    "color": "#e5484d"
+    "color": "#e5484d",
+    "kind": "line"
    },
    {
     "label": {
      "en": "75 dB or more",
      "ro": "75 dB sau mai mult"
     },
-    "color": "#b4186b"
+    "color": "#b4186b",
+    "kind": "line"
    }
   ],
   "zgomot": [
@@ -10131,49 +10138,56 @@
      "en": "under 50 dB",
      "ro": "sub 50 dB"
     },
-    "color": "#4bd1a0"
+    "color": "#4bd1a0",
+    "kind": "line"
    },
    {
     "label": {
      "en": "50-55 dB",
      "ro": "50-55 dB"
     },
-    "color": "#e8f3c6"
+    "color": "#e8f3c6",
+    "kind": "line"
    },
    {
     "label": {
      "en": "55-60 dB",
      "ro": "55-60 dB"
     },
-    "color": "#c9d94a"
+    "color": "#c9d94a",
+    "kind": "line"
    },
    {
     "label": {
      "en": "60-65 dB",
      "ro": "60-65 dB"
     },
-    "color": "#f2b134"
+    "color": "#f2b134",
+    "kind": "line"
    },
    {
     "label": {
      "en": "65-70 dB",
      "ro": "65-70 dB"
     },
-    "color": "#f26b3a"
+    "color": "#f26b3a",
+    "kind": "line"
    },
    {
     "label": {
      "en": "70-75 dB",
      "ro": "70-75 dB"
     },
-    "color": "#e5484d"
+    "color": "#e5484d",
+    "kind": "line"
    },
    {
     "label": {
      "en": "75 dB or more",
      "ro": "75 dB sau mai mult"
     },
-    "color": "#b4186b"
+    "color": "#b4186b",
+    "kind": "line"
    }
   ],
   "energie": [
@@ -10623,21 +10637,24 @@
      "ro": "traseul unui avion de linie (ziua inregistrata)",
      "en": "an airliner's track (the recorded day)"
     },
-    "color": "#9ad7ff"
+    "color": "#9ad7ff",
+    "kind": "line"
    },
    {
     "label": {
      "ro": "aviatie generala (anonim)",
      "en": "general aviation (anonymous)"
     },
-    "color": "#e8c27a"
+    "color": "#e8c27a",
+    "kind": "line"
    },
    {
     "label": {
      "ro": "dara de lumina: ultimele 15 minute pe ceas, culoarea = altitudinea",
      "en": "light trail: the last 15 minutes on the clock, color = altitude"
     },
-    "color": "#55545a"
+    "color": "#55545a",
+    "kind": "line"
    }
   ],
   "cladiri-timewalk": [
@@ -10706,7 +10723,8 @@
      "en": "rings, drawn: how far the smell might reach (a model, not a measurement)"
     },
     "color": "#CC79A7",
-    "kind": "line"
+    "kind": "line",
+    "custom": true
    }
   ],
   "miros-verde": [
@@ -11070,7 +11088,7 @@
      "en": "the trail's mark (OSM)"
     },
     "color": "#e5322d",
-    "kind": "fill"
+    "kind": "point"
    },
    {
     "label": {
@@ -11078,7 +11096,7 @@
      "en": "trailhead"
     },
     "color": "#4a3f35",
-    "kind": "fill"
+    "kind": "point"
    }
   ],
   "activitati": [
@@ -11088,7 +11106,7 @@
      "en": "activity (pictogram)"
     },
     "color": "#3d4650",
-    "kind": "fill"
+    "kind": "point"
    }
   ],
   "locuri-tur": [
@@ -11098,7 +11116,7 @@
      "en": "place to visit (OSM)"
     },
     "color": "#13202a",
-    "kind": "fill"
+    "kind": "point"
    }
   ],
   "etichete-tur": [],

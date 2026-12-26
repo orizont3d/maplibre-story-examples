@@ -791,6 +791,7 @@
       "layers": {},
       "x-effects": {
         "day25": {
+          "holdThroughEnding": true,
           "city": true,
           "world": true
         }

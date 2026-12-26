@@ -18,6 +18,9 @@
 //    25 Dec story.html was blank, its map after the scene's preload), and every bare name a page's modules import
 //    (the page's own scripts, the files they import, the vendored ones) resolves through that map to a file here.
 //    The modules are read with the source's lexer (its es-module-lexer, installed with its app); without it it fails.
+// 11. The legend draws each entry as the map draws it: a line with a line, a point with a dot, an area with a square (the
+//    source's gate, OPENCITY_DIR/packages/story-scene/src/legend-kinds.mjs, on this place's stories and layers.json).
+//    A mismatch fails, and a mark a story draws itself whose entry declares no kind; without OPENCITY_DIR it fails.
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
@@ -239,6 +242,18 @@ function importMapProblems(pages, read, parse) {
   const engine = existsSync(engineDir) && readdirSync(engineDir).filter((f) => f.endsWith('.js')).some((f) => readFileSync(join(engineDir, f), 'utf8').includes(SHOWN_RULE));
   const storyOnly = files.filter((id) => json(`stories/${PLACE}/${id}.story.json`).steps.some((st) => st['x-video'] === false));
   check(engine || !storyOnly.length, `steps: the scene engine (vendor/maplibre-story-scene) shows the steps the Video leaves out (${storyOnly.join(', ')}): it was built before ${SHOWN_RULE}; rebuild it from the source's public export`);
+}
+
+// 11. the legend's symbols follow the geometry (the source's gate)
+{
+  const gate = process.env.OPENCITY_DIR ? join(process.env.OPENCITY_DIR, 'packages', 'story-scene', 'src', 'legend-kinds.mjs') : '';
+  const lk = gate && existsSync(gate) ? await import(pathToFileURL(gate).href) : null;
+  check(!!lk, `no legend gate: set OPENCITY_DIR to the source checkout (its packages/story-scene/src/legend-kinds.mjs)${gate ? `; read ${gate}` : ''}`);
+  if (lk) {
+    const stories = files.map((id) => lk.fromLibraryStory(json(`stories/${PLACE}/${id}.story.json`)));
+    const { fail } = lk.legendKindProblems(stories, { [PLACE]: json(`places/${PLACE}/layers.json`) });
+    for (const f of fail) check(false, `legend: ${f}`);
+  }
 }
 
 if (fails.length) { console.error(`FAIL (${fails.length})\n${fails.map((f) => `  ${f}`).join('\n')}`); process.exit(1); }

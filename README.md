@@ -43,10 +43,10 @@ Add `&lang=ro` for Romanian. The server answers range requests, which the video 
 | `story.html` | The one page that plays any story: `?story=<place>/<id>&lang=en` |
 | `index.html` | The list of stories |
 | `stories/cluj-napoca/*.story.json` | The stories, in the library's format (v1) with `x-` extensions |
-| `places/cluj-napoca/` | The place: its sources and the MapLibre layers of its modules |
+| `places/cluj-napoca/` | The place: its sources and the MapLibre layers of its modules (`layers.json`), and its landmark models (`maquettes.json`, `field-maquettes.json`, `osm-maquettes.json`), which the scene engine reads beside the page |
 | `vendor/story-page/` | The story page (`openStoryPage`): the steps and their cards, charts and panels, the legend box (the step's key first, the sound and power keys of days 11 and 12 as in the clips, then the layers), the click on the map, day 30's pen drawings in its cards, its stylesheet and the page's overrides. The same files the OpenCity app opens a day with (its `packages/story-scene`), copied by `tools/vendor.sh`; changed there, never here |
 | `vendor/` | MapLibre GL JS, PMTiles and the library and its scene engine (built from the same OpenCity package), copied by `tools/vendor.sh` |
-| `tools/` | `build.mts` (makes the stories from their sources), `check.mjs` (the page's checks before a release, no browser: `OPENCITY_DIR=/path/to/source-city node tools/check.mjs`), `vendor.sh`, `serve.py` |
+| `tools/` | `build.mts` (makes the stories from their sources), `check.mjs` (the page's checks before a release, no browser: `OPENCITY_DIR=/path/to/source-city node tools/check.mjs`), `vendor.sh`, `maquettes.mjs` (copies the place's landmark models from the source through its public cleaner: `OPENCITY_DIR=/path/to/source-city node tools/maquettes.mjs cluj-napoca`), `serve.py` |
 
 ## Rebuild the stories from their source
 

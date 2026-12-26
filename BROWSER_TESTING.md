@@ -3,6 +3,25 @@
 What to check by hand on the pages (`./tools/serve.py 8766`, then open the address in the README). Each change adds a
 section.
 
+## Landmark models at run time, legend symbols by geometry, the ride in the reading (26 Dec)
+
+The scene engine reads the landmark models beside the page (`places/cluj-napoca/maquettes.json`,
+`field-maquettes.json`, `osm-maquettes.json`, copied by `tools/maquettes.mjs` through the source's public cleaner); the
+legend draws a line with a line and a point with a dot (maplibre-story's layout with the legend fix); the reading draws
+day 21's ride. Automatic first: `OPENCITY_DIR=/path/to/source-city node tools/check.mjs cluj-napoca` and `floresti`:
+both `PASS` (check 11 is the legend gate).
+1. `story.html?story=cluj-napoca/28-glob-cluj` and `14-borges-cluj`: the detailed models in Piata Unirii (St Michael's
+   with its tower, the statue, the lamps and planters). DevTools Network: the three maquette files load from
+   `places/cluj-napoca/`, no 404.
+2. `story.html?story=cluj-napoca/05-vederea-cluj&s=2`: the scan a short cyan line, the eye an orange dot.
+3. `story.html?story=cluj-napoca/16-colaborativ-cluj&s=11`: the boundary a dashed line; `19-miros-cluj&s=1`: dots and
+   a ring line.
+4. `story.html?story=cluj-napoca/21-osm-cluj-v6&s=3`: the cyan ride line grows as the step scrolls (whole at once
+   with reduced motion), "My ride, October 2024" first in "Layers and legend"; the GoPro film in the card, muted, with
+   its controls (Tab, Space), its caption under it; its credit only in the footer. Video mode: the same line and words.
+FAIL: a model missing that the OpenCity app shows on the same step, a line or a point drawn as a square, the film
+playing by itself or with sound.
+
 ## The page layout from the story library, the engine rebuilt from the public export (25 Dec)
 
 The page (cards, Story and Video, the dots, "Layers and legend", the shared settings) now loads from

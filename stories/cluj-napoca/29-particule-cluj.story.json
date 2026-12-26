@@ -672,6 +672,7 @@
         "items": [
           {
             "color": "#007a5a",
+            "shape": "dot",
             "label": {
               "en": "From floor counts",
               "ro": "Din numărul de etaje"
@@ -680,6 +681,7 @@
           },
           {
             "color": "#56b4e9",
+            "shape": "dot",
             "label": {
               "en": "Urban Atlas model",
               "ro": "Model Urban Atlas"
@@ -688,6 +690,7 @@
           },
           {
             "color": "#a83f00",
+            "shape": "dot",
             "label": {
               "en": "Unknown, set to 9 m",
               "ro": "Necunoscută, pusă la 9 m"
@@ -696,6 +699,7 @@
           },
           {
             "color": "#ffffff",
+            "shape": "dot",
             "label": {
               "en": "Facades: photogrammetry (Mapillary)",
               "ro": "Fațade: fotogrammetrie (Mapillary)"
@@ -704,6 +708,7 @@
           },
           {
             "color": "#e05fa0",
+            "shape": "dot",
             "label": {
               "en": "Landmarks: modeled by hand",
               "ro": "Repere: modelate de mână"
@@ -712,6 +717,7 @@
           },
           {
             "color": "#a6d96a",
+            "shape": "dot",
             "label": {
               "en": "Trees: canopy height model",
               "ro": "Copaci: model de coronament"
@@ -720,6 +726,7 @@
           },
           {
             "color": "#6b6f76",
+            "shape": "dot",
             "label": {
               "en": "Ground: 30 m terrain model",
               "ro": "Teren: model de 30 m"

@@ -1,0 +1,5485 @@
+{
+ "about": "Simplified maquettes of landmarks: volumes built from the OSM outline and published dimensions (walls, pitched roofs, drums and domes, spires, columns); every estimated figure is listed in 'estimated'. Outlines: OpenStreetMap (ODbL).",
+ "maquettes": [
+  {
+   "id": "sf-mihail",
+   "osm": "relation/12141980",
+   "hide": [
+    "ov/2e0f42c1-603b-4666-8dc0-439e857ca9a7"
+   ],
+   "name": {
+    "ro": "Biserica Sfantul Mihail (macheta)",
+    "en": "St Michael's Church (maquette)"
+   },
+   "sources": [
+    {
+     "what": "height 25 m (the church, taken as the roof ridge); the outline with its buttresses and chapels",
+     "url": "https://www.openstreetmap.org/relation/12141980"
+    },
+    {
+     "what": "tower 76 m (80 m with the 4 m cross), on the north facade, square in plan; nave 50 x 24 m, main choir 20 x 10 m, its apse closed on three sides of an octagon",
+     "url": "https://hu.wikipedia.org/wiki/Szent_Mih%C3%A1ly-templom_(Kolozsv%C3%A1r)"
+    },
+    {
+     "what": "length 70 m, height 80 m",
+     "url": "https://ro.wikipedia.org/wiki/Biserica_Sf%C3%A2ntul_Mihail_din_Cluj"
+    },
+    {
+     "what": "tower 76 m, nave 50 x 24 m, apse 20 x 10 m",
+     "url": "https://en.wikipedia.org/wiki/St._Michael%27s_Church,_Cluj-Napoca"
+    },
+    {
+     "what": "Wikimedia Commons, Category: St. Michael's Church (Cluj-Napoca), the shapes read off free photos",
+     "url": "https://commons.wikimedia.org/wiki/Category:St._Michael%27s_Church_(Cluj-Napoca)"
+    }
+   ],
+   "estimated": {
+    "ro": "streasina navei (panta de 30 de grade pana la coama de 25 m), inaltimea corului (streasina 16 m, panta 45 de grade), inaltimea contraforturilor si a capelelor (11 m), latura trunchiului turnului (10,5 m), impartirea turnului (trunchi patrat pana la 45 m, etaj octogonal, sageata de la circa 55 m), cele patru pinacluri de colt (de la 45 la 53 m); crucea de 4 m nu este modelata; 14 nov, dupa poze (Commons si ale ei): acoperisul navei la 55 de grade, ferestre ascutite la 7 m pe nava si la 5 m pe cor, turnul si coiful din piatra zidurilor, contraforti la circa 7 m cu pinacluri mici, turnuletul negru de creasta spre vest; un cadran de ceas pe fiecare fata a turnului la circa 36 m (limbile la ora clipului), portalul de vest ca pridvor cu fronton si deschidere ascutita; opt lucarne mici cu acoperis gri pe pantele navei (marimi si locuri estimate); portalurile laterale nemodelate",
+    "en": "the nave's eave (a 30 degree pitch up to the 25 m ridge), the choir's height (eave 16 m, pitch 45 degrees), the height of the buttresses and chapels (11 m), the tower shaft's side (10.5 m), the tower's split (a square shaft to 45 m, an octagonal stage, the spire from about 55 m), the four corner pinnacles (45 to 53 m); the 4 m cross is not modelled; 14 nov, after the photos (Commons and hers): the nave's roof at 55 degrees, pointed windows every 7 m on the nave and 5 m on the choir, the tower and its spire in the walls' stone, buttresses about every 7 m with small pinnacles, a black ridge turret to the west; a clock face on each side of the tower at about 36 m (hands at the clip's hour), the west portal as a gabled porch with a pointed opening; eight small dormers with grey roofs on the nave's slopes (sizes and places estimated); the side portals not modelled"
+   },
+   "volumes": [
+    {
+     "ring": [
+      [
+       23.5891405,
+       46.7697586
+      ],
+      [
+       23.5891699,
+       46.7697612
+      ],
+      [
+       23.5891764,
+       46.7697434
+      ],
+      [
+       23.5891958,
+       46.7697451
+      ],
+      [
+       23.5891933,
+       46.7697579
+      ],
+      [
+       23.5893147,
+       46.7697693
+      ],
+      [
+       23.5893212,
+       46.7697475
+      ],
+      [
+       23.5893424,
+       46.7697505
+      ],
+      [
+       23.5893391,
+       46.7697618
+      ],
+      [
+       23.5893642,
+       46.7697654
+      ],
+      [
+       23.5893597,
+       46.7697801
+      ],
+      [
+       23.5894271,
+       46.7697895
+      ],
+      [
+       23.5894314,
+       46.7697755
+      ],
+      [
+       23.5894514,
+       46.7697783
+      ],
+      [
+       23.5894472,
+       46.7697924
+      ],
+      [
+       23.5895312,
+       46.7698043
+      ],
+      [
+       23.5895359,
+       46.769789
+      ],
+      [
+       23.5895546,
+       46.7697917
+      ],
+      [
+       23.5895498,
+       46.7698072
+      ],
+      [
+       23.5895952,
+       46.7698127
+      ],
+      [
+       23.5896429,
+       46.7698185
+      ],
+      [
+       23.5896478,
+       46.7698032
+      ],
+      [
+       23.5896664,
+       46.769806
+      ],
+      [
+       23.5896644,
+       46.7698198
+      ],
+      [
+       23.5897233,
+       46.7698305
+      ],
+      [
+       23.5897271,
+       46.7698183
+      ],
+      [
+       23.5897471,
+       46.7698213
+      ],
+      [
+       23.5897409,
+       46.7698403
+      ],
+      [
+       23.5897569,
+       46.7698479
+      ],
+      [
+       23.5897645,
+       46.7698325
+      ],
+      [
+       23.5897868,
+       46.7698378
+      ],
+      [
+       23.5897789,
+       46.7698549
+      ],
+      [
+       23.5898174,
+       46.7698632
+      ],
+      [
+       23.5898255,
+       46.769852
+      ],
+      [
+       23.5898487,
+       46.7698597
+      ],
+      [
+       23.5898438,
+       46.7698722
+      ],
+      [
+       23.5898597,
+       46.7698849
+      ],
+      [
+       23.5898808,
+       46.7698798
+      ],
+      [
+       23.5898851,
+       46.7698871
+      ],
+      [
+       23.5898614,
+       46.7698932
+      ],
+      [
+       23.5898606,
+       46.7699019
+      ],
+      [
+       23.5898742,
+       46.7699036
+      ],
+      [
+       23.5898701,
+       46.769919
+      ],
+      [
+       23.5899047,
+       46.7699234
+      ],
+      [
+       23.5899094,
+       46.7699063
+      ],
+      [
+       23.5899301,
+       46.769909
+      ],
+      [
+       23.5899255,
+       46.7699261
+      ],
+      [
+       23.5899608,
+       46.7699307
+      ],
+      [
+       23.5899759,
+       46.7699167
+      ],
+      [
+       23.5899989,
+       46.7699238
+      ],
+      [
+       23.5899821,
+       46.7699424
+      ],
+      [
+       23.5899938,
+       46.7699694
+      ],
+      [
+       23.5900307,
+       46.769962
+      ],
+      [
+       23.590037,
+       46.7699765
+      ],
+      [
+       23.5900031,
+       46.7699833
+      ],
+      [
+       23.5899973,
+       46.7700102
+      ],
+      [
+       23.590018,
+       46.7700188
+      ],
+      [
+       23.5900065,
+       46.7700317
+      ],
+      [
+       23.5899858,
+       46.770023
+      ],
+      [
+       23.5899532,
+       46.7700348
+      ],
+      [
+       23.5899583,
+       46.7700555
+      ],
+      [
+       23.5899404,
+       46.7700576
+      ],
+      [
+       23.5899354,
+       46.7700371
+      ],
+      [
+       23.5898971,
+       46.7700311
+      ],
+      [
+       23.5898936,
+       46.7700454
+      ],
+      [
+       23.5898764,
+       46.7700431
+      ],
+      [
+       23.5898798,
+       46.7700276
+      ],
+      [
+       23.5898504,
+       46.7700239
+      ],
+      [
+       23.5898133,
+       46.770042
+      ],
+      [
+       23.5898232,
+       46.7700511
+      ],
+      [
+       23.5898203,
+       46.770053
+      ],
+      [
+       23.5898291,
+       46.7700619
+      ],
+      [
+       23.5898162,
+       46.7700691
+      ],
+      [
+       23.5898105,
+       46.7700641
+      ],
+      [
+       23.5897811,
+       46.770075
+      ],
+      [
+       23.5897187,
+       46.7700645
+      ],
+      [
+       23.5897121,
+       46.7700784
+      ],
+      [
+       23.5897012,
+       46.7700799
+      ],
+      [
+       23.5896927,
+       46.7700775
+      ],
+      [
+       23.5896665,
+       46.7700922
+      ],
+      [
+       23.5896456,
+       46.7700905
+      ],
+      [
+       23.5896231,
+       46.7700887
+      ],
+      [
+       23.5896206,
+       46.770103
+      ],
+      [
+       23.589605,
+       46.7701014
+      ],
+      [
+       23.5895858,
+       46.7701798
+      ],
+      [
+       23.5895799,
+       46.7701787
+      ],
+      [
+       23.5895771,
+       46.7701857
+      ],
+      [
+       23.5895689,
+       46.7701841
+      ],
+      [
+       23.5895626,
+       46.7701997
+      ],
+      [
+       23.5895348,
+       46.7701944
+      ],
+      [
+       23.5895388,
+       46.7701848
+      ],
+      [
+       23.5894544,
+       46.7701701
+      ],
+      [
+       23.589449,
+       46.770185
+      ],
+      [
+       23.5894218,
+       46.7701803
+      ],
+      [
+       23.5894273,
+       46.7701655
+      ],
+      [
+       23.5894057,
+       46.7701617
+      ],
+      [
+       23.5894111,
+       46.7701468
+      ],
+      [
+       23.5894179,
+       46.7701481
+      ],
+      [
+       23.5894371,
+       46.770079
+      ],
+      [
+       23.5894118,
+       46.7700757
+      ],
+      [
+       23.589416,
+       46.7700607
+      ],
+      [
+       23.5894378,
+       46.7700635
+      ],
+      [
+       23.5894401,
+       46.7700555
+      ],
+      [
+       23.5893652,
+       46.7700439
+      ],
+      [
+       23.5893613,
+       46.7700577
+      ],
+      [
+       23.5893398,
+       46.7700548
+      ],
+      [
+       23.5893436,
+       46.7700409
+      ],
+      [
+       23.589238,
+       46.7700259
+      ],
+      [
+       23.5892341,
+       46.770041
+      ],
+      [
+       23.589211,
+       46.7700381
+      ],
+      [
+       23.5892149,
+       46.7700231
+      ],
+      [
+       23.5891287,
+       46.7700144
+      ],
+      [
+       23.5891253,
+       46.7700294
+      ],
+      [
+       23.5891015,
+       46.7700269
+      ],
+      [
+       23.5891036,
+       46.770011
+      ],
+      [
+       23.5890736,
+       46.7700068
+      ],
+      [
+       23.5890773,
+       46.7699959
+      ],
+      [
+       23.5891021,
+       46.7699994
+      ],
+      [
+       23.5891211,
+       46.7699373
+      ],
+      [
+       23.5890911,
+       46.769933
+      ],
+      [
+       23.589097,
+       46.7699199
+      ],
+      [
+       23.5891261,
+       46.7699238
+      ],
+      [
+       23.5891367,
+       46.7698889
+      ],
+      [
+       23.5891467,
+       46.7698559
+      ],
+      [
+       23.5891133,
+       46.7698519
+      ],
+      [
+       23.589116,
+       46.7698385
+      ],
+      [
+       23.5891514,
+       46.7698414
+      ],
+      [
+       23.5891677,
+       46.7697732
+      ],
+      [
+       23.5891383,
+       46.7697705
+      ],
+      [
+       23.5891405,
+       46.7697586
+      ]
+     ],
+     "base": 0,
+     "top": 11,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5891744,
+       46.7697549
+      ],
+      [
+       23.5897996,
+       46.7698402
+      ],
+      [
+       23.5897262,
+       46.7700935
+      ],
+      [
+       23.5891011,
+       46.7700082
+      ],
+      [
+       23.5891744,
+       46.7697549
+      ]
+     ],
+     "base": 0,
+     "top": 25,
+     "roof": "gabled",
+     "roofPitch": 55,
+     "windows": {
+      "every": 7,
+      "width": 1.8,
+      "from": 3,
+      "to": 11.5
+     }
+    },
+    {
+     "ring": [
+      [
+       23.5897804,
+       46.7699064
+      ],
+      [
+       23.5899605,
+       46.7699309
+      ],
+      [
+       23.5899935,
+       46.7699694
+      ],
+      [
+       23.590002,
+       46.7699907
+      ],
+      [
+       23.5899859,
+       46.7700234
+      ],
+      [
+       23.5899353,
+       46.7700367
+      ],
+      [
+       23.58975,
+       46.7700114
+      ],
+      [
+       23.5897804,
+       46.7699064
+      ]
+     ],
+     "base": 0,
+     "top": 21.95,
+     "roof": "hipped",
+     "roofPitch": 45,
+     "windows": {
+      "every": 5,
+      "width": 1.6,
+      "from": 3,
+      "to": 13.5
+     }
+    },
+    {
+     "ring": [
+      [
+       23.5894577,
+       46.7700743
+      ],
+      [
+       23.5895927,
+       46.7700927
+      ],
+      [
+       23.5895659,
+       46.7701854
+      ],
+      [
+       23.5894308,
+       46.770167
+      ],
+      [
+       23.5894577,
+       46.7700743
+      ]
+     ],
+     "base": 0,
+     "top": 45,
+     "roof": "flat",
+     "roofColor": "#b3a58c",
+     "color": "#b3a58c",
+     "clock": {
+      "height": 36,
+      "radius": 1.6,
+      "side": 10.5
+     }
+    },
+    {
+     "centre": [
+      23.5895118,
+      46.7701298
+     ],
+     "radius": 4.6,
+     "base": 45,
+     "top": 76,
+     "roof": "spire",
+     "sides": 8,
+     "roofShare": 0.68,
+     "roofColor": "#b3a58c",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5894669,
+      46.7700838
+     ],
+     "radius": 0.8,
+     "base": 45,
+     "top": 53,
+     "roof": "spire",
+     "sides": 8,
+     "roofShare": 0.6,
+     "roofColor": "#b3a58c",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5894447,
+      46.7701606
+     ],
+     "radius": 0.8,
+     "base": 45,
+     "top": 53,
+     "roof": "spire",
+     "sides": 8,
+     "roofShare": 0.6,
+     "roofColor": "#b3a58c",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5895789,
+      46.7700991
+     ],
+     "radius": 0.8,
+     "base": 45,
+     "top": 53,
+     "roof": "spire",
+     "sides": 8,
+     "roofShare": 0.6,
+     "roofColor": "#b3a58c",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5895566,
+      46.7701759
+     ],
+     "radius": 0.8,
+     "base": 45,
+     "top": 53,
+     "roof": "spire",
+     "sides": 8,
+     "roofShare": 0.6,
+     "roofColor": "#b3a58c",
+     "color": "#b3a58c"
+    },
+    {
+     "ring": [
+      [
+       23.5892742,
+       46.7697538
+      ],
+      [
+       23.5892614,
+       46.769752
+      ],
+      [
+       23.5892573,
+       46.7697662
+      ],
+      [
+       23.5892702,
+       46.769768
+      ],
+      [
+       23.5892742,
+       46.7697538
+      ]
+     ],
+     "base": 0,
+     "top": 12.5,
+     "roof": "flat",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5892657,
+      46.76976
+     ],
+     "radius": 0.35,
+     "sides": 6,
+     "base": 12.5,
+     "top": 15,
+     "roof": "spire",
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5893635,
+       46.769766
+      ],
+      [
+       23.5893507,
+       46.7697642
+      ],
+      [
+       23.5893466,
+       46.7697784
+      ],
+      [
+       23.5893595,
+       46.7697802
+      ],
+      [
+       23.5893635,
+       46.769766
+      ]
+     ],
+     "base": 0,
+     "top": 12.5,
+     "roof": "flat",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5893551,
+      46.7697722
+     ],
+     "radius": 0.35,
+     "sides": 6,
+     "base": 12.5,
+     "top": 15,
+     "roof": "spire",
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5894529,
+       46.7697781
+      ],
+      [
+       23.58944,
+       46.7697764
+      ],
+      [
+       23.5894359,
+       46.7697906
+      ],
+      [
+       23.5894488,
+       46.7697923
+      ],
+      [
+       23.5894529,
+       46.7697781
+      ]
+     ],
+     "base": 0,
+     "top": 12.5,
+     "roof": "flat",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5894444,
+      46.7697844
+     ],
+     "radius": 0.35,
+     "sides": 6,
+     "base": 12.5,
+     "top": 15,
+     "roof": "spire",
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5895422,
+       46.7697903
+      ],
+      [
+       23.5895293,
+       46.7697886
+      ],
+      [
+       23.5895252,
+       46.7698028
+      ],
+      [
+       23.5895381,
+       46.7698045
+      ],
+      [
+       23.5895422,
+       46.7697903
+      ]
+     ],
+     "base": 0,
+     "top": 12.5,
+     "roof": "flat",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5895337,
+      46.7697965
+     ],
+     "radius": 0.35,
+     "sides": 6,
+     "base": 12.5,
+     "top": 15,
+     "roof": "spire",
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5896315,
+       46.7698025
+      ],
+      [
+       23.5896186,
+       46.7698008
+      ],
+      [
+       23.5896145,
+       46.7698149
+      ],
+      [
+       23.5896274,
+       46.7698167
+      ],
+      [
+       23.5896315,
+       46.7698025
+      ]
+     ],
+     "base": 0,
+     "top": 12.5,
+     "roof": "flat",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.589623,
+      46.7698087
+     ],
+     "radius": 0.35,
+     "sides": 6,
+     "base": 12.5,
+     "top": 15,
+     "roof": "spire",
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897208,
+       46.7698147
+      ],
+      [
+       23.5897079,
+       46.7698129
+      ],
+      [
+       23.5897038,
+       46.7698271
+      ],
+      [
+       23.5897167,
+       46.7698289
+      ],
+      [
+       23.5897208,
+       46.7698147
+      ]
+     ],
+     "base": 0,
+     "top": 12.5,
+     "roof": "flat",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5897123,
+      46.7698209
+     ],
+     "radius": 0.35,
+     "sides": 6,
+     "base": 12.5,
+     "top": 15,
+     "roof": "spire",
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5896264,
+       46.7700946
+      ],
+      [
+       23.5896393,
+       46.7700964
+      ],
+      [
+       23.5896433,
+       46.7700822
+      ],
+      [
+       23.5896305,
+       46.7700804
+      ],
+      [
+       23.5896264,
+       46.7700946
+      ]
+     ],
+     "base": 0,
+     "top": 12.5,
+     "roof": "flat",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5896349,
+      46.7700884
+     ],
+     "radius": 0.35,
+     "sides": 6,
+     "base": 12.5,
+     "top": 15,
+     "roof": "spire",
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5895371,
+       46.7700824
+      ],
+      [
+       23.58955,
+       46.7700842
+      ],
+      [
+       23.589554,
+       46.77007
+      ],
+      [
+       23.5895412,
+       46.7700683
+      ],
+      [
+       23.5895371,
+       46.7700824
+      ]
+     ],
+     "base": 0,
+     "top": 12.5,
+     "roof": "flat",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5895456,
+      46.7700762
+     ],
+     "radius": 0.35,
+     "sides": 6,
+     "base": 12.5,
+     "top": 15,
+     "roof": "spire",
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5894478,
+       46.7700703
+      ],
+      [
+       23.5894607,
+       46.770072
+      ],
+      [
+       23.5894647,
+       46.7700578
+      ],
+      [
+       23.5894519,
+       46.7700561
+      ],
+      [
+       23.5894478,
+       46.7700703
+      ]
+     ],
+     "base": 0,
+     "top": 12.5,
+     "roof": "flat",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5894563,
+      46.770064
+     ],
+     "radius": 0.35,
+     "sides": 6,
+     "base": 12.5,
+     "top": 15,
+     "roof": "spire",
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5893585,
+       46.7700581
+      ],
+      [
+       23.5893714,
+       46.7700598
+      ],
+      [
+       23.5893754,
+       46.7700456
+      ],
+      [
+       23.5893626,
+       46.7700439
+      ],
+      [
+       23.5893585,
+       46.7700581
+      ]
+     ],
+     "base": 0,
+     "top": 12.5,
+     "roof": "flat",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.589367,
+      46.7700519
+     ],
+     "radius": 0.35,
+     "sides": 6,
+     "base": 12.5,
+     "top": 15,
+     "roof": "spire",
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5892692,
+       46.7700459
+      ],
+      [
+       23.5892821,
+       46.7700477
+      ],
+      [
+       23.5892861,
+       46.7700334
+      ],
+      [
+       23.5892733,
+       46.7700317
+      ],
+      [
+       23.5892692,
+       46.7700459
+      ]
+     ],
+     "base": 0,
+     "top": 12.5,
+     "roof": "flat",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5892777,
+      46.7700397
+     ],
+     "radius": 0.35,
+     "sides": 6,
+     "base": 12.5,
+     "top": 15,
+     "roof": "spire",
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5891799,
+       46.7700337
+      ],
+      [
+       23.5891928,
+       46.7700355
+      ],
+      [
+       23.5891968,
+       46.7700213
+      ],
+      [
+       23.589184,
+       46.7700195
+      ],
+      [
+       23.5891799,
+       46.7700337
+      ]
+     ],
+     "base": 0,
+     "top": 12.5,
+     "roof": "flat",
+     "color": "#b3a58c"
+    },
+    {
+     "centre": [
+      23.5891884,
+      46.7700275
+     ],
+     "radius": 0.35,
+     "sides": 6,
+     "base": 12.5,
+     "top": 15,
+     "roof": "spire",
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5892583,
+      46.7699242
+     ],
+     "radius": 0.6,
+     "sides": 8,
+     "base": 23,
+     "top": 29,
+     "roof": "spire",
+     "color": "#222326",
+     "roofColor": "#222326",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5891168,
+       46.7698562
+      ],
+      [
+       23.5891404,
+       46.7698562
+      ],
+      [
+       23.5891404,
+       46.7699069
+      ],
+      [
+       23.5891168,
+       46.7699069
+      ],
+      [
+       23.5891168,
+       46.7698562
+      ]
+     ],
+     "base": 0,
+     "top": 10.5,
+     "roof": "gabled",
+     "roofPitch": 60,
+     "color": "#b3a58c",
+     "roofColor": "#b3a58c",
+     "windows": {
+      "every": 5.6,
+      "width": 2.4,
+      "from": 0,
+      "to": 6.5
+     },
+     "portal": true
+    },
+    {
+     "ring": [
+      [
+       23.5896093,
+       46.7700175
+      ],
+      [
+       23.5896273,
+       46.77002
+      ],
+      [
+       23.5896233,
+       46.7700342
+      ],
+      [
+       23.5896053,
+       46.7700317
+      ],
+      [
+       23.5896093,
+       46.7700175
+      ]
+     ],
+     "base": 15.2,
+     "top": 17.4,
+     "roof": "pyramidal",
+     "roofShare": 0.45,
+     "color": "#6d7075",
+     "roofColor": "#6d7075",
+     "fine": true,
+     "dormer": true
+    },
+    {
+     "ring": [
+      [
+       23.5894842,
+       46.7700004
+      ],
+      [
+       23.5895022,
+       46.7700029
+      ],
+      [
+       23.5894981,
+       46.7700171
+      ],
+      [
+       23.5894801,
+       46.7700146
+      ],
+      [
+       23.5894842,
+       46.7700004
+      ]
+     ],
+     "base": 15.2,
+     "top": 17.4,
+     "roof": "pyramidal",
+     "roofShare": 0.45,
+     "color": "#6d7075",
+     "roofColor": "#6d7075",
+     "fine": true,
+     "dormer": true
+    },
+    {
+     "ring": [
+      [
+       23.589359,
+       46.7699833
+      ],
+      [
+       23.589377,
+       46.7699858
+      ],
+      [
+       23.5893729,
+       46.77
+      ],
+      [
+       23.5893549,
+       46.7699975
+      ],
+      [
+       23.589359,
+       46.7699833
+      ]
+     ],
+     "base": 15.2,
+     "top": 17.4,
+     "roof": "pyramidal",
+     "roofShare": 0.45,
+     "color": "#6d7075",
+     "roofColor": "#6d7075",
+     "fine": true,
+     "dormer": true
+    },
+    {
+     "ring": [
+      [
+       23.5892338,
+       46.7699663
+      ],
+      [
+       23.5892518,
+       46.7699687
+      ],
+      [
+       23.5892478,
+       46.7699829
+      ],
+      [
+       23.5892298,
+       46.7699805
+      ],
+      [
+       23.5892338,
+       46.7699663
+      ]
+     ],
+     "base": 15.2,
+     "top": 17.4,
+     "roof": "pyramidal",
+     "roofShare": 0.45,
+     "color": "#6d7075",
+     "roofColor": "#6d7075",
+     "fine": true,
+     "dormer": true
+    },
+    {
+     "ring": [
+      [
+       23.5896529,
+       46.7698655
+      ],
+      [
+       23.5896709,
+       46.7698679
+      ],
+      [
+       23.5896669,
+       46.7698821
+      ],
+      [
+       23.5896489,
+       46.7698797
+      ],
+      [
+       23.5896529,
+       46.7698655
+      ]
+     ],
+     "base": 15.2,
+     "top": 17.4,
+     "roof": "pyramidal",
+     "roofShare": 0.45,
+     "color": "#6d7075",
+     "roofColor": "#6d7075",
+     "fine": true,
+     "dormer": true
+    },
+    {
+     "ring": [
+      [
+       23.5895278,
+       46.7698484
+      ],
+      [
+       23.5895458,
+       46.7698508
+      ],
+      [
+       23.5895417,
+       46.769865
+      ],
+      [
+       23.5895237,
+       46.7698626
+      ],
+      [
+       23.5895278,
+       46.7698484
+      ]
+     ],
+     "base": 15.2,
+     "top": 17.4,
+     "roof": "pyramidal",
+     "roofShare": 0.45,
+     "color": "#6d7075",
+     "roofColor": "#6d7075",
+     "fine": true,
+     "dormer": true
+    },
+    {
+     "ring": [
+      [
+       23.5894026,
+       46.7698313
+      ],
+      [
+       23.5894206,
+       46.7698338
+      ],
+      [
+       23.5894165,
+       46.769848
+      ],
+      [
+       23.5893985,
+       46.7698455
+      ],
+      [
+       23.5894026,
+       46.7698313
+      ]
+     ],
+     "base": 15.2,
+     "top": 17.4,
+     "roof": "pyramidal",
+     "roofShare": 0.45,
+     "color": "#6d7075",
+     "roofColor": "#6d7075",
+     "fine": true,
+     "dormer": true
+    },
+    {
+     "ring": [
+      [
+       23.5892774,
+       46.7698142
+      ],
+      [
+       23.5892955,
+       46.7698167
+      ],
+      [
+       23.5892914,
+       46.7698309
+      ],
+      [
+       23.5892734,
+       46.7698284
+      ],
+      [
+       23.5892774,
+       46.7698142
+      ]
+     ],
+     "base": 15.2,
+     "top": 17.4,
+     "roof": "pyramidal",
+     "roofShare": 0.45,
+     "color": "#6d7075",
+     "roofColor": "#6d7075",
+     "fine": true,
+     "dormer": true
+    }
+   ]
+  },
+  {
+   "id": "catedrala-ortodoxa",
+   "osm": "way/202370084",
+   "hide": [
+    "ov/359317e0-75d1-452d-bbe5-b66e428b86b6"
+   ],
+   "name": {
+    "ro": "Catedrala Ortodoxa Adormirea Maicii Domnului (macheta)",
+    "en": "Orthodox Cathedral of the Dormition (maquette)"
+   },
+   "sources": [
+    {
+     "what": "44 x 30 m; central dome 15 m across, the tallest cupola 64 m; four smaller towers around the central one; 18 columns in the rotunda of the great tower",
+     "url": "https://ro.wikipedia.org/wiki/Catedrala_Mitropolitan%C4%83_din_Cluj-Napoca"
+    },
+    {
+     "what": "the same figures; 18 large columns supporting the dome",
+     "url": "https://en.wikipedia.org/wiki/Dormition_of_the_Theotokos_Cathedral,_Cluj-Napoca"
+    },
+    {
+     "what": "the outline: the two side apses, the altar apse, the corner blocks under the small towers",
+     "url": "https://www.openstreetmap.org/way/202370084"
+    }
+   ],
+   "estimated": {
+    "ro": "inaltimea corpului (20 m), a absidelor (ziduri 12 m, semicalota deasupra), soclul patrat de sub tambur (18 x 18 m, intre 20 si 24 m), impartirea tamburului (colonada intre 24 si 40 m, cornisa, calota din ultimii 7,5 m), pozitia si grosimea celor 18 coloane (in afara tamburului, pe un cerc de 8,3 m), cele patru turnuri mici (octogonale, raza 2,4 m, pana la 38 m, nicio inaltime in surse) asezate pe colturile din conturul OSM; centrul cupolei pus pe axa absidelor laterale",
+    "en": "the body's height (20 m), the apses' (walls 12 m, a half dome above), the square base under the drum (18 x 18 m, from 20 to 24 m), the drum's split (colonnade from 24 to 40 m, a cornice, the dome in the last 7.5 m), the place and thickness of the 18 columns (outside the drum, on a circle of 8.3 m), the four small towers (octagonal, radius 2.4 m, up to 38 m, no height in the sources) set on the corner blocks of the OSM outline; the dome's centre put on the side apses' axis"
+   },
+   "volumes": [
+    {
+     "ring": [
+      [
+       23.5965124,
+       46.7718874
+      ],
+      [
+       23.5964804,
+       46.7719393
+      ],
+      [
+       23.5964268,
+       46.7720234
+      ],
+      [
+       23.5964121,
+       46.7720475
+      ],
+      [
+       23.5964186,
+       46.7720494
+      ],
+      [
+       23.5964042,
+       46.7720727
+      ],
+      [
+       23.5963974,
+       46.7720837
+      ],
+      [
+       23.596356,
+       46.7720717
+      ],
+      [
+       23.5963406,
+       46.7720968
+      ],
+      [
+       23.5963286,
+       46.7721012
+      ],
+      [
+       23.5963093,
+       46.7720967
+      ],
+      [
+       23.5962998,
+       46.7720853
+      ],
+      [
+       23.5962895,
+       46.7721019
+      ],
+      [
+       23.5961619,
+       46.7720647
+      ],
+      [
+       23.5961721,
+       46.7720482
+      ],
+      [
+       23.5961554,
+       46.7720517
+      ],
+      [
+       23.5961395,
+       46.7720482
+      ],
+      [
+       23.5961317,
+       46.7720358
+      ],
+      [
+       23.5961472,
+       46.7720109
+      ],
+      [
+       23.5961058,
+       46.7719989
+      ],
+      [
+       23.5961226,
+       46.7719715
+      ],
+      [
+       23.5961271,
+       46.7719646
+      ],
+      [
+       23.5961336,
+       46.7719665
+      ],
+      [
+       23.5961485,
+       46.7719424
+      ],
+      [
+       23.5962055,
+       46.7718659
+      ],
+      [
+       23.5962314,
+       46.7718056
+      ],
+      [
+       23.5962772,
+       46.7718188
+      ],
+      [
+       23.5963374,
+       46.7717211
+      ],
+      [
+       23.5963086,
+       46.7717128
+      ],
+      [
+       23.5963326,
+       46.7716736
+      ],
+      [
+       23.5963374,
+       46.7716658
+      ],
+      [
+       23.5963654,
+       46.7716739
+      ],
+      [
+       23.5964877,
+       46.7717095
+      ],
+      [
+       23.5965848,
+       46.7717377
+      ],
+      [
+       23.5965558,
+       46.7717847
+      ],
+      [
+       23.5965269,
+       46.7717763
+      ],
+      [
+       23.5964665,
+       46.771874
+      ],
+      [
+       23.5965124,
+       46.7718874
+      ]
+     ],
+     "base": 0,
+     "top": 20,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5964804,
+       46.7719393
+      ],
+      [
+       23.596504,
+       46.7719461
+      ],
+      [
+       23.5965147,
+       46.7719763
+      ],
+      [
+       23.5965166,
+       46.7719813
+      ],
+      [
+       23.5965053,
+       46.7719998
+      ],
+      [
+       23.5964965,
+       46.7720141
+      ],
+      [
+       23.5964535,
+       46.7720312
+      ],
+      [
+       23.5964268,
+       46.7720234
+      ],
+      [
+       23.5964015,
+       46.7720161
+      ],
+      [
+       23.5963895,
+       46.771983
+      ],
+      [
+       23.5963983,
+       46.7719687
+      ],
+      [
+       23.5964098,
+       46.7719503
+      ],
+      [
+       23.5964164,
+       46.7719477
+      ],
+      [
+       23.5964554,
+       46.771932
+      ],
+      [
+       23.5964804,
+       46.7719393
+      ]
+     ],
+     "base": 0,
+     "top": 16.43,
+     "roof": "dome"
+    },
+    {
+     "ring": [
+      [
+       23.5961485,
+       46.7719424
+      ],
+      [
+       23.596122,
+       46.7719347
+      ],
+      [
+       23.5961101,
+       46.7719016
+      ],
+      [
+       23.5961299,
+       46.7718688
+      ],
+      [
+       23.596176,
+       46.7718506
+      ],
+      [
+       23.5962055,
+       46.7718659
+      ],
+      [
+       23.5962338,
+       46.7718674
+      ],
+      [
+       23.5962468,
+       46.7719028
+      ],
+      [
+       23.5962262,
+       46.7719353
+      ],
+      [
+       23.5961833,
+       46.7719525
+      ],
+      [
+       23.5961485,
+       46.7719424
+      ]
+     ],
+     "base": 0,
+     "top": 16.84,
+     "roof": "dome"
+    },
+    {
+     "ring": [
+      [
+       23.5962895,
+       46.7721019
+      ],
+      [
+       23.5962413,
+       46.7721194
+      ],
+      [
+       23.5961771,
+       46.7721007
+      ],
+      [
+       23.5961619,
+       46.7720647
+      ],
+      [
+       23.5962101,
+       46.7720472
+      ],
+      [
+       23.5962744,
+       46.7720659
+      ],
+      [
+       23.5962895,
+       46.7721019
+      ]
+     ],
+     "base": 0,
+     "top": 15.23,
+     "roof": "dome"
+    },
+    {
+     "ring": [
+      [
+       23.5961591,
+       46.7719834
+      ],
+      [
+       23.5962512,
+       46.7718343
+      ],
+      [
+       23.5964686,
+       46.7718975
+      ],
+      [
+       23.5963765,
+       46.7720466
+      ],
+      [
+       23.5961591,
+       46.7719834
+      ]
+     ],
+     "base": 20,
+     "top": 24,
+     "roof": "flat"
+    },
+    {
+     "centre": [
+      23.5963138,
+      46.7719405
+     ],
+     "radius": 7.5,
+     "base": 24,
+     "top": 64,
+     "roof": "dome"
+    },
+    {
+     "centre": [
+      23.5963138,
+      46.7719405
+     ],
+     "radius": 8.9,
+     "base": 40,
+     "top": 41.2,
+     "roof": "flat"
+    },
+    {
+     "centre": [
+      23.5963731,
+      46.7718778
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5964007,
+      46.7718955
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5964179,
+      46.7719186
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5964226,
+      46.7719443
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5964141,
+      46.7719696
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5963935,
+      46.7719913
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5963633,
+      46.772007
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5963272,
+      46.7720146
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5962894,
+      46.7720132
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5962546,
+      46.7720031
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.596227,
+      46.7719854
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5962098,
+      46.7719623
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5962051,
+      46.7719366
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5962136,
+      46.7719113
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5962342,
+      46.7718896
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5962644,
+      46.7718739
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5963005,
+      46.7718663
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5963383,
+      46.7718677
+     ],
+     "radius": 0.55,
+     "base": 24,
+     "top": 40,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5961494,
+      46.7719806
+     ],
+     "radius": 2.4,
+     "base": 20,
+     "top": 38,
+     "roof": "dome",
+     "sides": 8
+    },
+    {
+     "centre": [
+      23.5963862,
+      46.7720494
+     ],
+     "radius": 2.4,
+     "base": 20,
+     "top": 38,
+     "roof": "dome",
+     "sides": 8
+    },
+    {
+     "centre": [
+      23.5962415,
+      46.7718315
+     ],
+     "radius": 2.4,
+     "base": 20,
+     "top": 38,
+     "roof": "dome",
+     "sides": 8
+    },
+    {
+     "centre": [
+      23.5964782,
+      46.7719003
+     ],
+     "radius": 2.4,
+     "base": 20,
+     "top": 38,
+     "roof": "dome",
+     "sides": 8
+    }
+   ]
+  },
+  {
+   "id": "teatrul-national",
+   "osm": "way/202370085",
+   "hide": [
+    "ov/3d2f83fd-6f2a-42a1-80b0-729c96fe0929"
+   ],
+   "name": {
+    "ro": "Teatrul National si Opera Romana (macheta)",
+    "en": "National Theatre and Romanian Opera (maquette)"
+   },
+   "sources": [
+    {
+     "what": "the outline (about 88 x 31 m, measured on it; its three 0.3 m steps left out)",
+     "url": "https://www.openstreetmap.org/way/202370085"
+    },
+    {
+     "what": "built 1904-1906 by Fellner and Helmer, Neo-baroque; no dimension given",
+     "url": "https://en.wikipedia.org/wiki/Cluj-Napoca_National_Theatre"
+    },
+    {
+     "what": "basement, ground floor, mezzanine and two floors (the planning certificate for the rehabilitation); no height in metres",
+     "url": "https://actualdecluj.ro/cladirea-operei-din-cluj-intra-in-reabilitare-mansarda-va-fi-transformata-in-birouri-primaria-cluj-a-emis-ieri-certificatul-de-urbanism/"
+    }
+   ],
+   "estimated": {
+    "ro": "toate inaltimile (nicio cota in surse): corpul cu streasina la 17 m si acoperis in patru ape (20 de grade), turnul scenei (streasina 27 m), cele doua turnuri de pe fatada (5 x 5 m, 28 m, cu coif in cupola pana la 35 m) si pozitia lor simetrica fata de axa cladirii; porticul (sase coloane si o placa la 7,5 m) este desenat in fata conturului OSM, pe axa cladirii, fara sursa pentru numarul sau pasul coloanelor",
+    "en": "every height (no figure in the sources): the block with its eave at 17 m and a hipped roof (20 degrees), the stage house (eave 27 m), the two towers on the facade (5 x 5 m, 28 m, with a domed cap up to 35 m) and their place, symmetric about the building's axis; the portico (six columns and a slab at 7.5 m) is drawn in front of the OSM outline, on the building's axis, with no source for the number or the spacing of the columns"
+   },
+   "volumes": [
+    {
+     "ring": [
+      [
+       23.5977977,
+       46.7699964
+      ],
+      [
+       23.5976519,
+       46.770236
+      ],
+      [
+       23.5976353,
+       46.7702629
+      ],
+      [
+       23.5974759,
+       46.7705246
+      ],
+      [
+       23.5974222,
+       46.7705092
+      ],
+      [
+       23.5973946,
+       46.7705545
+      ],
+      [
+       23.5972241,
+       46.7705047
+      ],
+      [
+       23.5970697,
+       46.7704596
+      ],
+      [
+       23.5972422,
+       46.7701751
+      ],
+      [
+       23.5974086,
+       46.769902
+      ],
+      [
+       23.5975155,
+       46.7697265
+      ],
+      [
+       23.5978955,
+       46.7698357
+      ],
+      [
+       23.5977977,
+       46.7699964
+      ]
+     ],
+     "base": 0,
+     "top": 22.72,
+     "roof": "hipped",
+     "roofPitch": 20
+    },
+    {
+     "ring": [
+      [
+       23.5973821,
+       46.7699995
+      ],
+      [
+       23.5974731,
+       46.76985
+      ],
+      [
+       23.5977974,
+       46.769943
+      ],
+      [
+       23.5977064,
+       46.7700925
+      ],
+      [
+       23.5973821,
+       46.7699995
+      ]
+     ],
+     "base": 0,
+     "top": 31.2,
+     "roof": "hipped",
+     "roofPitch": 25
+    },
+    {
+     "ring": [
+      [
+       23.5970957,
+       46.7704157
+      ],
+      [
+       23.597121,
+       46.7703742
+      ],
+      [
+       23.5971815,
+       46.7703916
+      ],
+      [
+       23.5971562,
+       46.7704331
+      ],
+      [
+       23.5970957,
+       46.7704157
+      ]
+     ],
+     "base": 0,
+     "top": 28,
+     "roof": "flat"
+    },
+    {
+     "centre": [
+      23.5971386,
+      46.7704036
+     ],
+     "radius": 2.6,
+     "base": 28,
+     "top": 35,
+     "roof": "dome",
+     "sides": 8
+    },
+    {
+     "ring": [
+      [
+       23.5974152,
+       46.7705073
+      ],
+      [
+       23.5974405,
+       46.7704658
+      ],
+      [
+       23.597501,
+       46.7704832
+      ],
+      [
+       23.5974757,
+       46.7705247
+      ],
+      [
+       23.5974152,
+       46.7705073
+      ]
+     ],
+     "base": 0,
+     "top": 28,
+     "roof": "flat"
+    },
+    {
+     "centre": [
+      23.5974581,
+      46.7704953
+     ],
+     "radius": 2.6,
+     "base": 28,
+     "top": 35,
+     "roof": "dome",
+     "sides": 8
+    },
+    {
+     "centre": [
+      23.597155,
+      46.7705098
+     ],
+     "radius": 0.55,
+     "base": 0,
+     "top": 7.5,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5971913,
+      46.7705202
+     ],
+     "radius": 0.55,
+     "base": 0,
+     "top": 7.5,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5972276,
+      46.7705306
+     ],
+     "radius": 0.55,
+     "base": 0,
+     "top": 7.5,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5972639,
+      46.770541
+     ],
+     "radius": 0.55,
+     "base": 0,
+     "top": 7.5,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5973002,
+      46.7705514
+     ],
+     "radius": 0.55,
+     "base": 0,
+     "top": 7.5,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "centre": [
+      23.5973365,
+      46.7705618
+     ],
+     "radius": 0.55,
+     "base": 0,
+     "top": 7.5,
+     "roof": "flat",
+     "sides": 6
+    },
+    {
+     "ring": [
+      [
+       23.5971376,
+       46.7705126
+      ],
+      [
+       23.5971548,
+       46.7704843
+      ],
+      [
+       23.597363,
+       46.770544
+      ],
+      [
+       23.5973458,
+       46.7705723
+      ],
+      [
+       23.5971376,
+       46.7705126
+      ]
+     ],
+     "base": 7.5,
+     "top": 8.5,
+     "roof": "flat"
+    }
+   ]
+  },
+  {
+   "id": "bastionul-croitorilor",
+   "osm": "relation/16837461",
+   "hide": [
+    "ov/93b62b2a-664b-48be-a9f2-21c7d92c8b86"
+   ],
+   "name": {
+    "ro": "Bastionul Croitorilor (macheta)",
+    "en": "Tailors' Bastion (maquette)"
+   },
+   "sources": [
+    {
+     "what": "the outline: the polygonal tower and the strip of wall to the north (tower:type defensive, historic citywalls)",
+     "url": "https://www.openstreetmap.org/relation/16837461"
+    },
+    {
+     "what": "the south-east corner of the medieval town wall, dressed stone, rebuilt 1627-1629; a piece of the crenellated wall with its walk kept to the north; no dimension given",
+     "url": "https://ro.wikipedia.org/wiki/Bastionul_Croitorilor_din_Cluj-Napoca"
+    }
+   ],
+   "estimated": {
+    "ro": "toate inaltimile (nicio cota in surse): zidurile turnului 13 m, acoperisul abrupt in patru ape (45 de grade), zidul de incinta 7 m; crenelurile si drumul de straja nu sunt modelate",
+    "en": "every height (no figure in the sources): the tower's walls 13 m, the steep hipped roof (45 degrees), the town wall 7 m; the crenellations and the wall walk are not modelled"
+   },
+   "volumes": [
+    {
+     "ring": [
+      [
+       23.5974371,
+       46.7681023
+      ],
+      [
+       23.5974127,
+       46.7680658
+      ],
+      [
+       23.5973695,
+       46.7680015
+      ],
+      [
+       23.5975063,
+       46.7679647
+      ],
+      [
+       23.5976377,
+       46.7679886
+      ],
+      [
+       23.5976779,
+       46.7680364
+      ],
+      [
+       23.5976323,
+       46.7681044
+      ],
+      [
+       23.5975,
+       46.7681653
+      ],
+      [
+       23.5974687,
+       46.7681485
+      ],
+      [
+       23.5974371,
+       46.7681023
+      ]
+     ],
+     "base": 0,
+     "top": 22.87,
+     "roof": "hipped",
+     "roofPitch": 45
+    },
+    {
+     "ring": [
+      [
+       23.5972093,
+       46.7685764
+      ],
+      [
+       23.5972381,
+       46.7685165
+      ],
+      [
+       23.5974371,
+       46.7681023
+      ],
+      [
+       23.5974687,
+       46.7681485
+      ],
+      [
+       23.5974186,
+       46.7682513
+      ],
+      [
+       23.5974044,
+       46.7682804
+      ],
+      [
+       23.5973926,
+       46.7683045
+      ],
+      [
+       23.5973759,
+       46.7683389
+      ],
+      [
+       23.5973699,
+       46.7683513
+      ],
+      [
+       23.5973128,
+       46.7684689
+      ],
+      [
+       23.5972553,
+       46.7685863
+      ],
+      [
+       23.5972093,
+       46.7685764
+      ]
+     ],
+     "base": 0,
+     "top": 7,
+     "roof": "flat"
+    }
+   ]
+  },
+  {
+   "id": "biserica-reformata",
+   "osm": "way/242034017",
+   "hide": [
+    "ov/9b5e3609-bfcf-4f12-bc12-6aee48688f34"
+   ],
+   "name": {
+    "ro": "Biserica Reformata de pe Ulita Lupilor (macheta)",
+    "en": "Reformed Church on Kogalniceanu Street (maquette)"
+   },
+   "sources": [
+    {
+     "what": "34 m long and 15 m wide (the nave), the walls 19 m high; a single nave, a Gothic hall church",
+     "url": "https://ro.wikipedia.org/wiki/Biserica_reformat%C4%83_de_pe_Uli%C8%9Ba_Lupilor"
+    },
+    {
+     "what": "total length 60 m, nave 34 x 15 m, net vault 19 m high; buttresses in five stages; no tower (a bell frame beside the church)",
+     "url": "https://hu.wikipedia.org/wiki/Farkas_utcai_reform%C3%A1tus_templom"
+    },
+    {
+     "what": "the outline (about 65 m long, 24 m wide at the nave, 15 m at the choir, the annex on the south side)",
+     "url": "https://www.openstreetmap.org/way/242034017"
+    }
+   ],
+   "estimated": {
+    "ro": "panta acoperisului (55 de grade, de unde coama navei la circa 33 m si a corului la circa 27 m), streasina corului (19 m, ca a navei), adancimea contraforturilor (2 m, scazuta din conturul OSM), numarul, pasul si inaltimea lor (5 pe fiecare latura a navei, 4 si 2 la cor, 13 m), anexa de sud (streasina 8 m); corul este aliniat pe zidul de nord, ca in conturul OSM, iar capatul lui de est este drept (absida poligonala nu apare in contur)",
+    "en": "the roof's pitch (55 degrees, hence the nave's ridge at about 33 m and the choir's at about 27 m), the choir's eave (19 m, as the nave's), the buttresses' depth (2 m, taken off the OSM outline), their number, spacing and height (5 on each side of the nave, 4 and 2 at the choir, 13 m), the south annex (eave 8 m); the choir is lined up on the north wall, as the OSM outline has it, and its east end is straight (the polygonal apse is not in the outline)"
+   },
+   "volumes": [
+    {
+     "ring": [
+      [
+       23.5958878,
+       46.7682368
+      ],
+      [
+       23.5954373,
+       46.7681676
+      ],
+      [
+       23.5954944,
+       46.7679928
+      ],
+      [
+       23.5959448,
+       46.768062
+      ],
+      [
+       23.5958878,
+       46.7682368
+      ]
+     ],
+     "base": 0,
+     "top": 33.22,
+     "roof": "gabled",
+     "roofPitch": 55
+    },
+    {
+     "ring": [
+      [
+       23.5962628,
+       46.7682944
+      ],
+      [
+       23.5958878,
+       46.7682368
+      ],
+      [
+       23.5959202,
+       46.7681376
+      ],
+      [
+       23.5962952,
+       46.7681952
+      ],
+      [
+       23.5962628,
+       46.7682944
+      ]
+     ],
+     "base": 0,
+     "top": 27.07,
+     "roof": "hipped",
+     "roofPitch": 55
+    },
+    {
+     "ring": [
+      [
+       23.5961032,
+       46.7681657
+      ],
+      [
+       23.5959368,
+       46.7681401
+      ],
+      [
+       23.5959741,
+       46.768026
+      ],
+      [
+       23.5961405,
+       46.7680515
+      ],
+      [
+       23.5961032,
+       46.7681657
+      ]
+     ],
+     "base": 0,
+     "top": 11.75,
+     "roof": "hipped",
+     "roofPitch": 30
+    },
+    {
+     "ring": [
+      [
+       23.595877,
+       46.7682536
+      ],
+      [
+       23.5958616,
+       46.7682512
+      ],
+      [
+       23.5958673,
+       46.7682336
+      ],
+      [
+       23.5958827,
+       46.768236
+      ],
+      [
+       23.595877,
+       46.7682536
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5959397,
+       46.7680612
+      ],
+      [
+       23.5959244,
+       46.7680589
+      ],
+      [
+       23.5959301,
+       46.7680413
+      ],
+      [
+       23.5959455,
+       46.7680437
+      ],
+      [
+       23.5959397,
+       46.7680612
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5957701,
+       46.7682371
+      ],
+      [
+       23.5957547,
+       46.7682348
+      ],
+      [
+       23.5957605,
+       46.7682172
+      ],
+      [
+       23.5957758,
+       46.7682196
+      ],
+      [
+       23.5957701,
+       46.7682371
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5958329,
+       46.7680448
+      ],
+      [
+       23.5958175,
+       46.7680425
+      ],
+      [
+       23.5958232,
+       46.7680249
+      ],
+      [
+       23.5958386,
+       46.7680273
+      ],
+      [
+       23.5958329,
+       46.7680448
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5956632,
+       46.7682207
+      ],
+      [
+       23.5956479,
+       46.7682184
+      ],
+      [
+       23.5956536,
+       46.7682008
+      ],
+      [
+       23.595669,
+       46.7682032
+      ],
+      [
+       23.5956632,
+       46.7682207
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.595726,
+       46.7680284
+      ],
+      [
+       23.5957106,
+       46.7680261
+      ],
+      [
+       23.5957164,
+       46.7680085
+      ],
+      [
+       23.5957317,
+       46.7680109
+      ],
+      [
+       23.595726,
+       46.7680284
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5955564,
+       46.7682043
+      ],
+      [
+       23.595541,
+       46.7682019
+      ],
+      [
+       23.5955468,
+       46.7681844
+      ],
+      [
+       23.5955621,
+       46.7681867
+      ],
+      [
+       23.5955564,
+       46.7682043
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5956191,
+       46.768012
+      ],
+      [
+       23.5956038,
+       46.7680096
+      ],
+      [
+       23.5956095,
+       46.7679921
+      ],
+      [
+       23.5956249,
+       46.7679944
+      ],
+      [
+       23.5956191,
+       46.768012
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5954495,
+       46.7681879
+      ],
+      [
+       23.5954342,
+       46.7681855
+      ],
+      [
+       23.5954399,
+       46.768168
+      ],
+      [
+       23.5954552,
+       46.7681703
+      ],
+      [
+       23.5954495,
+       46.7681879
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5955123,
+       46.7679956
+      ],
+      [
+       23.5954969,
+       46.7679932
+      ],
+      [
+       23.5955027,
+       46.7679757
+      ],
+      [
+       23.595518,
+       46.767978
+      ],
+      [
+       23.5955123,
+       46.7679956
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5962545,
+       46.7683116
+      ],
+      [
+       23.5962392,
+       46.7683092
+      ],
+      [
+       23.5962449,
+       46.7682916
+      ],
+      [
+       23.5962602,
+       46.768294
+      ],
+      [
+       23.5962545,
+       46.7683116
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5961636,
+       46.7682976
+      ],
+      [
+       23.5961483,
+       46.7682952
+      ],
+      [
+       23.596154,
+       46.7682777
+      ],
+      [
+       23.5961694,
+       46.76828
+      ],
+      [
+       23.5961636,
+       46.7682976
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5960728,
+       46.7682836
+      ],
+      [
+       23.5960574,
+       46.7682813
+      ],
+      [
+       23.5960632,
+       46.7682637
+      ],
+      [
+       23.5960785,
+       46.7682661
+      ],
+      [
+       23.5960728,
+       46.7682836
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5959819,
+       46.7682697
+      ],
+      [
+       23.5959666,
+       46.7682673
+      ],
+      [
+       23.5959723,
+       46.7682498
+      ],
+      [
+       23.5959876,
+       46.7682521
+      ],
+      [
+       23.5959819,
+       46.7682697
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5962926,
+       46.7681948
+      ],
+      [
+       23.5962773,
+       46.7681924
+      ],
+      [
+       23.596283,
+       46.7681748
+      ],
+      [
+       23.5962984,
+       46.7681772
+      ],
+      [
+       23.5962926,
+       46.7681948
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    },
+    {
+     "ring": [
+      [
+       23.5962018,
+       46.7681808
+      ],
+      [
+       23.5961864,
+       46.7681785
+      ],
+      [
+       23.5961921,
+       46.7681609
+      ],
+      [
+       23.5962075,
+       46.7681632
+      ],
+      [
+       23.5962018,
+       46.7681808
+      ]
+     ],
+     "base": 0,
+     "top": 13,
+     "roof": "flat"
+    }
+   ]
+  },
+  {
+   "id": "matei-corvin-placeholder",
+   "osm": "way/1145050479",
+   "hide": [],
+   "optIn": true,
+   "label": {
+    "ro": "ilustrativ, dupa pozele mele",
+    "en": "illustrative stand-in after my photos"
+   },
+   "name": {
+    "ro": "Statuia lui Matei Corvin (macheta stilizata, ilustrativa)",
+    "en": "Matthias Corvinus statue (stylised illustrative maquette)"
+   },
+   "sources": [
+    {
+     "what": "OSM outline of the monument ensemble (way 1145050479)",
+     "url": "https://www.openstreetmap.org/way/1145050479"
+    },
+    {
+     "what": "ro.wikipedia, Ansamblul monumental Matia Corvin (height about 12 m with the plinth, the plinth as a bastion)",
+     "url": "https://ro.wikipedia.org/wiki/Ansamblul_monumental_Matia_Corvin_din_Cluj-Napoca"
+    },
+    {
+     "what": "the author's photos of the monument (30 Oct 2024, 10 Sep 2026), the shapes read off them",
+     "url": "https://maptheclouds.com/"
+    }
+   ],
+   "estimated": {
+    "ro": "toate formele si proportiile, citite din pozele de ansamblu (Commons, pozele mele): terasa in trei trepte, turnul-bastion scund si lat (raza ~2,5 m, ~5,5 m) cu brau de console sub buza, rampa in sfert de cerc spre nord cu doua turnulete si lanturi, grupul ecvestru spre sud (~5,5 m: calul la pas, calaretul cu coroana si buzduganul intins), cei patru comandanti (~3,3 m) cu steagurile mari coborate; ~12 m in total (ro.wikipedia); inaltimile estimate, fara cifra pe ecran",
+    "en": "every shape and proportion, read off the overview photos (Commons, my photos): the three-step terrace, the low wide bastion tower (radius about 2.5 m, about 5.5 m) with a corbel band under its rim, the quarter-circle ramp to the north with two turrets and chains, the equestrian group facing south (about 5.5 m: the horse walking, the rider crowned, his mace held out), the four commanders (about 3.3 m) with their large lowered flags; about 12 m in all (ro.wikipedia); heights estimated, no figure on screen"
+   },
+   "volumes": [
+    {
+     "ring": [
+      [
+       23.5899405,
+       46.7695682
+      ],
+      [
+       23.589935,
+       46.7695753
+      ],
+      [
+       23.5899259,
+       46.7695812
+      ],
+      [
+       23.5899135,
+       46.7695859
+      ],
+      [
+       23.5898981,
+       46.7695892
+      ],
+      [
+       23.5898803,
+       46.7695911
+      ],
+      [
+       23.5898604,
+       46.7695913
+      ],
+      [
+       23.5898392,
+       46.76959
+      ],
+      [
+       23.5898173,
+       46.7695872
+      ],
+      [
+       23.5897954,
+       46.769583
+      ],
+      [
+       23.5897741,
+       46.7695774
+      ],
+      [
+       23.589754,
+       46.7695707
+      ],
+      [
+       23.5897358,
+       46.7695631
+      ],
+      [
+       23.5897201,
+       46.7695547
+      ],
+      [
+       23.5897073,
+       46.769546
+      ],
+      [
+       23.5896977,
+       46.769537
+      ],
+      [
+       23.5896918,
+       46.7695281
+      ],
+      [
+       23.5896896,
+       46.7695196
+      ],
+      [
+       23.5896913,
+       46.7695117
+      ],
+      [
+       23.5896967,
+       46.7695047
+      ],
+      [
+       23.5897058,
+       46.7694988
+      ],
+      [
+       23.5897182,
+       46.769494
+      ],
+      [
+       23.5897336,
+       46.7694907
+      ],
+      [
+       23.5897515,
+       46.7694889
+      ],
+      [
+       23.5897713,
+       46.7694887
+      ],
+      [
+       23.5897925,
+       46.76949
+      ],
+      [
+       23.5898144,
+       46.7694928
+      ],
+      [
+       23.5898363,
+       46.769497
+      ],
+      [
+       23.5898577,
+       46.7695026
+      ],
+      [
+       23.5898777,
+       46.7695093
+      ],
+      [
+       23.5898959,
+       46.7695169
+      ],
+      [
+       23.5899117,
+       46.7695252
+      ],
+      [
+       23.5899245,
+       46.769534
+      ],
+      [
+       23.589934,
+       46.769543
+      ],
+      [
+       23.58994,
+       46.7695518
+      ],
+      [
+       23.5899421,
+       46.7695603
+      ],
+      [
+       23.5899405,
+       46.7695682
+      ]
+     ],
+     "base": 0,
+     "top": 1,
+     "roof": "flat",
+     "color": "#cbc4b5",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5896826,
+       46.7695098
+      ],
+      [
+       23.5896851,
+       46.7695057
+      ],
+      [
+       23.5896886,
+       46.7695019
+      ],
+      [
+       23.589693,
+       46.7694983
+      ],
+      [
+       23.5896984,
+       46.7694951
+      ],
+      [
+       23.5897047,
+       46.7694923
+      ],
+      [
+       23.5897119,
+       46.7694898
+      ],
+      [
+       23.5897198,
+       46.7694876
+      ],
+      [
+       23.5897285,
+       46.7694859
+      ],
+      [
+       23.5897378,
+       46.7694846
+      ],
+      [
+       23.5897478,
+       46.7694837
+      ],
+      [
+       23.5897582,
+       46.7694832
+      ],
+      [
+       23.5897691,
+       46.7694832
+      ],
+      [
+       23.5897803,
+       46.7694836
+      ],
+      [
+       23.5897918,
+       46.7694844
+      ],
+      [
+       23.5898035,
+       46.7694857
+      ],
+      [
+       23.5898153,
+       46.7694874
+      ],
+      [
+       23.5898271,
+       46.7694894
+      ],
+      [
+       23.5898388,
+       46.7694919
+      ],
+      [
+       23.5898503,
+       46.7694947
+      ],
+      [
+       23.5898616,
+       46.7694979
+      ],
+      [
+       23.5898725,
+       46.7695013
+      ],
+      [
+       23.589883,
+       46.7695051
+      ],
+      [
+       23.589893,
+       46.7695092
+      ],
+      [
+       23.5899024,
+       46.7695134
+      ],
+      [
+       23.5899111,
+       46.7695179
+      ],
+      [
+       23.5899191,
+       46.7695226
+      ],
+      [
+       23.5899264,
+       46.7695273
+      ],
+      [
+       23.5899327,
+       46.7695322
+      ],
+      [
+       23.5899382,
+       46.7695371
+      ],
+      [
+       23.5899428,
+       46.7695421
+      ],
+      [
+       23.5899464,
+       46.769547
+      ],
+      [
+       23.589949,
+       46.7695519
+      ],
+      [
+       23.5899506,
+       46.7695567
+      ],
+      [
+       23.5899511,
+       46.7695614
+      ],
+      [
+       23.5899507,
+       46.7695659
+      ],
+      [
+       23.5899492,
+       46.7695702
+      ],
+      [
+       23.5896826,
+       46.7695098
+      ]
+     ],
+     "base": 0,
+     "top": 0.35,
+     "roof": "flat",
+     "color": "#cbc4b5",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5896869,
+       46.7695108
+      ],
+      [
+       23.5896893,
+       46.7695069
+      ],
+      [
+       23.5896926,
+       46.7695033
+      ],
+      [
+       23.5896969,
+       46.7695
+      ],
+      [
+       23.5897021,
+       46.7694969
+      ],
+      [
+       23.5897082,
+       46.7694943
+      ],
+      [
+       23.589715,
+       46.7694919
+      ],
+      [
+       23.5897227,
+       46.7694899
+      ],
+      [
+       23.589731,
+       46.7694883
+      ],
+      [
+       23.58974,
+       46.7694871
+      ],
+      [
+       23.5897496,
+       46.7694863
+      ],
+      [
+       23.5897597,
+       46.7694859
+      ],
+      [
+       23.5897702,
+       46.7694859
+      ],
+      [
+       23.589781,
+       46.7694864
+      ],
+      [
+       23.5897922,
+       46.7694872
+      ],
+      [
+       23.5898035,
+       46.7694884
+      ],
+      [
+       23.5898149,
+       46.7694901
+      ],
+      [
+       23.5898263,
+       46.7694921
+      ],
+      [
+       23.5898376,
+       46.7694945
+      ],
+      [
+       23.5898487,
+       46.7694972
+      ],
+      [
+       23.5898596,
+       46.7695002
+      ],
+      [
+       23.5898702,
+       46.7695036
+      ],
+      [
+       23.5898804,
+       46.7695072
+      ],
+      [
+       23.5898901,
+       46.7695111
+      ],
+      [
+       23.5898992,
+       46.7695152
+      ],
+      [
+       23.5899076,
+       46.7695195
+      ],
+      [
+       23.5899154,
+       46.7695239
+      ],
+      [
+       23.5899224,
+       46.7695285
+      ],
+      [
+       23.5899286,
+       46.7695331
+      ],
+      [
+       23.589934,
+       46.7695378
+      ],
+      [
+       23.5899384,
+       46.7695425
+      ],
+      [
+       23.5899419,
+       46.7695472
+      ],
+      [
+       23.5899445,
+       46.7695519
+      ],
+      [
+       23.5899461,
+       46.7695565
+      ],
+      [
+       23.5899466,
+       46.7695609
+      ],
+      [
+       23.5899462,
+       46.7695651
+      ],
+      [
+       23.5899448,
+       46.7695692
+      ],
+      [
+       23.5896869,
+       46.7695108
+      ]
+     ],
+     "base": 0.35,
+     "top": 0.7,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.58981,
+      46.7695291
+     ],
+     "radius": 3,
+     "sides": 24,
+     "base": 1,
+     "top": 1.6,
+     "roof": "flat",
+     "color": "#cbc4b5",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.58981,
+      46.7695291
+     ],
+     "radius": 2.5,
+     "sides": 24,
+     "base": 1.6,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898426,
+      46.7695365
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.589836,
+      46.7695446
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898255,
+      46.7695503
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898126,
+      46.7695528
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897993,
+      46.7695516
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897876,
+      46.7695471
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897793,
+      46.7695398
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897757,
+      46.7695309
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897774,
+      46.7695217
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.589784,
+      46.7695137
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897945,
+      46.769508
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898074,
+      46.7695055
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898207,
+      46.7695066
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898324,
+      46.7695112
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898407,
+      46.7695185
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898443,
+      46.7695274
+     ],
+     "radius": 0.2,
+     "sides": 6,
+     "base": 4.45,
+     "top": 4.9,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.58981,
+      46.7695291
+     ],
+     "radius": 2.85,
+     "sides": 24,
+     "base": 4.9,
+     "top": 5.5,
+     "roof": "flat",
+     "color": "#cbc4b5",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.58981,
+      46.7695291
+     ],
+     "radius": 2.3,
+     "sides": 24,
+     "base": 5.5,
+     "top": 5.75,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897802,
+       46.7695452
+      ],
+      [
+       23.5898201,
+       46.7695543
+      ],
+      [
+       23.5898186,
+       46.7695574
+      ],
+      [
+       23.5897788,
+       46.7695483
+      ],
+      [
+       23.5897802,
+       46.7695452
+      ]
+     ],
+     "base": 1,
+     "top": 5.494,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897788,
+       46.7695483
+      ],
+      [
+       23.5898186,
+       46.7695574
+      ],
+      [
+       23.5898171,
+       46.7695605
+      ],
+      [
+       23.5897773,
+       46.7695514
+      ],
+      [
+       23.5897788,
+       46.7695483
+      ]
+     ],
+     "base": 1,
+     "top": 5.449,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897773,
+       46.7695514
+      ],
+      [
+       23.5898171,
+       46.7695605
+      ],
+      [
+       23.5898157,
+       46.7695636
+      ],
+      [
+       23.5897758,
+       46.7695545
+      ],
+      [
+       23.5897773,
+       46.7695514
+      ]
+     ],
+     "base": 1,
+     "top": 5.357,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897758,
+       46.7695545
+      ],
+      [
+       23.5898157,
+       46.7695636
+      ],
+      [
+       23.5898142,
+       46.7695667
+      ],
+      [
+       23.5897743,
+       46.7695576
+      ],
+      [
+       23.5897758,
+       46.7695545
+      ]
+     ],
+     "base": 1,
+     "top": 5.215,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897743,
+       46.7695576
+      ],
+      [
+       23.5898142,
+       46.7695667
+      ],
+      [
+       23.5898127,
+       46.7695697
+      ],
+      [
+       23.5897729,
+       46.7695607
+      ],
+      [
+       23.5897743,
+       46.7695576
+      ]
+     ],
+     "base": 1,
+     "top": 5.019,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897729,
+       46.7695607
+      ],
+      [
+       23.5898127,
+       46.7695697
+      ],
+      [
+       23.5898113,
+       46.7695728
+      ],
+      [
+       23.5897714,
+       46.7695638
+      ],
+      [
+       23.5897729,
+       46.7695607
+      ]
+     ],
+     "base": 1,
+     "top": 4.758,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897714,
+       46.7695638
+      ],
+      [
+       23.5898113,
+       46.7695728
+      ],
+      [
+       23.5898098,
+       46.7695759
+      ],
+      [
+       23.5897699,
+       46.7695669
+      ],
+      [
+       23.5897714,
+       46.7695638
+      ]
+     ],
+     "base": 1,
+     "top": 4.42,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897699,
+       46.7695669
+      ],
+      [
+       23.5898098,
+       46.7695759
+      ],
+      [
+       23.5898083,
+       46.769579
+      ],
+      [
+       23.5897684,
+       46.76957
+      ],
+      [
+       23.5897699,
+       46.7695669
+      ]
+     ],
+     "base": 1,
+     "top": 3.976,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897684,
+       46.76957
+      ],
+      [
+       23.5898083,
+       46.769579
+      ],
+      [
+       23.5898068,
+       46.7695821
+      ],
+      [
+       23.589767,
+       46.7695731
+      ],
+      [
+       23.5897684,
+       46.76957
+      ]
+     ],
+     "base": 1,
+     "top": 3.371,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.589767,
+       46.7695731
+      ],
+      [
+       23.5898068,
+       46.7695821
+      ],
+      [
+       23.5898054,
+       46.7695852
+      ],
+      [
+       23.5897655,
+       46.7695762
+      ],
+      [
+       23.589767,
+       46.7695731
+      ]
+     ],
+     "base": 1,
+     "top": 2.405,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897567,
+      46.7695713
+     ],
+     "radius": 0.6,
+     "sides": 12,
+     "base": 1,
+     "top": 2.5,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.589763,
+      46.7695727
+     ],
+     "radius": 0.12,
+     "sides": 6,
+     "base": 2.5,
+     "top": 2.8,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897581,
+      46.7695758
+     ],
+     "radius": 0.12,
+     "sides": 6,
+     "base": 2.5,
+     "top": 2.8,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897519,
+      46.7695743
+     ],
+     "radius": 0.12,
+     "sides": 6,
+     "base": 2.5,
+     "top": 2.8,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897505,
+      46.7695699
+     ],
+     "radius": 0.12,
+     "sides": 6,
+     "base": 2.5,
+     "top": 2.8,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897554,
+      46.7695669
+     ],
+     "radius": 0.12,
+     "sides": 6,
+     "base": 2.5,
+     "top": 2.8,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897616,
+      46.7695683
+     ],
+     "radius": 0.12,
+     "sides": 6,
+     "base": 2.5,
+     "top": 2.8,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897649,
+      46.7695732
+     ],
+     "radius": 0.14,
+     "sides": 6,
+     "base": 1,
+     "top": 1.9,
+     "roof": "flat",
+     "color": "#2a2c2e",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.589757,
+       46.7695709
+      ],
+      [
+       23.5897651,
+       46.7695727
+      ],
+      [
+       23.5897646,
+       46.7695736
+      ],
+      [
+       23.5897565,
+       46.7695718
+      ],
+      [
+       23.589757,
+       46.7695709
+      ]
+     ],
+     "base": 1.65,
+     "top": 1.75,
+     "roof": "flat",
+     "color": "#1d1f22",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898165,
+      46.7695849
+     ],
+     "radius": 0.6,
+     "sides": 12,
+     "base": 1,
+     "top": 2.5,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898228,
+      46.7695863
+     ],
+     "radius": 0.12,
+     "sides": 6,
+     "base": 2.5,
+     "top": 2.8,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898179,
+      46.7695893
+     ],
+     "radius": 0.12,
+     "sides": 6,
+     "base": 2.5,
+     "top": 2.8,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898117,
+      46.7695879
+     ],
+     "radius": 0.12,
+     "sides": 6,
+     "base": 2.5,
+     "top": 2.8,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898103,
+      46.7695835
+     ],
+     "radius": 0.12,
+     "sides": 6,
+     "base": 2.5,
+     "top": 2.8,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898152,
+      46.7695805
+     ],
+     "radius": 0.12,
+     "sides": 6,
+     "base": 2.5,
+     "top": 2.8,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898214,
+      46.7695819
+     ],
+     "radius": 0.12,
+     "sides": 6,
+     "base": 2.5,
+     "top": 2.8,
+     "roof": "flat",
+     "color": "#d6d0c3",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898084,
+      46.7695831
+     ],
+     "radius": 0.14,
+     "sides": 6,
+     "base": 1,
+     "top": 1.9,
+     "roof": "flat",
+     "color": "#2a2c2e",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898087,
+       46.7695826
+      ],
+      [
+       23.5898168,
+       46.7695845
+      ],
+      [
+       23.5898163,
+       46.7695853
+      ],
+      [
+       23.5898083,
+       46.7695835
+      ],
+      [
+       23.5898087,
+       46.7695826
+      ]
+     ],
+     "base": 1.65,
+     "top": 1.75,
+     "roof": "flat",
+     "color": "#1d1f22",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898093,
+       46.7695161
+      ],
+      [
+       23.589813,
+       46.769517
+      ],
+      [
+       23.5898118,
+       46.7695195
+      ],
+      [
+       23.5898081,
+       46.7695187
+      ],
+      [
+       23.5898093,
+       46.7695161
+      ]
+     ],
+     "base": 5.75,
+     "top": 7.55,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897999,
+       46.7695359
+      ],
+      [
+       23.5898036,
+       46.7695367
+      ],
+      [
+       23.5898024,
+       46.7695393
+      ],
+      [
+       23.5897986,
+       46.7695385
+      ],
+      [
+       23.5897999,
+       46.7695359
+      ]
+     ],
+     "base": 5.75,
+     "top": 7.55,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.589818,
+       46.7695181
+      ],
+      [
+       23.5898218,
+       46.7695189
+      ],
+      [
+       23.5898205,
+       46.7695215
+      ],
+      [
+       23.5898168,
+       46.7695207
+      ],
+      [
+       23.589818,
+       46.7695181
+      ]
+     ],
+     "base": 5.75,
+     "top": 7.55,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898086,
+       46.7695379
+      ],
+      [
+       23.5898123,
+       46.7695387
+      ],
+      [
+       23.5898111,
+       46.7695413
+      ],
+      [
+       23.5898074,
+       46.7695404
+      ],
+      [
+       23.5898086,
+       46.7695379
+      ]
+     ],
+     "base": 5.75,
+     "top": 7.55,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898093,
+       46.7695147
+      ],
+      [
+       23.589823,
+       46.7695178
+      ],
+      [
+       23.5898111,
+       46.7695427
+      ],
+      [
+       23.5897974,
+       46.7695396
+      ],
+      [
+       23.5898093,
+       46.7695147
+      ]
+     ],
+     "base": 7.4,
+     "top": 8.7,
+     "roof": "flat",
+     "color": "#2f3833"
+    },
+    {
+     "ring": [
+      [
+       23.589814,
+       46.7695091
+      ],
+      [
+       23.589824,
+       46.7695114
+      ],
+      [
+       23.5898203,
+       46.7695191
+      ],
+      [
+       23.5898103,
+       46.7695168
+      ],
+      [
+       23.589814,
+       46.7695091
+      ]
+     ],
+     "base": 8.1,
+     "top": 9.7,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.589819,
+       46.7695031
+      ],
+      [
+       23.5898252,
+       46.7695045
+      ],
+      [
+       23.5898211,
+       46.7695131
+      ],
+      [
+       23.5898149,
+       46.7695117
+      ],
+      [
+       23.589819,
+       46.7695031
+      ]
+     ],
+     "base": 9.4,
+     "top": 10,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898028,
+       46.7695408
+      ],
+      [
+       23.5898058,
+       46.7695415
+      ],
+      [
+       23.5898043,
+       46.7695445
+      ],
+      [
+       23.5898013,
+       46.7695438
+      ],
+      [
+       23.5898028,
+       46.7695408
+      ]
+     ],
+     "base": 7.3,
+     "top": 8.35,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898035,
+       46.7695239
+      ],
+      [
+       23.5898197,
+       46.7695275
+      ],
+      [
+       23.5898165,
+       46.7695344
+      ],
+      [
+       23.5898003,
+       46.7695307
+      ],
+      [
+       23.5898035,
+       46.7695239
+      ]
+     ],
+     "base": 8.7,
+     "top": 9.2,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898065,
+       46.769525
+      ],
+      [
+       23.5898164,
+       46.7695273
+      ],
+      [
+       23.5898135,
+       46.7695333
+      ],
+      [
+       23.5898036,
+       46.769531
+      ],
+      [
+       23.5898065,
+       46.769525
+      ]
+     ],
+     "base": 9.2,
+     "top": 10.5,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898034,
+       46.7695262
+      ],
+      [
+       23.5898056,
+       46.7695267
+      ],
+      [
+       23.5898044,
+       46.7695293
+      ],
+      [
+       23.5898022,
+       46.7695288
+      ],
+      [
+       23.5898034,
+       46.7695262
+      ]
+     ],
+     "base": 9.7,
+     "top": 10.35,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898156,
+       46.769529
+      ],
+      [
+       23.5898178,
+       46.7695295
+      ],
+      [
+       23.5898166,
+       46.7695321
+      ],
+      [
+       23.5898144,
+       46.7695316
+      ],
+      [
+       23.5898156,
+       46.769529
+      ]
+     ],
+     "base": 9.7,
+     "top": 10.35,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898072,
+       46.7695204
+      ],
+      [
+       23.5898097,
+       46.769521
+      ],
+      [
+       23.5898067,
+       46.7695274
+      ],
+      [
+       23.5898042,
+       46.7695269
+      ],
+      [
+       23.5898072,
+       46.7695204
+      ]
+     ],
+     "base": 9.6,
+     "top": 9.8,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898172,
+       46.7695227
+      ],
+      [
+       23.5898197,
+       46.7695232
+      ],
+      [
+       23.5898166,
+       46.7695297
+      ],
+      [
+       23.5898141,
+       46.7695291
+      ],
+      [
+       23.5898172,
+       46.7695227
+      ]
+     ],
+     "base": 9.6,
+     "top": 9.8,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898149,
+       46.7695103
+      ],
+      [
+       23.5898156,
+       46.7695104
+      ],
+      [
+       23.5898103,
+       46.7695216
+      ],
+      [
+       23.5898095,
+       46.7695214
+      ],
+      [
+       23.5898149,
+       46.7695103
+      ]
+     ],
+     "base": 9.65,
+     "top": 9.72,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898216,
+       46.7695118
+      ],
+      [
+       23.5898223,
+       46.769512
+      ],
+      [
+       23.589817,
+       46.7695231
+      ],
+      [
+       23.5898163,
+       46.7695229
+      ],
+      [
+       23.5898216,
+       46.7695118
+      ]
+     ],
+     "base": 9.65,
+     "top": 9.72,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.58981,
+      46.7695291
+     ],
+     "radius": 0.25,
+     "sides": 10,
+     "base": 10.5,
+     "top": 10.9,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.58981,
+      46.7695291
+     ],
+     "radius": 0.28,
+     "sides": 10,
+     "base": 10.9,
+     "top": 11.15,
+     "roof": "flat",
+     "color": "#3d3a2c",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897592,
+       46.7694967
+      ],
+      [
+       23.5897692,
+       46.7694989
+      ],
+      [
+       23.5897667,
+       46.7695041
+      ],
+      [
+       23.5897567,
+       46.7695018
+      ],
+      [
+       23.5897592,
+       46.7694967
+      ]
+     ],
+     "base": 1,
+     "top": 2.9,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897585,
+       46.7694967
+      ],
+      [
+       23.5897697,
+       46.7694993
+      ],
+      [
+       23.5897674,
+       46.7695041
+      ],
+      [
+       23.5897562,
+       46.7695015
+      ],
+      [
+       23.5897585,
+       46.7694967
+      ]
+     ],
+     "base": 2.9,
+     "top": 3.9,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.589763,
+      46.7695004
+     ],
+     "radius": 0.22,
+     "sides": 10,
+     "base": 3.9,
+     "top": 4.2,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.589763,
+      46.7695004
+     ],
+     "radius": 0.25,
+     "sides": 10,
+     "base": 4.2,
+     "top": 4.35,
+     "roof": "flat",
+     "color": "#2a2c2e",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897561,
+      46.7694988
+     ],
+     "radius": 0.05,
+     "sides": 6,
+     "base": 1,
+     "top": 4.8,
+     "roof": "flat",
+     "color": "#2a2c2e",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897589,
+       46.7694909
+      ],
+      [
+       23.5897604,
+       46.7694912
+      ],
+      [
+       23.5897547,
+       46.7695033
+      ],
+      [
+       23.5897532,
+       46.7695029
+      ],
+      [
+       23.5897589,
+       46.7694909
+      ]
+     ],
+     "base": 1.5,
+     "top": 4.6,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897244,
+       46.7695002
+      ],
+      [
+       23.5897344,
+       46.7695025
+      ],
+      [
+       23.5897319,
+       46.7695076
+      ],
+      [
+       23.5897219,
+       46.7695054
+      ],
+      [
+       23.5897244,
+       46.7695002
+      ]
+     ],
+     "base": 1,
+     "top": 2.9,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897237,
+       46.7695002
+      ],
+      [
+       23.5897349,
+       46.7695028
+      ],
+      [
+       23.5897326,
+       46.7695076
+      ],
+      [
+       23.5897214,
+       46.769505
+      ],
+      [
+       23.5897237,
+       46.7695002
+      ]
+     ],
+     "base": 2.9,
+     "top": 3.9,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897281,
+      46.7695039
+     ],
+     "radius": 0.22,
+     "sides": 10,
+     "base": 3.9,
+     "top": 4.2,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897281,
+      46.7695039
+     ],
+     "radius": 0.25,
+     "sides": 10,
+     "base": 4.2,
+     "top": 4.35,
+     "roof": "flat",
+     "color": "#2a2c2e",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5897213,
+      46.7695024
+     ],
+     "radius": 0.05,
+     "sides": 6,
+     "base": 1,
+     "top": 4.8,
+     "roof": "flat",
+     "color": "#2a2c2e",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5897241,
+       46.7694944
+      ],
+      [
+       23.5897256,
+       46.7694948
+      ],
+      [
+       23.5897199,
+       46.7695068
+      ],
+      [
+       23.5897184,
+       46.7695065
+      ],
+      [
+       23.5897241,
+       46.7694944
+      ]
+     ],
+     "base": 1.5,
+     "top": 4.6,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898688,
+       46.7695215
+      ],
+      [
+       23.5898788,
+       46.7695238
+      ],
+      [
+       23.5898764,
+       46.769529
+      ],
+      [
+       23.5898664,
+       46.7695267
+      ],
+      [
+       23.5898688,
+       46.7695215
+      ]
+     ],
+     "base": 1,
+     "top": 2.9,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898681,
+       46.7695216
+      ],
+      [
+       23.5898794,
+       46.7695241
+      ],
+      [
+       23.5898771,
+       46.7695289
+      ],
+      [
+       23.5898658,
+       46.7695264
+      ],
+      [
+       23.5898681,
+       46.7695216
+      ]
+     ],
+     "base": 2.9,
+     "top": 3.9,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898726,
+      46.7695253
+     ],
+     "radius": 0.22,
+     "sides": 10,
+     "base": 3.9,
+     "top": 4.2,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898726,
+      46.7695253
+     ],
+     "radius": 0.25,
+     "sides": 10,
+     "base": 4.2,
+     "top": 4.35,
+     "roof": "flat",
+     "color": "#2a2c2e",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898795,
+      46.7695268
+     ],
+     "radius": 0.05,
+     "sides": 6,
+     "base": 1,
+     "top": 4.8,
+     "roof": "flat",
+     "color": "#2a2c2e",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898825,
+       46.7695189
+      ],
+      [
+       23.589884,
+       46.7695193
+      ],
+      [
+       23.5898783,
+       46.7695313
+      ],
+      [
+       23.5898768,
+       46.7695309
+      ],
+      [
+       23.5898825,
+       46.7695189
+      ]
+     ],
+     "base": 1.5,
+     "top": 4.6,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898938,
+       46.7695386
+      ],
+      [
+       23.5899038,
+       46.7695409
+      ],
+      [
+       23.5899013,
+       46.769546
+      ],
+      [
+       23.5898914,
+       46.7695438
+      ],
+      [
+       23.5898938,
+       46.7695386
+      ]
+     ],
+     "base": 1,
+     "top": 2.9,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5898931,
+       46.7695387
+      ],
+      [
+       23.5899043,
+       46.7695412
+      ],
+      [
+       23.589902,
+       46.769546
+      ],
+      [
+       23.5898908,
+       46.7695435
+      ],
+      [
+       23.5898931,
+       46.7695387
+      ]
+     ],
+     "base": 2.9,
+     "top": 3.9,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898976,
+      46.7695423
+     ],
+     "radius": 0.22,
+     "sides": 10,
+     "base": 3.9,
+     "top": 4.2,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5898976,
+      46.7695423
+     ],
+     "radius": 0.25,
+     "sides": 10,
+     "base": 4.2,
+     "top": 4.35,
+     "roof": "flat",
+     "color": "#2a2c2e",
+     "fine": true
+    },
+    {
+     "centre": [
+      23.5899044,
+      46.7695439
+     ],
+     "radius": 0.05,
+     "sides": 6,
+     "base": 1,
+     "top": 4.8,
+     "roof": "flat",
+     "color": "#2a2c2e",
+     "fine": true
+    },
+    {
+     "ring": [
+      [
+       23.5899075,
+       46.769536
+      ],
+      [
+       23.589909,
+       46.7695364
+      ],
+      [
+       23.5899033,
+       46.7695484
+      ],
+      [
+       23.5899018,
+       46.769548
+      ],
+      [
+       23.5899075,
+       46.769536
+      ]
+     ],
+     "base": 1.5,
+     "top": 4.6,
+     "roof": "flat",
+     "color": "#2f3833",
+     "fine": true
+    }
+   ]
+  }
+ ]
+}
