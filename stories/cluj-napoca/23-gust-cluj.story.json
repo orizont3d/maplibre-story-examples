@@ -389,6 +389,7 @@
         "items": [
           {
             "color": "#B3261E",
+            "shape": "dot",
             "ground": "#2B3A42",
             "label": {
               "en": "Restaurant: paprika",
@@ -398,6 +399,7 @@
           },
           {
             "color": "#B07A4A",
+            "shape": "dot",
             "ground": "#2B3A42",
             "label": {
               "en": "Cafe: cinnamon",
@@ -407,6 +409,7 @@
           },
           {
             "color": "#E8D9B4",
+            "shape": "dot",
             "ground": "#2B3A42",
             "label": {
               "en": "Bakery: flour",
@@ -416,6 +419,7 @@
           },
           {
             "color": "#E0A81C",
+            "shape": "dot",
             "ground": "#2B3A42",
             "label": {
               "en": "Fast food: mustard",
@@ -425,6 +429,7 @@
           },
           {
             "color": "#2A2623",
+            "shape": "dot",
             "ground": "#2B3A42",
             "label": {
               "en": "Other: pepper",
@@ -880,6 +885,7 @@
         "items": [
           {
             "color": "#E3EBC2",
+            "shape": "square",
             "ground": "#2B3A42",
             "label": {
               "en": "10 per km²",
@@ -888,6 +894,7 @@
           },
           {
             "color": "#B4CC84",
+            "shape": "square",
             "ground": "#2B3A42",
             "label": {
               "en": "25",
@@ -896,6 +903,7 @@
           },
           {
             "color": "#6C9F58",
+            "shape": "square",
             "ground": "#2B3A42",
             "label": {
               "en": "50",
@@ -904,6 +912,7 @@
           },
           {
             "color": "#2C6440",
+            "shape": "square",
             "ground": "#2B3A42",
             "label": {
               "en": "100 or more",

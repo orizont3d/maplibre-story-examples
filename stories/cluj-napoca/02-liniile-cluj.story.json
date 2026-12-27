@@ -102,6 +102,7 @@
         "items": [
           {
             "color": "#f28c28",
+            "shape": "line",
             "label": {
               "en": "Tram",
               "ro": "Tramvai"
@@ -109,6 +110,7 @@
           },
           {
             "color": "#3fb950",
+            "shape": "line",
             "label": {
               "en": "Trolleybus",
               "ro": "Troleibuz"
@@ -116,6 +118,7 @@
           },
           {
             "color": "#4a90d9",
+            "shape": "line",
             "label": {
               "en": "Bus",
               "ro": "Autobuz"
@@ -123,6 +126,7 @@
           },
           {
             "color": "#8a8f98",
+            "shape": "line",
             "label": {
               "en": "Train",
               "ro": "Tren"
@@ -321,6 +325,7 @@
         "items": [
           {
             "color": "#f28c28",
+            "shape": "line",
             "label": {
               "en": "Tram",
               "ro": "Tramvai"
@@ -328,6 +333,7 @@
           },
           {
             "color": "#3fb950",
+            "shape": "line",
             "label": {
               "en": "Trolleybus",
               "ro": "Troleibuz"
@@ -335,6 +341,7 @@
           },
           {
             "color": "#4a90d9",
+            "shape": "line",
             "label": {
               "en": "Bus",
               "ro": "Autobuz"
@@ -342,6 +349,7 @@
           },
           {
             "color": "#8a8f98",
+            "shape": "line",
             "label": {
               "en": "Train",
               "ro": "Tren"
@@ -456,6 +464,7 @@
         "items": [
           {
             "color": "#f28c28",
+            "shape": "line",
             "label": {
               "en": "Tram",
               "ro": "Tramvai"
@@ -463,6 +472,7 @@
           },
           {
             "color": "#3fb950",
+            "shape": "line",
             "label": {
               "en": "Trolleybus",
               "ro": "Troleibuz"
@@ -470,6 +480,7 @@
           },
           {
             "color": "#4a90d9",
+            "shape": "line",
             "label": {
               "en": "Bus",
               "ro": "Autobuz"
@@ -477,6 +488,7 @@
           },
           {
             "color": "#8a8f98",
+            "shape": "line",
             "label": {
               "en": "Train",
               "ro": "Tren"
@@ -587,6 +599,7 @@
         "items": [
           {
             "color": "#f28c28",
+            "shape": "line",
             "label": {
               "en": "Tram",
               "ro": "Tramvai"
@@ -594,6 +607,7 @@
           },
           {
             "color": "#3fb950",
+            "shape": "line",
             "label": {
               "en": "Trolleybus",
               "ro": "Troleibuz"
@@ -601,6 +615,7 @@
           },
           {
             "color": "#4a90d9",
+            "shape": "line",
             "label": {
               "en": "Bus",
               "ro": "Autobuz"
@@ -608,6 +623,7 @@
           },
           {
             "color": "#8a8f98",
+            "shape": "line",
             "label": {
               "en": "Train",
               "ro": "Tren"
@@ -691,6 +707,7 @@
         "items": [
           {
             "color": "#f28c28",
+            "shape": "line",
             "label": {
               "en": "Tram",
               "ro": "Tramvai"
@@ -698,6 +715,7 @@
           },
           {
             "color": "#3fb950",
+            "shape": "line",
             "label": {
               "en": "Trolleybus",
               "ro": "Troleibuz"
@@ -705,6 +723,7 @@
           },
           {
             "color": "#4a90d9",
+            "shape": "line",
             "label": {
               "en": "Bus",
               "ro": "Autobuz"
@@ -712,6 +731,7 @@
           },
           {
             "color": "#8a8f98",
+            "shape": "line",
             "label": {
               "en": "Train",
               "ro": "Tren"
@@ -799,6 +819,7 @@
         "items": [
           {
             "color": "#f28c28",
+            "shape": "line",
             "label": {
               "en": "Tram",
               "ro": "Tramvai"
@@ -806,6 +827,7 @@
           },
           {
             "color": "#3fb950",
+            "shape": "line",
             "label": {
               "en": "Trolleybus",
               "ro": "Troleibuz"
@@ -813,6 +835,7 @@
           },
           {
             "color": "#4a90d9",
+            "shape": "line",
             "label": {
               "en": "Bus",
               "ro": "Autobuz"
@@ -820,6 +843,7 @@
           },
           {
             "color": "#8a8f98",
+            "shape": "line",
             "label": {
               "en": "Train",
               "ro": "Tren"
@@ -880,6 +904,7 @@
         "items": [
           {
             "color": "#f28c28",
+            "shape": "line",
             "label": {
               "en": "Tram",
               "ro": "Tramvai"
@@ -887,6 +912,7 @@
           },
           {
             "color": "#3fb950",
+            "shape": "line",
             "label": {
               "en": "Trolleybus",
               "ro": "Troleibuz"
@@ -894,6 +920,7 @@
           },
           {
             "color": "#4a90d9",
+            "shape": "line",
             "label": {
               "en": "Bus",
               "ro": "Autobuz"
@@ -901,6 +928,7 @@
           },
           {
             "color": "#8a8f98",
+            "shape": "line",
             "label": {
               "en": "Train",
               "ro": "Tren"

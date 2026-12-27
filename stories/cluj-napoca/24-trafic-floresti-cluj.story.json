@@ -349,6 +349,7 @@
         "items": [
           {
             "color": "#ff4fd8",
+            "shape": "line",
             "label": {
               "en": "Simulated traffic",
               "ro": "Trafic simulat"
@@ -493,6 +494,7 @@
         "items": [
           {
             "color": "#ff4fd8",
+            "shape": "line",
             "label": {
               "en": "Simulated traffic",
               "ro": "Trafic simulat"
@@ -684,6 +686,7 @@
         "items": [
           {
             "color": "#ff4fd8",
+            "shape": "line",
             "label": {
               "en": "Cars through the selected node",
               "ro": "Mașini prin nodul ales"
@@ -858,6 +861,7 @@
         "items": [
           {
             "color": "#ff4fd8",
+            "shape": "line",
             "label": {
               "en": "Cars through the selected node",
               "ro": "Mașini prin nodul ales"
@@ -1059,6 +1063,7 @@
         "items": [
           {
             "color": "#ff4fd8",
+            "shape": "line",
             "label": {
               "en": "Cars through the selected node",
               "ro": "Mașini prin nodul ales"
@@ -4373,6 +4378,7 @@
         "items": [
           {
             "color": "#ff4fd8",
+            "shape": "line",
             "label": {
               "en": "Simulated traffic",
               "ro": "Trafic simulat"
@@ -7519,6 +7525,7 @@
         "items": [
           {
             "color": "#ff4fd8",
+            "shape": "square",
             "label": {
               "en": "Model",
               "ro": "Model"
@@ -7526,6 +7533,7 @@
           },
           {
             "color": "#9aa3ad",
+            "shape": "square",
             "label": {
               "en": "Study's design flow (Tab. 11)",
               "ro": "Debitul de calcul al studiului (Tab. 11)"

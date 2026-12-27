@@ -708,6 +708,7 @@
         "items": [
           {
             "color": "#e9e2d0",
+            "shape": "line",
             "label": {
               "en": "Outline of the car park mapped today",
               "ro": "Conturul parcării cartate azi"
@@ -1598,6 +1599,7 @@
         "items": [
           {
             "color": "#6fdc4f",
+            "shape": "square",
             "label": {
               "en": "Surface car parks (OpenStreetMap), as green",
               "ro": "Parcări la sol (OpenStreetMap), ca verde"
@@ -1798,6 +1800,7 @@
         "items": [
           {
             "color": "#6fdc4f",
+            "shape": "square",
             "label": {
               "en": "Surface car parks (OpenStreetMap), as green",
               "ro": "Parcări la sol (OpenStreetMap), ca verde"
@@ -1982,6 +1985,7 @@
         "items": [
           {
             "color": "#7dff5c",
+            "shape": "square",
             "label": {
               "en": "The car park as a park, 300 m around it",
               "ro": "Parcarea ca parc, 300 m în jur"
@@ -1989,6 +1993,7 @@
           },
           {
             "color": "#ffb347",
+            "shape": "line",
             "label": {
               "en": "Its outline today",
               "ro": "Conturul ei de azi"
@@ -2183,6 +2188,7 @@
         "items": [
           {
             "color": "#6fdc4f",
+            "shape": "square",
             "label": {
               "en": "Surface car parks (OpenStreetMap), as green",
               "ro": "Parcări la sol (OpenStreetMap), ca verde"

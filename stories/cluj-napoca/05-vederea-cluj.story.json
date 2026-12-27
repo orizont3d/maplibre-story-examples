@@ -325,6 +325,7 @@
         "items": [
           {
             "color": "#24699a",
+            "shape": "square",
             "label": {
               "en": "In view, inside the city",
               "ro": "Se vede, în oraș"
@@ -530,6 +531,7 @@
         "items": [
           {
             "color": "#24699a",
+            "shape": "square",
             "label": {
               "en": "In view at street level",
               "ro": "Se vede de la nivelul străzii"
@@ -537,6 +539,7 @@
           },
           {
             "color": "#eae9e5",
+            "shape": "square",
             "label": {
               "en": "Buildings",
               "ro": "Clădiri"
@@ -623,6 +626,7 @@
         "items": [
           {
             "color": "#f2b84b",
+            "shape": "line",
             "label": {
               "en": "Over the hills",
               "ro": "Peste dealuri"
@@ -630,6 +634,7 @@
           },
           {
             "color": "#8a94a6",
+            "shape": "line",
             "label": {
               "en": "Flat horizon (no hills)",
               "ro": "Orizont plat (fără dealuri)"
@@ -723,6 +728,7 @@
         "items": [
           {
             "color": "#f2b84b",
+            "shape": "line",
             "label": {
               "en": "Over the hills",
               "ro": "Peste dealuri"
@@ -730,6 +736,7 @@
           },
           {
             "color": "#8a94a6",
+            "shape": "line",
             "label": {
               "en": "Flat horizon (no hills)",
               "ro": "Orizont plat (fără dealuri)"
@@ -838,6 +845,7 @@
         "items": [
           {
             "color": "#f2b84b",
+            "shape": "line",
             "label": {
               "en": "Over the hills",
               "ro": "Peste dealuri"
@@ -845,6 +853,7 @@
           },
           {
             "color": "#8a94a6",
+            "shape": "line",
             "label": {
               "en": "Flat horizon (no hills)",
               "ro": "Orizont plat (fără dealuri)"

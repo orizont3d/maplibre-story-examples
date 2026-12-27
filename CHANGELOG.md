@@ -8,6 +8,8 @@ All notable changes to these examples are written here. The format follows
 
 ### Fixed
 
+- Every legend entry says its symbol: the tram, bus and train lines are drawn with a line, the services and the trees
+  with a dot, the hidden canal dashed; they were shown as squares. A layer's title with nothing under it is left out.
 - The landmark models (St Michael's Church, the Orthodox Cathedral, the National Theatre, the Tailors' Bastion, the
   Reformed Church, the statue and the square's objects) are back on days 14 and 28: the scene engine reads them at run
   time beside the page (`places/cluj-napoca/`), where `tools/maquettes.mjs` copies them from the source through its
