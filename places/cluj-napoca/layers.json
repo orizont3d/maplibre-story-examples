@@ -9735,49 +9735,56 @@
      "ro": "Tramvai",
      "en": "Tram"
     },
-    "color": "#f28c28"
+    "color": "#f28c28",
+    "kind": "line"
    },
    {
     "label": {
      "ro": "Troleibuz",
      "en": "Trolleybus"
     },
-    "color": "#3fb950"
+    "color": "#3fb950",
+    "kind": "line"
    },
    {
     "label": {
      "ro": "Autobuz",
      "en": "Bus"
     },
-    "color": "#4a90d9"
+    "color": "#4a90d9",
+    "kind": "line"
    },
    {
     "label": {
      "ro": "Metrou",
      "en": "Subway"
     },
-    "color": "#e5484d"
+    "color": "#e5484d",
+    "kind": "line"
    },
    {
     "label": {
      "ro": "Tren usor",
      "en": "Light rail"
     },
-    "color": "#c870f8"
+    "color": "#c870f8",
+    "kind": "line"
    },
    {
     "label": {
      "ro": "Tren",
      "en": "Train"
     },
-    "color": "#8a8f98"
+    "color": "#8a8f98",
+    "kind": "line"
    },
    {
     "label": {
      "ro": "Feribot",
      "en": "Ferry"
     },
-    "color": "#29b6c9"
+    "color": "#29b6c9",
+    "kind": "line"
    }
   ],
   "cladiri-3d": [
@@ -9902,56 +9909,64 @@
      "ro": "Mancare si bautura",
      "en": "Food and drink"
     },
-    "color": "#f2994a"
+    "color": "#f2994a",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Piete",
      "en": "Markets"
     },
-    "color": "#e8c547"
+    "color": "#e8c547",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Magazine",
      "en": "Shops"
     },
-    "color": "#4a90d9"
+    "color": "#4a90d9",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Sanatate",
      "en": "Health"
     },
-    "color": "#e5484d"
+    "color": "#e5484d",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Educatie",
      "en": "Education"
     },
-    "color": "#9860f0"
+    "color": "#9860f0",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Cultura si cult",
      "en": "Culture and worship"
     },
-    "color": "#c2477a"
+    "color": "#c2477a",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Sport si recreere",
      "en": "Sport and leisure"
     },
-    "color": "#38c078"
+    "color": "#38c078",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Servicii publice",
      "en": "Public services"
     },
-    "color": "#8a8f98"
+    "color": "#8a8f98",
+    "kind": "point"
    },
    {
     "label": {
@@ -10071,7 +10086,8 @@
      "ro": "numele de azi, sub el numele vechi sau bilingv",
      "en": "today's name, under it the old or bilingual one"
     },
-    "color": "#4a4740"
+    "color": "#4a4740",
+    "kind": "point"
    }
   ],
   "marea-sunet": [
@@ -10196,21 +10212,24 @@
      "ro": "linii electrice (grosimea = tipul: linie, cablu, linie minora)",
      "en": "power lines (width = kind: line, cable, minor line)"
     },
-    "color": "#ffd166"
+    "color": "#ffd166",
+    "kind": "line"
    },
    {
     "label": {
      "ro": "statii, centrale, transformatoare",
      "en": "substations, plants, transformers"
     },
-    "color": "#ffd166"
+    "color": "#ffd166",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "acoperis cu potential solar; generatoare solare",
      "en": "roof with solar potential; solar generators"
     },
-    "color": "#dcb562"
+    "color": "#dcb562",
+    "kind": "fill"
    }
   ],
   "contururi-cartiere": [
@@ -10267,14 +10286,16 @@
      "ro": "rau, parau, canal",
      "en": "river, stream, canal"
     },
-    "color": "#1f7fb0"
+    "color": "#1f7fb0",
+    "kind": "line"
    },
    {
     "label": {
      "ro": "curge ascuns (canalizat, acoperit)",
      "en": "runs hidden (culverted, covered)"
     },
-    "color": "#c2185b"
+    "color": "#c2185b",
+    "kind": "dashed"
    },
    {
     "label": {

@@ -1427,56 +1427,64 @@
      "ro": "Mancare si bautura",
      "en": "Food and drink"
     },
-    "color": "#f2994a"
+    "color": "#f2994a",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Piete",
      "en": "Markets"
     },
-    "color": "#e8c547"
+    "color": "#e8c547",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Magazine",
      "en": "Shops"
     },
-    "color": "#4a90d9"
+    "color": "#4a90d9",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Sanatate",
      "en": "Health"
     },
-    "color": "#e5484d"
+    "color": "#e5484d",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Educatie",
      "en": "Education"
     },
-    "color": "#9860f0"
+    "color": "#9860f0",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Cultura si cult",
      "en": "Culture and worship"
     },
-    "color": "#c2477a"
+    "color": "#c2477a",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Sport si recreere",
      "en": "Sport and leisure"
     },
-    "color": "#38c078"
+    "color": "#38c078",
+    "kind": "point"
    },
    {
     "label": {
      "ro": "Servicii publice",
      "en": "Public services"
     },
-    "color": "#8a8f98"
+    "color": "#8a8f98",
+    "kind": "point"
    },
    {
     "label": {

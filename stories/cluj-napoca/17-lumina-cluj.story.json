@@ -146,6 +146,7 @@
         "items": [
           {
             "color": "#ffd27a",
+            "shape": "square",
             "label": {
               "en": "Night light, 2016",
               "ro": "Lumina nopții, 2016"

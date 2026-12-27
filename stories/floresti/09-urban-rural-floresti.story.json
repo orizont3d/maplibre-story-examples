@@ -425,6 +425,7 @@
         "items": [
           {
             "color": "#f2994a",
+            "shape": "dot",
             "label": {
               "ro": "Mâncare și băutură",
               "en": "Food & drink"
@@ -432,6 +433,7 @@
           },
           {
             "color": "#4a90d9",
+            "shape": "dot",
             "label": {
               "ro": "Magazine",
               "en": "Shops"
@@ -439,6 +441,7 @@
           },
           {
             "color": "#e8c547",
+            "shape": "dot",
             "label": {
               "ro": "Piețe",
               "en": "Markets"
@@ -446,6 +449,7 @@
           },
           {
             "color": "#e5484d",
+            "shape": "dot",
             "label": {
               "ro": "Sănătate și farmacii",
               "en": "Health & pharmacies"
@@ -453,6 +457,7 @@
           },
           {
             "color": "#9860f0",
+            "shape": "dot",
             "label": {
               "ro": "Educație",
               "en": "Schools & learning"
@@ -460,6 +465,7 @@
           },
           {
             "color": "#c2477a",
+            "shape": "dot",
             "label": {
               "ro": "Cultură și culte",
               "en": "Culture & worship"
@@ -467,6 +473,7 @@
           },
           {
             "color": "#38c078",
+            "shape": "dot",
             "label": {
               "ro": "Sport și parcuri",
               "en": "Sport & parks"
@@ -474,6 +481,7 @@
           },
           {
             "color": "#8a8f98",
+            "shape": "dot",
             "label": {
               "ro": "Servicii publice și bănci",
               "en": "Public services & banks"

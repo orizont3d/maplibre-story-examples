@@ -165,6 +165,7 @@
         "items": [
           {
             "color": "#1f7fb0",
+            "shape": "line",
             "label": {
               "en": "River, stream, canal",
               "ro": "Râu, pârâu, canal"
@@ -172,6 +173,7 @@
           },
           {
             "color": "#c2185b",
+            "shape": "dashed",
             "label": {
               "en": "Runs hidden (mapped in a culvert)",
               "ro": "Curge ascuns (cartat în conductă)"
@@ -308,6 +310,7 @@
         "items": [
           {
             "color": "#1f7fb0",
+            "shape": "line",
             "label": {
               "en": "River, stream, canal",
               "ro": "Râu, pârâu, canal"
@@ -315,6 +318,7 @@
           },
           {
             "color": "#c2185b",
+            "shape": "dashed",
             "label": {
               "en": "Runs hidden (mapped in a culvert)",
               "ro": "Curge ascuns (cartat în conductă)"
@@ -475,6 +479,7 @@
         "items": [
           {
             "color": "#1f7fb0",
+            "shape": "line",
             "label": {
               "en": "River, stream, canal",
               "ro": "Râu, pârâu, canal"
@@ -482,6 +487,7 @@
           },
           {
             "color": "#c2185b",
+            "shape": "dashed",
             "label": {
               "en": "Runs hidden (mapped in a culvert)",
               "ro": "Curge ascuns (cartat în conductă)"
@@ -612,6 +618,7 @@
         "items": [
           {
             "color": "#1f7fb0",
+            "shape": "line",
             "label": {
               "en": "River, stream, canal",
               "ro": "Râu, pârâu, canal"
@@ -619,6 +626,7 @@
           },
           {
             "color": "#c2185b",
+            "shape": "dashed",
             "label": {
               "en": "Runs hidden (mapped in a culvert)",
               "ro": "Curge ascuns (cartat în conductă)"
@@ -751,6 +759,7 @@
         "items": [
           {
             "color": "#1f7fb0",
+            "shape": "line",
             "label": {
               "en": "River, stream, canal",
               "ro": "Râu, pârâu, canal"
@@ -758,6 +767,7 @@
           },
           {
             "color": "#c2185b",
+            "shape": "dashed",
             "label": {
               "en": "Runs hidden (mapped in a culvert)",
               "ro": "Curge ascuns (cartat în conductă)"
@@ -887,6 +897,7 @@
         "items": [
           {
             "color": "#1f7fb0",
+            "shape": "line",
             "label": {
               "en": "River, stream, canal",
               "ro": "Râu, pârâu, canal"
@@ -894,6 +905,7 @@
           },
           {
             "color": "#c2185b",
+            "shape": "dashed",
             "label": {
               "en": "Runs hidden (mapped in a culvert)",
               "ro": "Curge ascuns (cartat în conductă)"
@@ -988,6 +1000,7 @@
         "items": [
           {
             "color": "#1f7fb0",
+            "shape": "line",
             "label": {
               "en": "River, stream, canal",
               "ro": "Râu, pârâu, canal"
@@ -995,6 +1008,7 @@
           },
           {
             "color": "#c2185b",
+            "shape": "dashed",
             "label": {
               "en": "Runs hidden (mapped in a culvert)",
               "ro": "Curge ascuns (cartat în conductă)"
@@ -1167,6 +1181,7 @@
         "items": [
           {
             "color": "#1f7fb0",
+            "shape": "line",
             "label": {
               "en": "River, stream, canal",
               "ro": "Râu, pârâu, canal"
@@ -1174,6 +1189,7 @@
           },
           {
             "color": "#c2185b",
+            "shape": "dashed",
             "label": {
               "en": "Runs hidden (mapped in a culvert)",
               "ro": "Curge ascuns (cartat în conductă)"
@@ -1317,6 +1333,7 @@
         "items": [
           {
             "color": "#1f7fb0",
+            "shape": "line",
             "label": {
               "en": "River, stream, canal",
               "ro": "Râu, pârâu, canal"
@@ -1324,6 +1341,7 @@
           },
           {
             "color": "#c2185b",
+            "shape": "dashed",
             "label": {
               "en": "Runs hidden (mapped in a culvert)",
               "ro": "Curge ascuns (cartat în conductă)"
@@ -1417,6 +1435,7 @@
         "items": [
           {
             "color": "#1f7fb0",
+            "shape": "line",
             "label": {
               "en": "River, stream, canal",
               "ro": "Râu, pârâu, canal"
@@ -1424,6 +1443,7 @@
           },
           {
             "color": "#c2185b",
+            "shape": "dashed",
             "label": {
               "en": "Runs hidden (mapped in a culvert)",
               "ro": "Curge ascuns (cartat în conductă)"
