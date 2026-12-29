@@ -238,5 +238,8 @@ FAIL: an official noise step, a credit to the city's noise map, a request for it
    `http://127.0.0.1:8766/story.html?story=cluj-napoca/25-particule-cluj&lang=en`, Video: the queues, the bars, the clicks and the
    stars appear at their own second, as before.
 4. `http://127.0.0.1:8766/story.html?story=cluj-napoca/21-osm-cluj-v6&lang=en` (and `&lang=ro`): the sources end with
-   "Photos: Alexa Cristina, Partonez, R. Flogaus-Faust" and the music.
-FAIL: an empty or half drawn map more than two seconds into a step; a mark missing on days 24 or 25; other photographers.
+   "Photos: Alexa Cristina, Partonez" and the music.
+5. Day 2, step 4, in Story and in Video: the contours draw alone, no street and no line under them; from about the seventh
+   second the transit lines and the streets come back over fainter contours, and stay. Then step 5, then back to step 4.
+FAIL: an empty or half drawn map more than two seconds into a step; a nearly black map at the end of step 4; a mark missing on
+days 24 or 25; other photographers.

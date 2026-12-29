@@ -11,7 +11,9 @@ All notable changes to these examples are written here. The format follows
 - Video in Firefox: a step's map arrived late or not at all (day 2, "The lines"), because the marks, the route drawing
   itself and the space kept free under the cards were set again at every frame, and the map's tiles waited behind them.
   Now a mark with nothing to draw is left alone, and the route and the cards wait for their last change to be drawn.
-- The sources of day 21 name the photographers of the photos in use.
+- Day 2, "The valley under the lines", in Story and in Video: the transit lines and the streets keep their tiles while the
+  contours draw alone; they were dropped then and read again, so the map stood nearly black when they should come back.
+- The sources of day 21 name the photographers of the photos shown.
 - Every legend entry says its symbol: the tram, bus and train lines are drawn with a line, the services and the trees
   with a dot, the hidden canal dashed; they were shown as squares. A layer's title with nothing under it is left out.
 - The landmark models (St Michael's Church, the Orthodox Cathedral, the National Theatre, the Tailors' Bastion, the
