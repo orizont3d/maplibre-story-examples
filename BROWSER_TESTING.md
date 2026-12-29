@@ -227,3 +227,19 @@ on a working note left in any served file). Day 24's music credit names the trac
 3. Video mode plays the 7 steps to the end; the cover is still "A sea of sound" (step 5).
 4. DevTools Network: no request for `noise-pa` or `noise-agree`; console: no error.
 FAIL: an official noise step, a credit to the city's noise map, a request for its files.
+
+## The map arrives with the step in Video (Firefox)
+
+`./tools/serve.py 8766`, in Firefox and in Chrome, a wide window (2560 x 1440 if possible).
+1. `http://127.0.0.1:8766/story.html?story=cluj-napoca/02-liniile-cluj&lang=en`, press Video: at the start of steps 3, 4 and 6
+   the map fills the frame within about two seconds; the line draws itself without stops in step 1 and 2; no label under a card.
+2. Pause in the middle of the line, then play again: the line goes on from where it stopped.
+3. `http://127.0.0.1:8766/story.html?story=cluj-napoca/24-trafic-floresti-cluj&lang=en` and
+   `http://127.0.0.1:8766/story.html?story=cluj-napoca/25-particule-cluj&lang=en`, Video: the queues, the bars, the clicks and the
+   stars appear at their own second, as before.
+4. `http://127.0.0.1:8766/story.html?story=cluj-napoca/21-osm-cluj-v6&lang=en` (and `&lang=ro`): the sources end with
+   "Photos: Alexa Cristina, Partonez" and the music.
+5. Day 2, step 4, in Story and in Video: the contours draw alone, no street and no line under them; from about the seventh
+   second the transit lines and the streets come back over fainter contours, and stay. Then step 5, then back to step 4.
+FAIL: an empty or half drawn map more than two seconds into a step; a nearly black map at the end of step 4; a mark missing on
+days 24 or 25; other photographers.
