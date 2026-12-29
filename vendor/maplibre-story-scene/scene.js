@@ -1,14 +1,14 @@
 import { r as e, t } from "./rolldown-runtime-B0aSnxlc.js";
-import { t as n } from "./react-B4u1yd7E.js";
-import { n as r } from "./server.browser-DZjJvzji.js";
-import { c as i, n as a, p as o, s } from "./manifest-CPwz3G1i.js";
+import { t as n } from "./react-Cj-f2ZWk.js";
+import { n as r } from "./server.browser-CFICezeZ.js";
+import { c as i, n as a, p as o, s } from "./manifest-BWFszI19.js";
 import { t as c } from "./data-12-ixFeH.js";
 import { t as l } from "./get-data-DuMBzbjs.js";
 import { a as u, t as d } from "./series-cards-wmlLO6AD.js";
-import { B as f, C as p, D as m, E as h, F as g, G as _, I as v, J as y, L as b, M as x, N as S, O as C, P as ee, Q as te, R as w, S as ne, T as re, X as ie, Y as ae, Z as oe, _ as se, at as ce, ct as le, dt as ue, ft as T, ht as de, it as E, j as fe, k as pe, l as me, lt as he, nt as ge, ot as D, q as _e, rt as ve, st as ye, t as be, tt as xe, ut as O, vt as k, w as Se, wt as A, x as Ce, y as we, z as Te } from "./clip-overlay-BUDoRR-T.js";
+import { B as f, C as p, D as m, E as h, F as g, G as _, I as v, J as y, L as b, M as x, N as S, O as C, P as ee, Q as te, R as w, S as ne, T as re, X as ie, Y as ae, Z as oe, _ as se, at as ce, ct as le, dt as ue, ft as T, ht as de, it as E, j as fe, k as pe, l as me, lt as he, nt as ge, ot as D, q as _e, rt as ve, st as ye, t as be, tt as xe, ut as O, vt as k, w as Se, wt as A, x as Ce, y as we, z as Te } from "./clip-overlay-HA6D6Qjq.js";
 import { a as j, o as Ee, t as M } from "./stories-DDDFEyUg.js";
-import { $i as De, $n as Oe, Bi as ke, Ci as Ae, Gi as je, Hi as Me, Ji as N, Ki as Ne, Rn as Pe, Si as Fe, Ti as Ie, Ui as Le, Vi as Re, Wi as ze, Yi as Be, Zi as Ve, _ as He, _i as Ue, _t as We, at as Ge, bi as Ke, ea as qe, fr as Je, gi as Ye, gr as Xe, gt as Ze, it as Qe, nt as $e, ot as et, pt as tt, qi as nt, r as rt, rt as it, t as at, ta as ot, tt as st, vi as ct, vt as lt, wi as ut, xi as dt, yi as ft, yn as pt, yt as mt, zi as ht } from "./fx-C6A3OkC5.js";
-import { $ as gt, A as _t, At as vt, B as yt, Bt as bt, C as xt, Ct as St, Dt as Ct, E as wt, Et as Tt, F as Et, Ft as Dt, G as Ot, Gt as kt, H as At, Ht as jt, I as Mt, It as Nt, J as Pt, K as Ft, Kt as It, L as Lt, Lt as Rt, M as zt, Mt as Bt, N as Vt, Nt as Ht, Ot as Ut, P as Wt, Pt as Gt, Q as Kt, R as qt, Rt as Jt, S as Yt, U as P, Ut as Xt, V as Zt, Vt as Qt, W as $t, Wt as en, X as tn, Y as nn, Z as rn, _t as an, a as on, at as sn, bt as cn, ct as ln, d as un, dt as dn, et as fn, f as pn, g as mn, gt as hn, ht as gn, i as _n, it as vn, j as yn, jt as bn, k as xn, kt as Sn, lt as Cn, m as wn, nt as Tn, ot as En, pt as Dn, q as On, qt as kn, rt as An, st as jn, t as Mn, tt as Nn, ut as Pn, vt as Fn, wt as In, xt as Ln, yt as Rn, z as zn, zt as Bn } from "./hex-board-at-Co3siKDu.js";
+import { $i as De, $n as Oe, Bi as ke, Ci as Ae, Gi as je, Hi as Me, Ji as N, Ki as Ne, Rn as Pe, Si as Fe, Ti as Ie, Ui as Le, Vi as Re, Wi as ze, Yi as Be, Zi as Ve, _ as He, _i as Ue, _t as We, at as Ge, bi as Ke, ea as qe, fr as Je, gi as Ye, gr as Xe, gt as Ze, it as Qe, nt as $e, ot as et, pt as tt, qi as nt, r as rt, rt as it, t as at, ta as ot, tt as st, vi as ct, vt as lt, wi as ut, xi as dt, yi as ft, yn as pt, yt as mt, zi as ht } from "./fx-BSrPkVf4.js";
+import { $ as gt, A as _t, At as vt, B as yt, Bt as bt, C as xt, Ct as St, Dt as Ct, E as wt, Et as Tt, F as Et, Ft as Dt, G as Ot, Gt as kt, H as At, Ht as jt, I as Mt, It as Nt, J as Pt, K as Ft, Kt as It, L as Lt, Lt as Rt, M as zt, Mt as Bt, N as Vt, Nt as Ht, Ot as Ut, P as Wt, Pt as Gt, Q as Kt, R as qt, Rt as Jt, S as Yt, U as P, Ut as Xt, V as Zt, Vt as Qt, W as $t, Wt as en, X as tn, Y as nn, Z as rn, _t as an, a as on, at as sn, bt as cn, ct as ln, d as un, dt as dn, et as fn, f as pn, g as mn, gt as hn, ht as gn, i as _n, it as vn, j as yn, jt as bn, k as xn, kt as Sn, lt as Cn, m as wn, nt as Tn, ot as En, pt as Dn, q as On, qt as kn, rt as An, st as jn, t as Mn, tt as Nn, ut as Pn, vt as Fn, wt as In, xt as Ln, yt as Rn, z as zn, zt as Bn } from "./hex-board-at-B4frt31n.js";
 import { n as Vn, r as Hn, t as Un } from "./modules-7tARvoka.js";
 import { _ as Wn } from "./hectare-rise-ajf1HhgC.js";
 import { W as Gn } from "./hex-board-BzZj2_j1.js";
@@ -34,73 +34,73 @@ import { g as wr, h as Tr } from "./ending-B26iQGs2.js";
 import { p as Er } from "./art-globe-DI7rx-Al.js";
 import { c as Dr, d as Or } from "./scale-D5LnHFay.js";
 import { D as kr } from "./taste-relief-BIcTCpMm.js";
-import { a as Ar, n as jr, r as Mr, t as Nr } from "./config-e5L0LIOz.js";
+import { a as Ar, n as jr, r as Mr, t as Nr } from "./config-Bi244CRx.js";
 import { i as Pr, o as Fr, s as Ir, t as Lr } from "./tree-order-Dt9HjDuR.js";
 import { A as Rr, x as zr } from "./tracks-6GA5FWTK.js";
 import { a as Br, c as Vr, o as Hr, s as Ur } from "./view-mode-B66fQ2a9.js";
-import { a as Wr, i as Gr, n as Kr, o as qr, r as Jr } from "./video-timeline-BPpQxtJm.js";
+import { a as Wr, i as Gr, n as Kr, o as qr, r as Jr } from "./video-timeline-0yM61DKU.js";
 import { d as Yr, s as Xr, u as Zr } from "./draw-cards-jQaSmwQl.js";
 import { a as Qr, r as $r } from "./contour-rise-eiaPnf_n.js";
 import { i as ei, r as ti } from "./ribbon-draw-DwTjfB8e.js";
 import { A as ni, g as ri } from "./clip-layout-pRsGieF0.js";
 import { s as ii } from "./gap-colours-861jq5gF.js";
-import { l as ai, s as oi } from "./ChartMore-BHo0eJiu.js";
-import { c as si, o as ci, r as li, s as ui, t as di } from "./maplibre-gl-DSJk2B9l.js";
-import { n as fi, t as pi } from "./esm-BUcuXUhx.js";
-import { $ as mi, A as hi, B as gi, C as _i, D as vi, E as yi, F as bi, G as xi, H as Si, I as Ci, J as wi, K as Ti, L as Ei, M as Di, N as Oi, O as ki, P as Ai, Q as ji, R as Mi, S as Ni, T as Pi, U as Fi, V as Ii, W as Li, X as Ri, Y as zi, Z as Bi, _ as Vi, _t as Hi, a as Ui, at as Wi, b as Gi, bt as Ki, c as qi, ct as Ji, d as Yi, dt as Xi, et as Zi, f as Qi, ft as $i, g as ea, gt as ta, h as na, ht as ra, i as ia, it as aa, j as oa, k as sa, l as F, lt as I, m as ca, mt as la, n as ua, nt as da, o as fa, ot as pa, p as ma, pt as ha, q as ga, r as _a, rt as va, s as ya, st as ba, tt as xa, u as Sa, ut as Ca, v as wa, vt as Ta, w as Ea, x as Da, y as Oa, yt as ka, z as Aa } from "./content-Dz4VpJFa.js";
+import { l as ai, s as oi } from "./ChartMore-Bal-G9Sr.js";
+import { c as si, o as ci, r as li, s as ui, t as di } from "./maplibre-gl-BiWazQcE.js";
+import { n as fi, t as pi } from "./esm-DXgY9h21.js";
+import { $ as mi, A as hi, B as gi, C as _i, D as vi, E as yi, F as bi, G as xi, H as Si, I as Ci, J as wi, K as Ti, L as Ei, M as Di, N as Oi, O as ki, P as Ai, Q as ji, R as Mi, S as Ni, T as Pi, U as Fi, V as Ii, W as Li, X as Ri, Y as zi, Z as Bi, _ as Vi, _t as Hi, a as Ui, at as Wi, b as Gi, bt as Ki, c as qi, ct as Ji, d as Yi, dt as Xi, et as Zi, f as Qi, ft as $i, g as ea, gt as ta, h as na, ht as ra, i as ia, it as aa, j as oa, k as sa, l as F, lt as I, m as ca, mt as la, n as ua, nt as da, o as fa, ot as pa, p as ma, pt as ha, q as ga, r as _a, rt as va, s as ya, st as ba, tt as xa, u as Sa, ut as Ca, v as wa, vt as Ta, w as Ea, x as Da, y as Oa, yt as ka, z as Aa } from "./content-CrDksCoW.js";
 import { c as ja } from "./step-entry-Bay40G0g.js";
 import { n as Ma } from "./energie-CKBRNrng.js";
-import { A as Na, B as Pa, C as Fa, D as Ia, F as La, I as Ra, L as za, M as Ba, N as Va, O as Ha, P as Ua, R as Wa, S as Ga, T as Ka, a as qa, b as Ja, c as Ya, d as Xa, f as Za, g as Qa, i as $a, j as eo, k as to, l as no, m as ro, n as io, o as ao, p as oo, s as so, t as co, u as lo, v as uo, x as fo, y as po, z as mo } from "./style-layers-DNDs6EFU.js";
+import { A as Na, B as Pa, C as Fa, D as Ia, F as La, I as Ra, L as za, M as Ba, N as Va, O as Ha, P as Ua, R as Wa, S as Ga, T as Ka, a as qa, b as Ja, c as Ya, d as Xa, f as Za, g as Qa, i as $a, j as eo, k as to, l as no, m as ro, n as io, o as ao, p as oo, s as so, t as co, u as lo, v as uo, x as fo, y as po, z as mo } from "./style-layers-BLTa4VnI.js";
 import { t as ho } from "./epoch-new-BtRSuJoj.js";
 import { t as go } from "./module-CIXTzNct.js";
-import { i as _o, n as vo, r as yo } from "./initial-state-CHR9sDfr.js";
+import { i as _o, n as vo, r as yo } from "./initial-state-BW0S2ArU.js";
 import { n as bo } from "./ask-api-BrPcoh8u.js";
 import { t as xo } from "./motion-jNm3kfKg.js";
 import { c as So, i as Co, n as wo, o as To, r as Eo, t as Do } from "./sound-clip-1vBxtwuA.js";
 import { n as Oo } from "./anim-clock-CcNz7O9S.js";
-import { b as ko, c as Ao, d as jo, y as Mo } from "./atmosphere-D9yDpNKd.js";
+import { b as ko, c as Ao, d as jo, y as Mo } from "./atmosphere-BUXp0vs1.js";
 import { i as No, t as Po } from "./fx-off-lvSz9sae.js";
-import { a as L, i as Fo, l as Io, s as Lo, t as Ro } from "./streets-8PL3bRzj.js";
-import { n as zo, r as Bo } from "./quality-D_gPlJE4.js";
-import { C as Vo, a as Ho } from "./volumes-DLTymlUk.js";
-import { n as Uo, t as Wo } from "./road-effects-BYoIifBr.js";
+import { a as L, i as Fo, l as Io, s as Lo, t as Ro } from "./streets-COKJua5V.js";
+import { n as zo, r as Bo } from "./quality-C5vAYk5r.js";
+import { C as Vo, a as Ho } from "./volumes-BAOnQNkD.js";
+import { n as Uo, t as Wo } from "./road-effects-DugTkWKL.js";
 import { i as R, t as z } from "./clip-plan-D74wQFst.js";
 import "./geojson-source-BVG4tb2V.js";
-import { a as Go, c as Ko, f as qo, l as Jo, o as Yo, p as Xo, s as Zo } from "./node-click-DN6webnd.js";
+import { c as Go, l as Ko, m as qo, o as Jo, p as Yo, s as Xo, u as Zo } from "./node-click-CZ0BU4Zc.js";
 import { o as Qo } from "./perf-nhry_G8k.js";
 import { t as $o } from "./lite-mode-ubJcU5Mp.js";
-import { l as es, u as ts } from "./live-source-12MNhZnU.js";
-import { t as ns } from "./solar-panels-yx9SF8Mc.js";
+import { l as es, u as ts } from "./live-source-CwCWBPNR.js";
+import { t as ns } from "./solar-panels-DXdj1ZIT.js";
 import "./layer-dump-B6BeBlBo.js";
-import { r as rs } from "./park-grow-Cu1y_k8x.js";
+import { r as rs } from "./park-grow-BUo28ojk.js";
 import { n as is, t as as } from "./label-place-u4W0Uhum.js";
-import { n as os } from "./flying-cars-DE8wgzXO.js";
-import { a as ss, i as cs, n as ls, r as us, t as ds } from "./trees-Amp2eOb3.js";
+import { n as os } from "./flying-cars-LQzl365Z.js";
+import { a as ss, i as cs, n as ls, r as us, t as ds } from "./trees-SITOr98s.js";
 import { n as fs } from "./route-ribbon-DUyWX8nm.js";
 import { o as ps } from "./trees-ready-CFZDalsa.js";
-import { l as ms, o as hs, s as gs } from "./terrain-ground-SIkbE7V4.js";
+import { l as ms, o as hs, s as gs } from "./terrain-ground-kXM5Hy0v.js";
 import { t as _s } from "./settle-wait-CIJUGBy2.js";
 import { n as vs } from "./star-credit-C3xHhNWr.js";
 import { r as ys, t as bs } from "./glyphs-OiK1phAT.js";
 import { r as xs, t as Ss } from "./castel-chei-centre-TkPFDxQC.js";
 import { n as Cs } from "./glyphs-BrCZLRz_.js";
-import { i as ws, n as Ts, t as Es } from "./view-queries-qiUx_k0O.js";
-import { a as Ds, i as Os, n as ks, r as As, s as js, t as Ms } from "./drawn-scene-D4_-KbaM.js";
+import { i as ws, n as Ts, t as Es } from "./view-queries-gqPlzxWT.js";
+import { a as Ds, i as Os, n as ks, r as As, s as js, t as Ms } from "./drawn-scene-Bj_kB-Fz.js";
 import { i as Ns, r as Ps } from "./unit-focus-S9ck7-j8.js";
-import { i as Fs, s as Is } from "./floor-explode-JAC13TuU.js";
+import { i as Fs, s as Is } from "./floor-explode-CnWBHOvJ.js";
 import { t as Ls } from "./ride-bike-1Hb8SSNE.js";
 import { i as Rs } from "./schematic-morph-D2hi6UG9.js";
 import { i as zs, n as Bs } from "./tree-season-dance-DsQSAHmb.js";
 import { i as Vs, r as Hs, t as Us } from "./snow-ramp-C8cNhEEd.js";
-import { t as Ws } from "./clock-zhILERV8.js";
+import { t as Ws } from "./clock-XOsJN4VC.js";
 import { i as Gs, t as Ks } from "./line-focus-DyZ3yc-3.js";
-import { n as qs } from "./dish-morph-BTAhkYA9.js";
-import { a as Js, i as Ys } from "./sight-scan-BXO2uHi0.js";
-import { i as Xs, r as Zs, t as Qs } from "./drawn-sheet-CAk2hyrV.js";
-import { n as $s, t as ec } from "./sheet-window-L2wqVQy7.js";
-import { t as tc } from "./portal-CjGZr3fU.js";
+import { n as qs } from "./dish-morph-4-_8b-ip.js";
+import { a as Js, i as Ys } from "./sight-scan-CpG3_eMH.js";
+import { i as Xs, r as Zs, t as Qs } from "./drawn-sheet-BSkUQ6Hw.js";
+import { n as $s, t as ec } from "./sheet-window-CtkhTGsf.js";
+import { t as tc } from "./portal-SaYhtjGI.js";
 import { a as nc } from "./node-hud-DNZtK8u3.js";
-import { r as rc } from "./chart-image-C7RriEFE.js";
+import { r as rc } from "./chart-image-BPHuOMxd.js";
 var ic = /* @__PURE__ */ t(((e) => {
 	function t(e, t) {
 		var n = e.length;
@@ -35737,8 +35737,8 @@ var V = ai(), fc = {
 				},
 				sourceCenter: !0,
 				sourcesTall: {
-					en: "OpenStreetMap, Copernicus, ANCPI, MMAP, EEA, GBIF, MApN, LAKI II; Photos: Cristina Alexa, Partonez, R. Flogaus-Faust · Music: Jean-Paul-V (Pixabay)",
-					ro: "OpenStreetMap, Copernicus, ANCPI, MMAP, EEA, GBIF, MApN, LAKI II; Foto: Cristina Alexa, Partonez, R. Flogaus-Faust · Muzică: Jean-Paul-V (Pixabay)"
+					en: "OpenStreetMap, Copernicus, ANCPI, MMAP, EEA, GBIF, MApN, LAKI II; Photos: Alexa Cristina, Partonez, R. Flogaus-Faust · Music: Jean-Paul-V (Pixabay)",
+					ro: "OpenStreetMap, Copernicus, ANCPI, MMAP, EEA, GBIF, MApN, LAKI II; Foto: Alexa Cristina, Partonez, R. Flogaus-Faust · Muzică: Jean-Paul-V (Pixabay)"
 				},
 				endNoSources: !0,
 				minorLabelsTall: ["Cheile Turenilor", "Mărișel"]
@@ -68068,7 +68068,7 @@ function xc(e, t, n = !1) {
 }
 var Sc = null;
 function Cc() {
-	return Sc ||= Promise.all([import("./content-Dz4VpJFa.js").then((e) => e.t), wc()]).then(([e, t]) => {
+	return Sc ||= Promise.all([import("./content-CrDksCoW.js").then((e) => e.t), wc()]).then(([e, t]) => {
 		jr(Ec(e.themeFiles, t?.privateThemeFiles), Ec(e.presetFiles, t?.privatePresetFiles)), Nr(e.placeFiles), Vn(Ec(e.moduleFiles, t?.privateModuleFiles)), Un({
 			...e.contractFiles,
 			...t?.privateContractFiles
@@ -68453,7 +68453,7 @@ function dl(e) {
 		for (let t of [ol, sl]) e.getLayer(t) && e.removeLayer(t);
 		e.getSource(al) && e.removeSource(al), r = null, i = "";
 	}, s = !1, c = (c) => {
-		if (c && !s && (s = !0, import("./solar-panels-yx9SF8Mc.js").then((e) => e.n).then((e) => e.pregrowTerrace())), e.getStyle()) {
+		if (c && !s && (s = !0, import("./solar-panels-DXdj1ZIT.js").then((e) => e.n).then((e) => e.pregrowTerrace())), e.getStyle()) {
 			if (c?.pulses && e.getLayer(rl)) {
 				a();
 				let t = `${c.pulses.direction}|${c.pulses.from?.join(",") ?? ""}`;
@@ -68511,7 +68511,7 @@ var fl = /* @__PURE__ */ new WeakMap();
 async function pl(e, t) {
 	let n = fl.get(e);
 	if (n) return n;
-	let { FigureLayer: r } = await import("./figure-layer-BJw4K3zJ.js");
+	let { FigureLayer: r } = await import("./figure-layer-CZK1E82k.js");
 	if (fl.get(e) || !e.getStyle()) return fl.get(e) ?? null;
 	let i = new r(t);
 	return e.addLayer(i, L(e)), Ja(e, L(e)), fl.set(e, i), i;
@@ -71352,7 +71352,7 @@ var Nf = ss(Mf), Pf = {
 	public: ff
 }, If = /* @__PURE__ */ new WeakMap(), Lf = (e) => e.startsWith("lm-") || e.startsWith("grp-");
 async function Rf(t, n) {
-	let r = n.ui?.["text-primary"] ?? n.palette.ink, i = n.ui?.["surface-panel"] ?? n.palette.bg, a = n.ui?.["border-strong"] ?? n.palette.ink, { renderToStaticMarkup: o } = await import("./server.browser-DZjJvzji.js").then((t) => /* @__PURE__ */ e(t.t(), 1)), s = [...Object.entries(Pf).map(([e, t]) => [`lm-${e}`, t]), ...Object.entries(Ff).map(([e, t]) => [`grp-${e}`, t])];
+	let r = n.ui?.["text-primary"] ?? n.palette.ink, i = n.ui?.["surface-panel"] ?? n.palette.bg, a = n.ui?.["border-strong"] ?? n.palette.ink, { renderToStaticMarkup: o } = await import("./server.browser-CFICezeZ.js").then((t) => /* @__PURE__ */ e(t.t(), 1)), s = [...Object.entries(Pf).map(([e, t]) => [`lm-${e}`, t]), ...Object.entries(Ff).map(([e, t]) => [`grp-${e}`, t])];
 	await Promise.all(s.map(([e, s]) => new Promise((c) => {
 		let l = `${e}-${n.id}`, u = If.get(t) ?? /* @__PURE__ */ new Set();
 		if (If.set(t, u), u.has(l) && t.hasImage(l)) {
@@ -72008,7 +72008,7 @@ function Up(e, t, n, r) {
 		}
 		a.setMaxPitch(110);
 		let o = !1, c = lo(a, () => {
-			import("./ground-sky-layer-C2mkFsO7.js").then(({ GroundSkyLayer: e }) => {
+			import("./ground-sky-layer-Co5PFKzC.js").then(({ GroundSkyLayer: e }) => {
 				if (!o && a.isStyleLoaded()) {
 					if (!a.getLayer("three:ground-sky")) {
 						let n = new e(t.current.theme.ui?.["accent-secondary"] ?? "#39a9ff");
@@ -72146,7 +72146,7 @@ function Jp(e, t, n, r, i, a) {
 		}, u = async () => {
 			if (n.current) n.current.setLook(rt(t.current.theme).reveal, l());
 			else {
-				let { RevealLayer: e } = await import("./reveal-layer-D-ib1gpi.js");
+				let { RevealLayer: e } = await import("./reveal-layer-qiybb5Ut.js");
 				if (o || !a.getStyle()) return;
 				if (!a.getLayer("three:reveal")) {
 					let o = i.sources.growth?.kind === "pmtiles" ? `pmtiles://${c(i.sources.growth.url)}` : void 0, s = r.mod.id === "cladiri-timewalk" ? c(`data/${i.id}/dated-buildings.geojson`) : void 0, u = new e(`${i.id}/${r.mod.requires[0]}`, rt(t.current.theme).reveal, l(), o, s);
@@ -72183,7 +72183,7 @@ function Yp(e, t, n) {
 				}
 			}))
 		}), l = () => {
-			import("./splat-layer-4RyYcZDD.js").then(({ SplatLayer: e }) => {
+			import("./splat-layer-Cy38hsxK.js").then(({ SplatLayer: e }) => {
 				if (i || !r.isStyleLoaded()) return;
 				let l = t.current.theme.ui?.sun ?? "#ffd166";
 				r.getSource("splat-pins") || r.addSource("splat-pins", {
@@ -72316,7 +72316,7 @@ function nm(e, t, n = "en") {
 				type: "geojson",
 				data: em(n),
 				attribution: Zp
-			}), r.getLayer("od:castel-chei-label") || r.addLayer(tm()), import("./castel-chei-layer-CyjskrYG.js").then(({ CastelCheiLayer: e, CASTEL_LAYER_ID: t }) => {
+			}), r.getLayer("od:castel-chei-label") || r.addLayer(tm()), import("./castel-chei-layer-BLdPc9mn.js").then(({ CastelCheiLayer: e, CASTEL_LAYER_ID: t }) => {
 				i || r.getLayer(t) || (a = new e(), r.addLayer(a, r.getLayer("od:castel-chei-label") ? $p : void 0));
 			});
 		}, !0);
@@ -72338,14 +72338,14 @@ function rm(e, t, n, r, i, a = []) {
 				p = t, u?.rebuild();
 			}, 120));
 		}, h = lo(s, () => {
-			import("./activity-icons-C9PC8NgG.js").then(({ ensureActivityIcons: e, ensurePhotoBubbles: n }) => {
+			import("./activity-icons-DQdXxjlB.js").then(({ ensureActivityIcons: e, ensurePhotoBubbles: n }) => {
 				e(s);
 				let r = t.sources["photos-chei"]?.url;
 				r && n(s, c(r));
-			}), Promise.all([import("./apply-BEu8gvaq.js"), import("./style-layers-DNDs6EFU.js").then((e) => e.h)]).then(([{ applyTuristicStyle: e }, { zeroFades: t }]) => {
+			}), Promise.all([import("./apply-BEu8gvaq.js"), import("./style-layers-BLTa4VnI.js").then((e) => e.h)]).then(([{ applyTuristicStyle: e }, { zeroFades: t }]) => {
 				e(s, n), t(s);
 				for (let e of s.getStyle()?.layers ?? []) /^label_(city|town|village)|^water_name|^waterway.*(label|name)|water.*label/.test(e.id) && s.setLayoutProperty(e.id, "visibility", "none");
-			}), Promise.all([import("./trails-3d-layer-hb6gnTIc.js"), fetch(c(o)).then((e) => e.json())]).then(([{ Trails3DLayer: e }, n]) => {
+			}), Promise.all([import("./trails-3d-layer-s_izEY0w.js"), fetch(c(o)).then((e) => e.json())]).then(([{ Trails3DLayer: e }, n]) => {
 				if (l || !s.isStyleLoaded() || s.getLayer("three:trails-3d")) return;
 				u = new e();
 				let r = n.features.map((e) => ({
@@ -72566,7 +72566,7 @@ function wm(e) {
 async function Tm(e) {
 	let t = Sm.get(e);
 	if (t && !e.getLayer(t.id) && e.getStyle() && (e.addLayer(t, L(e)), Ja(e, L(e))), t) return t;
-	let { DimensionsLayer: n } = await import("./dimensions-layer-Cw_BC1EG.js");
+	let { DimensionsLayer: n } = await import("./dimensions-layer-ByfBYe0o.js");
 	if (Sm.get(e) || !e.getStyle()) return Sm.get(e) ?? null;
 	let r = new n();
 	return e.addLayer(r, L(e)), Ja(e, L(e)), Sm.set(e, r), r;
@@ -72622,7 +72622,7 @@ function Dm(e, t, n, r, i, a) {
 		}
 		let a = !1, s = async () => {
 			if (!n.current) {
-				let { LiveViewshed: e } = await import("./viewshed-layer-B-Pm9N32.js");
+				let { LiveViewshed: e } = await import("./viewshed-layer-s3B-TZSk.js");
 				if (a) return;
 				n.current ||= new e(i, (e) => o.current?.(e));
 			}
@@ -72635,7 +72635,7 @@ function Dm(e, t, n, r, i, a) {
 		n.current?.dispose(), n.current = null;
 	}, []);
 }
-var Om = null, km = () => import("./home-globe-twGClDFs.js").then((e) => Om = e);
+var Om = null, km = () => import("./home-globe-DaCKpOxy.js").then((e) => Om = e);
 si(Bl), di("pmtiles", new pi().tile), di(za, Wa);
 var Am = !1;
 function jm({ still: e, place: t, theme: n, lookTheme: r, modules: i, time: a, projection: o, camera: s, reducedMotion: c, drift: l, follow: u, labels: d, opacity: f, variant: p, epoch: m, scene: h, storyFx: g, landmarks: v, declutter: b = !1, home: x, moment: S, globalLayers: C, cities: ee, onPickCity: te, onGlobePoint: w, onSkySpot: ne, onCellPick: re, groundSky: ie, onGroundClick: ae, effects: oe, outline: se, label: ce, onCameraChange: ue, onFeatures: T, onLoading: de, onContextLost: E, onContextRestored: fe, snapshot: pe, dioramaSource: me, splats: he, exporter: ge, onPick: D, viewshed: _e, onViewshed: ve, onMap: be, reveal: xe, go: O }) {
@@ -72763,7 +72763,7 @@ function jm({ still: e, place: t, theme: n, lookTheme: r, modules: i, time: a, p
 			}), r.triggerRepaint();
 		}));
 		let o = No(location.search);
-		Yl(r), eu(r), nu(r), cu(r), Uu(r, () => k.current), rs(r, () => k.current), Ku(r, () => k.current), window.__odBenchOn && import("./net-bench-Dw04xdAY.js").then((e) => e.startBench(r, () => k.current, () => Ce.current?.stop())), yd(r, () => k.current), Ed(r, () => k.current), qd(r, () => k.current), nl(r), dl(r), Rl(r), os(r), Yd(r), $d(r), tf(r), rf(r), sf(r), uf(r), $(r), cp(r, () => M.current.place.id), r.on("style.load", () => {
+		Yl(r), eu(r), nu(r), cu(r), Uu(r, () => k.current), rs(r, () => k.current), Ku(r, () => k.current), window.__odBenchOn && import("./net-bench-DFHMTHTq.js").then((e) => e.startBench(r, () => k.current, () => Ce.current?.stop())), yd(r, () => k.current), Ed(r, () => k.current), qd(r, () => k.current), nl(r), dl(r), Rl(r), os(r), Yd(r), $d(r), tf(r), rf(r), sf(r), uf(r), $(r), cp(r, () => M.current.place.id), r.on("style.load", () => {
 			let { place: e, theme: t, modules: n } = M.current;
 			Ne.current.clear(), Lo(r), Pe(r, t), Fo(r, t), Wl(r, t), co(r, e, t, M.current.effects, M.current.outline), io(r, e, t, n, M.current.labels, M.current.variant, M.current.epoch, M.current.storyFx), He.current = t, we.current?.redraw(t), uo(r, e, t, n, L(r)).then(() => ao(r, e, t, M.current.time)), fo(r, e, t, n), qa(r, t, n, M.current.opacity, e), ao(r, e, t, M.current.time), M.current.projection && r.setProjection({ type: M.current.projection }), Po(r, o);
 		}), o && r.on("idle", () => Po(r, o)), r.on("idle", Ae), r.on("idle", () => {
@@ -72968,7 +72968,7 @@ function jm({ still: e, place: t, theme: n, lookTheme: r, modules: i, time: a, p
 	let qe = (0, B.useRef)(!1);
 	(0, B.useEffect)(() => {
 		let e = A.current;
-		e && e.isStyleLoaded() && (h || qe.current) && (qe.current = !!h, import("./view-mode-CT4zsffe.js").then((t) => t.applyScene(e, h, M.current.place, M.current.theme, M.current.modules)));
+		e && e.isStyleLoaded() && (h || qe.current) && (qe.current = !!h, import("./view-mode-C8hapqMf.js").then((t) => t.applyScene(e, h, M.current.place, M.current.theme, M.current.modules)));
 	}, [
 		h,
 		Ie,
@@ -73016,7 +73016,7 @@ function jm({ still: e, place: t, theme: n, lookTheme: r, modules: i, time: a, p
 		let e = A.current;
 		if (!e) return;
 		let t = null, n = !1;
-		return import("./drive-controller-D281hap_.js").then((r) => {
+		return import("./drive-controller-DrGYFU8a.js").then((r) => {
 			n || (Ge.current = r, t = r.attachDrive(e, {
 				now: () => M.current,
 				collect: () => Ae(),
@@ -73099,7 +73099,7 @@ function jm({ still: e, place: t, theme: n, lookTheme: r, modules: i, time: a, p
 	return (0, B.useEffect)(() => {
 		let e = A.current;
 		return !e || !x && !C && !it.current ? void 0 : lo(e, () => {
-			import("./global-layers-map-BSPcObG-.js").then((t) => {
+			import("./global-layers-map-DPhHY6Rt.js").then((t) => {
 				e.getStyle() && (C ? (it.current = !0, t.drawGlobal(e, C)) : (it.current = !1, t.clearGlobal(e)));
 			});
 		});
@@ -73112,7 +73112,7 @@ function jm({ still: e, place: t, theme: n, lookTheme: r, modules: i, time: a, p
 		if (!e || !v) return;
 		let r = !0, i = lo(e, () => {
 			Rf(e, n).then(() => {
-				r && e.getStyle() && (La(e, t, n, v), M.current.declutter && import("./clip-declutter-CJFAMrhL.js").then((e) => e.t).then((t) => t.setDeclutter(e, M.current.declutter)));
+				r && e.getStyle() && (La(e, t, n, v), M.current.declutter && import("./clip-declutter-Bsr1J_PC.js").then((e) => e.t).then((t) => t.setDeclutter(e, M.current.declutter)));
 			});
 		});
 		return () => {
@@ -73126,7 +73126,7 @@ function jm({ still: e, place: t, theme: n, lookTheme: r, modules: i, time: a, p
 		let e = A.current;
 		if (!e) return;
 		let t = lo(e, () => {
-			e.getStyle() && (b || Am) && Promise.all([import("./clip-declutter-CJFAMrhL.js").then((e) => e.t), import("./clip-map-ptEGQzL1.js").then((e) => e.t)]).then(([t, r]) => {
+			e.getStyle() && (b || Am) && Promise.all([import("./clip-declutter-Bsr1J_PC.js").then((e) => e.t), import("./clip-map-ptEGQzL1.js").then((e) => e.t)]).then(([t, r]) => {
 				Am = !0, e.getStyle() && (t.setDeclutter(e, M.current.declutter), t.quietMap(e, M.current.declutter ? rt(n).clipMap : null, r.scaleOpacity));
 			});
 		}, !0);
@@ -73307,7 +73307,7 @@ function Jm({ look: e, paper: t, reducedMotion: n, map: r, placeId: i, place: a,
 			} catch {}
 			return e;
 		}, ne = () => void Promise.all([
-			import("./drawn-scene-D4_-KbaM.js").then((e) => e.o),
+			import("./drawn-scene-Bj_kB-Fz.js").then((e) => e.o),
 			import("./drawn-reveal-BTt5olCd.js").then((e) => e.l),
 			import("./drawn-reveal-gl-BuRRZIxG.js")
 		]).then(([t, n, a]) => {
@@ -73635,7 +73635,7 @@ function ph(e, t, n = t) {
 	(0, B.useEffect)(() => {
 		if (!s && !c || !o) return;
 		let e = !1;
-		return import("./video-timeline-BPpQxtJm.js").then((e) => e.t).then((t) => {
+		return import("./video-timeline-0yM61DKU.js").then((e) => e.t).then((t) => {
 			e || (u(s ? t.cutFor(o, s) : t.pitchCut(o) ?? o), _((e) => e && {
 				step: 0,
 				paused: e.paused
@@ -74490,7 +74490,7 @@ var Lh = "day25-world-lines", Rh = "fx:world-lines", zh = !1, Bh = (e) => {
 	zh = e;
 };
 function Vh(e, t) {
-	if (!Xo(e)) window.setTimeout(() => Vh(e, t), 100);
+	if (!qo(e)) window.setTimeout(() => Vh(e, t), 100);
 	else try {
 		if (!zh) {
 			e.getLayer(Rh) && e.setLayoutProperty(Rh, "visibility", "none");
@@ -74531,7 +74531,7 @@ var Hh = null, Uh = (e) => {
 	labels: "fx:d25-labels"
 };
 function Kh(e, t) {
-	if (!Xo(e)) window.setTimeout(() => Kh(e, t), 100);
+	if (!qo(e)) window.setTimeout(() => Kh(e, t), 100);
 	else try {
 		let n = (n, r) => {
 			e.getSource(n) || e.addSource(n, {
@@ -74728,20 +74728,20 @@ function qh({ story: e, stepIndex: t, mapInst: n, place: r, lang: i, manifest: o
 		r.id
 	]), (0, B.useEffect)(() => {
 		let e = m?.fx?.skySparkle ?? null;
-		Jo(e), n && Zo(n);
+		Zo(e), n && Go(n);
 	}, [m, n]), (0, B.useEffect)(() => {
 		let e = n;
 		if (!e) return;
 		let t = m?.fx ?? {};
 		if (!(t.windGL || t.skyImage || t.skySparkle || t.distortedPixels || t.day25)) return;
 		let i = m?.projection, a = !0, o = () => {
-			if (!Xo(e)) return;
+			if (!qo(e)) return;
 			let n = a ? i : void 0;
-			a = !1, qo(e, [
+			a = !1, Yo(e, [
 				{
 					id: "fx:sky-image",
 					wanted: !!t.skyImage,
-					add: () => Go(e)
+					add: () => Jo(e)
 				},
 				{
 					id: "fx:windgl",
@@ -74751,7 +74751,7 @@ function qh({ story: e, stepIndex: t, mapInst: n, place: r, lang: i, manifest: o
 				{
 					id: "fx:sky-sparkle",
 					wanted: !!t.skySparkle,
-					add: () => Zo(e)
+					add: () => Go(e)
 				},
 				{
 					id: "fx:distorted-pixels",
@@ -74778,10 +74778,10 @@ function qh({ story: e, stepIndex: t, mapInst: n, place: r, lang: i, manifest: o
 		r.id
 	]), (0, B.useEffect)(() => {
 		let e = m?.fx?.skyImage ?? null;
-		Yo(e ? {
+		Xo(e ? {
 			...e,
 			file: e.file.replace("{lang}", i)
-		} : null), n && Go(n);
+		} : null), n && Jo(n);
 	}, [
 		m,
 		n,
@@ -74951,7 +74951,7 @@ function $h(e, t, n, r, i, a, o) {
 		i
 	]);
 }
-var eg = () => import("./clip-fx-DLCrKJB6.js");
+var eg = () => import("./clip-fx-bCPEVVU8.js");
 function tg({ story: e, play: t, stepIndex: n, clipView: r, driving: i, exportOpen: a, mapInst: o, lang: s, manifest: c, reducedMotion: l, moveTo: u }) {
 	(0, B.useEffect)(() => {
 		let t = e?.steps[n];
@@ -75533,7 +75533,7 @@ function Tg(e) {
 	};
 }
 dc(void 0);
-var Eg = (0, B.lazy)(() => import("./ClipPreview-D29Zr8Ca.js").then((e) => ({ default: e.ClipPreview }))), Dg = null;
+var Eg = (0, B.lazy)(() => import("./ClipPreview-BZIxE_jf.js").then((e) => ({ default: e.ClipPreview }))), Dg = null;
 function Og() {
 	return Dg ||= Cc().then(() => {
 		Nr(fc.places);
@@ -76022,7 +76022,7 @@ function kg({ id: e, lang: t, remote: n, emit: r, onMap: i, allSteps: o = !1 }) 
 				held: !!E.held,
 				onClock: (e) => {
 					let t = N;
-					e && m({ t: e }), t && import("./style-layers-DNDs6EFU.js").then((e) => e.h).then((n) => {
+					e && m({ t: e }), t && import("./style-layers-BLTa4VnI.js").then((e) => e.h).then((n) => {
 						t.isStyleLoaded() && n.applyTime(t, p, b, e ?? l.t);
 					});
 				},
