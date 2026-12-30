@@ -8,6 +8,8 @@ All notable changes to these examples are written here. The format follows
 
 ### Fixed
 
+- A story opened in a browser without WebGL2 says so, and what to do (a recent browser with hardware acceleration on),
+  instead of asking for a reload that cannot help. The message is also in Romanian (`?lang=ro`).
 - Video in Firefox: a step's map arrived late or not at all (day 2, "The lines"), because the marks, the route drawing
   itself and the space kept free under the cards were set again at every frame, and the map's tiles waited behind them.
   Now a mark with nothing to draw is left alone, and the route and the cards wait for their last change to be drawn.

@@ -243,3 +243,11 @@ FAIL: an official noise step, a credit to the city's noise map, a request for it
    second the transit lines and the streets come back over fainter contours, and stay. Then step 5, then back to step 4.
 FAIL: an empty or half drawn map more than two seconds into a step; a nearly black map at the end of step 4; a mark missing on
 days 24 or 25; other photographers.
+
+## A browser without WebGL2
+
+1. Start Chrome with `--disable-3d-apis --user-data-dir=/tmp/no-webgl` and open
+   `http://127.0.0.1:8766/story.html?story=cluj-napoca/13-interactiuni-cluj&lang=en` (then `&lang=ro`): the message says that
+   the map needs WebGL2 and links the list of stories. The list (`index.html`) opens and works.
+2. The same address with a wrong story name: the message still asks for a reload.
+FAIL: an empty page, or a request to reload in the first case.
