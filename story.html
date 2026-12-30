@@ -25,8 +25,13 @@
         }
         if (!fatal || document.querySelector(".play-story") || document.getElementById("load-error")) return;
         const b = document.createElement("p"); b.id = "load-error"; b.setAttribute("role", "alert"); b.className = "load-error";
-        b.append("The story did not open. Reload the page, or ");
-        const a = document.createElement("a"); a.href = "index.html"; a.textContent = "choose another story";
+        // a browser without WebGL2: a reload cannot help, so the reader is told what can
+        const ro = q.get("lang") === "ro", noGpu = /webgl/i.test(`${err?.name} ${err?.message ?? err}`);
+        b.append(noGpu
+          ? ro ? "Harta are nevoie de WebGL2, care lipse\u0219te sau e oprit \u00een acest browser. Deschide-o \u00eentr-un browser recent, cu accelerarea hardware pornit\u0103, sau " : "This map needs WebGL2, which is missing or turned off in this browser. Open it in a recent browser with hardware acceleration on, or "
+          : ro ? "Povestea nu s-a deschis. Re\u00eencarc\u0103 pagina sau " : "The story did not open. Reload the page, or ");
+        const a = document.createElement("a"); a.href = ro ? "index.html?lang=ro" : "index.html";
+        a.textContent = noGpu ? (ro ? "vezi lista pove\u0219tilor" : "see the list of stories") : ro ? "alege alt\u0103 poveste" : "choose another story";
         b.append(a, "."); document.body.append(b);
       };
       // only what stops the story from opening is told to the reader; the rest is for the console and ?errors=detail
