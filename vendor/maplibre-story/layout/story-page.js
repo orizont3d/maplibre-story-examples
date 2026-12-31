@@ -6,9 +6,10 @@
 // the app's story route does the same after its own (apps/viewer/src/app/story-page-route.ts). What each host keeps
 // of its own: the story / place loading, the list and the header (packages/story-scene/README.md, the rule);
 // packages/story-scene/src/parity.test.ts checks both import these bytes.
-import { parseStory, renderStoryPage, resolveText, StoryPlayer } from "@orizont3d/maplibre-story";
+import { parseStory, renderStoryPage, resolveText, StoryPlayer, VIDEO_RO } from "@orizont3d/maplibre-story";
 import { buildLegend } from "./legend.js";
 import { SHOWN_RULE } from "./story-settings.js";
+import { ZONES, cardAlpha, restIn, shapeOf } from "./zones.js";
 
 /** A sentence as a card compares it: its case, its spaces, its quotes and its end punctuation set aside. */
 const sentenceKey = (s) => s.toLocaleLowerCase().replace(/\s+/g, " ").replace(/^[\s"'„“”«»(]+|[\s.!?…:;,"'„“”«»)]+$/gu, "");
@@ -73,10 +74,12 @@ export async function openStoryPage({ scene, raw, place, lang, backHref = "index
     const texts = cardTexts(raw, lang);
     const story = parseStory({ ...raw, steps: raw.steps.map(({ layers, ...st }, i) => ({ ...st, duration: 1e4, text: texts[i] })) });
     const wide = () => matchMedia("(min-width: 600px)").matches;
-    // the map's center: above the steps' cards (centered at the foot of a wide window; the sheet on a phone)
+    // the bar over the map on a phone, folded: the px it takes at the top (story.css .is-over)
+    const BAR = 68;
+    // the map's center: above the steps' cards; on a phone in the band between the bar and the card
     // (the map's own height: the window's, or the box a host puts the page in, under its header)
     const mapH = () => scene.map.getContainer().clientHeight || innerHeight;
-    const pad = () => scene.map.setPadding(wide() ? { left: 0, right: 0, top: 0, bottom: Math.round(mapH() * 0.3) } : { left: 0, right: 0, top: 0, bottom: Math.round(mapH() * 0.38) });
+    const pad = () => scene.map.setPadding(wide() ? { left: 0, right: 0, top: 0, bottom: Math.round(mapH() * 0.3) } : { left: 0, right: 0, top: BAR, bottom: Math.round(mapH() * (1 - ZONES.phone.band[1])) });
     pad();
     addEventListener("resize", () => { if (!document.documentElement.classList.contains("is-story-video")) pad(); });
 
@@ -96,12 +99,12 @@ export async function openStoryPage({ scene, raw, place, lang, backHref = "index
     player.on("play", () => { if (!inVideo && !quiet) startTour(); });
     player.on("pause", () => { if (!quiet) stopTour(); });
     let scrollTargetFor = () => undefined;  // set once the scroll map is built (below)
-    const RO_VIDEO = { open: "Redă", close: "Înapoi la poveste", region: "Povestea ca video", controls: "Controalele videoclipului", prev: "Pasul anterior", next: "Pasul următor", play: "Redă", pause: "Pauză", mute: "Sunet oprit", unmute: "Sunet pornit", replay: "Vezi din nou", progress: "Progresul videoclipului", step: (n, t) => `Pasul ${n} din ${t}` };
     // every text of the page in the page's language (25 Dec: "Step 1 of 19" and "Stories" were left in English on a Romanian page)
-    const RO_PAGE = { story: "Poveste pe hartă", back: "Povești", cards: "Pașii poveștii", prev: "Pasul anterior", next: "Pasul următor", play: "Tur", pause: "Pauză", taller: "Mărește panoul poveștii", shorter: "Micșorează panoul poveștii", keys: "Săgețile schimbă pasul, Spațiu pornește sau oprește turul.", hint: "↓ Scroll: pasul următor · ↑ cel dinainte", made: "Făcut cu MapTheClouds Map Stories", step: (n, t) => `Pasul ${n} din ${t}`, dot: (n, t, title) => `${n} din ${t}: ${title}`, skip: (title) => `Sari peste introducere, la ${title}`, choices: "Arată pe hartă" };
+    const RO_PAGE = { story: "Poveste pe hartă", back: "Povești", cards: "Pașii poveștii", prev: "Pasul anterior", next: "Pasul următor", play: "Tur", pause: "Pauză", taller: "Mărește panoul poveștii", shorter: "Micșorează panoul poveștii", unfold: "Arată meniul poveștii", fold: "Ascunde meniul poveștii", keys: "Săgețile schimbă pasul, Spațiu pornește sau oprește turul.", hint: "↓ Scroll: pasul următor · ↑ cel dinainte", made: "Făcut cu MapTheClouds Map Stories", step: (n, t) => `Pasul ${n} din ${t}`, dot: (n, t, title) => `${n} din ${t}: ${title}`, skip: (title) => `Sari peste introducere, la ${title}`, choices: "Arată pe hartă" };
     const EN_PAGE = { hint: "↓ Scroll: next step · ↑ previous", made: "Made with MapTheClouds Map Stories" };
     renderStoryPage(document.body, story, player, {
-      lang, backHref: backHref || undefined, videoLabels: lang === "ro" ? RO_VIDEO : undefined, labels: lang === "ro" ? RO_PAGE : EN_PAGE, scrollTarget: (c) => scrollTargetFor(c),
+      narrow: "over",
+      lang, backHref: backHref || undefined, videoLabels: lang === "ro" ? VIDEO_RO : undefined, labels: lang === "ro" ? RO_PAGE : EN_PAGE, scrollTarget: (c) => scrollTargetFor(c),
       onVideo: (i) => {
         inVideo = true; player.pause();
         document.documentElement.classList.add("is-story-video");
@@ -127,19 +130,22 @@ export async function openStoryPage({ scene, raw, place, lang, backHref = "index
       const hd = document.getElementById(`step-${i + 1}`)?.querySelector("h2, h3");
       if (hd && !resolveText(st.title, [lang], raw)?.trim()) hd.remove();
     });
-    // the wheel over the map scrolls the story on every wide window (16:9, 4:5, half a screen), as over the cards; zoom
-    // stays on the + / - buttons. A phone has no wheel.
-    {
-      const mapEl = scene.map.getContainer(), list = document.querySelector(".play-list");
-      const story = () => wide();
-      const sync = () => { if (story()) scene.map.scrollZoom.disable(); else scene.map.scrollZoom.enable({ around: "center" }); };
-      mapEl.addEventListener("wheel", (e) => {
-        if (!story() || e.ctrlKey || !list || document.documentElement.classList.contains("is-story-video")) return;
-        e.preventDefault(); list.dispatchEvent(new WheelEvent("wheel", { deltaY: e.deltaY, deltaMode: e.deltaMode }));
-        list.scrollBy({ top: e.deltaY * (e.deltaMode === 1 ? 32 : 1), behavior: "auto" });
-      }, { passive: false });
-      addEventListener("resize", sync); sync();
-    }
+    // the wheel over the map zooms it around its center; the story scrolls over its column of cards only
+    scene.map.scrollZoom.enable({ around: "center" });
+    // ... and over the whole column of the cards, the free room between them and the title box included: there the map
+    // lies under the pointer and took the wheel. Where the column takes over half the window
+    // (4:5), only from the first card seen down: above it the map keeps its zoom.
+    addEventListener("wheel", (e) => {
+      const list = document.querySelector(".play-list"), root = document.documentElement;
+      if (!list || e.ctrlKey || !wide() || root.classList.contains("is-story-video") || !(e.target instanceof Element)) return;
+      if (list.contains(e.target) || !e.target.closest(".play-head, .maplibregl-canvas-container")) return;
+      const seen = [...list.querySelectorAll(".play-card")].map((c) => c.getBoundingClientRect()).filter((r) => r.width > 0 && r.bottom > 0 && r.top < innerHeight);
+      if (!seen.length || !seen.some((r) => e.clientX >= r.left && e.clientX <= r.right)) return;
+      if (seen[0].width > innerWidth / 2 && e.clientY < Math.min(...seen.map((r) => r.top))) return;
+      e.preventDefault(); e.stopPropagation();
+      list.dispatchEvent(new WheelEvent("wheel", { deltaY: e.deltaY, deltaMode: e.deltaMode }));
+      list.scrollBy({ top: e.deltaY * (e.deltaMode === 1 ? 32 : e.deltaMode === 2 ? innerHeight : 1), behavior: "auto" });
+    }, { capture: true, passive: false });
     // each step's figure (x-figure: a number, its unit and what it counts) in its card, under its text: the video
     // draws it big over the map, the page keeps the map clear. The number is the place's data,
     // filled by the scene once its data is in.
@@ -237,30 +243,36 @@ export async function openStoryPage({ scene, raw, place, lang, backHref = "index
       const spacer = document.createElement("div"); spacer.className = "ex-spacer"; spacer.setAttribute("aria-hidden", "true");
       list.append(track, spacer);
       const pads = [...rail.querySelectorAll(".play-pad")];
+      let barMet = false;
+      document.querySelector(".play-grip")?.addEventListener("click", () => { barMet = true; });
       let geo = { n: [], hold: [], start: [], max: 0 };
       const holdOf = (i, H) => stepHold(raw.steps[i], H, reduce.matches);
-      // on a wide window (16:9, 4:5, half a screen) the steps' cards sit centered at the foot of the window, the map free
-      // above them; on a phone the sheet keeps them in its middle
+      // the steps' cards sit low in the window, on the line the Video's text sits on in that shape (zones.js), the map
+      // free above them; on a phone they pass over the whole map, under the bar
       const layout = () => {
         const low = wide();
         document.documentElement.classList.toggle("ex-low", low);
-        const H = list.clientHeight;
+        document.documentElement.classList.toggle("ex-over", !low);
+        const H = list.clientHeight, zone = ZONES[shapeOf(low ? Math.max(600, innerWidth) : 0, innerHeight)], top = low ? 0 : BAR;
         track.style.height = `${H}px`;
         // where a card rests in the window: its top, for a card h high
-        // on a wide window a card rests with its middle on one line in the lower part of the window (78 % down), so a
-        // short and a tall card sit alike; a tall one is lifted so it keeps at least 6 % free under it
-        // (at least 84 px free under a card: the scale bar sits there, bottom left, 36 px up and ~20 px high)
-        const rest = (h) => cardRest(h, H, low);
+        // a card rests with its middle on one line in the lower part of the window, so a short and a tall card sit alike;
+        // a tall one is lifted so it keeps the zone's foot free under it (on a wide window at least 84 px: the scale bar
+        // sits there, bottom left, 36 px up and ~20 px high)
+        const rest = (h) => restIn(zone, h, H, top);
         cards.forEach((c, i) => {
           const next = cards[i + 1];
-          c.style.marginBottom = !next ? "0px" : `${cardGap(next.offsetHeight, H, low)}px`;
+          c.style.marginBottom = !next ? "0px" : `${cardGap(next.offsetHeight, H, true, rest)}px`;
         });
         const inner0 = cards[0], innerN = cards[cards.length - 1];
         if (pads[0] && inner0) pads[0].style.height = `${Math.max(0, Math.round(rest(inner0.offsetHeight)))}px`;
         const tail = pads[pads.length - 1];
         if (tail && tail !== pads[0] && innerN) tail.style.height = `${Math.max(0, Math.round(H - rest(innerN.offsetHeight) - innerN.offsetHeight))}px`;
-        geo = scrollGeo({ tops: cards.map((c) => c.offsetTop), heights: cards.map((c) => c.offsetHeight), holds: cards.map((_, i) => holdOf(i, H)), H, low, railH: rail.offsetHeight });
+        geo = scrollGeo({ tops: cards.map((c) => c.offsetTop), heights: cards.map((c) => c.offsetHeight), holds: cards.map((_, i) => holdOf(i, H)), H, low, rest, railH: rail.offsetHeight });
         spacer.style.height = `${geo.max}px`;
+        // a phone: the bar starts folded, so the map is seen first (once; the reader's own press on its button counts after)
+        const grip = document.querySelector(".play-story.is-over:not(.is-folded) .play-grip");
+        if (grip && !barMet && list.scrollTop === 0) { barMet = true; grip.click(); }
         apply();
       };
       // the page's scroll -> the track's place and the story's progress (scrollPlace, below the function)
@@ -282,7 +294,7 @@ export async function openStoryPage({ scene, raw, place, lang, backHref = "index
         const o = origin.getBoundingClientRect(), c = cards[m.held].getBoundingClientRect();
         const r = { left: c.left - o.left, right: c.right - o.left, top: c.top - o.top, width: c.width, height: c.height };
         bar.hidden = false;
-        // beside the card on a wide screen; above it on a phone (the panel is a sheet, as wide as the screen)
+        // beside the card on a wide screen; above it on a phone (the card is as wide as the screen)
         const narrow = !wide();
         bar.classList.toggle("is-row", narrow);
         if (narrow) { bar.style.left = `${Math.round(r.left + 12)}px`; bar.style.top = `${Math.round(r.top - 14)}px`; bar.style.width = `${Math.round(r.width - 24)}px`; bar.style.height = "10px"; }
@@ -304,6 +316,18 @@ export async function openStoryPage({ scene, raw, place, lang, backHref = "index
         const [r, g, b] = probe.getImageData(0, 0, 1, 1).data;
         document.documentElement.classList.toggle("ex-light", 0.2126 * r + 0.7152 * g + 0.0722 * b > 140);
       };
+      // on a phone the cards are see-through: as much as the step's own colors allow with every text on them at 4.5:1
+      // over any map (cardAlpha), measured again when the theme changes
+      const inks = document.createElement("i"); inks.className = "ex-inks"; inks.setAttribute("aria-hidden", "true"); document.querySelector(".play-story").append(inks);
+      let lastInks = "";
+      const rgb = (v) => { probe.clearRect(0, 0, 1, 1); probe.fillStyle = "#000"; probe.fillStyle = v; probe.fillRect(0, 0, 1, 1); return [...probe.getImageData(0, 0, 1, 1).data].slice(0, 3); };
+      const seeThrough = () => {
+        if (!probe || wide()) return;
+        const c = getComputedStyle(inks), all = [c.backgroundColor, c.color, c.borderTopColor, c.borderBottomColor], key = all.join();
+        if (key === lastInks) return; lastInks = key;
+        const [panel, ...texts] = all.map(rgb);
+        document.documentElement.style.setProperty("--over-alpha", String(cardAlpha(panel, texts)));
+      };
       const apply = () => {
         raf = 0;
         if (!geo.n.length) return;
@@ -322,7 +346,7 @@ export async function openStoryPage({ scene, raw, place, lang, backHref = "index
         // (the next step's look turned on early made the trees and the park rebuild on every scroll frame: the map's look
         // and the clip's moment on two steps; back to one step for both)
         scene.scroll(Math.min(last, i + f), k, Math.min(share, 0.95));
-        lightTheme();
+        lightTheme(); seeThrough();
       };
       // a dot or an arrow brings a card to the start of its hold (during the tour, the tour moves the list; a step the
       // reader's own scroll reached stays where the scroll put it)
@@ -444,6 +468,33 @@ export async function openStoryPage({ scene, raw, place, lang, backHref = "index
       reduce.addEventListener?.("change", layout);
       layout();
     }
+    // a phone: the list lies over the whole map, one finger scrolls the story; two fingers move and zoom the map, and a
+    // tap beside a card goes to the map under it (its popups). The map's buttons stay over the list (story.css).
+    if (list) {
+      const mapEl = scene.map.getContainer();
+      let g = null;
+      const two = (e) => { const [a, b] = e.touches, o = scene.map.getContainer().getBoundingClientRect(); return { x: (a.clientX + b.clientX) / 2 - o.left, y: (a.clientY + b.clientY) / 2 - o.top, d: Math.max(1, Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY)) }; };
+      list.addEventListener("touchstart", (e) => {
+        if (wide() || e.touches.length !== 2) { g = null; return; }
+        if (e.cancelable) e.preventDefault();
+        player.pause();
+        const p = two(e); g = { d: p.d, zoom: scene.map.getZoom(), at: scene.map.unproject([p.x, p.y]) };
+      }, { passive: false });
+      list.addEventListener("touchmove", (e) => {
+        if (!g || e.touches.length !== 2) return;
+        if (e.cancelable) e.preventDefault();
+        const p = two(e); scene.map.jumpTo({ zoom: g.zoom + Math.log2(p.d / g.d) });
+        const q = scene.map.project(g.at); scene.map.panBy([q.x - p.x, q.y - p.y], { duration: 0 });
+      }, { passive: false });
+      list.addEventListener("touchend", (e) => { if (e.touches.length < 2) g = null; }, { passive: true });
+      list.addEventListener("click", (e) => {
+        if (wide() || e.target.closest(".play-card-inner")) return;
+        // a control of the map under the finger (the north, the credits) is pressed itself
+        const key = document.elementsFromPoint(e.clientX, e.clientY).find((el) => mapEl.contains(el) && el.closest("button, a, summary"));
+        if (key) { key.closest("button, a, summary").click(); return; }
+        for (const type of ["mousedown", "mouseup", "click"]) scene.map.getCanvas().dispatchEvent(new MouseEvent(type, { bubbles: true, cancelable: true, view: window, clientX: e.clientX, clientY: e.clientY }));
+      });
+    }
     // sound off: the story's music (the play and the video) muted or not, kept for the next stories (localStorage)
     if (raw["x-clip"]?.music || raw["x-audio"]) {
       const KEY = "maplibre-story-muted", media = new Set();
@@ -526,7 +577,12 @@ export async function openStoryPage({ scene, raw, place, lang, backHref = "index
       const rest = document.createElement("div"); rest.className = "maplibregl-ctrl maplibregl-ctrl-group";
       if (bbox) rest.append(btn("ex-ctrl-home", T.home, whole, HOME));
       box.append(zoom, rest);
+      box.className = "ex-map-keys";
       scene.map.addControl({ onAdd: () => box, onRemove: () => box.remove() }, "bottom-right");
+      // on a phone the cards pass over the map's corner: the buttons are in the bar (two fingers do the same on the map)
+      const corner = box.parentNode, next = box.nextSibling, bar = document.querySelector(".play-story .play-head"), q = matchMedia("(min-width: 600px)");
+      const settle = () => { if (q.matches) corner?.insertBefore(box, next?.parentNode === corner ? next : null); else bar?.insertBefore(box, bar.querySelector(".play-made")); };
+      q.addEventListener("change", settle); settle();
     }
     // at the end of the scroll (the last step read to its end) the hint says "End" in place of "Scroll for the next step"
     {
@@ -544,6 +600,13 @@ export async function openStoryPage({ scene, raw, place, lang, backHref = "index
     }
     const legend = buildLegend(document.body, scene.map, player, story, place, lang, () => scene.notes(), scene);
     scene.on((e) => { if (e.type === "notes") legend.refresh(); });
+    // the legend's box: beside the map on a wide window, in the bar on a phone
+    {
+      const box = document.querySelector(".ex-legend"), bar = document.querySelector(".play-story .play-head"), q = matchMedia("(min-width: 600px)");
+      const home = box?.parentNode;
+      const settle = () => { if (!box || !bar) return; if (q.matches) home.append(box); else { box.open = false; bar.insertBefore(box, bar.querySelector(".ex-map-keys, .play-made")); } };
+      q.addEventListener("change", settle); settle();
+    }
     return { player, story, legend };
 }
 
@@ -587,9 +650,9 @@ export function cardRest(h, H, low) {
 
 /** The space after a card whose next card is `nextH` high: 40 % of the window; low, enough that the card before has
  *  left the window when the next one rests (one step on the screen at a time). */
-export function cardGap(nextH, H, low) {
+export function cardGap(nextH, H, low, rest = (h) => cardRest(h, H, low)) {
   const gap = Math.round(H * 0.4);
-  return low ? Math.max(gap, Math.round(cardRest(nextH, H, low) + 16)) : gap;
+  return low ? Math.max(gap, Math.round(rest(nextH) + 16)) : gap;
 }
 
 /** The hold of a step, in px of scroll for a window H high: a long step's (up to three screens), the step's own
@@ -605,8 +668,8 @@ export function stepHold(step, H, reduced = false) {
 
 /** The page's scroll map from the cards as laid out (their tops and heights in the list, the list's height): `n`, the
  *  natural scroll that brings each card to its resting place; `start`, the same in the page's scroll (holds added). */
-export function scrollGeo({ tops, heights, holds, H, low, railH }) {
-  const n = tops.map((t, i) => t - cardRest(heights[i], H, low));
+export function scrollGeo({ tops, heights, holds, H, low, railH, rest = (h) => cardRest(h, H, low) }) {
+  const n = tops.map((t, i) => t - rest(heights[i]));
   const start = []; let acc = 0;
   n.forEach((v, i) => { start.push(v + acc); acc += holds[i]; });
   return { n, hold: holds, start, max: Math.max(0, railH - H) + acc };

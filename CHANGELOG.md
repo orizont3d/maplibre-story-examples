@@ -6,8 +6,16 @@ All notable changes to these examples are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- On a phone a story reads over the map: the map fills the screen, the step cards pass over it as they are scrolled, and
+  the title, Play and "Layers and legend" sit in a bar at the top that folds. One finger scrolls the story, two move the
+  map. The page itself stays still, so scrolling back up no longer reloads it (maplibre-story's layout, vendored).
+
 ### Fixed
 
+- The scene engine keeps the same empty tuning and opacity on every render: a new object each time could render the scene
+  again with nothing moving.
 - A story opened in a browser without WebGL2 says so, and what to do (a recent browser with hardware acceleration on),
   instead of asking for a reload that cannot help. The message is also in Romanian (`?lang=ro`).
 - Video in Firefox: a step's map arrived late or not at all (day 2, "The lines"), because the marks, the route drawing

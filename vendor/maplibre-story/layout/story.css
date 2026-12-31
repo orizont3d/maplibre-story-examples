@@ -4,6 +4,8 @@
    and legend" box, the 840 px breakpoint, the phone sheet) with the styles of the drawn panels beside them: kept whole
    under MIT for now; the drawing part moves to the scene package's own sheet when the page goes to the story library. */
 html, body { margin: 0; height: 100%; background: #f3f2ef; }
+/* the page never scrolls, only the story's list does: scrolling back up must not pull the browser's refresh */
+html, body { overscroll-behavior: none; }
 :root:not([data-clip]) #map { position: fixed; inset: 0; }
 .maplibregl-ctrl-attrib { font-size: 12px; }
 .ex-legend { position: absolute; z-index: 3; top: 16px; right: 16px; width: 300px; max-height: calc(100% - 140px); overflow: auto; background: var(--sp-panel, rgba(255,255,255,.96)); color: var(--sp-fg, #1c1b22); border-radius: 8px; box-shadow: 0 1px 6px rgba(28,27,34,.18); padding: .6rem .9rem; font: 1rem/1.5 system-ui, sans-serif; }
@@ -271,6 +273,10 @@ html, body { margin: 0; height: 100%; background: #f3f2ef; }
 .play-story .ex-svg-big { fill-opacity: .12; }
 .play-story .ex-panel-pair { display: flex; justify-content: space-between; gap: 1rem; font-size: .85rem; }
 .play-story .ex-panel-photo img, .play-story .ex-panel-photo video { display: block; width: 100%; max-height: 200px; object-fit: cover; border-radius: 4px; margin-top: .3rem; }
+/* the legend's mark of a name in a rounded frame */
+.lg-sw.lg-frame { box-sizing: border-box; background: #fff; border: 2px solid var(--c); border-radius: 4px; }
+/* a drawing (a png: the ten roads at one scale) is shown whole; a photo keeps its crop */
+.play-story .ex-panel-photo img[src*=".png"] { max-height: none; object-fit: contain; }
 .play-story .ex-panel-photo video { max-height: 240px; object-fit: contain; background: #000; }
 .play-story .ex-panel-scale { margin: .4rem 0 0 !important; font-size: .85rem; font-variant-numeric: tabular-nums; color: var(--sp-muted); }
 .play-story .ex-ask { font-style: italic; }
@@ -316,3 +322,49 @@ html, body { margin: 0; height: 100%; background: #f3f2ef; }
 :root .play-story .play-card .ex-drawing-note { font-size: .85rem; line-height: 1.35; color: var(--sp-muted); }
 :root .play-story .play-card .ex-drawing-missing { margin: .5rem; font-size: .85rem; color: var(--sp-muted); }
 @media (forced-colors: active) { .ex-drawing-art { forced-color-adjust: none; } }
+
+/* the Video with a frame drawn by the host (map-scene.js): the controls at the top, never over the frame's foot (its
+   text and source line); the map's own controls step aside, the credits are the frame's source line */
+.is-story-video-framed .msv-controls { top: 14px; bottom: auto; }
+.is-story-video-framed .maplibregl-control-container { display: none; }
+/* a recorder captures the Video (the class is the recorder's): the frame alone, without the controls and the map's own */
+.is-story-capture .msv-controls, .is-story-capture .maplibregl-control-container { display: none; }
+
+/* a phone (.ex-over, .is-over): the cards over the whole map, under the bar; the scene's own sheet does not apply */
+/* the page held still: a hard pull moved it with the browser's bar and showed a white strip under the map */
+:root.ex-over, :root.ex-over body { overflow: hidden; background: var(--sp-bg); }
+:root.ex-over body { position: fixed; inset: 0; width: 100%; }
+/* a scroller that fills the screen to the pixel is taken by Chrome on Android for the page itself: scrolling it hides
+   the address bar and drags the whole page, a strip at its foot. One pixel short, it stays a list */
+:root.ex-over .play-story.is-over .play-list { bottom: 1px; }
+:root.ex-over .play-story.is-over { z-index: 2; }
+:root.ex-over .play-story.is-over .play-head { background: var(--sp-bg); }
+:root.ex-over .play-story.is-over .play-card-inner { background: rgb(from var(--sp-bg) r g b / var(--over-alpha, .9)); -webkit-backdrop-filter: none; backdrop-filter: none; width: 100%; }
+.ex-inks { position: absolute; width: 0; height: 0; visibility: hidden; background: var(--sp-bg); color: var(--sp-fg); border-top: 0 solid var(--sp-muted); border-bottom: 0 solid var(--sp-key); }
+/* the legend in the bar: a line of it, its list under it when open; the map's buttons at its right */
+.play-story .play-head > .ex-legend { position: static; grid-column: 1 / 2; align-self: start; width: auto; max-height: none; margin: 0; padding: 0; border: 0; box-shadow: none; background: none !important; }
+.play-story .play-head > .ex-legend[open] { grid-column: 1 / -1; margin-right: 8px; }
+.play-head .ex-legend summary { min-height: 44px; display: flex; align-items: center; }
+.play-head .ex-legend summary::before { content: "▸"; margin-right: .5rem; }
+.play-head .ex-legend[open] summary::before { content: "▾"; }
+.play-story .play-head > .ex-map-keys { grid-column: 2 / -1; justify-self: end; display: flex; margin-right: 8px; }
+.play-head .ex-map-keys .maplibregl-ctrl { float: none; margin: 0 0 0 6px; box-shadow: 0 0 0 1px var(--sp-line); }
+.play-head .ex-map-keys .maplibregl-ctrl-group { display: flex; }
+:root .play-story .play-head .ex-map-keys :is(.maplibregl-ctrl-group, button) { background-color: #fff; color: #333; }
+:root .play-story .play-head .ex-map-keys button { width: 40px; height: 40px; }
+:root .play-story .play-head .ex-map-keys .maplibregl-ctrl-icon { filter: none; }
+.play-head .ex-map-keys button + button { border-top: 0; border-left: 1px solid #ddd; }
+/* the north under the bar at the right, the scale and the credits at the foot, under the cards' resting place */
+.ex-over .maplibregl-ctrl-bottom-right > .maplibregl-ctrl-group { position: fixed; right: 8px; top: 74px; margin: 0; }
+.ex-over .maplibregl-ctrl-bottom-left { bottom: 34px !important; }
+.ex-over .maplibregl-ctrl-bottom-left .maplibregl-ctrl { margin-bottom: 0 !important; }
+.ex-over .ex-chart svg, .ex-over .ex-chart canvas.ex-chart-clip { max-width: 100%; }
+/* a phone's card as low as its text allows, so the map keeps most of the screen: tighter lines, the same sizes (14 px and up) */
+:root.ex-over .play-story .play-card .play-card-inner { padding: 10px 14px 12px; gap: 4px; }
+:root.ex-over .play-story .play-card :is(h2, .step-no) { margin: 0; }
+:root.ex-over .play-story .play-card .play-big { font-size: 1.05rem; line-height: 1.32; margin: 0; }
+:root.ex-over .play-story .play-card p { font-size: .9rem; line-height: 1.4; margin: .2rem 0; }
+:root.ex-over .play-story .play-card .ex-chart { margin-top: 2px; }
+:root.ex-over .play-story .play-card :is(.ex-chart-title, .ex-chart-shows, .ex-chart-note) { margin: 0; line-height: 1.3; }
+/* the scale: its words over its line, so a longer label ("500 m relief ×1.3") does not cross the line's end */
+:root.ex-over .maplibregl-ctrl-scale { height: 20px; padding: 0 !important; border: 0 !important; overflow: visible; background: linear-gradient(currentColor 0 0) left bottom / 1px 5px no-repeat, linear-gradient(currentColor 0 0) right bottom / 1px 5px no-repeat, linear-gradient(currentColor 0 0) left bottom / 100% 1px no-repeat !important; }

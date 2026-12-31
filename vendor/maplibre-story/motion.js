@@ -27,6 +27,88 @@ export function revealOpacity(p, max, key = 'd', fade = max / 8) {
     const front = settle(p) * (max + fade);
     return ['min', 1, ['max', 0, ['/', ['-', front, ['to-number', ['get', key], 0]], Math.max(fade, 1e-9)]]];
 }
+/** How many steps a revealed feature's opacity has between 0 and 1 when it is kept as a feature state. */
+export const REVEAL_LEVELS = 32;
+/** The opacity of one feature of a reveal whose number is `x`, in `REVEAL_LEVELS` steps: within half a step of `revealOpacity`. */
+export function revealLevel(p, max, x, fade = max / 8) {
+    const front = settle(p) * (max + fade);
+    return Math.round(clamp01((front - (Number(x) || 0)) / Math.max(fade, 1e-9)) * REVEAL_LEVELS) / REVEAL_LEVELS;
+}
+/**
+ * What the `reveal` motions of one map have written, so each frame writes only what changed. A new opacity expression
+ * on every frame makes the map lay the layer's source out again; with the features of the source known, the same
+ * opacity is kept as a feature state (`REVEAL_LEVELS` steps) and only the features whose level changed are written.
+ * The features come from `features(sourceId)` when given, else from the layer's own source when it is a GeoJSON source
+ * with inline data whose features have ids (or a `promoteId`). Without them the motion sets the expression, as before.
+ */
+export class RevealStates {
+    #features;
+    #modes = new Map();
+    constructor(features) { this.#features = features; }
+    /** The paint value that reads the states of a layer's property. */
+    static paint(layer, property) { return ['coalesce', ['feature-state', `${layer}:${property}`], 0]; }
+    #inline(map, source) {
+        const given = this.#features?.(source);
+        if (given)
+            return given.every((f) => f.id !== undefined && f.id !== null) ? { features: given, ids: given.map((f) => f.id) } : null;
+        const src = map.getSource?.(source);
+        if (!src || src.type !== 'geojson' || typeof src.serialize !== 'function')
+            return null;
+        let ser;
+        try {
+            ser = src.serialize();
+        }
+        catch {
+            return null;
+        }
+        const list = ser.data;
+        if (!list || list.type !== 'FeatureCollection' || !Array.isArray(list.features) || !list.features.length)
+            return null;
+        const promote = typeof ser.promoteId === 'string' ? ser.promoteId : typeof src.promoteId === 'string' ? src.promoteId : null;
+        const ids = list.features.map((f) => (promote ? f.properties?.[promote] : f.id));
+        if (!ids.every((id) => typeof id === 'number' || typeof id === 'string'))
+            return null;
+        return { features: list.features, ids: ids };
+    }
+    /** Puts a reveal where it is at `p`. False when the features are not known: the caller sets the expression. */
+    apply(map, m, p) {
+        if (typeof map.setFeatureState !== 'function')
+            return false;
+        const layer = map.getLayer(m.layer);
+        const source = typeof layer?.source === 'string' ? layer.source : null;
+        if (!source)
+            return false;
+        const k = `${m.layer}\u0000${m.property}`, key = m.key ?? 'd';
+        let mode = this.#modes.get(k);
+        const given = mode && this.#features?.(source); // the host's list again: another list means other data
+        if (!mode || mode.source !== source || mode.key !== key || (given && given !== mode.features)) {
+            const found = this.#inline(map, source);
+            if (!found) {
+                this.#modes.delete(k);
+                return false;
+            }
+            mode = { source, sourceLayer: typeof layer?.sourceLayer === 'string' ? layer.sourceLayer : undefined, ...found, key, levels: new Map() };
+            this.#modes.set(k, mode);
+        }
+        // the paint that reads the states: set once, and again (with every state written anew) if something else replaced it
+        const paint = RevealStates.paint(m.layer, m.property);
+        if (!sameValue(map.getPaintProperty(m.layer, m.property), paint)) {
+            map.setPaintProperty(m.layer, m.property, paint);
+            mode.levels.clear();
+        }
+        const name = `${m.layer}:${m.property}`;
+        for (let i = 0; i < mode.features.length; i++) {
+            const id = mode.ids[i], level = revealLevel(p, m.max, mode.features[i].properties?.[key], m.fade);
+            if (mode.levels.get(id) === level)
+                continue;
+            mode.levels.set(id, level);
+            map.setFeatureState(mode.sourceLayer ? { source: mode.source, sourceLayer: mode.sourceLayer, id } : { source: mode.source, id }, { [name]: level });
+        }
+        return true;
+    }
+}
+/** True when two paint values are the same (numbers, texts, expressions). */
+export const sameValue = (a, b) => a === b || (a !== undefined && b !== undefined && JSON.stringify(a) === JSON.stringify(b));
 /** The motions of a step (`x-motion`), or none. */
 export const motionsOf = (step) => step['x-motion'] ?? [];
 /** When the last motion of a step ends, seconds from its start (0 if none). */
@@ -45,8 +127,14 @@ export function motionProperties(story) {
         }
     return out;
 }
-/** Puts a step's motions where they are `local` seconds into the step; with `reducedMotion`, at their end. */
+/**
+ * Puts a step's motions where they are `local` seconds into the step; with `reducedMotion`, at their end. A property
+ * that already has its value is not set again (a set makes the map draw a frame). With `reveal` (the states kept for
+ * this map) a reveal writes only the features whose opacity changed.
+ */
 export function applyMotions(map, step, local, options = {}) {
+    const set = (layer, property, value) => { if (!sameValue(map.getPaintProperty(layer, property), value))
+        map.setPaintProperty(layer, property, value); };
     for (const m of motionsOf(step)) {
         if (m.type === 'count')
             continue;
@@ -54,11 +142,13 @@ export function applyMotions(map, step, local, options = {}) {
             continue;
         const p = options.reducedMotion ? 1 : progress(local, m.start, m.end);
         if (m.type === 'outline')
-            map.setPaintProperty(m.layer, 'line-gradient', outlineGradient(p, m.color));
-        else if (m.type === 'reveal')
-            map.setPaintProperty(m.layer, m.property, revealOpacity(p, m.max, m.key, m.fade));
+            set(m.layer, 'line-gradient', outlineGradient(p, m.color));
+        else if (m.type === 'reveal') {
+            if (!options.reveal?.apply(map, m, p))
+                set(m.layer, m.property, revealOpacity(p, m.max, m.key, m.fade));
+        }
         else
-            map.setPaintProperty(m.layer, m.property, tween(m.from, m.to, p));
+            set(m.layer, m.property, tween(m.from, m.to, p));
     }
 }
 /** The story with each `x-fit` box (`[[west, south], [east, north]]`) turned into a camera for this map's size. */

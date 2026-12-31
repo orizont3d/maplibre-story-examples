@@ -16,7 +16,7 @@ import { attachVideo, VIDEO_EN } from './video.js';
 const EN = {
     story: 'Map story', back: 'Stories', cards: 'Story steps', hint: 'Scroll for the next step',
     keys: 'Arrows change the step, Space starts or pauses the tour.', made: 'Made with Map Stories',
-    prev: 'Previous step', next: 'Next step', play: 'Tour', pause: 'Pause', taller: 'Show more of the story', shorter: 'Show less of the story',
+    prev: 'Previous step', next: 'Next step', play: 'Tour', pause: 'Pause', taller: 'Show more of the story', shorter: 'Show less of the story', unfold: 'Show the story menu', fold: 'Hide the story menu',
     step: (n, t) => `Step ${n} of ${t}`, dot: (n, t, title) => `${n} of ${t}: ${title}`,
     skip: (title) => `Skip intro, go to ${title}`, choices: 'Show on the map',
 };
@@ -134,15 +134,28 @@ export function renderStoryPage(container, story, player, options = {}) {
     aside.append(head, list, hint);
     container.append(aside);
     // the panel's shape: a column on the left, or a sheet at the bottom on a narrow window
-    let tall = false;
+    // (or, with narrow: 'over', the cards over the whole map under a bar that folds)
+    let tall = false, folded = false, kept = false;
+    const isOver = () => options.narrow === 'over' && narrowQ.matches;
     const shape = () => {
-        aside.classList.toggle('is-sheet', narrowQ.matches);
-        aside.classList.toggle('is-tall', narrowQ.matches && tall);
-        aside.classList.toggle('is-compact', narrowQ.matches && !tall);
-        grip.setAttribute('aria-expanded', String(tall));
-        grip.setAttribute('aria-label', tall ? L.shorter : L.taller);
+        const over = isOver(), sheet = narrowQ.matches && !over;
+        aside.classList.toggle('is-sheet', sheet);
+        aside.classList.toggle('is-tall', sheet && tall);
+        aside.classList.toggle('is-compact', sheet && !tall);
+        aside.classList.toggle('is-over', over);
+        aside.classList.toggle('is-folded', over && folded);
+        grip.setAttribute('aria-expanded', String(over ? !folded : tall));
+        grip.setAttribute('aria-label', over ? (folded ? L.unfold : L.fold) : tall ? L.shorter : L.taller);
     };
-    grip.addEventListener('click', () => { tall = !tall; shape(); });
+    // a bar the reader opened stays open until they fold it; else it folds as the story moves
+    grip.addEventListener('click', () => { if (isOver()) {
+        folded = !folded;
+        kept = !folded;
+    }
+    else
+        tall = !tall; shape(); });
+    const foldBar = () => { if (!isOver() || folded || kept)
+        return; folded = true; shape(); };
     narrowQ.addEventListener('change', shape);
     shape();
     // one step: the dots, the count, the cards; the list brings the step's card to its middle (ours: the observer ignores it)
@@ -269,7 +282,8 @@ export function renderStoryPage(container, story, player, options = {}) {
     }, { root: list, rootMargin: '-45% 0px -45% 0px', threshold: 0 });
     cards.forEach((c) => io.observe(c));
     list.addEventListener('scroll', () => { if (now() >= ours)
-        hint.hidden = true; }, { passive: true });
+        hint.hidden = true; if (now() <= hand || reading)
+        foldBar(); }, { passive: true });
     // the wheel over the map: zoom around the center (the default), or scroll the story (wheel: 'story')
     const mapEl = player.map.getContainer();
     const split = () => {

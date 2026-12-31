@@ -75544,6 +75544,8 @@ function Og() {
 		});
 	}), Dg;
 }
+// the same objects on every render: a new {} each time rendered the scene again without end
+const NO_TUNE = {}, NO_OPACITY = {};
 function kg({ id: e, lang: t, remote: n, emit: r, onMap: i, allSteps: o = !1 }) {
 	let s = j(e), [l, u] = (0, B.useState)(() => ({
 		...vo(),
@@ -75560,7 +75562,7 @@ function kg({ id: e, lang: t, remote: n, emit: r, onMap: i, allSteps: o = !1 }) 
 	})), { stepLook: h, setStepLook: g, stepZoom: _, setStepZoom: v } = Zm(), { lookTheme: y, theme: b } = Qm({
 		themeId: l.theme,
 		presetName: null,
-		tune: {},
+		tune: NO_TUNE,
 		stepLook: h,
 		stepZoom: _,
 		lite: !1,
@@ -75639,7 +75641,7 @@ function kg({ id: e, lang: t, remote: n, emit: r, onMap: i, allSteps: o = !1 }) 
 		lang: t,
 		manifest: T,
 		exportOpen: !1,
-		opacity: {}
+		opacity: NO_OPACITY
 	});
 	tg({
 		story: D,

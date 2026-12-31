@@ -43,11 +43,18 @@ function a(e, n, r) {
 		h: Math.round(o)
 	};
 }
+const PAGE = {
+	"9x16": { top: .05, right: .05, bottom: .08, left: .05 },
+	"4x5": { top: .05, right: .05, bottom: .08, left: .05 },
+	"1x1": { top: .05, right: .05, bottom: .08, left: .05 },
+	"16x9": { top: .05, right: .04, bottom: .07, left: .04 }
+};
 var o;
 function s(e) {
 	o = e;
 }
 function c(e, t = !1) {
+	if (!document.documentElement.classList.contains("is-story-capture")) return PAGE[e] ?? PAGE["16x9"];
 	let n = l(e, t), r = o?.[e];
 	return r !== void 0 && r >= .02 && r <= .4 ? {
 		...n,
