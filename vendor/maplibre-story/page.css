@@ -143,3 +143,31 @@
 .msr-port .msr-overlay { bottom: 72px; }
 @media (prefers-reduced-motion: reduce) { .msv-fill { transition: none; } }
 .msv-credit { font-size: .75rem; font-weight: 400; opacity: .9; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 14rem; }
+
+/* under 600 px with `narrow: 'over'`: a scroll story. The map on the whole screen; a bar at the top (the title, Video,
+   the button that opens it) that folds as the reader scrolls; the cards see-through, passing over the map */
+.play-story.is-over { left: 0; right: 0; top: 0; bottom: 0; width: auto; max-width: none; height: auto; gap: 0; }
+.play-story.is-over .play-head { position: absolute; z-index: 2; left: 8px; right: 8px; top: 8px; grid-template-columns: minmax(0, 1fr) auto 44px; align-items: center; gap: 4px 8px; padding: 6px 4px 10px 12px; max-height: calc(100% - 96px); overflow-y: auto; box-sizing: border-box; background: var(--sp-bg); }
+.play-story.is-over .play-head > * { grid-column: 1 / -1; min-width: 0; }
+.play-story.is-over .play-head > .play-back, .play-story.is-over .play-head > .eyebrow, .play-story.is-over .play-head > .play-kicker { grid-column: 1 / 3; }
+.play-story.is-over .play-head > :is(h1, h2) { font-size: 1.25rem; margin: 0; padding-right: 8px; }
+.play-story.is-over .play-grip { display: grid; grid-row: 1; grid-column: 3; place-items: center; width: 44px; min-height: 44px; padding: 0; border: 0; border-radius: 8px; background: transparent; cursor: pointer; }
+.play-story.is-over .play-grip span { width: 10px; height: 10px; border-radius: 0; background: none; border: solid var(--sp-fg); border-width: 2px 0 0 2px; transform: translateY(3px) rotate(45deg); }
+.play-story.is-over .play-dots { margin-right: 8px; overflow: visible; }
+.play-story.is-over .play-controls { flex-wrap: wrap; }
+.play-story.is-over .play-controls .icon-button { width: 44px; height: 44px; }
+.play-story.is-over .play-toggle, .play-story.is-over .play-controls .play-video { height: 44px; }
+.play-story.is-over .play-head > .eyebrow, .play-story.is-over:not(.is-folded) .play-count { display: none; }
+.play-story.is-over.is-folded .play-head { padding-bottom: 6px; }
+.play-story.is-over.is-folded .play-grip span { transform: translateY(-3px) rotate(225deg); }
+.play-story.is-over.is-folded .play-head > :not(.play-grip):not(h1):not(h2):not(.play-controls):not(.visually-hidden) { display: none; }
+.play-story.is-over.is-folded .play-head > :is(h1, h2) { grid-row: 1; grid-column: 1; font-size: 1rem; line-height: 1.3; padding: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.play-story.is-over.is-folded .play-controls { grid-row: 1; grid-column: 2; flex-wrap: nowrap; }
+.play-story.is-over.is-folded .play-controls > :not(.play-video):not(.play-count) { display: none; }
+.play-story.is-over.is-folded .play-video { width: 44px; justify-content: center; padding: 0; }
+.play-story.is-over.is-folded .play-video span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.play-story.is-over.is-folded .play-count { padding: 0; margin: 0; white-space: nowrap; }
+.play-story.is-over .play-list { position: absolute; inset: 0; height: auto; touch-action: pan-y; overscroll-behavior: contain; }
+.play-story.is-over .play-card { box-sizing: border-box; padding: 0 12px; }
+.play-story.is-over .play-card-inner { background: rgb(from var(--sp-bg) r g b / var(--over-alpha, .9)); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.play-story.is-over .play-hint { display: block; bottom: 6px; }

@@ -6,13 +6,21 @@ export const VIDEO_EN = {
     next: 'Next step', play: 'Play', pause: 'Pause', mute: 'Sound off', unmute: 'Sound on', replay: 'Watch again', progress: 'Video progress',
     step: (n, t) => `Step ${n} of ${t}`,
 };
+/** The Romanian texts of the video view. */
+export const VIDEO_RO = {
+    open: 'Redă', close: 'Înapoi la poveste', region: 'Povestea ca video', controls: 'Controalele videoclipului', prev: 'Pasul anterior',
+    next: 'Pasul următor', play: 'Redă', pause: 'Pauză', mute: 'Sunet oprit', unmute: 'Sunet pornit', replay: 'Vezi din nou', progress: 'Progresul videoclipului',
+    step: (n, t) => `Pasul ${n} din ${t}`,
+};
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 const x = (st, k) => st[k];
 /**
  * Builds the video view of a story at the end of `container`, hidden until `open()`. `lang` picks the texts on the
- * frame, `L` gives the texts of the controls (`VIDEO_EN` in English), and `onClose` is called each time it closes.
+ * frame, `L` gives the texts of the controls (`VIDEO_EN` in English, `VIDEO_RO` in Romanian), and `onClose` is called each
+ * time it closes. `options.frame`: the host draws the Video's frame itself (see `VideoOptions`).
  */
-export function attachVideo(container, story, player, lang, L, onClose) {
+export function attachVideo(container, story, player, lang, L, onClose, options = {}) {
+    const frame = options.frame ?? null;
     const doc = container.ownerDocument;
     const h = (tag, attrs = {}, ...kids) => {
         const e = doc.createElement(tag);
@@ -58,9 +66,15 @@ export function attachVideo(container, story, player, lang, L, onClose) {
     const paint = () => {
         if (!on)
             return;
-        const t = player.time, ft = frameText(story, t, lang);
-        overlay.innerHTML = ft.html;
-        overlay.dataset.end = String(ft.end);
+        const t = player.time;
+        // the host's frame carries the step's text; without one the view writes the step's zones itself
+        if (frame)
+            frame.draw(t);
+        else {
+            const ft = frameText(story, t, lang);
+            overlay.innerHTML = ft.html;
+            overlay.dataset.end = String(ft.end);
+        }
         fill.style.width = `${Math.min(100, (t / total) * 100)}%`;
         time.textContent = `${mmss(t)} / ${mmss(total)}`;
         bar.setAttribute('aria-valuenow', String(player.index + 1));

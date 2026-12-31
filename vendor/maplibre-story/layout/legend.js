@@ -7,7 +7,7 @@ const t = (x, lang) => (typeof x === "string" ? x : x?.[lang] ?? x?.en ?? "");
 
 // the symbol of each kind: a line sample, a dot, a square; a key's shapes as the Video draws them (its drawSwatch)
 const LINE_KINDS = new Set(["line", "dashed", "dotted", "cased"]);
-const SHAPE_KIND = { dot: "point", circle: "point", rings: "point", ring: "ring", line: "line", dashed: "dashed", square: "fill", hatch: "fill", tone: "fill" };
+const SHAPE_KIND = { dot: "point", circle: "point", rings: "point", ring: "ring", line: "line", dashed: "dashed", frame: "frame", square: "fill", hatch: "fill", tone: "fill" };
 const GEOMETRY = { line: "line", circle: "point", symbol: "point", fill: "fill", "fill-extrusion": "fill", heatmap: "fill" };
 // a short line as the map draws it: its color, its width (1 to 6 px) and its dash (in line widths, as MapLibre's)
 const lineSample = (c, kind, { width, dash } = {}) => {
@@ -28,6 +28,8 @@ export function buildLegend(container, map, player, story, place, lang, notes = 
   // geometry decides (layers.json: the MapLibre layer's type)
   const swatch = (it) => {
     const kind = kindOf(it), c = it.color ?? "#888";
+    // a name's rounded frame, as the map draws it round a label
+    if (kind === "frame") return h("span", { class: "lg-sw lg-frame", style: `--c:${c}` });
     if (kind === "point" || kind === "ring") return h("span", { class: `lg-sw lg-pt lg-pt-${kind === "ring" ? "ring" : pointLook(it)}`, style: `--c:${c};--core:${pointColor(it) ?? c}` });
     if (LINE_KINDS.has(kind)) return lineSample(c, kind, lineOf(it));
     return h("span", { class: "lg-sw", style: `background:${c}` });

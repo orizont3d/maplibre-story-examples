@@ -8,7 +8,7 @@ import { Emitter } from './emitter.js';
 import { FLIGHT_EASE } from './ease.js';
 import { DEFAULT_VIEWPORT, flightPath } from './flight.js';
 import { LayerStates, OPACITY_PROPERTIES } from './layers.js';
-import { applyMotions, motionEnd, motionProperties } from './motion.js';
+import { RevealStates, applyMotions, motionEnd, motionProperties, sameValue } from './motion.js';
 import { resolveText } from './text.js';
 import { cameraAt, flightSeconds, layerStateAt, stepAt, stepCamera, stepStart, storyLayerIds, totalSeconds } from './timeline.js';
 const REDUCE_QUERY = '(prefers-reduced-motion: reduce)';
@@ -51,6 +51,17 @@ export class StoryPlayer extends Emitter {
     #motionOriginal = new Map();
     #afterFlight;
     #layerIndex = 0;
+    #reveal;
+    /** The camera last given to the map, until someone else moves the map. */
+    #applied = null;
+    #jumping = false;
+    #onMove = () => { if (!this.#jumping)
+        this.#applied = null; };
+    /** The map's own events, when it has them (MapLibre's `on` / `off`). */
+    get #events() {
+        const m = this.map;
+        return typeof m.on === 'function' ? this.map : null;
+    }
     static { settingOf = (player) => player.#reduced; }
     constructor(map, story, options = {}) {
         super();
@@ -70,6 +81,8 @@ export class StoryPlayer extends Emitter {
             this.#media = globalThis.matchMedia(REDUCE_QUERY);
             this.#media.addEventListener?.('change', this.#onMedia);
         }
+        this.#reveal = new RevealStates(options.features);
+        this.#events?.on('move', this.#onMove);
         this.#motionProps = motionProperties(story);
         for (const [id, props] of this.#motionProps)
             if (map.getLayer(id))
@@ -78,8 +91,7 @@ export class StoryPlayer extends Emitter {
         this.#camera = stepCamera(story.steps[0]);
         this.#layers.apply(this.#layerIds, layerStateAt(story, 0));
         this.#motions(0);
-        if (options.camera !== false)
-            map.jumpTo(this.#camera);
+        this.#applyCamera(this.#camera);
         if (options.scrollElements)
             this.observe(options.scrollElements);
     }
@@ -229,10 +241,11 @@ export class StoryPlayer extends Emitter {
             const own = step['x-motion']
                 ?.some((m) => m.layer === id && (m.type === 'outline' ? 'line-gradient' : m.property) === prop);
             const opacity = (OPACITY_PROPERTIES[this.map.getLayer(id)?.type ?? ''] ?? []).includes(prop); // those follow the layer states
-            if (!own && !opacity)
+            // back as the style had it, once: a set of the value it already has would make the map draw a frame for nothing
+            if (!own && !opacity && !sameValue(this.map.getPaintProperty(id, prop), value))
                 this.map.setPaintProperty(id, prop, value);
         }
-        applyMotions(this.map, step, this.#time - stepStart(this.story, i), { reducedMotion: this.reducedMotion });
+        applyMotions(this.map, step, this.#time - stepStart(this.story, i), { reducedMotion: this.reducedMotion, reveal: this.#reveal });
     }
     #run() {
         if (!this.#playing) {
@@ -272,8 +285,21 @@ export class StoryPlayer extends Emitter {
     }
     #applyCamera(cam) {
         this.#camera = cam;
-        if (this.#cameraOn)
+        if (!this.#cameraOn)
+            return;
+        // a jump to where the map already is draws the whole map again: skipped while the camera is the one last given and
+        // nobody else has moved the map (known only from a map that tells its moves, `on("move")`)
+        const key = JSON.stringify([cam.center, cam.zoom, cam.bearing, cam.pitch]);
+        if (key === this.#applied)
+            return;
+        this.#jumping = true;
+        try {
             this.map.jumpTo(cam);
+        }
+        finally {
+            this.#jumping = false;
+        }
+        this.#applied = this.#events ? key : null;
     }
     #setIndex(i) {
         if (i === this.#index)
@@ -398,6 +424,7 @@ export class StoryPlayer extends Emitter {
         this.#observer?.disconnect();
         this.#observer = null;
         this.#media?.removeEventListener?.('change', this.#onMedia);
+        this.#events?.off?.('move', this.#onMove);
         this.#layers.restore();
         for (const [key, value] of this.#motionOriginal) {
             const [id, prop] = key.split('\u0000');

@@ -251,3 +251,13 @@ days 24 or 25; other photographers.
    the map needs WebGL2 and links the list of stories. The list (`index.html`) opens and works.
 2. The same address with a wrong story name: the message still asks for a reload.
 FAIL: an empty page, or a request to reload in the first case.
+
+## A story on a phone
+
+On a phone, or `./tools/serve.py 8766` and a window of 390 x 844 with touch: open day 2, day 14 and day 17 with `&lang=ro`.
+1. The map fills the screen; the bar at the top shows the title, Play and the step, and opens and folds with the arrow.
+2. One finger scrolls the cards over the map; two fingers move the map. Scrolling back up past the first card does not
+   reload the page, and no strip shows under the map.
+3. No text is cut at the right, no button lies over another, "Layers and legend" opens from the bar.
+4. Turn the phone: the story stays on its step.
+FAIL: a panel over half of the screen; dots over the buttons; a page that reloads; a map that keeps drawing with nothing moving.
